@@ -1,0 +1,26 @@
+import { useEffect, useState } from 'preact/hooks'
+import type { Day, State } from './model'
+
+const KEY = 'athar.v1'
+const fresh = (): State => ({ v: 1, lang: (typeof navigator !== 'undefined' && navigator.language.startsWith('en')) ? 'en' : 'ar', city: 'riyadh', ready: false, trees: {}, days: {}, deeds: [] })
+function load(): State {
+  try { const s = JSON.parse(localStorage.getItem(KEY) ?? 'null'); return s?.v === 1 ? { ...fresh(), ...s } : fresh() } catch { return fresh() }
+}
+let state = load()
+export let saveFailed = false
+const subs = new Set<() => void>()
+export const getState = () => state
+export function update(f: (s: State) => State) {
+  state = f(state)
+  try { localStorage.setItem(KEY, JSON.stringify(state)); saveFailed = false } catch { saveFailed = true }
+  subs.forEach((x) => x())
+}
+export const updateDay = (day: string, f: (d: Day) => Day) => update((s) => ({ ...s, days: { ...s.days, [day]: f(s.days[day] ?? {}) } }))
+export function eraseAll() { try { localStorage.removeItem(KEY) } catch { /* nothing stored */ } const lang = state.lang; state = { ...fresh(), lang }; subs.forEach((x) => x()) }
+export function useStore(): State {
+  const [, bump] = useState(0)
+  useEffect(() => { const f = () => bump((n) => n + 1); subs.add(f); return () => { subs.delete(f) } }, [])
+  return state
+}
+/** Adds a value to a list once. */
+export const once = <T,>(xs: T[] | undefined, x: T): T[] => (xs?.includes(x) ? xs : [...(xs ?? []), x])

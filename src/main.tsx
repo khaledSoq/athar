@@ -1,0 +1,55 @@
+import { render } from 'preact'
+import { useEffect, useMemo, useState } from 'preact/hooks'
+import '@fontsource/reem-kufi/arabic-500.css'
+import '@fontsource/reem-kufi/latin-500.css'
+import '@fontsource/ibm-plex-sans-arabic/arabic-400.css'
+import '@fontsource/ibm-plex-sans-arabic/arabic-600.css'
+import '@fontsource/ibm-plex-sans-arabic/latin-400.css'
+import '@fontsource/ibm-plex-sans-arabic/latin-600.css'
+import '@fontsource/ibm-plex-sans-arabic/latin-ext-400.css'
+import './style.css'
+import { cityById } from './lib/cities'
+import { tr, type Key } from './lib/i18n'
+import { useStore } from './lib/store'
+import { addDays, timesFor, whereAreWe, type Window } from './lib/time'
+import { AppCtx, type Flow } from './ui/ctx'
+import { Adhkar, Close, Learn, Practice, Recall } from './screens/flows'
+import { Garden, Me, Today, Welcome } from './screens/tabs'
+
+type Tab = 'today' | 'garden' | 'me'
+const ICONS: Record<Tab, string> = { today: 'M4 17h16M7 17a5 5 0 0 1 10 0M12 5v3M4.5 9.5l2 1.6M19.5 9.5l-2 1.6', garden: 'M12 21V10M12 10C9 5 5 6 3 9c4-1 7 0 9 1c2-1 5-2 9-1c-2-3-6-4-9 1M12 10c-3 0-5 2-6 5M12 10c3 0 5 2 6 5', me: 'M12 12a4 4 0 1 0 0-8a4 4 0 0 0 0 8M4.5 20c1-4 4-5.5 7.5-5.5s6.500 1.500 7.500 5.500' }
+
+function App() {
+  const s = useStore(), city = cityById(s.city), t = useMemo(() => tr(s.lang), [s.lang])
+  const [tab, setTab] = useState<Tab>('today'), [flow, setFlow] = useState<Flow | null>(null)
+  const [real, setReal] = useState(() => new Date()), [preview, setPreview] = useState<Window | null>(null)
+  useEffect(() => {
+    const tick = () => setReal(new Date()), id = setInterval(tick, 20000)
+    document.addEventListener('visibilitychange', tick)
+    return () => { clearInterval(id); document.removeEventListener('visibilitychange', tick) }
+  }, [])
+  // The phone's back button closes an open activity instead of leaving the app.
+  useEffect(() => { const f = () => setFlow(null); addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
+  useEffect(() => { document.documentElement.lang = s.lang; document.documentElement.dir = s.lang === 'ar' ? 'rtl' : 'ltr'; document.title = t('app') }, [s.lang])
+  const clock = useMemo(() => {
+    if (!preview) return real
+    const day = whereAreWe(real, city).day, x = timesFor(day, city)
+    const span: Record<Window, [Date, Date]> = { fajr: [x.fajr, x.sunrise], morning: [x.sunrise, x.dhuhr], dhuhr: [x.dhuhr, x.asr], asr: [x.asr, x.maghrib], maghrib: [x.maghrib, x.isha], isha: [x.isha, timesFor(addDays(day, 1), city).fajr] }
+    const [a, b] = span[preview]; return new Date(+a + (+b - +a) * 0.35)
+  }, [real, preview, s.city])
+  const now = useMemo(() => whereAreWe(clock, city), [clock, s.city])
+  const open = (f: Flow) => { history.pushState({ flow: 1 }, ''); setFlow(f); scrollTo(0, 0) }
+  const close = () => { if (history.state?.flow) history.back(); else setFlow(null) }
+  const dark = now.window === 'isha' || now.window === 'fajr'
+  useEffect(() => { document.documentElement.dataset.sky = dark ? 'night' : 'day'; document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0F1B2B' : '#EDF2EC') }, [dark])
+  const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall id={flow.id} /> : flow.kind === 'adhkar' ? <Adhkar prayer={flow.prayer} /> : <Close />)
+  return (
+    <AppCtx.Provider value={{ s, t, lang: s.lang, city, now, clock, open, close }}>
+      {!s.ready ? <Welcome /> : F || <>
+        {tab === 'today' ? <Today /> : tab === 'garden' ? <Garden /> : <Me preview={preview} setPreview={setPreview} />}
+        <nav>{(['today', 'garden', 'me'] as Tab[]).map((x) => <button key={x} aria-current={tab === x ? 'page' : undefined} onClick={() => { setTab(x); scrollTo(0, 0) }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[x]} /></svg>{t(x as Key)}</button>)}</nav>
+      </>}
+    </AppCtx.Provider>
+  )
+}
+render(<App />, document.getElementById('app')!)

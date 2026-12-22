@@ -1,0 +1,645 @@
+{
+ "basmala": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+ "editions": {
+  "ar": {
+   "key": "arabic_moyassar",
+   "title": null,
+   "version": null
+  },
+  "en": {
+   "key": "english_saheeh",
+   "title": "English Translation - Noor International Center",
+   "version": "1.1.2"
+  }
+ },
+ "passages": [
+  {
+   "id": "112",
+   "surah": 112,
+   "from": 1,
+   "to": 4,
+   "name": {
+    "ar": "الإخلاص",
+    "en": "Al-Ikhlās"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6222,
+     "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+     "ar": {
+      "text": "قل -أيها الرسول-: هو الله المتفرد بالألوهية والربوبية والأسماء والصفات، لا يشاركه أحد فيها.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Say, \"He is Allāh, [who is] One,[2011]",
+      "notes": "[2011] Alone, without another, indivisible with absolute and permanent unity and distinct from all else. The one and only true deity, unique in His essence, attributes and deeds."
+     }
+    },
+    {
+     "n": 2,
+     "id": 6223,
+     "text": "ٱللَّهُ ٱلصَّمَدُ",
+     "ar": {
+      "text": "الله الذي كَمُل في صفات الشَّرَف والمجد والعظمة، الذي يقصده الخلائق في قضاء الحوائج والرغائب.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Allāh, the Eternal Refuge.[2012]",
+      "notes": "[2012] He who is absolute, perfect, complete, essential, self-sufficient and sufficient to meet the needs of all creation; the one eternally and constantly required and sought, depended upon by all existence and to whom all matters will ultimately return."
+     }
+    },
+    {
+     "n": 3,
+     "id": 6224,
+     "text": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+     "ar": {
+      "text": "ليس له ولد ولا والد ولا صاحبة.",
+      "notes": ""
+     },
+     "en": {
+      "text": "He neither begets nor is born,",
+      "notes": ""
+     }
+    },
+    {
+     "n": 4,
+     "id": 6225,
+     "text": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+     "ar": {
+      "text": "ولم يكن له مماثلاً ولا مشابهاً أحدٌ من خلقه، لا في أسمائه ولا في صفاته، ولا في أفعاله، تبارك وتعالى وتقدَّس.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Nor is there to Him any equivalent.\"",
+      "notes": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "113",
+   "surah": 113,
+   "from": 1,
+   "to": 5,
+   "name": {
+    "ar": "الفلق",
+    "en": "Al-Falaq"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6226,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+     "ar": {
+      "text": "قل -أيها الرسول-: أعوذ وأعتصم برب الفلق، وهو الصبح.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Say, \"I seek refuge in the Lord of daybreak",
+      "notes": ""
+     }
+    },
+    {
+     "n": 2,
+     "id": 6227,
+     "text": "مِن شَرِّ مَا خَلَقَ",
+     "ar": {
+      "text": "من شر جميع المخلوقات وأذاها.",
+      "notes": ""
+     },
+     "en": {
+      "text": "From the evil of that which He created",
+      "notes": ""
+     }
+    },
+    {
+     "n": 3,
+     "id": 6228,
+     "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+     "ar": {
+      "text": "ومن شر ليل شديد الظلمة إذا دخل وتغلغل، وما فيه من الشرور والمؤذيات.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And from the evil of darkness when it settles",
+      "notes": ""
+     }
+    },
+    {
+     "n": 4,
+     "id": 6229,
+     "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ",
+     "ar": {
+      "text": "ومن شر الساحرات اللاتي ينفخن فيما يعقدن من عُقَد بقصد السحر.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And from the evil of the blowers in knots[2014]",
+      "notes": "[2014] i.e., those who practice magic."
+     }
+    },
+    {
+     "n": 5,
+     "id": 6230,
+     "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+     "ar": {
+      "text": "ومن شر حاسد مبغض للناس إذا حسدهم على ما وهبهم الله من نِعَم، يريد زوالها عنهم، وإيقاع الأذى بهم.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And from the evil of an envier when he envies.\"",
+      "notes": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "114",
+   "surah": 114,
+   "from": 1,
+   "to": 6,
+   "name": {
+    "ar": "الناس",
+    "en": "An-Nās"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6231,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+     "ar": {
+      "text": "قل -أيها الرسول-: أعوذ وأعتصم برب الناس، القادر وحده على ردِّ شر الوسواس.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Say, \"I seek refuge in the Lord of mankind,",
+      "notes": ""
+     }
+    },
+    {
+     "n": 2,
+     "id": 6232,
+     "text": "مَلِكِ ٱلنَّاسِ",
+     "ar": {
+      "text": "مَلِك الناس المتصرف في كل شؤونهم، الغنيِّ عنهم.",
+      "notes": ""
+     },
+     "en": {
+      "text": "The Sovereign of mankind,",
+      "notes": ""
+     }
+    },
+    {
+     "n": 3,
+     "id": 6233,
+     "text": "إِلَٰهِ ٱلنَّاسِ",
+     "ar": {
+      "text": "إله الناس الذي لا معبود بحق سواه.",
+      "notes": ""
+     },
+     "en": {
+      "text": "The God of mankind,",
+      "notes": ""
+     }
+    },
+    {
+     "n": 4,
+     "id": 6234,
+     "text": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+     "ar": {
+      "text": "من أذى الشيطان الذي يوسوس عند الغفلة، ويختفي عند ذكر الله.",
+      "notes": ""
+     },
+     "en": {
+      "text": "From the evil of the retreating whisperer[2016] -",
+      "notes": "[2016] i.e., a devil who makes evil suggestions to man but disappears when one remembers Allāh."
+     }
+    },
+    {
+     "n": 5,
+     "id": 6235,
+     "text": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+     "ar": {
+      "text": "الذي يبثُّ الشر والشكوك في صدور الناس.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Who whispers [evil] into the breasts of mankind -",
+      "notes": ""
+     }
+    },
+    {
+     "n": 6,
+     "id": 6236,
+     "text": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+     "ar": {
+      "text": "من شياطين الجن والإنس.",
+      "notes": ""
+     },
+     "en": {
+      "text": "From among the jinn and mankind.\"[2017]",
+      "notes": "[2017] Evil prompters may be from men as well as from jinn."
+     }
+    }
+   ]
+  },
+  {
+   "id": "103",
+   "surah": 103,
+   "from": 1,
+   "to": 3,
+   "name": {
+    "ar": "العصر",
+    "en": "Al-‘Asr"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6177,
+     "text": "وَٱلۡعَصۡرِ",
+     "ar": {
+      "text": "أقسم الله بالدهر؛ لما فيه من عجائب قدرة الله الدالة على عظمته، على أن بني آدم لفي هَلَكة ونقصان. ولا يجوز للعبد أن يقسم إلا بالله؛ فإن القسم بغير الله شرك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "By time,[1985]",
+      "notes": "[1985] An oath in which Allāh swears by time throughout the ages."
+     }
+    },
+    {
+     "n": 2,
+     "id": 6178,
+     "text": "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+     "ar": {
+      "text": "أقسم الله بالدهر؛ لما فيه من عجائب قدرة الله الدالة على عظمته، على أن بني آدم لفي هَلَكة ونقصان. ولا يجوز للعبد أن يقسم إلا بالله؛ فإن القسم بغير الله شرك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Indeed, mankind is in loss,",
+      "notes": ""
+     }
+    },
+    {
+     "n": 3,
+     "id": 6179,
+     "text": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+     "ar": {
+      "text": "إلا الذين آمنوا بالله وعملوا عملاً صالحاً، وأوصى بعضهم بعضاً بالاستمساك بالحق، والعمل بطاعة الله، والصبر على ذلك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+      "notes": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "108",
+   "surah": 108,
+   "from": 1,
+   "to": 3,
+   "name": {
+    "ar": "الكوثر",
+    "en": "Al-Kawthar"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6205,
+     "text": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+     "ar": {
+      "text": "إنا أعطيناك -أيها النبي- الخير الكثير في الدنيا والآخرة، ومن ذلك نهر الكوثر في الجنة الذي حافتاه خيام اللؤلؤ المجوَّف، وطينه المسك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Indeed, We have granted you, [O Muḥammad], al-Kawthar.",
+      "notes": ""
+     }
+    },
+    {
+     "n": 2,
+     "id": 6206,
+     "text": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+     "ar": {
+      "text": "فأخلص لربك صلاتك كلَّها، واذبح ذبيحتك له وعلى اسمه وحده.",
+      "notes": ""
+     },
+     "en": {
+      "text": "So pray to your Lord and offer sacrifice [to Him alone].",
+      "notes": ""
+     }
+    },
+    {
+     "n": 3,
+     "id": 6207,
+     "text": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+     "ar": {
+      "text": "إن مبغضك ومبغض ما جئت به من الهدى والنور، هو المنقطع أثره، المقطوع من كل خير.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Indeed, your enemy is the one cut off.[2002]",
+      "notes": "[2002] From all good in this world and the Hereafter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "110",
+   "surah": 110,
+   "from": 1,
+   "to": 3,
+   "name": {
+    "ar": "النصر",
+    "en": "An-Nasr"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6214,
+     "text": "إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ",
+     "ar": {
+      "text": "إذا تمَّ لك -أيها الرسول- النصر على كفار قريش، وتم لك فتح «مكة».",
+      "notes": ""
+     },
+     "en": {
+      "text": "When the victory of Allāh has come and the conquest,[2005]",
+      "notes": "[2005] The conquest of Makkah."
+     }
+    },
+    {
+     "n": 2,
+     "id": 6215,
+     "text": "وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجٗا",
+     "ar": {
+      "text": "ورأيت الكثير من الناس يدخلون في الإسلام جماعات جماعات.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And you see the people entering into the religion of Allāh in multitudes,",
+      "notes": ""
+     }
+    },
+    {
+     "n": 3,
+     "id": 6216,
+     "text": "فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا",
+     "ar": {
+      "text": "إذا وقع ذلك فتهيأْ للقاء ربك بالإكثار من التسبيح بحمده والإكثار من استغفاره، إنه كان كثيرَ التوبة على المسبحين والمستغفرين، يتوب عليهم ويرحمهم ويقبل توبتهم.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of Repentance.[2006]",
+      "notes": "[2006] Refer to footnote of 2:37."
+     }
+    }
+   ]
+  },
+  {
+   "id": "111",
+   "surah": 111,
+   "from": 1,
+   "to": 5,
+   "name": {
+    "ar": "المسد",
+    "en": "Al-Masad"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6217,
+     "text": "تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ",
+     "ar": {
+      "text": "خسرت يدا أبي لهب وشقي بإيذائه رسول الله محمداً ﷺ، وقد تحقق خسران أبي لهب.",
+      "notes": ""
+     },
+     "en": {
+      "text": "May the hands of Abū Lahab be ruined, and ruined is he.[2008]",
+      "notes": "[2008] Abū Lahab (the Prophet's uncle) , who was an enemy of Islām."
+     }
+    },
+    {
+     "n": 2,
+     "id": 6218,
+     "text": "مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ",
+     "ar": {
+      "text": "ما أغنى عنه ماله وولده، فلن يَرُدَّا عنه شيئاً من عذاب الله إذا نزل به.",
+      "notes": ""
+     },
+     "en": {
+      "text": "His wealth will not avail him or that which he gained.",
+      "notes": ""
+     }
+    },
+    {
+     "n": 3,
+     "id": 6219,
+     "text": "سَيَصۡلَىٰ نَارٗا ذَاتَ لَهَبٖ",
+     "ar": {
+      "text": "سيدخل نارَ جهنم ذات اللَّهب المشتعل، هو وامرأته التي كانت تحمل الشوك، فتطرحه في طريق النبي ﷺ؛ لأذيَّته.",
+      "notes": ""
+     },
+     "en": {
+      "text": "He will [enter to] burn in a Fire of [blazing] flame",
+      "notes": ""
+     }
+    },
+    {
+     "n": 4,
+     "id": 6220,
+     "text": "وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ",
+     "ar": {
+      "text": "سيدخل نارَ جهنم ذات اللَّهب المشتعل، هو وامرأته التي كانت تحمل الشوك، فتطرحه في طريق النبي ﷺ؛ لأذيَّته.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And his wife [as well] - the carrier of firewood.[2009]",
+      "notes": "[2009] She used to put thorns in the Prophet's path and slander him (ﷺ) . The word \"firewood\" was used by the Arabs to allude to slander and backbiting."
+     }
+    },
+    {
+     "n": 5,
+     "id": 6221,
+     "text": "فِي جِيدِهَا حَبۡلٞ مِّن مَّسَدِۭ",
+     "ar": {
+      "text": "في عنقها حبل محكم الفَتْلِ مِن ليف شديد خشن، تُرْفَع به في نار جهنم، ثم تُرْمى إلى أسفلها.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Around her neck is a rope of [twisted] fiber.",
+      "notes": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "93a",
+   "surah": 93,
+   "from": 1,
+   "to": 5,
+   "name": {
+    "ar": "الضحى",
+    "en": "Ad-Duhā"
+   },
+   "ayat": [
+    {
+     "n": 1,
+     "id": 6080,
+     "text": "وَٱلضُّحَىٰ",
+     "ar": {
+      "text": "أقسم الله بوقت الضحى، والمراد به النهار كله، وبالليل إذا سكن بالخلق واشتد ظلامه. ويقسم الله بما يشاء من مخلوقاته، أما المخلوق فلا يجوز له أن يقسم بغير خالقه، فإن القسم بغير الله شرك. ما تركك -أيها النبي- ربك، وما أبغضك بإبطاء الوحي عنك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "By the morning brightness",
+      "notes": ""
+     }
+    },
+    {
+     "n": 2,
+     "id": 6081,
+     "text": "وَٱلَّيۡلِ إِذَا سَجَىٰ",
+     "ar": {
+      "text": "أقسم الله بوقت الضحى، والمراد به النهار كله، وبالليل إذا سكن بالخلق واشتد ظلامه. ويقسم الله بما يشاء من مخلوقاته، أما المخلوق فلا يجوز له أن يقسم بغير خالقه، فإن القسم بغير الله شرك. ما تركك -أيها النبي- ربك، وما أبغضك بإبطاء الوحي عنك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And [by] the night when it covers with darkness,[1941]",
+      "notes": "[1941] And becomes still."
+     }
+    },
+    {
+     "n": 3,
+     "id": 6082,
+     "text": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+     "ar": {
+      "text": "أقسم الله بوقت الضحى، والمراد به النهار كله، وبالليل إذا سكن بالخلق واشتد ظلامه. ويقسم الله بما يشاء من مخلوقاته، أما المخلوق فلا يجوز له أن يقسم بغير خالقه، فإن القسم بغير الله شرك. ما تركك -أيها النبي- ربك، وما أبغضك بإبطاء الوحي عنك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "Your Lord has not taken leave of you, [O Muḥammad], nor has He detested [you].",
+      "notes": ""
+     }
+    },
+    {
+     "n": 4,
+     "id": 6083,
+     "text": "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+     "ar": {
+      "text": "ولَلدَّار الآخرة خير لك من دار الدنيا، ولسوف يعطيك ربك -أيها النبي- مِن أنواع الإنعام في الآخرة، فترضى بذلك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And the Hereafter is better for you than the first [life].",
+      "notes": ""
+     }
+    },
+    {
+     "n": 5,
+     "id": 6084,
+     "text": "وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ",
+     "ar": {
+      "text": "ولَلدَّار الآخرة خير لك من دار الدنيا، ولسوف يعطيك ربك -أيها النبي- مِن أنواع الإنعام في الآخرة، فترضى بذلك.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And your Lord is going to give you, and you will be satisfied.",
+      "notes": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "93b",
+   "surah": 93,
+   "from": 6,
+   "to": 11,
+   "name": {
+    "ar": "الضحى",
+    "en": "Ad-Duhā"
+   },
+   "ayat": [
+    {
+     "n": 6,
+     "id": 6085,
+     "text": "أَلَمۡ يَجِدۡكَ يَتِيمٗا فَـَٔاوَىٰ",
+     "ar": {
+      "text": "ألم يَجِدْك من قبلُ يتيماً مات أبوك وأنت حَمْل في بطن أمِّك، فآواك ورعاك؟ ووجدك لا تدري ما الكتاب ولا الإيمان، فعلَّمك ما لم تكن تعلم، ووفقك لأحسن الأعمال؟ ووجدك فقيراً، فساق إليك رزقك، وأغنى نفسك بالقناعة والصبر؟",
+      "notes": ""
+     },
+     "en": {
+      "text": "Did He not find you an orphan and give [you] refuge?",
+      "notes": ""
+     }
+    },
+    {
+     "n": 7,
+     "id": 6086,
+     "text": "وَوَجَدَكَ ضَآلّٗا فَهَدَىٰ",
+     "ar": {
+      "text": "ألم يَجِدْك من قبلُ يتيماً مات أبوك وأنت حَمْل في بطن أمِّك، فآواك ورعاك؟ ووجدك لا تدري ما الكتاب ولا الإيمان، فعلَّمك ما لم تكن تعلم، ووفقك لأحسن الأعمال؟ ووجدك فقيراً، فساق إليك رزقك، وأغنى نفسك بالقناعة والصبر؟",
+      "notes": ""
+     },
+     "en": {
+      "text": "And He found you lost and guided [you],",
+      "notes": ""
+     }
+    },
+    {
+     "n": 8,
+     "id": 6087,
+     "text": "وَوَجَدَكَ عَآئِلٗا فَأَغۡنَىٰ",
+     "ar": {
+      "text": "ألم يَجِدْك من قبلُ يتيماً مات أبوك وأنت حَمْل في بطن أمِّك، فآواك ورعاك؟ ووجدك لا تدري ما الكتاب ولا الإيمان، فعلَّمك ما لم تكن تعلم، ووفقك لأحسن الأعمال؟ ووجدك فقيراً، فساق إليك رزقك، وأغنى نفسك بالقناعة والصبر؟",
+      "notes": ""
+     },
+     "en": {
+      "text": "And He found you poor and made [you] self-sufficient.",
+      "notes": ""
+     }
+    },
+    {
+     "n": 9,
+     "id": 6088,
+     "text": "فَأَمَّا ٱلۡيَتِيمَ فَلَا تَقۡهَرۡ",
+     "ar": {
+      "text": "فأما اليتيم فلا تُسِئْ معاملته، وأما السائل فلا تزجره، بل أطعمه، واقض حاجته، وأما بنعمة ربك التي أسبغها عليك فتحدث بها.",
+      "notes": ""
+     },
+     "en": {
+      "text": "So as for the orphan, do not oppress [him].",
+      "notes": ""
+     }
+    },
+    {
+     "n": 10,
+     "id": 6089,
+     "text": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنۡهَرۡ",
+     "ar": {
+      "text": "فأما اليتيم فلا تُسِئْ معاملته، وأما السائل فلا تزجره، بل أطعمه، واقض حاجته، وأما بنعمة ربك التي أسبغها عليك فتحدث بها.",
+      "notes": ""
+     },
+     "en": {
+      "text": "And as for the petitioner,[1942] do not repel [him].",
+      "notes": "[1942] Anyone who seeks aid or knowledge."
+     }
+    },
+    {
+     "n": 11,
+     "id": 6090,
+     "text": "وَأَمَّا بِنِعۡمَةِ رَبِّكَ فَحَدِّثۡ",
+     "ar": {
+      "text": "فأما اليتيم فلا تُسِئْ معاملته، وأما السائل فلا تزجره، بل أطعمه، واقض حاجته، وأما بنعمة ربك التي أسبغها عليك فتحدث بها.",
+      "notes": ""
+     },
+     "en": {
+      "text": "But as for the favor of your Lord, report [it].",
+      "notes": ""
+     }
+    }
+   ]
+  }
+ ]
+}
