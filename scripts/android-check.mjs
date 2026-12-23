@@ -115,6 +115,7 @@ check('juz 15 opens without internet', (await page.locator('.gap').count()) > 5)
 await tapId('permission_allow_foreground_only_button'); const on = await until(async () => (await page.locator('.rec.on').count()) === 1, 12000); check('it records', !!on, on ? '' : await page.locator('.record').innerText()); await wait(3000); shot('23-recording')
 await page.locator('.flow .foot .go').click(); await wait(1200); check('the recording can be heard', (await page.locator('.record .tap').count()) === 1); await page.locator('.record .tap').click().catch(() => {}); await wait(1200); check('it plays', Number(await page.locator('.record .tap').evaluate((x) => x.style.getPropertyValue('--p')).catch(() => 0)) > 0); shot('24-mark')
 await back(); check('the microphone is free again', !/Session.*active:\s*true/i.test(sh('dumpsys audio | grep -A3 -i "RecordActivityMonitor"')))
+await tab(0); await wait(600); await tab(3); await page.locator('.row', { hasText: 'الأربعون النووية' }).click(); check('the Forty are listed', (await page.locator('main section .row').count()) === 42); await page.locator('main section .row').nth(18).click(); await wait(500); shot('25-forty'); check('a hadith lesson opens without internet', /احفظ الله/.test(await h1()))
 sh('svc wifi enable; svc data enable')
 
 // restart of the phone
@@ -122,8 +123,8 @@ adb('reboot'); await wait(15000); adb('wait-for-device'); await until(async () =
 const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(new RegExp(`${PKG}`, 'g')) ?? []).length; return x > 100 ? x : null }, 60000); check('reminders survive a restart', !!alarms, `${alarms} mentions`)
 
 // no internet
-sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(4)
-check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline'); await back()
-await page.locator('.row', { hasText: 'الأربعون النووية' }).click(); check('the Forty are listed', (await page.locator('main section .row').count()) === 42); await page.locator('main section .row').nth(18).click(); await wait(500); shot('25-forty'); check('a hadith lesson opens without internet', /احفظ الله/.test(await h1())); await back()
+// The emulator's own System UI is slow after a restart and its "isn't responding" box would take the back key.
+sh('settings put global hide_error_dialogs 1'); sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(4)
+check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
 await back(); await tab(4); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
 console.log(fails.length ? `FAILED: ${fails.join(', ')}` : 'All checks passed'); await device.close(); process.exit(fails.length ? 1 : 0)
