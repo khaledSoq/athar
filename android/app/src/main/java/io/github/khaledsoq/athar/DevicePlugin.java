@@ -22,6 +22,7 @@ import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 import com.getcapacitor.annotation.Permission;
 import com.getcapacitor.annotation.PermissionCallback;
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -55,28 +56,37 @@ public class DevicePlugin extends Plugin implements SensorEventListener {
         if (lm == null || !LocationManagerCompat.isLocationEnabled(lm)) { call.reject("off", "off"); return; }
         boolean modern = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S;
         List<String> on = lm.getProviders(true);
-        // Before Android 12 an approximate permission covers the network provider only.
-        String provider = modern && on.contains(LocationManager.FUSED_PROVIDER) ? LocationManager.FUSED_PROVIDER
-            : on.contains(LocationManager.NETWORK_PROVIDER) ? LocationManager.NETWORK_PROVIDER
-            : modern && on.contains(LocationManager.GPS_PROVIDER) ? LocationManager.GPS_PROVIDER : null;
-        if (provider == null) { call.reject("off", "off"); return; }
-        CancellationSignal stop = new CancellationSignal();
-        Handler handler = new Handler(Looper.getMainLooper());
-        boolean[] done = { false };
-        Runnable giveUp = () -> { if (!done[0]) { done[0] = true; stop.cancel(); answer(call, recent(lm, provider)); } };
-        handler.postDelayed(giveUp, 30000);
-        LocationManagerCompat.getCurrentLocation(lm, provider, stop, ContextCompat.getMainExecutor(getContext()), (Location found) -> {
-            if (done[0]) return;
-            done[0] = true;
-            handler.removeCallbacks(giveUp);
-            answer(call, found != null ? found : recent(lm, provider));
-        });
+        // Before Android 12 an approximate permission covers the network provider only. GPS comes last: it is slower,
+        // but it is the one that works outdoors with no internet.
+        List<String> tries = new ArrayList<>();
+        for (String p : new String[] { LocationManager.FUSED_PROVIDER, LocationManager.NETWORK_PROVIDER, LocationManager.GPS_PROVIDER })
+            if (on.contains(p) && (modern || p.equals(LocationManager.NETWORK_PROVIDER))) tries.add(p);
+        if (tries.isEmpty()) { call.reject("off", "off"); return; }
+        next(call, lm, tries, 0);
     }
 
     @SuppressWarnings("MissingPermission")
-    private Location recent(LocationManager lm, String provider) {
-        Location l = lm.getLastKnownLocation(provider);
-        return l != null && System.currentTimeMillis() - l.getTime() < 6 * 3600 * 1000L ? l : null;
+    private void next(PluginCall call, LocationManager lm, List<String> tries, int i) {
+        if (i == tries.size()) { answer(call, recent(lm, tries)); return; }
+        CancellationSignal stop = new CancellationSignal();
+        Handler handler = new Handler(Looper.getMainLooper());
+        boolean[] done = { false };
+        Runnable giveUp = () -> { if (!done[0]) { done[0] = true; stop.cancel(); next(call, lm, tries, i + 1); } };
+        handler.postDelayed(giveUp, tries.get(i).equals(LocationManager.GPS_PROVIDER) ? 25000 : 8000);
+        LocationManagerCompat.getCurrentLocation(lm, tries.get(i), stop, ContextCompat.getMainExecutor(getContext()), (Location found) -> {
+            if (done[0]) return;
+            done[0] = true;
+            handler.removeCallbacks(giveUp);
+            if (found != null) answer(call, found); else next(call, lm, tries, i + 1);
+        });
+    }
+
+    /** The newest place the phone already knew, if it is less than six hours old. */
+    @SuppressWarnings("MissingPermission")
+    private Location recent(LocationManager lm, List<String> providers) {
+        Location best = null;
+        for (String p : providers) { Location l = lm.getLastKnownLocation(p); if (l != null && (best == null || l.getTime() > best.getTime())) best = l; }
+        return best != null && System.currentTimeMillis() - best.getTime() < 6 * 3600 * 1000L ? best : null;
     }
 
     private void answer(PluginCall call, Location l) {

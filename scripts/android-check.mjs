@@ -16,7 +16,7 @@ let device, page
 const connect = async () => {
   device = (await _android.devices())[0]
   page = await (await device.webView({ pkg: PKG }, { timeout: 60000 })).page()
-  page.on('pageerror', (e) => check('no page error', false, e.message)); page.on('console', (m) => m.type() === 'error' && check('no console error', false, m.text()))
+  page.on('pageerror', (e) => check('no page error', false, e.message)); page.on('console', (m) => m.type() === 'error' && !/^\{message: (none|denied|off),/.test(m.text()) && check('no console error', false, m.text()))
 }
 const start = () => sh(`monkey -p ${PKG} -c android.intent.category.LAUNCHER 1`)
 const h1 = () => page.locator('h1').first().innerText(), tab = (i) => page.locator('nav button').nth(i).click(), back = () => { sh('input keyevent 4'); return wait(900) }
@@ -65,7 +65,7 @@ sh(`pm grant ${PKG} android.permission.ACCESS_COARSE_LOCATION`); sh('cmd locatio
 for (let i = 0; i < 5; i++) { adb('emu', 'geo', 'fix', '50.2081', '26.2874'); await wait(300) }
 await page.locator('.place-pick > .line').click()
 const feed = setInterval(() => { try { adb('emu', 'geo', 'fix', '50.2081', '26.2874') } catch {} }, 1500)
-const here = await until(async () => { const x = await page.evaluate(() => JSON.parse(localStorage['athar.v1']).place); return x ?? null }, 40000); clearInterval(feed)
+const here = await until(async () => { const x = await page.evaluate(() => JSON.parse(localStorage['athar.v1']).place); return x ?? null }, 60000); clearInterval(feed)
 check('finds the place', !!here && Math.abs(here.lat - 26.29) < 0.1 && Math.abs(here.lng - 50.21) < 0.1 && here.method === 'UmmAlQura', JSON.stringify(here)); if (!here) console.log('     says:', await page.locator('.place-pick').innerText())
 await page.locator('.place-pick').scrollIntoViewIfNeeded(); await wait(400); shot('13-place')
 await tab(0); await page.locator('.to-qibla').click(); await wait(3500); shot('14-qibla'); const q1 = await page.locator('.dial .turning').getAttribute('transform'); console.log('     qibla:', q1, '|', (await page.locator('.qibla').innerText()).replace(/\n+/g, ' | ').slice(0, 220))

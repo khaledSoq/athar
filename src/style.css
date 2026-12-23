@@ -1,12 +1,17 @@
 @font-face { font-family: Hafs; src: url('/fonts/hafs.woff2') format('woff2'); font-display: block }
+/* All Arabic except the Quran, whose marks only the mushaf font has. */
+@font-face { font-family: Saudi; src: url('/fonts/saudi-regular.woff2') format('woff2'); font-weight: 100 499; font-display: block }
+@font-face { font-family: Saudi; src: url('/fonts/saudi-bold.woff2') format('woff2'); font-weight: 500 900; font-display: block }
 :root {
   --bg: #EDF2EC; --ink: #12322B; --soft: #4B635C; --line: #C3D1C7; --palm: #17644A; --on-palm: #F4FAF5; --date: #8A3A22; --dry: #A48A46; --trunk: #6B5140; --lift: #F8FBF7;
-  --kufi: 'Reem Kufi', 'IBM Plex Sans Arabic', sans-serif; --text: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --kufi: Saudi, sans-serif; --text: Saudi, system-ui, sans-serif;
   color-scheme: light;
 }
 :root[data-sky=night] { --bg: #0F1B2B; --ink: #E9EFEA; --soft: #A9B9BD; --line: #2E4155; --palm: #7CCBA4; --on-palm: #0D2219; --date: #EDA077; --dry: #C3A75E; --trunk: #9A7C65; --lift: #182739; color-scheme: dark }
+[lang=ar] { --kufi: Saudi, 'IBM Plex Sans Arabic', sans-serif; --text: Saudi, 'IBM Plex Sans Arabic', system-ui, sans-serif; font-family: var(--text) }
+[lang=en] { --kufi: 'Reem Kufi', Saudi, sans-serif; --text: 'IBM Plex Sans Arabic', Saudi, system-ui, sans-serif; font-family: var(--text) }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent }
-html { background: var(--bg) }
+html { background: var(--bg) } html[lang=ar] { font-size: 106.25% } /* the Saudi letters are drawn smaller */
 body { margin: 0; color: var(--ink); font: 400 1rem/1.7 var(--text); -webkit-text-size-adjust: 100% }
 #app { max-width: 30rem; margin: 0 auto; min-height: 100dvh }
 h1, h2, p, ul, ol, dl, dd, fieldset { margin: 0; padding: 0; border: 0 }

@@ -14,6 +14,10 @@ A phone app for Muslim teens (13 to 18) that ties short Quran memorization and d
 - **Learn**: 42 short lessons with recall questions that are never scored. *Foundations*: *Thalathat al-Usul* by Muhammad ibn Abd al-Wahhab in his own words, and islam, iman and ihsan with the hadith of Jibril. *The five pillars*: the shahadah, prayer (purification, times, conditions, how to pray, slips, travel), zakah, fasting, and hajj and umrah step by step. Rulings are Hanbali, with the page under each one.
 - **Zakat calculator**: money, trade goods, money owed to you, gold by karat and silver. It shows each step. Worn gold and debts can be counted either way, because scholars differ. Nothing typed is saved or sent. Shares, crops and livestock are not covered.
 - **Garden** (inside Learn): every passage you learn is a palm. It grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
+- **Reminders** (Android app): prayer times, morning, evening and sleep adhkar. All off until chosen, planned on the phone for 30 days ahead, and never worded as blame.
+- **Place**: a city from the list, or the phone's approximate place, asked for only on a tap. It is kept on the phone and updated when the app opens. Precise and background location are never requested.
+- **Qibla**: a compass corrected to true north with the World Magnetic Model, without internet. It asks for calibration when the reading is poor, and tells people near the Ka'bah to follow the mosque instead.
+- **Feedback**: testers write a note and send it themselves through the phone's share sheet.
 - **Me**: active days out of the last 30, a private list of good deeds, language, city, sources, erase everything.
 - Works offline after the first visit, except recitation audio.
 
@@ -21,7 +25,7 @@ Passages: al-Ikhlas, al-Falaq, an-Nas, al-Asr, al-Kawthar, an-Nasr, al-Masad, an
 
 ## Privacy
 
-No accounts, analytics or location. Everything stays in the browser's storage on the device. The page's security policy allows one outside host, for recitation audio, and only after the teen taps play.
+No accounts or analytics. Location is optional, approximate and never leaves the phone. See `public/privacy.html`. Everything stays in the browser's storage on the device. The page's security policy allows one outside host, for recitation audio, and only after the teen taps play.
 
 ## Run it
 
@@ -34,6 +38,15 @@ npm run content  # fetch the Quran text again and compare the sources
 ```
 
 `npm run content` stops if the letters differ between QuranEnc, AlQuran Cloud and Quran.com, or if the vowels differ between QuranEnc and Quran.com.
+
+## Android
+
+```
+npm run android                      # web files for the app, then copies them into android/
+cd android && ./gradlew assembleDebug
+```
+
+The *Android test build* workflow builds the test APK on GitHub, installs it on an emulator and walks through it with `scripts/android-check.mjs`. The test build is a separate app, `io.github.khaledsoq.athar.test`, signed with a public test key. The store app is `io.github.khaledsoq.athar` and needs a private key that must never be put in this repository.
 
 ## Sources
 
