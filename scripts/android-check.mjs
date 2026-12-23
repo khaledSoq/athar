@@ -115,7 +115,7 @@ check('juz 15 opens without internet', (await page.locator('.gap').count()) > 5)
 await tapId('permission_allow_foreground_only_button'); const on = await until(async () => (await page.locator('.rec.on').count()) === 1, 12000); check('it records', !!on, on ? '' : await page.locator('.record').innerText()); await wait(3000); shot('23-recording')
 await page.locator('.flow .foot .go').click(); await wait(1200); check('the recording can be heard', (await page.locator('.record .tap').count()) === 1); await page.locator('.record .tap').click().catch(() => {}); await wait(1200); check('it plays', Number(await page.locator('.record .tap').evaluate((x) => x.style.getPropertyValue('--p')).catch(() => 0)) > 0); shot('24-mark')
 await back(); check('the microphone is free again', !/Session.*active:\s*true/i.test(sh('dumpsys audio | grep -A3 -i "RecordActivityMonitor"')))
-await tab(0); await wait(600); await tab(3); await page.locator('.row', { hasText: 'الأربعون النووية' }).click(); check('the Forty are listed', (await page.locator('main section .row').count()) === 42); await page.locator('main section .row').nth(18).click(); await wait(500); shot('25-forty'); check('a hadith lesson opens without internet', /احفظ الله/.test(await h1()))
+await back(); await back(); await back(); await page.locator('.row', { hasText: 'الأربعون النووية' }).click(); check('the Forty are listed', (await page.locator('main section .row').count()) === 42); await page.locator('main section .row').nth(18).click(); await wait(500); shot('25-forty'); check('a hadith lesson opens without internet', /احفظ الله/.test(await h1()))
 sh('svc wifi enable; svc data enable')
 
 // restart of the phone
