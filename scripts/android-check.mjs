@@ -123,6 +123,7 @@ const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(ne
 
 // no internet
 sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(4)
-check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row').last().click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
+check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline'); await back()
+await page.locator('.row', { hasText: 'الأربعون النووية' }).click(); check('the Forty are listed', (await page.locator('main section .row').count()) === 42); await page.locator('main section .row').nth(18).click(); await wait(500); shot('25-forty'); check('a hadith lesson opens without internet', /احفظ الله/.test(await h1())); await back()
 await back(); await tab(4); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
 console.log(fails.length ? `FAILED: ${fails.join(', ')}` : 'All checks passed'); await device.close(); process.exit(fails.length ? 1 : 0)
