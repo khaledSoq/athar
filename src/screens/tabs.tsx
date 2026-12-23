@@ -1,17 +1,17 @@
 import { useState } from 'preact/hooks'
-import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, findDhikr, GROUPS, inSet, opening, passageById, PASSAGES, quranById, type Dhikr, type Group } from '../lib/content'
+import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, findDhikr, GROUPS, inSet, opening, quranById, type Dhikr, type Group } from '../lib/content'
+import { ORDER, palmById, partById, surahName } from '../lib/garden'
 import { clock as fmt, num, type Key, type Lang } from '../lib/i18n'
-import { claim, dhikrOfDay, dueTrees, isReturn, last30, nextSet, openSet, pickTask, RAWATIB } from '../lib/model'
+import { claimAll, dhikrOfDay, isReturn, last30, nextSet, openSet, pickTask, RAWATIB } from '../lib/model'
 import { eraseAll, once, saveFailed, update, updateDay } from '../lib/store'
 import { prayerOf, timesFor, addDays, type Window } from '../lib/time'
 import { useApp } from '../ui/ctx'
-import { Palm } from '../ui/Palm'
 import { Sky } from '../ui/Sky'
-import { Draft, Sheet } from '../ui/Shell'
+import { Draft } from '../ui/Shell'
 import { DhikrCard } from '../ui/Tap'
 import { Passage_ } from '../ui/Quran'
 import { usePage } from '../ui/page'
-import { dayName, nameOf, rangeOf } from './flows'
+import { palmTitle, partTitle } from './flows'
 import { DayPage, Deeds, fullDate, PlanList } from './log'
 import { Feedback, PlacePick, Reminders } from './settings'
 
@@ -20,7 +20,8 @@ export function Today() {
   const task = pickTask(s, now.window, now.day), d = s.days[now.day] ?? {}, prayer = prayerOf(now.window)
   const at = fmt(now.next.at, city.tz, lang)
   const plan = d.plan, ahead = s.days[addDays(now.day, 1)]?.plan
-  const p = 'id' in task ? passageById(task.id) : undefined
+  const part = task.kind === 'learn' || task.kind === 'practice' ? partById(task.id) : task.kind === 'recall' && task.ids.length === 1 ? partById(task.ids[0]) : undefined
+  const what = part ? partTitle(part, lang, t) : task.kind === 'recall' ? palmTitle(palmById(partById(task.ids[0])!.palm)!, lang, t) : ''
   const hasRawatib = RAWATIB.filter((r) => r.prayer === prayer), doneRak = (d.rawatib?.length ?? 0) * 2
   const set = openSet(now.window), one = dhikrOfDay(now.day), soon = nextSet(now.window)
   const soonAt = soon.at === 'fajr' ? timesFor(addDays(now.day, 1), city).fajr : now.times[soon.at]
@@ -33,7 +34,7 @@ export function Today() {
         <h2>{t('returnT')}</h2>
         <Passage_ p={back} />
         {lang === 'en' && <p class="read">{back.ayat[0].en.text.replace(/\[\d+\]/g, '')}</p>}
-        <p class="src">{nameOf(back, lang)} {num(53, lang)}</p>
+        <p class="src">{surahName(39)[lang]} {num(53, lang)}</p>
         <p>{t('returnB')}</p>
       </section>}
       <section class="task">
@@ -43,8 +44,8 @@ export function Today() {
         </> : <>
           <p class="when">{t(`w_${now.window}` as Key)}</p>
           <h1>{t(`${task.kind}Task` as Key)}</h1>
-          {p && <p class="what">{nameOf(p, lang)} {rangeOf(p, t)}</p>}
-          <button class="go" onClick={() => open(task.kind === 'close' ? { kind: 'close' } : { kind: task.kind, id: (task as { id: string }).id })}>{t(`${task.kind}Btn` as Key)}</button>
+          {what && <p class="what">{what}</p>}
+          <button class="go" onClick={() => open(task)}>{t(`${task.kind}Btn` as Key)}</button>
         </>}
       </section>
       {!d.closed && !!plan?.length && <section class="with planned"><h2>{t('planToday')}</h2><p class="hint">{t('planTodayB')}</p><PlanList day={now.day} plan={plan} /></section>}
@@ -77,34 +78,6 @@ function Door({ title, text, reward, src, did, go }: { title: string; text?: str
   return <button class={`row door${did ? ' did' : ''}`} onClick={go}><span><b>{title}</b>{text && <i lang="ar" dir="rtl">{text}</i>}{reward && <q>{reward}</q>}<small>{src}</small></span>{did ? <em>{t('saidIt')}</em> : <Chevron />}</button>
 }
 export const Chevron = () => <svg viewBox="0 0 24 24" class="chev" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
-
-export function Garden({ back }: { back?: preact.ComponentChildren }) {
-  const { s, t, lang, now, open } = useApp()
-  const [sel, setSel, up] = usePage<string>('palm')
-  const due = new Set(dueTrees(s, now.day)), planted = PASSAGES.filter((p) => s.trees[p.id]), rest = PASSAGES.filter((p) => !s.trees[p.id])
-  const room = Math.max(0, ...planted.map((p) => s.trees[p.id].stage))
-  const cur = sel ? passageById(sel) : null, tree = sel ? s.trees[sel] : null
-  return (
-    <main class="garden">{back}
-      <h1>{t('garden')}</h1>
-      {planted.length === 0 ? <div class="end"><Palm stage={0} health={1} /><h2>{t('gardenEmpty')}</h2><p>{t('gardenEmptyB')}</p></div> : <>
-        <p class="hint">{t('gardenHow')} {t('palmNote')}</p>
-        <ul class="grove">{planted.map((p) => (
-          <li key={p.id}><button aria-haspopup="dialog" class={sel === p.id ? 'sel' : ''} onClick={() => setSel(p.id, 'still')}>
-            <Palm stage={s.trees[p.id].stage} health={s.trees[p.id].health} seed={p.surah + p.from} room={room} />
-            <span>{nameOf(p, lang)}</span>{rangeOf(p, t) && <small>{num(`${p.from}–${p.to}`, lang)}</small>}{due.has(p.id) && <em>{t('dueNow')}</em>}
-          </button></li>))}</ul></>}
-      {cur && tree && <Sheet title={`${nameOf(cur, lang)} ${rangeOf(cur, t)}`.trim()} onClose={up}>
-        <dl><dt>{t('lastRecall')}</dt><dd>{tree.health === null ? t('notYet') : num(Math.round(tree.health * 100), lang) + (lang === 'ar' ? '٪' : '%')}</dd><dt>{t('nextReview')}</dt><dd>{dayName(tree.due, now.day, t, lang)}</dd></dl>
-        <button class="go" onClick={() => open({ kind: 'recall', id: cur.id })}>{t('reciteNow')}</button>
-        <div class="two"><button class="line" onClick={() => open({ kind: 'practice', id: cur.id })}>{t('practiseIt')}</button><button class="line" onClick={() => open({ kind: 'tafsir', id: cur.id })}>{t('tafsirBtn')}</button></div>
-        <button class="line wide" onClick={() => open({ kind: 'learn', id: cur.id })}>{t('readIt2')}</button>
-      </Sheet>}
-      {rest.length > 0 && <section class="with"><h2>{t('notPlanted')}</h2>{rest.map((p) => <button key={p.id} class="row" onClick={() => open({ kind: 'learn', id: p.id })}><span>{nameOf(p, lang)} {rangeOf(p, t)}</span><Chevron /></button>)}</section>}
-      <Draft />
-    </main>
-  )
-}
 
 /** What a dhikr is called in a list: its opening words. */
 export const label = (d: Dhikr) => { const u = d.units[0]; return !u ? null : u.quran ? (d.units.length > 1 ? 'الإخلاص والفلق والناس' : u.quran === 'kursi' ? 'آية الكرسي' : u.quran === 'baqarah-end' ? 'آخر آيتين من سورة البقرة' : 'سورة الإخلاص') : opening(u.ar!) }
@@ -166,15 +139,17 @@ export function Me({ preview, setPreview }: { preview: Window | null; setPreview
   )
 }
 
+/** Al-Fatihah and juz Amma, from an-Nas back. The rest can be added in the garden. */
+const KNOWN = ORDER.filter((p) => p.juz === 30 || p.surah === 1)
 export function Welcome() {
   const { t, lang, now } = useApp()
-  const [step, setStep] = useState(0), [known, setKnown] = useState<string[]>([])
-  const start = () => { update((s) => ({ ...s, ready: true, trees: Object.fromEntries(known.map((id) => [id, claim(now.day)])) })); scrollTo(0, 0) }
+  const [step, setStep] = useState(0), [known, setKnown] = useState<string[]>([]), [more, setMore] = useState(false)
+  const start = () => { update((s) => ({ ...s, ready: true, trees: claimAll({}, KNOWN.filter((p) => known.includes(p.id)).flatMap((p) => p.parts.map((x) => x.id)), now.day) })); scrollTo(0, 0) }
   return (
     <div class="welcome">
       <Sky />
       {step === 0 ? <div class="body"><h1>{t('hi')}</h1><p class="lead">{t('hi2')}</p><LangPick /><PlacePick /><p class="hint">{t('cityWhy')}</p></div>
-        : <div class="body"><h1>{t('known')}</h1><p class="hint">{t('knownWhy')}</p><div class="known">{PASSAGES.map((p) => { const on = known.includes(p.id); return <label key={p.id} class="row"><span>{nameOf(p, lang)} {rangeOf(p, t)}</span><input type="checkbox" checked={on} onChange={() => setKnown(on ? known.filter((x) => x !== p.id) : [...known, p.id])} /></label> })}</div><p class="hint">{t('privacy')}</p></div>}
+        : <div class="body"><h1>{t('known')}</h1><p class="hint">{t('knownWhy')}</p><div class="known">{(more ? KNOWN : KNOWN.slice(0, 13)).map((p) => { const on = known.includes(p.id); return <label key={p.id} class="row"><span>{palmTitle(p, lang, t)}</span><input type="checkbox" checked={on} onChange={() => setKnown(on ? known.filter((x) => x !== p.id) : [...known, p.id])} /></label> })}</div>{!more && <button class="line wide" onClick={() => setMore(true)}>{t('knownMore')}</button>}<p class="hint later">{t('knownRest')} {t('privacy')}</p></div>}
       <div class="foot">{step > 0 && <button class="quiet" onClick={() => setStep(0)}>{t('back')}</button>}<button class="go" onClick={() => (step ? start() : setStep(1))}>{step ? t('start') : t('next')}</button></div>
     </div>
   )

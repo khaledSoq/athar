@@ -2,12 +2,14 @@ import { useState } from 'preact/hooks'
 import { dhikrById } from '../lib/content'
 import { num, type Key } from '../lib/i18n'
 import { ayahById, choices, courseOf, COURSES, findLessons, FOUNDATIONS, LESSONS, PILLARS, type Block, type Course, type Item, type Lesson } from '../lib/lessons'
+import { plantedPalms } from '../lib/model'
 import { once, update, updateDay } from '../lib/store'
 import { amount, KARATS, money, SAA_KG, zakat, type Grams, type Karat } from '../lib/zakat'
 import { useApp } from '../ui/ctx'
 import { usePage } from '../ui/page'
 import { Draft } from '../ui/Shell'
-import { Chevron, Garden, List } from './tabs'
+import { Garden } from './garden'
+import { Chevron, List } from './tabs'
 
 const ayahRange = (from: number, to: number) => (to > from ? `${from}–${to}` : `${from}`)
 function Ayah({ id }: { id: string }) {
@@ -76,7 +78,7 @@ export function LearnTab() {
         {next && <button class="go" onClick={() => go({ lesson: next.id }, 'replace')}>{t('nextLesson')}: {next.title[lang]}</button>}</div>
     </main>
   }
-  const hits = findLessons(q), planted = Object.keys(s.trees).length
+  const hits = findLessons(q), planted = plantedPalms(s)
   return (
     <main class="garden">
       <h1>{t('learnT')}</h1><p class="hint">{t('learnB')}</p>

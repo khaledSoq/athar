@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
-import { dhikrById, passageById } from '../lib/content'
+import { dhikrById } from '../lib/content'
+import { partById } from '../lib/garden'
 import { type Key, type Lang } from '../lib/i18n'
 import { LESSONS } from '../lib/lessons'
 import { isActive, type Deed, type PlanItem } from '../lib/model'
@@ -8,7 +9,7 @@ import { addDays, PRAYERS } from '../lib/time'
 import { byDay, digits, lockWith, seal, unlock, type Unlocked } from '../lib/vault'
 import { useApp } from '../ui/ctx'
 import { Draft } from '../ui/Shell'
-import { nameOf, rangeOf } from './flows'
+import { partTitle } from './flows'
 import { label } from './tabs'
 
 const show = (day: string, locale: string, o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale, { ...o, timeZone: 'UTC' }).format(new Date(day + 'T12:00:00Z'))
@@ -27,7 +28,7 @@ export function PlanList({ day, plan, fixed }: { day: string; plan: PlanItem[]; 
 /** One day of the last thirty: what was done, the plan and the note. */
 export function DayPage({ day, go, up }: { day: string; go: (day: string) => void; up: () => void }) {
   const { s, t, lang, now } = useApp(), d = s.days[day] ?? {}, comma = lang === 'ar' ? '، ' : ', '
-  const passages = (ids?: string[]) => ids?.map((id) => passageById(id)).filter(Boolean).map((p) => `${nameOf(p, lang)} ${rangeOf(p, t)}`.trim()).join(comma)
+  const passages = (ids?: string[]) => ids?.map((id) => partById(id)).filter((p) => !!p).map((p) => partTitle(p, lang, t)).join(lang === 'ar' ? '؛ ' : '; ')
   const rows: [Key, string | undefined][] = [
     ['dLearned', passages(d.learned)], ['dPractised', passages(d.practised)], ['dRecalled', passages(d.recalled)],
     ['dAdhkar', PRAYERS.filter((p) => d.adhkar?.includes(p)).map((p) => t(p)).join(comma)],

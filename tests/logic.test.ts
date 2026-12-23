@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { CITIES, cityById, cityOf, kmBetween, methodFor, placeAt } from '../src/lib/cities'
 import { declination, kmToKaaba, pointOf, qiblaFrom, trueHeading, turnTo } from '../src/lib/qibla'
-import { choicesFor, DHIKR, findDhikr, fullAfterPrayer, fullSet, GROUPS, inSet, stepsOf, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
-import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, togglePlan, type State } from '../src/lib/model'
+import { choicesFor, DHIKR, findDhikr, fullAfterPrayer, fullSet, GROUPS, inSet, stepsOf, hiddenIn, letters, OCCASIONS, quranById, wordsOf } from '../src/lib/content'
+import { claim, claimAll, dhikrOfDay, dueRun, isReturn, last30, nextNew, openSet, palmState, pickTask, plant, review, togglePlan, type State } from '../src/lib/model'
+import { JUZ, loadJuz, nearby, ORDER, palmAfter, palmById, PALMS, palmOf, partById, partOfWord, readParts, runsOf, SURAHS } from '../src/lib/garden'
+import { startsSurah } from '../src/ui/Quran'
 import { opening } from '../src/lib/content'
 import { DUAS, duasIn, findDuas, HADITH_DUAS, isQuran, linked, MANNERS, QURAN_DUAS, SECTIONS, titleOf } from '../src/lib/duas'
 import { tr } from '../src/lib/i18n'
@@ -16,18 +18,28 @@ import { addDays, isRamadan, timesFor, whereAreWe } from '../src/lib/time'
 
 const S = (x: Partial<State> = {}): State => ({ v: 1, lang: 'ar', city: 'riyadh', ready: true, trees: {}, days: {}, deeds: [], ...x })
 const D = '2026-12-22'
+for (let j = 1; j <= 30; j++) await loadJuz(j)
+const PARTS = PALMS.flatMap((p) => p.parts), PASSAGES = PARTS.map((x) => readParts([x]))
 
 describe('Quran text', () => {
-  it('has the right number of ayat, in order', () => {
-    const count: Record<number, number> = {}
-    for (const p of PASSAGES) { expect(p.ayat.map((a) => a.n)).toEqual(Array.from({ length: p.to - p.from + 1 }, (_, i) => p.from + i)); count[p.surah] = (count[p.surah] ?? 0) + p.ayat.length }
-    expect(count).toEqual({ 112: 4, 113: 5, 114: 6, 103: 3, 108: 3, 110: 3, 111: 5, 93: 11 })
+  const whole = PALMS.map((p) => readParts(p.parts))
+  it('holds all 6236 ayat of the 114 surahs once, in order', () => {
+    const ids = PALMS.flatMap((_, i) => whole[i].ayat.map((a) => a.id)); expect(ids).toEqual(Array.from({ length: 6236 }, (_, i) => i + 1)); expect(SURAHS).toHaveLength(114)
+    for (const p of whole) { expect(p.ayat.map((a) => a.n)).toEqual(Array.from({ length: p.to - p.from + 1 }, (_, i) => p.from + i)); for (const a of p.ayat) expect(a.ar.text && a.en.text).toBeTruthy() }
   })
-  it('splitting into words never changes an ayah', () => {
-    for (const p of PASSAGES) for (const a of p.ayat) expect(wordsOf(p).filter((w) => w.ayah === a.n).map((w) => w.text).join(' ')).toBe(a.text)
+  it('has thirty groves that start where each juz starts', () => {
+    expect(JUZ.map((x) => { const p = x[0].parts[0]; return `${p.surah}:${p.from}` }).join(' ')).toBe('1:1 2:142 2:253 3:93 4:24 4:148 5:82 6:111 7:88 8:41 9:93 11:6 12:53 15:1 17:1 18:75 21:1 23:1 25:21 27:56 29:46 33:31 36:28 39:32 41:47 46:1 51:31 58:1 67:1 78:1')
+    expect(new Set(PALMS.map((p) => p.id)).size).toBe(PALMS.length); expect(new Set(PARTS.map((p) => p.id)).size).toBe(PARTS.length)
+    expect(PALMS.filter((p) => p.surah === 2).map((p) => p.page).at(-1)).toBe(48); expect(PALMS.find((p) => p.surah === 2)).toMatchObject({ page: 1, leaf: 2 }); expect(PALMS.at(-1)).toMatchObject({ surah: 114, page: 0, leaf: 604 })
   })
+  it('cuts a long ayah only where the mushaf allows a stop, and joins it again unchanged', () => {
+    for (const x of PARTS) if (x.cut && x.cut.k < x.cut.of) expect(readParts([x]).ayat[0].text, x.id).toMatch(/[\u06d6\u06d7\u06d8\u06da][\u06dd-\u06ed]*$/)
+    for (const p of PALMS) { const ws = p.parts.flatMap((x) => wordsOf(readParts([x]))), all = wordsOf(readParts(p.parts)); expect(ws.map((w) => w.key + w.text)).toEqual(all.map((w) => w.key + w.text)); for (const w of all) expect(partOfWord(p.parts, w.key)).toBeDefined() }
+  })
+  it('shows the basmala before every surah but two', () => { expect(PASSAGES.filter(startsSurah)).toHaveLength(112) })
+  it('splitting into words never changes an ayah', () => { for (const p of PASSAGES) for (const a of p.ayat) expect(wordsOf(p).filter((w) => w.ayah === a.n).map((w) => w.text).join(' ')).toBe(a.text) })
   it('every word has letters (no loose pause marks)', () => { for (const p of PASSAGES) for (const w of wordsOf(p)) expect(letters(w.text).length).toBeGreaterThan(0) })
-  it('occasions point at real passages', () => { for (const id of Object.keys(OCCASIONS)) expect(PASSAGES.some((p) => p.id === id)).toBe(true) })
+  it('occasions point at real passages', () => { for (const id of Object.keys(OCCASIONS)) expect(partById(id)?.id).toBe(id) })
 })
 describe('games', () => {
   it('each round keeps the earlier gaps, adds more and leaves the first words', () => {
@@ -36,11 +48,11 @@ describe('games', () => {
       expect(a.size).toBeGreaterThan(0)
       for (const k of a) expect(b.has(k)).toBe(true)
       for (const k of b) expect(c.has(k)).toBe(true)
-      expect(c.size).toBe(wordsOf(p).filter((w) => w.index > 0).length)
+      expect(c.size).toBe(wordsOf(p).filter((w) => !w.lead).length)
     }
   })
   it('always offers three different choices with the right one', () => {
-    for (const p of PASSAGES) wordsOf(p).forEach((w, i) => { const c = choicesFor(p, i, 3); expect(new Set(c.map(letters)).size).toBe(3); expect(c).toContain(w.text) })
+    for (const palm of PALMS) { const more = nearby(palm); for (const x of palm.parts) { const p = readParts([x]); wordsOf(p).forEach((w, i) => { const c = choicesFor(p, i, 3, more); if (new Set(c.map(letters)).size !== 3 || !c.includes(w.text)) throw new Error(`${x.id} ${w.text}: ${c}`) }) } }
   })
 })
 describe('reviews', () => {
@@ -50,22 +62,52 @@ describe('reviews', () => {
     expect(gaps).toEqual([1, 3, 7, 14, 21, 30, 30])
   })
   it('brings a weak recall back tomorrow', () => { const t = review({ stage: 3, due: D, health: 1, last: null }, 5, 10, D); expect(t).toMatchObject({ stage: 2, health: 0.5, due: addDays(D, 1) }) })
+  it('does not grow a palm faster for reciting before its day', () => { const t = { stage: 2, due: addDays(D, 5), health: 0.9, last: null }; expect(review(t, 0, 10, D)).toMatchObject({ stage: 2, due: t.due, health: 1 }); expect(review(t, 5, 10, D).stage).toBe(1) })
   it('checks claimed passages the same day', () => expect(claim(D).due).toBe(D))
 })
 describe('one task at a time', () => {
-  it('starts with learning whatever the hour', () => { for (const w of ['fajr', 'morning', 'dhuhr', 'asr', 'maghrib', 'isha'] as const) expect(pickTask(S(), w, D)).toEqual({ kind: 'learn', id: '112' }) })
+  it('starts with learning whatever the hour', () => { for (const w of ['fajr', 'morning', 'dhuhr', 'asr', 'maghrib', 'isha'] as const) expect(pickTask(S(), w, D)).toEqual({ kind: 'learn', id: '1' }) })
   it('follows the day', () => {
     const s = S({ trees: { '112': plant(D), '113': claim(D) }, days: { [D]: { learned: ['112'] } } })
     expect(pickTask(s, 'dhuhr', D)).toEqual({ kind: 'practice', id: '112' })
-    expect(pickTask(s, 'maghrib', D)).toEqual({ kind: 'recall', id: '113' })
+    expect(pickTask(s, 'maghrib', D)).toEqual({ kind: 'recall', ids: ['113'] })
     expect(pickTask(s, 'isha', D)).toEqual({ kind: 'close' })
   })
   it('stops after three reviews and after closing the day', () => {
-    const trees = Object.fromEntries(PASSAGES.map((p) => [p.id, claim(D)]))
+    const trees = Object.fromEntries(['112', '113', '114', '111'].map((id) => [id, claim(D)]))
     expect(pickTask(S({ trees, days: { [D]: { recalled: ['112', '113', '114'] } } }), 'maghrib', D).kind).toBe('rest')
     expect(pickTask(S({ trees, days: { [D]: { closed: true } } }), 'fajr', D)).toEqual({ kind: 'rest', closed: true })
   })
   it('a missed day is only one gap', () => { const m = last30(S({ days: { [D]: { closed: true }, [addDays(D, -2)]: { closed: true } } }), D); expect(m.filter(Boolean).length).toBe(2); expect(m.at(-2)).toBe(false) })
+})
+describe('the garden', () => {
+  const T = (due: string, stage = 1, health: number | null = 1) => ({ stage, due, health, last: null }), page = palmById('2p1j1')!, trees = (ids: string[], due = D) => Object.fromEntries(ids.map((id) => [id, T(due)]))
+  it('goes from al-Fatihah to an-Nas back to an-Naba, then the other juz', () => {
+    expect(new Set(ORDER).size).toBe(PALMS.length); expect(ORDER.slice(0, 5).map((p) => p.id)).toEqual(['1', '114', '113', '112', '111']); expect(ORDER[42].surah).toBe(78); expect(ORDER[43].surah).toBe(67); expect(palmAfter(palmById('2p20j1')!)?.id).toBe('2p21j2')
+  })
+  it('finishes a palm, then the surah, before anything else', () => {
+    const [a, b] = page.parts; expect(nextNew(S({ at: a.id, trees: trees([a.id]) }))).toBe(b.id)
+    const full = trees(page.parts.map((x) => x.id)); expect(palmOf(nextNew(S({ at: b.id, trees: full }))!).page).toBe(2)
+    expect(nextNew(S({ trees: trees(['1']) }))).toBe('114'); expect(nextNew(S({ trees: trees(PARTS.map((x) => x.id)) }))).toBeUndefined()
+  })
+  it('recites due passages of one palm together, three at most, and never over a gap', () => {
+    const p = PALMS.find((x) => x.parts.length >= 6)!, ids = p.parts.map((x) => x.id)
+    expect(dueRun(S({ trees: trees(ids) }), D)).toEqual(ids.slice(0, 3)); expect(dueRun(S({ trees: trees([ids[0], ids[2], ids[3]]) }), D)).toEqual([ids[0]]); expect(dueRun(S({ trees: trees(ids, addDays(D, 1)) }), D)).toEqual([])
+    expect(runsOf(p.parts, (id) => id !== ids[1]).map((x) => x.length)).toEqual([1, ids.length - 2])
+  })
+  it('a palm grows with all its passages', () => {
+    const ids = page.parts.map((x) => x.id), st = (t: State['trees']) => palmState(S({ trees: t }), page, D)
+    expect(st({})).toMatchObject({ planted: 0, stage: 0, health: null }); expect(st({ [ids[0]]: T(D, 6) }).stage).toBeLessThan(6); expect(st(Object.fromEntries(ids.map((id) => [id, T(D, 6)]))).stage).toBe(6)
+  })
+  it('spreads a known juz over the days, and leaves what is planted', () => {
+    const ids = JUZ[29].flatMap((p) => p.parts.map((x) => x.id)), t = claimAll({ '112': T('2027-02-01', 5) }, ids, D), n = (d: string) => Object.values(t).filter((x) => x.due === d).length
+    expect(t['112'].stage).toBe(5); expect(n(D)).toBe(3); expect(n(addDays(D, 1))).toBe(3); expect(Object.keys(t)).toHaveLength(ids.length)
+  })
+  it('moves the palms of version 0.3 to their new names', () => {
+    const s = upgrade(S({ trees: { '93a': T(D, 3), '93b': T(D), '112': T(D, 6), nothing: T(D) }, days: { [D]: { learned: ['93a'], recalled: ['112', 'nothing'] } } }))
+    expect(Object.keys(s.trees).sort()).toEqual(['112', '93:1-5', '93:6-11']); expect(s.trees['93:1-5'].stage).toBe(3); expect(s.days[D]).toEqual({ learned: ['93:1-5'], recalled: ['112'] })
+    for (const id of ['112', '113', '114', '103', '108', '110', '111']) expect(partById(id)?.id).toBe(id)
+  })
 })
 describe('prayer times', () => {
   const riyadh = cityById('riyadh')

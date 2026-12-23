@@ -24,6 +24,9 @@ export default defineConfig(({ mode }) => ({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2,png,svg}'],
+        // Juz 1 and juz Amma come with the first visit. Each of the others is kept once it has been opened.
+        globIgnores: ['**/juz-{02,03,04,05,06,07,08,09,1?,2?}-*.js'],
+        runtimeCaching: [{ urlPattern: /\/assets\/juz-\d\d-[\w-]+\.js$/, handler: 'CacheFirst', options: { cacheName: 'quran', expiration: { maxEntries: 60 } } }],
       },
     }),
   ],

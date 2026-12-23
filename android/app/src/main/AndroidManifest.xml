@@ -40,6 +40,10 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Asked for only when the person taps "record yourself". The recording stays in memory. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <!-- The short buzz of the dhikr counter. -->
     <uses-permission android:name="android.permission.VIBRATE" />
     <!-- Approximate only, asked for when the person taps "use my location". -->

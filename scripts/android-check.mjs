@@ -107,6 +107,16 @@ await back(); await wait(400); shot('18-leave'); check('back on Today asks first
 await back(); check('back again stays in the app', (await page.locator('.askbox').count()) === 0 && (await page.locator('.sky').count()) === 1)
 await back(); await page.locator('.askbox .go').click({ noWaitAfter: true }).catch(() => {}); await wait(1500); check('yes closes the app', !sh('dumpsys window | grep mCurrentFocus').includes(PKG))
 
+// the garden: every juz is on the phone, a passage of a far juz opens without internet, and recording works
+start(); await wait(1500); await connect(); await page.locator('nav').waitFor(); sh('svc wifi disable; svc data disable'); await wait(1500)
+await tab(3); await page.locator('.row').first().click(); await wait(800); shot('19-garden'); check('thirty groves', (await page.locator('.every .juzes button').count()) === 30)
+await page.locator('.every .juzes button').nth(14).click(); await wait(600); shot('20-juz'); await page.locator('.grove button').first().click(); await wait(600); shot('21-palm'); await page.locator('.rise .two .line').first().click(); await wait(500); await page.locator('.grove button').first().click(); await wait(500); await page.locator('.rise .go').click(); await wait(900)
+check('juz 15 opens without internet', (await page.locator('.gap').count()) > 5); await page.locator('.rec').click(); await wait(2000); shot('22-mic-ask'); check('asks for the microphone on the tap', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
+await tapId('permission_allow_foreground_only_button'); const on = await until(async () => (await page.locator('.rec.on').count()) === 1, 12000); check('it records', !!on, on ? '' : await page.locator('.record').innerText()); await wait(3000); shot('23-recording')
+await page.locator('.flow .foot .go').click(); await wait(1200); check('the recording can be heard', (await page.locator('.record .tap').count()) === 1); await page.locator('.record .tap').click().catch(() => {}); await wait(1200); check('it plays', Number(await page.locator('.record .tap').evaluate((x) => x.style.getPropertyValue('--p')).catch(() => 0)) > 0); shot('24-mark')
+await back(); check('the microphone is free again', !/Session.*active:\s*true/i.test(sh('dumpsys audio | grep -A3 -i "RecordActivityMonitor"')))
+sh('svc wifi enable; svc data enable')
+
 // restart of the phone
 adb('reboot'); await wait(15000); adb('wait-for-device'); await until(async () => sh('getprop sys.boot_completed') === '1', 240000); await wait(20000); adb('root'); await wait(3000); adb('wait-for-device')
 const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(new RegExp(`${PKG}`, 'g')) ?? []).length; return x > 100 ? x : null }, 60000); check('reminders survive a restart', !!alarms, `${alarms} mentions`)

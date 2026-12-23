@@ -49,7 +49,7 @@ function App() {
   useEffect(() => { const f = () => document.documentElement.classList.toggle('scrolled', scrollY > 4); addEventListener('scroll', f, { passive: true }); return () => removeEventListener('scroll', f) }, [])
   const dark = now.window === 'isha' || now.window === 'fajr'
   useEffect(() => { barsFor(dark); document.documentElement.dataset.sky = dark ? 'night' : 'day'; document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0F1B2B' : '#EDF2EC') }, [dark])
-  const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall id={flow.id} /> : flow.kind === 'tafsir' ? <Tafsir id={flow.id} /> : flow.kind === 'adhkar' ? <AfterPrayer prayer={flow.prayer} /> : flow.kind === 'set' ? <DhikrSet id={flow.id} /> : flow.kind === 'say' ? <Say id={flow.id} /> : flow.kind === 'qibla' ? <Qibla /> : <Close />)
+  const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall ids={flow.ids} /> : flow.kind === 'tafsir' ? <Tafsir ids={flow.ids} /> : flow.kind === 'adhkar' ? <AfterPrayer prayer={flow.prayer} /> : flow.kind === 'set' ? <DhikrSet id={flow.id} /> : flow.kind === 'say' ? <Say id={flow.id} /> : flow.kind === 'qibla' ? <Qibla /> : <Close />)
   return (
     <AppCtx.Provider value={{ s, t, lang: s.lang, city, now, clock, open, close }}>
       {!s.ready ? <Welcome /> : F || <>

@@ -1,11 +1,16 @@
 import { useEffect, useState } from 'preact/hooks'
+import { nowId, partById } from './garden'
 import type { Day, PlanItem, State } from './model'
 
 const KEY = 'athar.v1'
 const fresh = (): State => ({ v: 1, lang: (typeof navigator !== 'undefined' && navigator.language.startsWith('en')) ? 'en' : 'ar', city: 'riyadh', ready: false, trees: {}, days: {}, deeds: [] })
-/** Version 0.2 kept one plan with one choice, beside the days. */
+/** Version 0.2 kept one plan with one choice, beside the days. Version 0.3 had nine passages. */
 export function upgrade(s: State & { plan?: PlanItem & { for: string } }): State {
-  const { plan, ...rest } = s
+  const { plan, ...old } = s, ids = (xs?: string[]) => xs?.map(nowId).filter(partById)
+  // Passages had other names before the whole Quran came in.
+  const trees = Object.fromEntries(Object.entries(old.trees).map(([id, t]) => [nowId(id), t] as const).filter(([id]) => partById(id)))
+  const days = Object.fromEntries(Object.entries(old.days).map(([k, d]) => [k, { ...d, ...(d.learned && { learned: ids(d.learned) }), ...(d.practised && { practised: ids(d.practised) }), ...(d.recalled && { recalled: ids(d.recalled) }) }]))
+  const rest: State = { ...old, trees, days }
   if (!plan || rest.days[plan.for]?.plan) return rest
   return { ...rest, days: { ...rest.days, [plan.for]: { ...rest.days[plan.for], plan: [{ after: plan.after, act: plan.act }] } } }
 }

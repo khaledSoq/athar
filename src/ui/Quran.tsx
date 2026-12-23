@@ -4,6 +4,8 @@ import { num } from '../lib/i18n'
 import { useApp } from './ctx'
 
 export const Basmala = () => <p class="quran basmala" lang="ar" dir="rtl">{BASMALA}</p>
+/** The basmala is an ayah of al-Fatihah already, and at-Tawbah has none. */
+export const startsSurah = (p: Passage) => p.from === 1 && !p.ayat[0].start && p.surah !== 1 && p.surah !== 9
 /** The font draws these digits as the ayah ornament. */
 const mark = (n: number) => <span class="ayah-n" aria-hidden="true">{num(n, 'ar')}</span>
 
@@ -22,10 +24,10 @@ function Hidden({ w, onPeek }: { w: Word; onPeek: (k: string) => void }) {
 }
 /** Words always stay in their place and order. */
 export function Passage_({ p, hidden, onPeek, marked, onMark, upTo }: { p: Passage; hidden?: Set<string>; onPeek?: (k: string) => void; marked?: Set<string>; onMark?: (k: string) => void; upTo?: number }) {
-  const words = wordsOf(p)
+  const words = wordsOf(p), open = new Set(p.ayat.filter((a) => a.ends === false).map((a) => a.n))
   return (
     <div class="quran passage" lang="ar" dir="rtl">
-      {p.from === 1 && <Basmala />}
+      {startsSurah(p) && <Basmala />}
       <p>
         {words.map((w, i) => {
           if (upTo !== undefined && i > upTo) return null
@@ -33,7 +35,7 @@ export function Passage_({ p, hidden, onPeek, marked, onMark, upTo }: { p: Passa
           const el = upTo === i ? <span class="w slot" /> : hidden?.has(w.key) ? <Hidden w={w} onPeek={onPeek!} />
             : onMark ? <button type="button" class={`w mark${marked!.has(w.key) ? ' on' : ''}`} aria-pressed={marked!.has(w.key)} onClick={() => onMark(w.key)}>{w.text}</button>
               : <span class="w">{w.text}</span>
-          return <span key={w.key}>{el}{last && upTo !== i && <>{' '}{mark(w.ayah)}</>}{' '}</span>
+          return <span key={w.key}>{el}{last && upTo !== i && !open.has(w.ayah) && <>{' '}{mark(w.ayah)}</>}{' '}</span>
         })}
       </p>
     </div>

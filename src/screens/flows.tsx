@@ -1,22 +1,38 @@
-import { useMemo, useState } from 'preact/hooks'
-import { AFTER_PRAYER, AFTER_PRAYER_REWARD, choicesFor, dhikrById, EDITIONS, fullAfterPrayer, fullSet, hiddenIn, inSet, letters, OCCASIONS, passageById, quranById, stepsOf, wordsOf, type Passage, type SetId, type Step } from '../lib/content'
+import { useEffect, useMemo, useState } from 'preact/hooks'
+import { AFTER_PRAYER, AFTER_PRAYER_REWARD, choicesFor, dhikrById, EDITIONS, fullAfterPrayer, fullSet, hiddenIn, inSet, letters, OCCASIONS, quranById, stepsOf, wordsOf, type Passage, type SetId, type Step } from '../lib/content'
+import { hasJuz, loadJuz, nearby, palmById, palmOf, partById, partOfWord, readParts, runsOf, surahName, type PalmRef, type Part } from '../lib/garden'
 import { num, type Key, type T, type Lang } from '../lib/i18n'
-import { ACTS, plant, review, togglePlan, type PlanItem } from '../lib/model'
+import { ACTS, palmState, plant, review, togglePlan, type PlanItem } from '../lib/model'
 import { syncReminders } from '../lib/native'
 import { once, update, updateDay } from '../lib/store'
 import { addDays, PRAYERS, type Prayer } from '../lib/time'
 import { useRecitation } from '../ui/audio'
 import { useApp } from '../ui/ctx'
 import { Palm } from '../ui/Palm'
-import { Basmala, Passage_ } from '../ui/Quran'
+import { Basmala, Passage_, startsSurah } from '../ui/Quran'
+import { PlayButton, RecordButton, useRecorder } from '../ui/Recorder'
 import { Draft, Shell } from '../ui/Shell'
 import { DhikrCard, fullOf } from '../ui/Tap'
 import { PlanList } from './log'
 import { CloseReminder } from './settings'
 
-export const nameOf = (p: Passage, l: Lang) => p.name[l]
-export const rangeOf = (p: Passage, t: T) => (p.id !== String(p.surah) ? t('ayat', { a: p.from, b: p.to }) : '')
-const label = (p: Passage, l: Lang, t: T) => [nameOf(p, l), rangeOf(p, t)].filter(Boolean).join(l === 'ar' ? '، ' : ', ')
+const and = (xs: string[], l: Lang) => xs.filter(Boolean).join(l === 'ar' ? '، ' : ', ')
+/** Which ayat a passage holds. Empty when it is the whole surah. */
+export const rangeOf = (p: Part, t: T) => (p.id === String(p.surah) ? '' : p.cut ? t('ayahCut', { a: p.from, k: p.cut.k, n: p.cut.of }) : p.from === p.to ? t('ayahOne', { a: p.from }) : t('ayat', { a: p.from, b: p.to }))
+export const partTitle = (p: Part, l: Lang, t: T) => and([surahName(p.surah)[l], rangeOf(p, t)], l)
+export const palmTitle = (p: PalmRef, l: Lang, t?: T) => and([surahName(p.surah)[l], p.page && t ? t('pageN', { n: p.page }) : ''], l)
+/** One passage by its ayat, several by their palm. */
+const titleOf = (list: Part[], l: Lang, t: T) => (list.length === 1 ? partTitle(list[0], l, t) : palmTitle(palmById(list[0].palm)!, l, t))
+
+/** Opens an activity once the text of its juz is here. On the web that needs the internet the first time. */
+function WithText({ ids, children }: { ids: string[]; children: (parts: Part[]) => preact.ComponentChildren }) {
+  const { t, lang } = useApp(), list = ids.map((id) => partById(id)!), juz = palmOf(ids[0]).juz
+  const [state, setState] = useState<'wait' | 'ready' | 'failed'>(hasJuz(juz) ? 'ready' : 'wait')
+  const load = () => { setState('wait'); loadJuz(juz).then(() => setState('ready'), () => setState('failed')) }
+  useEffect(() => { if (state === 'wait') load() }, [])
+  if (state === 'ready') return <>{children(list)}</>
+  return <Shell title={titleOf(list, lang, t)} foot={state === 'failed' ? <button class="go" onClick={load}>{t('tryLoad')}</button> : undefined}><p class="hint" role="status">{t(state === 'failed' ? 'loadFailed' : 'loading')}</p></Shell>
+}
 export function dayName(day: string, today: string, t: T, l: Lang) {
   if (day <= today) return t('todayW')
   if (day === addDays(today, 1)) return t('tomorrow')
@@ -24,9 +40,10 @@ export function dayName(day: string, today: string, t: T, l: Lang) {
 }
 
 /** Listen, meaning, why (if reported), then three rounds with more words hidden each time. */
-export function Learn({ id }: { id: string }) {
-  const { t, lang, now, close, s } = useApp()
-  const p = passageById(id), why = OCCASIONS[id]
+export const Learn = ({ id }: { id: string }) => <WithText ids={[id]}>{([part]) => <LearnIt part={part} />}</WithText>
+function LearnIt({ part }: { part: Part }) {
+  const { t, lang, now, close, s } = useApp(), id = part.id, label = () => partTitle(part, lang, t), palm = palmOf(id)
+  const p = useMemo(() => readParts([part]), [id]), why = OCCASIONS[id]
   const cards: ('listen' | 'meaning' | 'why')[] = why ? ['listen', 'meaning', 'why'] : ['listen', 'meaning']
   const [step, setStep] = useState(0), [seed] = useState(() => Math.floor(Math.random() * 1e9))
   const au = useRecitation()
@@ -34,26 +51,26 @@ export function Learn({ id }: { id: string }) {
   const hidden = useMemo(() => (round > 0 ? hiddenIn(p, Math.min(round, 3), seed) : undefined), [p, round, seed])
   const go = (n: number) => { au.stop(); setStep(n) }
   const finish = () => {
-    if (!s.trees[id]) { update((x) => ({ ...x, trees: { ...x.trees, [id]: plant(now.day) } })); updateDay(now.day, (d) => ({ ...d, learned: once(d.learned, id) })) }
+    if (!s.trees[id]) { update((x) => ({ ...x, at: id, trees: { ...x.trees, [id]: plant(now.day) } })); updateDay(now.day, (d) => ({ ...d, learned: once(d.learned, id) })) }
     go(total)
   }
   if (step === total) return (
-    <Shell title={label(p, lang, t)} foot={<button class="go" onClick={close}>{t('done')}</button>}>
-      <div class="end"><Palm stage={0} health={1} seed={p.surah} /><h2>{t('plantedT', { s: label(p, lang, t) })}</h2><p>{t('plantedB')}</p></div>
+    <Shell title={label()} foot={<button class="go" onClick={close}>{t('done')}</button>}>
+      <div class="end"><Palm stage={palmState(s, palm, now.day).stage} health={1} seed={p.surah + palm.page} /><h2>{t('plantedT', { s: label() })}</h2>{palm.parts.length > 1 && <p>{t('grownB', { n: palmState(s, palm, now.day).planted, m: palm.parts.length, s: palmTitle(palm, lang, t) })}</p>}<p>{t('plantedB')}</p></div>
     </Shell>
   )
   const card = cards[step]
   return (
-    <Shell title={label(p, lang, t)} step={step} steps={total} foot={<>
+    <Shell title={label()} step={step} steps={total} foot={<>
       {step > 0 && <button class="quiet" onClick={() => go(step - 1)}>{t('back')}</button>}
       <button class="go" onClick={() => (round === 3 ? finish() : go(step + 1))}>{round > 0 ? t('readIt') : t('next')}</button></>}>
       {card === 'listen' && <>
         <h2>{t('listen')}</h2>
-        {p.from === 1 && <Basmala />}
+        {startsSurah(p) && <Basmala />}
         <ul class="ayat" dir="rtl">{p.ayat.map((a) => (
-          <li key={a.n}><button lang="ar" class={`quran ayah${au.playing === a.id ? ' on' : ''}`} onClick={() => (au.playing === a.id ? au.stop() : au.play([a.id]))}>{a.text} <span class="ayah-n">{num(a.n, 'ar')}</span></button></li>))}</ul>
+          <li key={a.n}><button lang="ar" class={`quran ayah${au.playing === a.id ? ' on' : ''}`} onClick={() => (au.playing === a.id ? au.stop() : au.play([a.id]))}>{a.text} {a.ends !== false && <span class="ayah-n">{num(a.n, 'ar')}</span>}</button></li>))}</ul>
         <button class="line" onClick={() => (au.playing ? au.stop() : au.play(p.ayat.map((a) => a.id)))}>{au.playing ? t('stop') : t('playAll')}</button>
-        <p class="hint" role="status">{au.failed ? t('audioErr') : t('tapAyah')}</p>
+        <p class="hint" role="status">{au.failed ? t('audioErr') : t(part.cut ? 'cutAudio' : 'tapAyah')}</p>
         <p class="src">{t('reciter')}</p>
       </>}
       {card === 'meaning' && <Meaning p={p} />}
@@ -74,23 +91,25 @@ function Meaning({ p, title }: { p: Passage; title?: string }) {
   const notes = p.ayat.map((a) => a[lang].notes).filter(Boolean)
   return <>
     <h2>{title ?? t('meaning')}</h2>
+    {p.ayat.some((a) => a.ends === false || a.start) && <p class="hint">{t('cutMeaning')}</p>}
     {p.ayat.map((a, i) => {
       // Al-Muyassar explains some ayat as a group and repeats the text for each: show it once, after the group.
       const same = p.ayat[i + 1]?.[lang].text === a[lang].text
-      return <div key={a.n} class={`pair${same ? ' joined' : ''}`}><p class="quran" lang="ar" dir="rtl">{a.text} <span class="ayah-n">{num(a.n, 'ar')}</span></p>{!same && <p class="read">{noted(a[lang].text, order)}</p>}</div>
+      return <div key={a.n} class={`pair${same ? ' joined' : ''}`}><p class="quran" lang="ar" dir="rtl">{a.text} {a.ends !== false && <span class="ayah-n">{num(a.n, 'ar')}</span>}</p>{!same && <p class="read">{noted(a[lang].text, order)}</p>}</div>
     })}
     {notes.length > 0 && <details><summary>{t('notes')}</summary>{notes.map((n, i) => <p key={i} class="note">{noted(n, order)}</p>)}</details>}
     <p class="src">{lang === 'ar' ? t('srcAr') : t('srcEn', { v: EDITIONS.en.version ?? '' })}</p>
   </>
 }
 
-export function Practice({ id }: { id: string }) {
-  const { t, lang, now, close } = useApp()
-  const p = passageById(id), words = wordsOf(p)
+export const Practice = ({ id }: { id: string }) => <WithText ids={[id]}>{([part]) => <PracticeIt part={part} />}</WithText>
+function PracticeIt({ part }: { part: Part }) {
+  const { t, lang, now, close } = useApp(), id = part.id
+  const p = useMemo(() => readParts([part]), [id]), words = useMemo(() => wordsOf(p), [p]), more = useMemo(() => nearby(palmOf(id)), [id])
   const [seed] = useState(() => Math.floor(Math.random() * 1e9))
   const [at, setAt] = useState(1), [wrong, setWrong] = useState<string[]>([]), [first, setFirst] = useState(0)
   const over = at >= words.length
-  const choices = useMemo(() => (over ? [] : choicesFor(p, at, seed)), [p, at, seed, over])
+  const choices = useMemo(() => (over ? [] : choicesFor(p, at, seed, more)), [p, at, seed, over])
   const pick = (c: string) => {
     if (letters(c) !== letters(words[at].text)) return setWrong(once(wrong, c))
     if (!wrong.length) setFirst(first + 1)
@@ -99,7 +118,7 @@ export function Practice({ id }: { id: string }) {
     setAt(at + 1)
   }
   return (
-    <Shell title={label(p, lang, t)} foot={over ? <button class="go" onClick={close}>{t('done')}</button>
+    <Shell title={partTitle(part, lang, t)} foot={over ? <button class="go" onClick={close}>{t('done')}</button>
       : <div class="choices" dir="rtl">{choices.map((c) => <button key={c} lang="ar" class={`quran${wrong.includes(c) ? ' no' : ''}`} disabled={wrong.includes(c)} onClick={() => pick(c)}>{c}</button>)}</div>}>
       {over ? <><h2>{t('practiceDoneT')}</h2><p class="hint">{t('practiceDoneB', { n: first, m: words.length - 1 })}</p><Passage_ p={p} /></>
         : <><p class="hint" role="status">{wrong.length ? t('tryAgain') : t('practiceB')}</p><Passage_ p={p} upTo={at} /></>}
@@ -108,30 +127,33 @@ export function Practice({ id }: { id: string }) {
   )
 }
 
-export function Recall({ id }: { id: string }) {
-  const { t, lang, now, close, s } = useApp()
-  const p = passageById(id), words = wordsOf(p), tree = s.trees[id]
+/** One passage, or several of the same palm in a row. Each one is reviewed by its own words. */
+export const Recall = ({ ids }: { ids: string[] }) => <WithText ids={ids}>{(list) => <RecallIt list={list} />}</WithText>
+function RecallIt({ list }: { list: Part[] }) {
+  const { t, lang, now, close, s } = useApp(), palm = palmById(list[0].palm)!, title = titleOf(list, lang, t), key = list.map((x) => x.id).join(' '), rec = useRecorder()
+  const runs = useMemo(() => runsOf(palm.parts, (id) => list.some((x) => x.id === id)).map(readParts), [key]), words = useMemo(() => runs.flatMap(wordsOf), [runs])
   const [phase, setPhase] = useState<'say' | 'mark' | 'end'>('say')
   const [missed, setMissed] = useState<Set<string>>(new Set())
   // The first word of each ayah is a cue until the passage is firmly known.
-  const hidden = useMemo(() => new Set(words.filter((w) => w.index > 0 || (tree?.stage ?? 0) >= 2).map((w) => w.key)), [id])
+  const hidden = useMemo(() => new Set(words.filter((w) => !w.lead || (s.trees[partOfWord(list, w.key)!.id]?.stage ?? 0) >= 2).map((w) => w.key)), [key])
   const flip = (k: string) => setMissed((m) => { const n = new Set(m); n.has(k) ? n.delete(k) : n.add(k); return n })
   const save = () => {
-    update((x) => ({ ...x, trees: { ...x.trees, [id]: review(x.trees[id], missed.size, words.length, now.day) } }))
-    updateDay(now.day, (d) => ({ ...d, recalled: once(d.recalled, id) }))
+    const tally = (part: Part) => { const own = words.filter((w) => partOfWord(list, w.key) === part); return [own.filter((w) => missed.has(w.key)).length, own.length] as const }
+    update((x) => ({ ...x, trees: { ...x.trees, ...Object.fromEntries(list.map((q) => [q.id, review(x.trees[q.id], ...tally(q), now.day)])) } }))
+    updateDay(now.day, (d) => ({ ...d, recalled: list.reduce<string[]>((xs, q) => once(xs, q.id), d.recalled ?? []) }))
     setPhase('end')
   }
   if (phase === 'end') {
-    const pct = Math.round((tree.health ?? 0) * 100)
-    return <Shell title={label(p, lang, t)} foot={<button class="go" onClick={close}>{t('done')}</button>}>
-      <div class="end"><Palm stage={tree.stage} health={tree.health} seed={p.surah} /><h2>{t('resT', { p: num(pct, lang) + (lang === 'ar' ? '٪' : '%') })}</h2><p>{t('resB', { d: dayName(tree.due, now.day, t, lang) })}</p><p class="src">{t('teacher')}</p></div>
+    const pct = Math.round((1 - missed.size / words.length) * 100), st = palmState(s, palm, now.day), due = list.map((x) => s.trees[x.id].due).sort()[0]
+    return <Shell title={title} foot={<button class="go" onClick={close}>{t('done')}</button>}>
+      <div class="end"><Palm stage={st.stage} health={st.health} seed={palm.surah + palm.page} /><h2>{t('resT', { p: num(pct, lang) + (lang === 'ar' ? '٪' : '%') })}</h2><p>{t('resB', { d: dayName(due, now.day, t, lang) })}</p><p class="src">{t('teacher')}</p></div>
     </Shell>
   }
   return (
-    <Shell title={label(p, lang, t)} step={phase === 'say' ? 0 : 1} steps={2} foot={phase === 'say'
-      ? <button class="go" onClick={() => setPhase('mark')}>{t('recited')}</button> : <button class="go" onClick={save}>{t('save')}</button>}>
-      {phase === 'say' ? <><p class="hint">{t('recallB')}</p><Passage_ p={p} hidden={hidden} onPeek={(k) => setMissed((m) => new Set(m).add(k))} /></>
-        : <><h2>{t('markT')}</h2><p class="hint">{t('markB')}</p><Passage_ p={p} marked={missed} onMark={flip} /></>}
+    <Shell title={title} step={phase === 'say' ? 0 : 1} steps={2} foot={phase === 'say'
+      ? <button class="go" onClick={() => { rec.stop(); setPhase('mark') }}>{t('recited')}</button> : <button class="go" onClick={save}>{t('save')}</button>}>
+      {phase === 'say' ? <><RecordButton r={rec} /><p class="hint">{t('recallB')}</p>{runs.map((p) => <Passage_ key={p.id} p={p} hidden={hidden} onPeek={(k) => setMissed((m) => new Set(m).add(k))} />)}</>
+        : <><PlayButton r={rec} /><h2>{t('markT')}</h2><p class="hint">{t('markB')}</p>{runs.map((p) => <Passage_ key={p.id} p={p} marked={missed} onMark={flip} />)}</>}
       <Draft />
     </Shell>
   )
@@ -217,8 +239,9 @@ export function Close() {
     </Shell>
   )
 }
-/** The tafsir of one passage, or its translation in English. */
-export function Tafsir({ id }: { id: string }) {
-  const { t, lang } = useApp(), p = passageById(id)
-  return <Shell title={label(p, lang, t)}><Meaning p={p} title={t(lang === 'ar' ? 'tafsirOf' : 'meaning')} /><Draft /></Shell>
+/** The tafsir of a palm, or its translation in English. */
+export const Tafsir = ({ ids }: { ids: string[] }) => <WithText ids={ids}>{(list) => <TafsirOf list={list} />}</WithText>
+function TafsirOf({ list }: { list: Part[] }) {
+  const { t, lang } = useApp(), p = useMemo(() => readParts(list), [list])
+  return <Shell title={titleOf(list, lang, t)}><Meaning p={p} title={t(lang === 'ar' ? 'tafsirOf' : 'meaning')} /><Draft /></Shell>
 }

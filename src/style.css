@@ -63,6 +63,14 @@ nav svg { width: 1.6rem; fill: none; stroke: currentColor; stroke-width: 1.7; st
 
 /* garden */
 .grove { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem .25rem; margin-top: 1.25rem }
+.juzes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem .8rem; margin-top: .6rem } .juzes button { width: 100%; display: grid; text-align: start; line-height: 1.5 } .juzes b { font-weight: 600; margin-top: .4rem } .juzes small { color: var(--soft); font-size: .88rem } .juzes button:active .grove-art { transform: scale(.985) }
+.grove-art { display: block; width: 100%; border-radius: 1.1rem; background: linear-gradient(color-mix(in oklab, var(--sky-top) 75%, var(--bg)), color-mix(in oklab, var(--sky-low) 55%, var(--bg)) 60%) } .juz-art { margin-top: 1rem } .defs { position: absolute }
+:root { --sky-top: #A9CDD2; --sky-low: #E9DDB9; --sand1: #DDD3AE; --sand2: #D3C799; --sand3: #C9BB88; --far: #A9B08A } :root[data-sky=night] { --sky-top: #16294a; --sky-low: #2b3c5c; --sand1: #24344a; --sand2: #203044; --sand3: #1b2a3c; --far: #3d526a }
+.grove-art .d1 { fill: var(--sand1) } .grove-art .d2 { fill: var(--sand2) } .grove-art .d3 { fill: var(--sand3) } .grove-art .off { fill: var(--far); opacity: .75 } .grove-art .on { fill: var(--palm) }
+.palm.ghost .palm-trunk { fill: var(--line) } .palm.ghost .palm-fronds path { fill: var(--line) } .unplanted span { font-weight: 400 !important }
+.parts { margin-top: 1.25rem } .parts .tail { font-size: .92rem } .tail.due { color: var(--date); font-weight: 600 } .rise > .hint { margin: -.2rem 0 .9rem } .rise .quiet { display: block; margin: .75rem auto 0 } .rise .danger, .danger.all { margin-top: 1rem } .wide.all { margin-top: 2rem }
+.record { margin-bottom: 1.25rem } .record .hint { margin-top: .4rem } .rec { display: flex; align-items: center; justify-content: center; gap: .6rem; width: 100% } .rec i { width: .8rem; height: .8rem; border-radius: 50%; background: var(--date) } .rec.on { border-color: var(--date); color: var(--date) } .rec.on i { border-radius: .15rem } .rec b { font-variant-numeric: tabular-nums } .record .tap-row { margin-top: 0 }
+.pair .read, .note { white-space: pre-line }
 .grove button { width: 100%; display: grid; justify-items: center; border-radius: 1rem; padding: .25rem 0 .6rem; line-height: 1.4 } .grove .sel { background: var(--lift) }
 .grove span { font-weight: 600 } .grove small { color: var(--soft) } .grove em { font-style: normal; font-size: .85rem; color: var(--date); font-weight: 600 }
 .palm { width: 100%; max-width: 7.5rem; display: block } .palm-soil { fill: var(--line) } .palm-trunk { fill: var(--trunk) } .palm-dates { fill: none; stroke: var(--date); stroke-width: 4.5; stroke-linecap: round; stroke-dasharray: .1 5.2 }

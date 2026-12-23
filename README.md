@@ -13,7 +13,8 @@ A phone app for Muslim teens (13 to 18) that ties short Quran memorization and d
 - **Short or full**: the morning, evening, sleep and after-prayer sets open as a short set, with the full set one tap away.
 - **Learn**: 42 short lessons with recall questions that are never scored. *Foundations*: *Thalathat al-Usul* by Muhammad ibn Abd al-Wahhab in his own words, and islam, iman and ihsan with the hadith of Jibril. *The five pillars*: the shahadah, prayer (purification, times, conditions, how to pray, slips, travel), zakah, fasting, and hajj and umrah step by step. Rulings are Hanbali, with the page under each one.
 - **Zakat calculator**: money, trade goods, money owed to you, gold by karat and silver. It shows each step. Worn gold and debts can be counted either way, because scholars differ. Nothing typed is saved or sent. Shares, crops and livestock are not covered.
-- **Garden** (inside Learn): every passage you learn is a palm. It grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
+- **Garden** (inside Learn): the whole Quran as thirty groves, one for each juz. A short surah is one palm, and a long one has a palm for each page of the Madinah mushaf. Inside, the text is cut into short passages of about 20 words. A palm grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
+- **Recording**: while reciting from memory you can record yourself and hear it once the words are shown. It stays in memory and is erased when you leave the page.
 - **Reminders** (Android app): prayer times, morning, evening and sleep adhkar, and closing the day after Isha. The sound is the phone's own tone, the takbir of al-Masjid al-Haram or al-Masjid al-Nabawi, vibration, or none. All off until chosen, planned on the phone for 30 days ahead, and never worded as blame.
 - **Place**: a city from the list, or the phone's approximate place, asked for only on a tap. It is kept on the phone and updated when the app opens. Precise and background location are never requested.
 - **Qibla**: a compass corrected to true north with the World Magnetic Model, without internet. It asks for calibration when the reading is poor, and tells people near the Ka'bah to follow the mosque instead.
@@ -21,7 +22,7 @@ A phone app for Muslim teens (13 to 18) that ties short Quran memorization and d
 - **Me**: the last 30 days, each opening to what was done, planned and written that day, a private list of good deeds encrypted with a PIN, language, city, sources, erase everything.
 - Works offline after the first visit, except recitation audio.
 
-Passages: al-Ikhlas, al-Falaq, an-Nas, al-Asr, al-Kawthar, an-Nasr, al-Masad, and ad-Duha in two parts.
+The Quran text, tafsir and translation are from QuranEnc, compared with Quran.com (letters, vowels, pages, juz) and AlQuran Cloud (letters, pages, juz) on all 6,236 ayat. Long ayat are cut only at a pause mark where stopping is allowed.
 
 ## Privacy
 
@@ -34,7 +35,8 @@ npm install
 npm run dev      # local copy
 npm test         # logic and content tests
 npm run build    # type check and production build
-npm run content  # fetch the Quran text again and compare the sources
+npm run content  # fetch the ayat used in duas and lessons again and compare the sources
+npm run mushaf   # the same for the whole Quran in the garden
 ```
 
 `npm run content` stops if the letters differ between QuranEnc, AlQuran Cloud and Quran.com, or if the vowels differ between QuranEnc and Quran.com.

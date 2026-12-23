@@ -1,5 +1,6 @@
 import { addDays, PRAYERS, type Prayer, type Window } from './time'
-import { inSet, PASSAGES, type Dhikr, type SetId } from './content'
+import { inSet, type Dhikr, type SetId } from './content'
+import { ORDER, palmAfter, palmOf, partById, runsOf, type PalmRef, type Part } from './garden'
 import type { Place } from './cities'
 import type { Lang } from './i18n'
 import type { Remind } from './reminders'
@@ -17,15 +18,22 @@ export interface PlanItem { after: Prayer; act: PlanAct; done?: boolean }
 export type PlanAct = 'adhkar' | 'review' | 'parents' | 'read' | 'early'
 export const ACTS: PlanAct[] = ['adhkar', 'review', 'parents', 'read', 'early']
 export interface Deed { id: number; day: string; text: string }
-export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; deeds: Deed[]; vault?: Vault; saved?: string[]; lessons?: string[]; remind?: Remind; place?: Place }
+export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; deeds: Deed[]; vault?: Vault; /** The passage learned last, so that the next one follows it. */ at?: string; saved?: string[]; lessons?: string[]; remind?: Remind; place?: Place }
 
 export const plant = (today: string): Tree => ({ stage: 0, due: addDays(today, 1), health: null, last: null })
 /** Passages the teen says they already know are checked first, not taken on trust. */
 export const claim = (today: string): Tree => ({ stage: 0, due: today, health: null, last: null })
+/** Many known passages at once: a few to check each day, not all of them today. */
+export const claimAll = (trees: Record<string, Tree>, ids: string[], today: string): Record<string, Tree> => {
+  const fresh = ids.filter((id) => !trees[id])
+  return { ...trees, ...Object.fromEntries(fresh.map((id, i) => [id, claim(addDays(today, Math.floor(i / REVIEWS_PER_DAY)))])) }
+}
 
 /** Health is the share of words recalled last time. Time away never lowers it. */
 export function review(t: Tree, missed: number, total: number, today: string): Tree {
   const health = Math.max(0, 1 - missed / total)
+  // Reciting well before the day of review is always welcome, but it does not make the palm grow faster.
+  if (today < t.due && health >= 0.9) return { ...t, health, last: today }
   const stage = health >= 0.9 ? Math.min(t.stage + 1, INTERVALS.length) : health >= 0.7 ? t.stage : Math.max(0, t.stage - 1)
   const wait = health >= 0.9 ? INTERVALS[Math.min(stage, INTERVALS.length) - 1] : health >= 0.7 ? Math.max(1, Math.floor(INTERVALS[Math.max(0, t.stage - 1)] / 2)) : 1
   return { stage, health, last: today, due: addDays(today, wait) }
@@ -33,18 +41,43 @@ export function review(t: Tree, missed: number, total: number, today: string): T
 
 export const dueTrees = (s: State, today: string) =>
   Object.entries(s.trees).filter(([, t]) => t.due <= today).sort((a, b) => a[1].due.localeCompare(b[1].due) || (a[1].health ?? 1) - (b[1].health ?? 1)).map(([id]) => id)
-export const nextNew = (s: State) => PASSAGES.find((p) => !s.trees[p.id])?.id
+/** The next passage to learn: the rest of the palm being learned, then the palms after it. */
+export function nextNew(s: State): string | undefined {
+  const free = (p: PalmRef, after = -1) => p.parts.find((x, i) => i > after && !s.trees[x.id]) ?? p.parts.find((x) => !s.trees[x.id])
+  const last = s.at ? partById(s.at) : undefined, home = last && palmOf(last.id)
+  for (let p = home ?? ORDER[0], n = 0; p && n < ORDER.length; p = palmAfter(p)!, n++) { const x = free(p, p === home ? p.parts.indexOf(last!) : -1); if (x) return x.id }
+  for (const p of ORDER) { const x = free(p); if (x) return x.id }
+}
+/** What to recite now: the passages of one palm that are due and follow one another, three at most. */
+export function dueRun(s: State, today: string): string[] {
+  const id = dueTrees(s, today)[0]; if (!id) return []
+  const run = runsOf(palmOf(id).parts, (x) => !!s.trees[x] && s.trees[x].due <= today).find((r) => r.some((x) => x.id === id))!, at = run.findIndex((x) => x.id === id)
+  return run.slice(Math.max(0, Math.min(at, run.length - 3)), Math.max(0, Math.min(at, run.length - 3)) + 3).map((x) => x.id)
+}
+/** A palm stands for all its passages. It grows as they are learned and reviewed, and droops by their last recitals. */
+export function palmState(s: State, p: PalmRef, today: string) {
+  const ts = p.parts.map((x) => s.trees[x.id]), on = ts.filter((x) => !!x), heard = on.filter((x) => x.health !== null)
+  return {
+    planted: on.length, of: ts.length, due: on.filter((x) => x.due <= today).length,
+    stage: Math.max(0, Math.round(on.reduce((n, x) => n + x.stage + 1, 0) / ts.length) - 1),
+    health: heard.length ? heard.reduce((n, x) => n + x.health!, 0) / heard.length : null,
+    next: on.map((x) => x.due).sort()[0] as string | undefined,
+  }
+}
+export const plantedPalms = (s: State) => new Set(Object.keys(s.trees).map((id) => palmOf(id).id)).size
+export const palmsRecited = (d: Day) => new Set((d.recalled ?? []).map((id) => partById(id)?.palm)).size
+export type { Part }
 
-export type Task = { kind: 'learn' | 'practice' | 'recall'; id: string } | { kind: 'close' } | { kind: 'rest'; closed: boolean }
+export type Task = { kind: 'learn' | 'practice'; id: string } | { kind: 'recall'; ids: string[] } | { kind: 'close' } | { kind: 'rest'; closed: boolean }
 /** One task for this part of the day. */
 export function pickTask(s: State, w: Window, today: string): Task {
   const d = s.days[today] ?? {}
   if (d.closed) return { kind: 'rest', closed: true }
   const planted = Object.keys(s.trees)
-  const due = (d.recalled?.length ?? 0) < REVIEWS_PER_DAY ? dueTrees(s, today)[0] : undefined
+  const run = palmsRecited(d) < REVIEWS_PER_DAY ? dueRun(s, today) : [], due: Task | undefined = run.length ? { kind: 'recall', ids: run } : undefined
   const fresh = d.learned?.length ? undefined : nextNew(s)
   const rest: Task = { kind: 'rest', closed: false }
-  if (w === 'fajr' || w === 'morning') return fresh ? { kind: 'learn', id: fresh } : due ? { kind: 'recall', id: due } : rest
+  if (w === 'fajr' || w === 'morning') return fresh ? { kind: 'learn', id: fresh } : due ?? rest
   if (w === 'dhuhr' || w === 'asr') {
     if (!planted.length) return fresh ? { kind: 'learn', id: fresh } : rest
     if (d.practised?.length) return rest
@@ -52,7 +85,7 @@ export function pickTask(s: State, w: Window, today: string): Task {
     const id = d.learned?.at(-1) ?? planted.sort((a, b) => (s.trees[a].health ?? 0) - (s.trees[b].health ?? 0))[0]
     return { kind: 'practice', id }
   }
-  if (w === 'maghrib') return due ? { kind: 'recall', id: due } : !planted.length && fresh ? { kind: 'learn', id: fresh } : rest
+  if (w === 'maghrib') return due ? due : !planted.length && fresh ? { kind: 'learn', id: fresh } : rest
   return !planted.length && fresh ? { kind: 'learn', id: fresh } : { kind: 'close' }
 }
 
