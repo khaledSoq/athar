@@ -99,7 +99,9 @@ export async function shareText(text: string): Promise<'shared' | 'copied' | 'fa
   } catch { return 'failed' }
 }
 
-export const barsFor = (dark: boolean) => { if (isApp) SystemBars.setStyle({ style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light }).catch(() => {}) }
+/** Before WebView 140 the page stops below the clock, on the light window colour, so the clock stays dark there. */
+const under = Number(/Chrome\/(\d+)/.exec(navigator.userAgent)?.[1] ?? 999) >= 140
+export const barsFor = (dark: boolean) => { if (isApp) SystemBars.setStyle({ style: dark && under ? SystemBarsStyle.Dark : SystemBarsStyle.Light }).catch(() => {}) }
 
 /** Runs f each time the person comes back to the app, as after changing a phone setting. */
 export function onReturn(f: () => void): () => void {
