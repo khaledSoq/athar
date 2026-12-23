@@ -31,7 +31,12 @@ const METHODS: [RegExp, Method][] = [
 ]
 /** The method commonly used where this time zone is. The Muslim World League's where we have no better answer. */
 export const methodFor = (tz: string): Method => METHODS.find(([r]) => r.test(tz))?.[1] ?? 'MuslimWorldLeague'
-export const placeAt = (lat: number, lng: number, tz: string): Place => ({ lat: Math.round(lat * 1e3) / 1e3, lng: Math.round(lng * 1e3) / 1e3, tz, method: methodFor(tz) })
+/** Near a listed city its own zone and method are used, so a phone whose clock is set to another zone still gets the right times. */
+export function placeAt(lat: number, lng: number, phoneTz: string): Place {
+  const near = nearest({ lat, lng }), tz = near.km <= 40 ? near.c.tz : phoneTz
+  return { lat: Math.round(lat * 1e3) / 1e3, lng: Math.round(lng * 1e3) / 1e3, tz, method: methodFor(tz) }
+}
+const nearest = (p: { lat: number; lng: number }) => CITIES.map((c) => ({ c, km: kmBetween(c, p) })).sort((a, b) => a.km - b.km)[0]
 
 /** Kilometres between two points on the earth. */
 export function kmBetween(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
@@ -41,6 +46,6 @@ export function kmBetween(a: { lat: number; lng: number }, b: { lat: number; lng
 /** The chosen city, or the saved place named after a city within 40 km of it. */
 export function cityOf(s: { city: string; place?: Place }): City {
   if (!s.place) return cityById(s.city)
-  const near = CITIES.map((c) => ({ c, km: kmBetween(c, s.place!) })).sort((a, b) => a.km - b.km)[0]
+  const near = nearest(s.place)
   return { id: 'here', ...s.place, name: near.km <= 40 ? { ar: `${near.c.name.ar} (موقعي)`, en: `${near.c.name.en} (my location)` } : { ar: 'موقعي', en: 'My location' } }
 }

@@ -82,10 +82,10 @@ export function syncReminders() {
 }
 // Asking for an exact alarm that is not allowed would open a settings page by itself. We ask on a tap instead.
 const note = (exact: boolean, id: number, title: string, body: string, at: Date, channelId: string, set?: SetId) => ({ id, title, body, channelId, group: channelId, isExactNotification: exact, schedule: { at, allowWhileIdle: true }, extra: { set: set ?? null } })
-/** One reminder ten seconds from now, so the person can see what it looks like. */
+/** One reminder now, so the person can see what it looks like. */
 export async function tryReminder(title: string, body: string) {
   await LocalNotifications.createChannel({ id: 'prayer', name: tr(getState().lang)('rPrayers'), importance: 4 })
-  await LocalNotifications.schedule({ notifications: [note(await isExact(), 1, title, body, new Date(Date.now() + 10_000), 'prayer')] })
+  await LocalNotifications.schedule({ notifications: [{ id: 1, title, body, channelId: 'prayer', extra: { set: null }, isExactNotification: false }] })
 }
 
 /** Hands text to the phone's share sheet. Returns how it went, for the message on screen. */

@@ -264,6 +264,7 @@ describe('place', () => {
     const a = timesFor('2027-02-20', cityOf({ city: 'riyadh', place: placeAt(26.2172, 50.1971, 'Asia/Riyadh') })), b = timesFor('2027-02-20', cityById('khobar'))
     for (const k of ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const) expect(Math.abs(+a[k] - +b[k])).toBeLessThanOrEqual(6e4)
   })
+  it('is not misled by a phone set to another time zone', () => expect(placeAt(26.287, 50.208, 'UTC')).toEqual(khobar))
   it('uses the method of the country, and every listed city agrees with it', () => {
     for (const c of CITIES) expect(methodFor(c.tz), c.id).toBe(c.method)
     expect(methodFor('America/New_York')).toBe('NorthAmerica'); expect(methodFor('Africa/Lagos')).toBe('MuslimWorldLeague')

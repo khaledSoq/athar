@@ -26,7 +26,7 @@ const tapId = async (id) => { const m = await until(async () => { sh('uiautomato
 const shade = () => sh('dumpsys notification --noredact')
 
 adb('root'); await wait(3000); adb('wait-for-device')
-sh('settings put global auto_time 0; settings put global window_animation_scale 0; setprop persist.sys.timezone Asia/Riyadh; cmd alarm set-timezone Asia/Riyadh')
+sh('settings put global auto_time 0; settings put global auto_time_zone 0; settings put global window_animation_scale 0; setprop persist.sys.timezone Asia/Riyadh; cmd alarm set-timezone Asia/Riyadh')
 adb('install', '-r', 'athar-test.apk')
 sh(`cmd locale set-app-locales ${PKG} --locales ar`)
 start(); await wait(1200); shot('00-splash'); await connect(); await page.locator('h1').first().waitFor(); await wait(1500); shot('01-welcome')
@@ -99,5 +99,5 @@ const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(ne
 // no internet
 sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(4)
 check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row').last().click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
-await back(); await tab(4); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', (await page.locator('nav').count()) === 1)
+await back(); await tab(4); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
 console.log(fails.length ? `FAILED: ${fails.join(', ')}` : 'All checks passed'); await device.close(); process.exit(fails.length ? 1 : 0)

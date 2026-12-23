@@ -124,7 +124,7 @@ const D = {
   rFrom: ['الأوقات حسب {c}. إذا سافرت فغيّر المدينة. افتح التطبيق مرة في الشهر على الأقل لتستمر التذكيرات.', 'Times are for {c}. If you travel, change the city. Open the app at least once a month to keep reminders going.'],
   rBlocked: ['الإشعارات مغلقة لهذا التطبيق. افتحها من إعدادات الجوال ثم ارجع هنا.', 'Notifications are off for this app. Turn them on in your phone’s settings, then come back.'],
   rLate: ['قد يتأخر التذكير بضع دقائق حتى تسمح للتطبيق بالمنبهات الدقيقة.', 'A reminder may come a few minutes late until you allow exact alarms for the app.'], rExact: ['اسمح بالوقت الدقيق', 'Allow exact time'],
-  rTry: ['جرّب تذكيرًا', 'Try a reminder'], rTried: ['سيصلك بعد نحو ١٠ ثوانٍ.', 'It will arrive in about 10 seconds.'], rTryT: ['هكذا يبدو التذكير', 'This is what a reminder looks like'], rTryB: ['من تطبيق أثر', 'From Athar'],
+  rTry: ['جرّب تذكيرًا', 'Try a reminder'], rTried: ['وصل. اسحب من أعلى الشاشة لتراه.', 'Sent. Pull down from the top of the screen to see it.'], rTryT: ['هكذا يبدو التذكير', 'This is what a reminder looks like'], rTryB: ['من تطبيق أثر', 'From Athar'],
   fbT: ['ملاحظاتك', 'Your feedback'], fbB: ['ما الذي أعجبك؟ وما الذي أربكك؟ اكتب ثم أرسلها إلى من أعطاك التطبيق.', 'What did you like? What confused you? Write it, then send it to whoever gave you the app.'], fbPh: ['اكتب هنا', 'Write here'], fbSend: ['أرسل', 'Send'], fbHead: ['ملاحظة على تطبيق أثر', 'Feedback on Athar'],
   fbCopied: ['نُسخت. الصقها في رسالة.', 'Copied. Paste it into a message.'], fbFailed: ['لم تُرسل. ملاحظتك ما زالت هنا، فجرّب مرة أخرى.', 'Not sent. Your note is still here, so try again.'], privacyMore: ['سياسة الخصوصية', 'Privacy policy'],
   // garden
