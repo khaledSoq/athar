@@ -81,10 +81,10 @@ export function syncReminders() {
   return queue
 }
 // Asking for an exact alarm that is not allowed would open a settings page by itself. We ask on a tap instead.
-const note = (exact: boolean, id: number, title: string, body: string, at: Date, channelId: string, set?: SetId) => ({ id, title, body, channelId, isExactNotification: exact, schedule: { at, allowWhileIdle: true }, extra: { set: set ?? null } })
+const note = (exact: boolean, id: number, title: string, body: string, at: Date, channelId: string, set?: SetId) => ({ id, title, body, channelId, group: channelId, isExactNotification: exact, schedule: { at, allowWhileIdle: true }, extra: { set: set ?? null } })
 /** One reminder ten seconds from now, so the person can see what it looks like. */
 export async function tryReminder(title: string, body: string) {
-  await LocalNotifications.createChannel({ id: 'prayer', name: title, importance: 4 })
+  await LocalNotifications.createChannel({ id: 'prayer', name: tr(getState().lang)('rPrayers'), importance: 4 })
   await LocalNotifications.schedule({ notifications: [note(await isExact(), 1, title, body, new Date(Date.now() + 10_000), 'prayer')] })
 }
 
@@ -98,6 +98,13 @@ export async function shareText(text: string): Promise<'shared' | 'copied' | 'fa
 }
 
 export const barsFor = (dark: boolean) => { if (isApp) SystemBars.setStyle({ style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light }).catch(() => {}) }
+
+/** Runs f each time the person comes back to the app, as after changing a phone setting. */
+export function onReturn(f: () => void): () => void {
+  if (!isApp) return () => {}
+  const h = App.addListener('resume', f)
+  return () => { h.then((x) => x.remove()) }
+}
 
 /** Back button, coming back to the app, and tapping a reminder. */
 export function startApp(openSet: (id: SetId) => void) {

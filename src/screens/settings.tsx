@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
 import { CITIES } from '../lib/cities'
 import { num, type Key } from '../lib/i18n'
-import { allowed, askExact, askToNotify, isApp, isExact, shareText, syncReminders, tryReminder, savePlace, type Allowed, type NoPlace } from '../lib/native'
+import { allowed, askExact, askToNotify, isApp, isExact, onReturn, shareText, syncReminders, tryReminder, savePlace, type Allowed, type NoPlace } from '../lib/native'
 import { anyOn, NONE, type Remind } from '../lib/reminders'
 import { once, update } from '../lib/store'
 import { PRAYERS } from '../lib/time'
@@ -12,7 +12,7 @@ export function Reminders() {
   const { s, t, lang, city } = useApp(), r = s.remind ?? NONE
   const [ok, setOk] = useState<Allowed>('ask'), [exact, setExact] = useState(true), [tried, setTried] = useState(false)
   const look = () => { allowed().then(setOk); isExact().then(setExact) }
-  useEffect(() => { if (!isApp) return; look(); document.addEventListener('visibilitychange', look); return () => document.removeEventListener('visibilitychange', look) }, [])
+  useEffect(() => { if (!isApp) return; look(); return onReturn(look) }, [])
   if (!isApp) return <section><h2>{t('remindT')}</h2><p class="hint">{t('remindWeb')}</p></section>
   const set = async (x: Partial<Remind>) => {
     const next = { ...r, ...x }

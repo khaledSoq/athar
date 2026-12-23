@@ -44,17 +44,18 @@ for (const i of [0, 1, 2]) await page.locator('.remind input[type=checkbox]').nt
 const n = await until(async () => { const p = await pending(); return p.length > 140 ? p.length : null }); check('a month planned', !!n, `${n} reminders`)
 await page.locator('.remind h2').scrollIntoViewIfNeeded(); await wait(500); shot('04-reminders')
 await page.locator('.remind > .line').click(); await page.locator('.remind > .line').scrollIntoViewIfNeeded(); await wait(500); shot('05-reminders-end')
-check('the sample arrives', !!(await until(async () => /هكذا يبدو التذكير/.test(shade()), 40000))); sh('cmd statusbar expand-notifications'); await wait(1500); shot('06-sample'); sh('cmd statusbar collapse')
+check('the sample arrives', !!(await until(async () => /من تطبيق أثر/.test(shade()), 40000))); sh('cmd statusbar expand-notifications'); await wait(1500); shot('06-sample'); sh('cmd statusbar collapse')
 
 // exact time, with the app closed and the screen off
-sh(`appops set ${PKG} SCHEDULE_EXACT_ALARM allow`); await wait(1500); start(); await connect(); await page.locator('nav').waitFor(); await wait(2500)
+sh('input keyevent 3'); await wait(800); sh(`appops set ${PKG} SCHEDULE_EXACT_ALARM allow`); await wait(1500); start(); await wait(2000); await connect(); await page.locator('nav').waitFor(); await wait(2500)
+check('the late warning goes once exact time is allowed', (await page.locator('.remind .aside').count()) === 0)
 const at = await page.evaluate(async () => { const p = (await window.Capacitor.Plugins.LocalNotifications.getPending()).notifications; const x = p.filter((n) => n.title.includes('أذكار المساء')).sort((a, b) => new Date(a.schedule.at) - new Date(b.schedule.at))[0]; return +new Date(x.schedule.at) })
 const stamp = new Date(at - 25000); sh('input keyevent 3'); sh('input keyevent 223')
 sh(`date -u ${String(stamp.getUTCMonth() + 1).padStart(2, '0')}${String(stamp.getUTCDate()).padStart(2, '0')}${String(stamp.getUTCHours()).padStart(2, '0')}${String(stamp.getUTCMinutes()).padStart(2, '0')}${stamp.getUTCFullYear()}.${String(stamp.getUTCSeconds()).padStart(2, '0')}`)
 const came = await until(async () => /أذكار المساء/.test(shade()) && Number(sh('date +%s')) * 1000, 90000); check('evening adhkar arrives on time with the screen off', !!came && came - at < 15000, `${(came - at) / 1000}s after`)
 sh('input keyevent 224; wm dismiss-keyguard'); await wait(800); sh('cmd statusbar expand-notifications'); await wait(1800); shot('07-evening')
 const tapAt = (text) => { sh('uiautomator dump /sdcard/u.xml'); const m = sh('cat /sdcard/u.xml').match(new RegExp(`text="${text}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`)); if (!m) return false; sh(`input tap ${(+m[1] + +m[3]) / 2} ${(+m[2] + +m[4]) / 2}`); return true }
-check('the reminder can be tapped', tapAt('أذكار المساء')); await wait(3000); await connect(); await page.locator('h1').first().waitFor(); check('tapping it opens the evening adhkar', (await page.locator('.flow').count()) === 1, await h1()); shot('08-opened'); await back(); check('back closes the adhkar', (await page.locator('nav').count()) === 1)
+check('the reminder can be tapped', tapAt('أذكار المساء')); await wait(3000); await connect(); await page.locator('h1').first().waitFor(); check('tapping it opens the evening adhkar', (await page.locator('.flow').count()) === 1, await h1()); shot('08-opened'); if (await page.locator('.flow').count()) { await back(); check('back closes the adhkar', (await page.locator('nav').count()) === 1) }
 
 // place and qibla
 await tab(4); await page.locator('.place-pick > .line').click(); await wait(2500); shot('12-place-ask')
