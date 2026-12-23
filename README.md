@@ -11,7 +11,7 @@ A phone app for Muslim teens (13 to 18) that ties short Quran memorization and d
 - **Adhkar**: 159 entries in 11 occasions, with search. Each has its counter under it, on the same page. 55 have a reward reported in the hadith, and it is shown only on those. Always open.
 - **Duas**: 48 from the Quran and 43 from the hadith in ten sections by need, with search, a private "My duas" list and a page on the manners and times of dua. No counter: these are for asking. Duas already in Adhkar are linked, not copied.
 - **Short or full**: the morning, evening, sleep and after-prayer sets open as a short set, with the full set one tap away.
-- **Learn**: 42 short lessons with recall questions that are never scored. *Foundations*: *Thalathat al-Usul* by Muhammad ibn Abd al-Wahhab in his own words, and islam, iman and ihsan with the hadith of Jibril. *The five pillars*: the shahadah, prayer (purification, times, conditions, how to pray, slips, travel), zakah, fasting, and hajj and umrah step by step. Rulings are Hanbali, with the page under each one.
+- **Learn**: 111 short lessons with recall questions that are never scored. *Foundations*: *Thalathat al-Usul* by Muhammad ibn Abd al-Wahhab in his own words, and islam, iman and ihsan with the hadith of Jibril. *The five pillars*: the shahadah, prayer (purification, times, conditions, how to pray, slips, travel), zakah, fasting, and hajj and umrah step by step. *Hadith, daily fiqh and manners*: al-Nawawi's Forty, one hadith in each lesson, 14 lessons on daily rulings and 13 on manners. Rulings are Hanbali, with the page under each one.
 - **Zakat calculator**: money, trade goods, money owed to you, gold by karat and silver. It shows each step. Worn gold and debts can be counted either way, because scholars differ. Nothing typed is saved or sent. Shares, crops and livestock are not covered.
 - **Garden** (inside Learn): the whole Quran as thirty groves, one for each juz. A short surah is one palm, and a long one has a palm for each page of the Madinah mushaf. Inside, the text is cut into short passages of about 20 words. A palm grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
 - **Recording**: while reciting from memory you can record yourself and hear it once the words are shown. It stays in memory and is erased when you leave the page.
@@ -66,6 +66,11 @@ The *Android test build* workflow builds the test APK on GitHub, installs it on 
 | Thalathat al-Usul, Conditions of Prayer | Muhammad ibn Abd al-Wahhab, the edition printed with *Shurut al-Salah* and *al-Qawa'id al-Arba'*. The page is under each quotation. Ayat inside it are replaced with the checked Quran text, cut by `scripts/quran-lessons.json`. English is our own |
 | Commentary and fatwas | Ibn Uthaymin: *Sharh Thalathat al-Usul*, *Fatawa Arkan al-Islam*, *Zakat al-Huli* |
 | Rulings in the lessons | Ibn Qudamah, *'Umdat al-Fiqh*, in our own words with the page. Al-Hajjawi, *Zad al-Mustaqni'*, p. 94, for the pillars of hajj and umrah. Al-Buhuti, *al-Rawd al-Murbi'*, p. 208, for joining gold and silver |
+| Al-Nawawi's Forty | The Arabic wording is the critical edition of *al-Arba'in al-Nawawiyyah* (Dalail book 12836). Vowels and numbers come from the matching hadiths in an open dataset of the six books ([hadith-api](https://github.com/fawazahmed0/hadith-api)). Words the dataset lacks were vowelled by hand, and the narrators' names are left bare. English is our own |
+| What each of the Forty teaches | Isma'il al-Ansari, *al-Tuhfah al-Rabbaniyyah*, in our own words with the page. Gradings of nos. 30 and 41: Ibn Rajab, *Jami' al-'Ulum wa al-Hikam* 2/150 and 2/394-395 |
+| Hadiths in daily fiqh and manners | Cut from the same dataset by number. Those outside al-Bukhari and Muslim carry al-Albani's grading from it |
+| Manners | Salih al-'Usaymi, *Sharh al-Adab al-'Asharah*, in our own words with the page. The mosque, parents, friends and phones are our own arrangement of ayat and hadiths |
+| Daily fiqh, other sources | Signs of puberty: Ibn Uthaymin, *Fiqh al-'Ibadat*, p. 129. Quran on a phone: *Fatawa al-Shabakah al-Islamiyyah* 2/493. Touching the mushaf and janabah: *Zad al-Mustaqni'*, p. 32 |
 | Conditions of the shahadah | Hafiz al-Hakami, *Ma'arij al-Qabul* 2/419-424 |
 | Rawatib | Ibn Qudamah, *'Umdat al-Fiqh*, p. 27 (Hanbali) |
 | Recitation | Mahmoud Khalil al-Husary, streamed from islamic.network |
@@ -84,11 +89,15 @@ The *Android test build* workflow builds the test APK on GitHub, installs it on 
 - Al-Qahtani's nos. 50, 51 and 53, which he worded from ayat, nos. 72, 95 and 124, which were not checked to the same level, and no. 112, whose sounder wording from the *Musnad* is used instead.
 - Quranic duas that ask for a child (3:38, 21:89, 37:100) and the one for Makkah (14:35), as not fitting this age or place.
 
+- Daily fiqh: marriage, because of the age, and music, whose ruling and wording are left to the scholar.
 - Lessons: capital and court rulings, the "by the right of those who ask You" dua on the way to the mosque, slavery rules, and the details of menstruation counts. They are in the books but do not belong in a self-study lesson for this age.
 
 ### For the scholar to look at first
 
 - **The lessons as a whole**: which passages of *Thalathat al-Usul* suit this age without a teacher. Four lessons (allegiance, worship given to others, hijrah, taghut) carry a "read this with a teacher" note in our words.
+- **Hadiths 8 and 14 of the Forty** (fighting, and the three cases): each carries a note in our words that these belong to the ruler and the courts, never to individuals.
+- **Hadiths 30 and 41 of the Forty**: shown with a note that Ibn Rajab disputes their chains.
+- Daily fiqh, statements in our own words without a page: loot boxes as a form of gambling, asking parents before a large sale, meat sold by Muslims, handing lost things to an office, women visiting graves, and reciting during menstruation.
 - "Du'a is the core of worship" is kept because it is in the text, with a note that al-Tirmidhi 3371 is graded weak.
 - Places where the lessons show two views: bismillah in wudu, the number of pillars of prayer, where the hands rest, tarawih, worn gold, debts and zakah, cupping, forgetting in ihram, the mahram, and the pillars of hajj and umrah.
 - Statements in our own words without a page: banknotes standing in the place of gold and silver, eighty kilometres for sixteen farsakhs, making the intention on a plane, and pointing to the Black Stone when it is crowded.

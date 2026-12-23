@@ -9,6 +9,7 @@ interface Sourced { ref?: Both; src?: number[]; grade?: Both }
 export interface Item extends Both { say?: string[] }
 /**
  * matn: the words of Ibn Abd al-Wahhab in the Three Principles. quote: a commentary on it.
+ * hadith: its number is in `ref`. Those of the lessons on daily fiqh and manners were read in the six books' open dataset, so they have no `src`.
  * text and lists: our own wording of a ruling, with the page it comes from. diff: where scholars differ.
  */
 export type Block = Sourced & (
@@ -25,8 +26,8 @@ export interface Course { id: string; title: Both; sub: Both; lessons: Lesson[] 
 export interface LessonAyah { id: string; surah: number; from: number; to: number; name: Both; ayat: { n: number; text: string; whole: boolean }[]; en: string; tafsir: string[] }
 
 export const COURSES = file.courses as Course[]
-/** The first two are the religion as a whole. The rest are the five pillars, in order. */
-export const FOUNDATIONS = COURSES.slice(0, 2), PILLARS = COURSES.slice(2)
+/** The religion as a whole, then the five pillars in order, then the Forty, daily fiqh and manners. */
+export const FOUNDATIONS = COURSES.slice(0, 2), PILLARS = COURSES.slice(2, 7), LIFE = COURSES.slice(7)
 export const LESSONS = COURSES.flatMap((c) => c.lessons)
 export const courseOf = (id: string) => COURSES.find((c) => c.lessons.some((l) => l.id === id))!
 export const ayahById = (id: string) => (raw.lessons as LessonAyah[]).find((a) => a.id === id)!

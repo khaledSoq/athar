@@ -1,7 +1,7 @@
 import { useState } from 'preact/hooks'
 import { dhikrById } from '../lib/content'
 import { num, type Key } from '../lib/i18n'
-import { ayahById, choices, courseOf, COURSES, findLessons, FOUNDATIONS, LESSONS, PILLARS, type Block, type Course, type Item, type Lesson } from '../lib/lessons'
+import { ayahById, choices, courseOf, COURSES, findLessons, FOUNDATIONS, LESSONS, LIFE, PILLARS, type Block, type Course, type Item, type Lesson } from '../lib/lessons'
 import { plantedPalms } from '../lib/model'
 import { once, update, updateDay } from '../lib/store'
 import { amount, KARATS, money, SAA_KG, zakat, type Grams, type Karat } from '../lib/zakat'
@@ -86,7 +86,8 @@ export function LearnTab() {
       {q.trim() ? <section class="with"><p class="hint" role="status">{hits.length ? t('found', { n: hits.length }) : t('noHit')}</p>{hits.map((l) => <LessonRow key={l.id} l={l} sub={courseOf(l.id).title[lang]} />)}</section> : <>
         <section class="with"><button class="row two-line" onClick={() => go('garden')}><span><b>{t('garden')}</b><small>{t('gardenRow')}</small></span><span class="tail">{planted > 0 && num(planted, lang)}<Chevron /></span></button></section>
         <section class="with"><h2>{t('foundations')}</h2>{FOUNDATIONS.map((c) => <CourseRow key={c.id} c={c} />)}</section>
-        <section class="with"><h2>{t('pillars')}</h2>{PILLARS.map((c) => <CourseRow key={c.id} c={c} />)}<button class="row two-line" onClick={() => go('zakat')}><span><b>{t('zakatT')}</b><small>{t('zakatRow')}</small></span><Chevron /></button></section></>}
+        <section class="with"><h2>{t('pillars')}</h2>{PILLARS.map((c) => <CourseRow key={c.id} c={c} />)}<button class="row two-line" onClick={() => go('zakat')}><span><b>{t('zakatT')}</b><small>{t('zakatRow')}</small></span><Chevron /></button></section>
+        <section class="with"><h2>{t('life')}</h2>{LIFE.map((c) => <CourseRow key={c.id} c={c} />)}</section></>}
       <p class="src">{t('lessonsSrc')}</p>
       <Draft />
     </main>

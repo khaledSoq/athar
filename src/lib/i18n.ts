@@ -79,13 +79,13 @@ const D = {
   // learn
   learnT: ['تعلّم', 'Learn'], learnB: ['دروس قصيرة من المتون: النص بلفظه، ودليله من القرآن والسنة، وكيف تعمل به.', 'Short lessons from the classical texts: the words themselves, their evidence from the Quran and Sunnah, and how to act on them.'],
   findLesson: ['ابحث: الوضوء، السفر، عرفة', 'Search: wudu, travel, Arafah'], gardenRow: ['السور التي حفظتها', 'The passages you memorized'],
-  foundations: ['الأصول', 'Foundations'], pillars: ['أركان الإسلام الخمسة', 'The five pillars'],
+  foundations: ['الأصول', 'Foundations'], pillars: ['أركان الإسلام الخمسة', 'The five pillars'], life: ['الحديث والفقه والآداب', 'Hadith, daily fiqh and manners'],
   matnRef: ['محمد بن عبد الوهاب، ثلاثة الأصول، ص {p}', 'Ibn Abd al-Wahhab, Thalathat al-Usul, p. {p}. Translated by us'],
   noteT: ['انتبه', 'Note'], teacherT: ['اقرأه مع معلم', 'Read this with a teacher'],
   checkT: ['راجع نفسك', 'Check yourself'], checkB: ['بلا درجات، ولا يُحفظ جوابك.', 'No score, and your answers are not kept.'], checkYes: ['صحيح.', 'That is right.'], checkNo: ['ليس هذا. ارجع إلى الدرس ثم جرّب مرة أخرى.', 'Not this one. Look back at the lesson and try again.'],
   lessonRead: ['قرأته', 'Read'], markRead: ['قرأت هذا الدرس', 'I have read this'], unread: ['قرأته، اضغط للإزالة', 'Read. Tap to undo'], nextLesson: ['التالي', 'Next'],
   lessonsSrc: ['الأحكام من عمدة الفقه لابن قدامة على المذهب الحنبلي، ورقم الصفحة تحت كل حكم. مذهب أهلك قد يختلف، وكلهم على خير.', 'Rulings follow ‘Umdat al-Fiqh by Ibn Qudamah, of the Hanbali school, with the page under each one. Your family’s school may differ, and there is good in all of them.'],
-  srcLessons: ['الدروس: ثلاثة الأصول وشروط الصلاة لمحمد بن عبد الوهاب، وعمدة الفقه لابن قدامة، وزاد المستقنع للحجاوي، وشرح ابن عثيمين وفتاواه', 'Lessons: Thalathat al-Usul and the Conditions of Prayer by Ibn Abd al-Wahhab, ‘Umdat al-Fiqh by Ibn Qudamah, Zad al-Mustaqni‘ by al-Hajjawi, and Ibn Uthaymin’s commentary and fatwas'],
+  srcLessons: ['الدروس: ثلاثة الأصول وشروط الصلاة لمحمد بن عبد الوهاب، وعمدة الفقه لابن قدامة، وزاد المستقنع للحجاوي، وشرح ابن عثيمين وفتاواه، والأربعون النووية وشرح إسماعيل الأنصاري لها، وشرح الآداب العشرة لصالح العصيمي', 'Lessons: Thalathat al-Usul and the Conditions of Prayer by Ibn Abd al-Wahhab, ‘Umdat al-Fiqh by Ibn Qudamah, Zad al-Mustaqni‘ by al-Hajjawi, Ibn Uthaymin’s commentary and fatwas, al-Nawawi’s Forty with Isma‘il al-Ansari’s commentary, and Sharh al-Adab al-‘Asharah by Salih al-‘Usaymi'],
   // zakat
   zakatT: ['حاسبة الزكاة', 'Zakat calculator'], zakatRow: ['نقود وذهب وفضة وتجارة', 'Money, gold, silver and trade goods'], zakatOpen: ['افتح حاسبة الزكاة', 'Open the zakat calculator'],
   zakatB: ['اكتب ما تملكه بعملة واحدة. لا يُحفظ شيء مما تكتبه ولا يُرسل.', 'Enter what you own in one currency. Nothing you type is saved or sent.'],

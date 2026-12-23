@@ -11,7 +11,7 @@ import { tr } from '../src/lib/i18n'
 import { upgrade } from '../src/lib/store'
 import { byDay, digits, lockWith, seal, unlock } from '../src/lib/vault'
 import { AFTER_ISHA, channelsFor, DAYS, NONE, planReminders, remindOf, SOUNDS } from '../src/lib/reminders'
-import { ayahById, choices, findLessons, LESSONS, PILLARS } from '../src/lib/lessons'
+import { ayahById, choices, findLessons, LESSONS, LIFE, PILLARS } from '../src/lib/lessons'
 import { amount, pure, zakat, type Wealth } from '../src/lib/zakat'
 import { dhikrById } from '../src/lib/content'
 import { addDays, isRamadan, timesFor, whereAreWe } from '../src/lib/time'
@@ -224,12 +224,20 @@ describe('lessons', () => {
   })
   it('name the page behind every quotation and hadith', () => {
     for (const l of LESSONS) for (const b of l.blocks) {
-      if (b.k === 'hadith' || b.k === 'quote') expect(b.ref && both(b.ref) && b.src!.length >= 2, `${l.id} ${b.k}`).toBe(true)
+      if (b.k === 'hadith' || b.k === 'quote') expect(b.ref && both(b.ref) && ((b.src?.length ?? 0) >= 2 || (b.k === 'hadith' && /^(Sahih|Jami‘|Sunan) .+ \d+$/.test(b.ref.en))), `${l.id} ${b.k}`).toBe(true)
       if (b.k === 'matn') expect(b.src).toEqual([239, b.p])
-      if (b.k === 'hadith' && ![735, 711].includes(b.src![0])) expect(b.grade?.ar, l.id).toBeTruthy()
+      if (b.k === 'hadith' && ![735, 711].includes(b.src?.[0] ?? 0) && !/Sahih (al-Bukhari|Muslim) \d/.test(b.ref!.en)) expect(b.grade?.ar, l.id).toBeTruthy()
     }
     // Every pillar but the first carries rulings with a page of 'Umdat al-Fiqh, a hadith and an ayah.
     for (const c of PILLARS.slice(1)) for (const want of ['11315', 'hadith', 'ayah']) expect(c.lessons.some((l) => l.blocks.some((b) => b.k === want || String(b.src?.[0]) === want)), `${c.id} ${want}`).toBe(true)
+  })
+  it('have the Forty in order, each with its hadith, what it teaches and one question', () => {
+    const [forty, fiqh, adab] = LIFE
+    expect(forty.lessons.map((l) => l.id)).toEqual(Array.from({ length: 42 }, (_, i) => `n${i + 1}`))
+    for (const l of forty.lessons) { expect(l.blocks[0].k, l.id).toBe('hadith'); expect(l.blocks.some((b) => b.k === 'list' && b.ref), l.id).toBe(true); expect(l.quiz, l.id).toHaveLength(1) }
+    for (const id of ['n30', 'n41']) expect(LESSONS.find((l) => l.id === id)!.blocks.some((b) => b.k === 'diff' && b.ref), id).toBe(true)
+    for (const id of ['n8', 'n14', 'n34']) expect(LESSONS.find((l) => l.id === id)!.blocks.some((b) => b.k === 'teacher'), id).toBe(true)
+    for (const l of [...fiqh.lessons, ...adab.lessons]) expect(l.blocks.some((b) => b.k === 'hadith' || b.k === 'ayah') && l.quiz.length, l.id).toBeTruthy()
   })
   it('questions have one right answer and do not always show it first', () => {
     const firsts = LESSONS.flatMap((l) => l.quiz.map((q, i) => { const xs = choices(l, i); expect(xs.filter((x) => x.right)).toHaveLength(1); expect(new Set(q.o.map((o) => o.ar)).size).toBe(q.o.length); return xs[0].right }))
@@ -239,7 +247,7 @@ describe('lessons', () => {
     for (const id of ['u2', 'u5', 'u7', 'u9']) expect(LESSONS.find((l) => l.id === id)!.blocks.some((b) => b.k === 'teacher'), id).toBe(true)
   })
   it('search finds a lesson by its title first and by its text', () => {
-    expect(findLessons('الوضوء')[0].id).toBe('p2'); expect(findLessons('umrah')[0].id).toBe('h4'); expect(findLessons('nisab').map((l) => l.id)).toContain('z2'); expect(findLessons('')).toEqual([])
+    expect(findLessons('الوضوء')[0].id).toBe('p2'); expect(findLessons('umrah')[0].id).toBe('h4'); expect(findLessons('nisab').map((l) => l.id)).toContain('z2'); expect(findLessons('الوالدان')[0].id).toBe('a11'); expect(findLessons('gambling').map((l) => l.id)).toContain('l8'); expect(findLessons('')).toEqual([])
   })
 })
 
