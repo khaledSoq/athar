@@ -11,7 +11,9 @@ A phone app for Muslim teens (13 to 18) that ties short Quran memorization and d
 - **Adhkar**: 159 entries in 11 occasions, with search and a tap counter. 55 have a reward reported in the hadith, and it is shown only on those. Always open.
 - **Duas**: 48 from the Quran and 43 from the hadith in ten sections by need, with search, a private "My duas" list and a page on the manners and times of dua. No counter: these are for asking. Duas already in Adhkar are linked, not copied.
 - **Short or full**: the morning, evening, sleep and after-prayer sets open as a short set, with the full set one tap away.
-- **Garden**: every passage you learn is a palm. It grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
+- **Learn**: 42 short lessons with recall questions that are never scored. *Foundations*: *Thalathat al-Usul* by Muhammad ibn Abd al-Wahhab in his own words, and islam, iman and ihsan with the hadith of Jibril. *The five pillars*: the shahadah, prayer (purification, times, conditions, how to pray, slips, travel), zakah, fasting, and hajj and umrah step by step. Rulings are Hanbali, with the page under each one.
+- **Zakat calculator**: money, trade goods, money owed to you, gold by karat and silver. It shows each step. Worn gold and debts can be counted either way, because scholars differ. Nothing typed is saved or sent. Shares, crops and livestock are not covered.
+- **Garden** (inside Learn): every passage you learn is a palm. It grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
 - **Me**: active days out of the last 30, a private list of good deeds, language, city, sources, erase everything.
 - Works offline after the first visit, except recitation audio.
 
@@ -46,6 +48,10 @@ npm run content  # fetch the Quran text again and compare the sources
 | Quranic duas | Cut from the ayat by `scripts/quran-duas.mjs`, after the same three-source check as the passages. English is Saheeh International, quoted in part with its words unchanged and footnote numbers removed |
 | Hadith duas and manners of dua | `src/content/duas.json`: Bukhari, Muslim, the four Sunan, Musnad Ahmad and *al-Adab al-Mufrad*, each with its number, grade and the page where it was read. Al-Qahtani's *al-Du'a min al-Kitab wa al-Sunnah* was the checklist only |
 | Morning and evening times | Ibn al-Qayyim, *al-Wabil al-Sayyib*, p. 239 |
+| Thalathat al-Usul, Conditions of Prayer | Muhammad ibn Abd al-Wahhab, the edition printed with *Shurut al-Salah* and *al-Qawa'id al-Arba'*. The page is under each quotation. Ayat inside it are replaced with the checked Quran text, cut by `scripts/quran-lessons.json`. English is our own |
+| Commentary and fatwas | Ibn Uthaymin: *Sharh Thalathat al-Usul*, *Fatawa Arkan al-Islam*, *Zakat al-Huli* |
+| Rulings in the lessons | Ibn Qudamah, *'Umdat al-Fiqh*, in our own words with the page. Al-Hajjawi, *Zad al-Mustaqni'*, p. 94, for the pillars of hajj and umrah. Al-Buhuti, *al-Rawd al-Murbi'*, p. 208, for joining gold and silver |
+| Conditions of the shahadah | Hafiz al-Hakami, *Ma'arij al-Qabul* 2/419-424 |
 | Rawatib | Ibn Qudamah, *'Umdat al-Fiqh*, p. 27 (Hanbali) |
 | Recitation | Mahmoud Khalil al-Husary, streamed from islamic.network |
 | Prayer times | [adhan](https://github.com/batoulapps/adhan-js), Umm al-Qura method for Saudi cities |
@@ -63,7 +69,16 @@ npm run content  # fetch the Quran text again and compare the sources
 - Al-Qahtani's nos. 50, 51 and 53, which he worded from ayat, nos. 72, 95 and 124, which were not checked to the same level, and no. 112, whose sounder wording from the *Musnad* is used instead.
 - Quranic duas that ask for a child (3:38, 21:89, 37:100) and the one for Makkah (14:35), as not fitting this age or place.
 
+- Lessons: capital and court rulings, the "by the right of those who ask You" dua on the way to the mosque, slavery rules, and the details of menstruation counts. They are in the books but do not belong in a self-study lesson for this age.
+
 ### For the scholar to look at first
+
+- **The lessons as a whole**: which passages of *Thalathat al-Usul* suit this age without a teacher. Four lessons (allegiance, worship given to others, hijrah, taghut) carry a "read this with a teacher" note in our words.
+- "Du'a is the core of worship" is kept because it is in the text, with a note that al-Tirmidhi 3371 is graded weak.
+- Places where the lessons show two views: bismillah in wudu, the number of pillars of prayer, where the hands rest, tarawih, worn gold, debts and zakah, cupping, forgetting in ihram, the mahram, and the pillars of hajj and umrah.
+- Statements in our own words without a page: banknotes standing in the place of gold and silver, eighty kilometres for sixteen farsakhs, making the intention on a plane, and pointing to the Black Stone when it is crowded.
+- The calculator's choices: the lower of the two nisabs for money and goods, each metal by its own weight when there is no money, and debts taken off by default.
+- In *Sharh Thalathat al-Usul* a doubled word (p. 27) and one misspelling (p. 99) were corrected, and in *Thalathat al-Usul* the spelling of three words.
 
 - "I seek refuge in Allah from exhausting trials" (al-Bukhari 6616) is said in the first person here; the hadith gives it as a command.
 - Al-Tirmidhi 3500: the note says the report is weak but the dua itself is hasan. Al-Tirmidhi 3235 is from the long hadith of the vision, whose chains scholars discussed.

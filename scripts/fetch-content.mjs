@@ -3,6 +3,10 @@
 // Nothing here is typed by hand: a mismatch stops the script.
 import { writeFile } from 'node:fs/promises'
 import { DUAS } from './quran-duas.mjs'
+import { readFile } from 'node:fs/promises'
+
+// Ayat quoted in the lessons: id -> [surah, first ayah, last ayah, [Arabic start, end], [English start, end]]
+const LESSONS = Object.entries(JSON.parse(await readFile(new URL('./quran-lessons.json', import.meta.url), 'utf8')))
 
 const QE = 'https://quranenc.com/api/v1'
 const EDITIONS = { ar: 'arabic_moyassar', en: 'english_saheeh' }
@@ -14,7 +18,7 @@ const PASSAGES = [
 ]
 // Ayat used in the adhkar and on the return screen, not for memorizing.
 const EXTRA = [['kursi', 2, 255, 255], ['baqarah-end', 2, 285, 286], ['return', 39, 53, 53]]
-const USED = [...PASSAGES, ...EXTRA, ...DUAS.map(([id, , s, a, b]) => [id, s, a, b])]
+const USED = [...PASSAGES, ...EXTRA, ...DUAS.map(([id, , s, a, b]) => [id, s, a, b]), ...LESSONS.map(([id, [s, a, b]]) => [id, s, a, b])]
 const used = (s, n) => USED.some(([, x, a, b]) => x === s && n >= a && n <= b)
 
 const get = async (url) => {
@@ -92,8 +96,9 @@ const basmala = (await get(`${QE}/translation/aya/${EDITIONS.en}/1/1`)).result.a
 const build = ([id, s, a, b]) => ({ id, surah: s, from: a, to: b, name: { ar: names.ar[s], en: names.en[s] }, ayat: data[s].slice(a - 1, b) })
 
 /** Cuts a dua out of its ayat, on whole words. The words themselves are never changed. */
-function cut([id, sec, s, a, b, [from, to], [enFrom, enTo], whoAr, whoEn]) {
-  const ayat = data[s].slice(a - 1, b), key = (x) => skeleton(x), at = (ws, q, end) => {
+function cut([id, sec, s, a, b, [from, to], [enFrom, enTo], whoAr, whoEn], loose) {
+  // loose: the anchor may be in everyday spelling, which writes long vowels the mushaf marks above the line
+  const ayat = data[s].slice(a - 1, b), key = (x) => loose ? skeleton(x).replace(/[اوي]/g, '').replace(/ة/g, 'ه') : skeleton(x), at = (ws, q, end) => {
     const need = q.split(' ').map(key)
     for (let i = 0; i <= ws.length - need.length; i++) if (need.every((w, j) => key(ws[i + j]) === w)) return end ? i + need.length : i
     throw new Error(`${id}: "${q}" not found in ${ws.map(key).join(' ')}`)
@@ -113,7 +118,8 @@ const out = {
   editions: { ar: edition(EDITIONS.ar), en: edition(EDITIONS.en) },
   passages: PASSAGES.map(build),
   extra: EXTRA.map(build),
-  duas: DUAS.map(cut),
+  duas: DUAS.map((d) => cut(d)),
+  lessons: LESSONS.map(([id, [s, a, b, ar, en]]) => { const { sec, who, ...x } = cut([id, '', s, a, b, ar, en, '', ''], true); return x }),
 }
 await writeFile(new URL('../src/content/quran.json', import.meta.url), JSON.stringify(out, null, 1) + '\n')
 console.log(JSON.stringify(out.editions))

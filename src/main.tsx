@@ -15,10 +15,11 @@ import { addDays, timesFor, whereAreWe, type Window } from './lib/time'
 import { AppCtx, type Flow } from './ui/ctx'
 import { AfterPrayer, Close, DhikrSet, Learn, Practice, Recall, Say } from './screens/flows'
 import { Duas } from './screens/duas'
-import { Garden, Library, Me, Today, Welcome } from './screens/tabs'
+import { LearnTab } from './screens/learn'
+import { Library, Me, Today, Welcome } from './screens/tabs'
 
-type Tab = 'today' | 'dhikr' | 'duas' | 'garden' | 'me'
-const ICONS: Record<Tab, string> = { today: 'M4 17h16M7 17a5 5 0 0 1 10 0M12 5v3M4.5 9.5l2 1.6M19.5 9.5l-2 1.6', dhikr: 'M12 4.500a1.700 1.700 0 1 0 0 .01M17.300 7a1.700 1.700 0 1 0 0 .01M18.800 12.500a1.700 1.700 0 1 0 0 .01M6.700 7a1.700 1.700 0 1 0 0 .01M5.200 12.500a1.700 1.700 0 1 0 0 .01M8.500 17a1.700 1.700 0 1 0 0 .01M15.500 17a1.700 1.700 0 1 0 0 .01M12 18v4', duas: 'M11 20c-4-1.200-6.500-4.200-6.500-8.500V7.500c0-1.800 2.500-1.800 2.500 0V11c1.500 1 4 3 4 5.500zM13 20c4-1.200 6.500-4.200 6.500-8.500V7.500c0-1.800-2.500-1.800-2.500 0V11c-1.500 1-4 3-4 5.500zM12 3v3M9 4.500l1 1.500M15 4.500l-1 1.500', garden: 'M12 21V10M12 10C9 5 5 6 3 9c4-1 7 0 9 1c2-1 5-2 9-1c-2-3-6-4-9 1M12 10c-3 0-5 2-6 5M12 10c3 0 5 2 6 5', me: 'M12 12a4 4 0 1 0 0-8a4 4 0 0 0 0 8M4.5 20c1-4 4-5.5 7.5-5.5s6.500 1.500 7.500 5.500' }
+type Tab = 'today' | 'dhikr' | 'duas' | 'learnT' | 'me'
+const ICONS: Record<Tab, string> = { today: 'M4 17h16M7 17a5 5 0 0 1 10 0M12 5v3M4.5 9.5l2 1.6M19.5 9.5l-2 1.6', dhikr: 'M12 4.500a1.700 1.700 0 1 0 0 .01M17.300 7a1.700 1.700 0 1 0 0 .01M18.800 12.500a1.700 1.700 0 1 0 0 .01M6.700 7a1.700 1.700 0 1 0 0 .01M5.200 12.500a1.700 1.700 0 1 0 0 .01M8.500 17a1.700 1.700 0 1 0 0 .01M15.500 17a1.700 1.700 0 1 0 0 .01M12 18v4', duas: 'M11 20c-4-1.200-6.500-4.200-6.500-8.500V7.500c0-1.800 2.500-1.800 2.500 0V11c1.500 1 4 3 4 5.500zM13 20c4-1.200 6.500-4.200 6.500-8.500V7.500c0-1.800-2.500-1.800-2.500 0V11c-1.500 1-4 3-4 5.500zM12 3v3M9 4.500l1 1.500M15 4.500l-1 1.500', learnT: 'M12 6.500C10 5 7 4.500 3.500 4.800V18c3.500-.3 6.500.2 8.500 1.700c2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500V19.700', me: 'M12 12a4 4 0 1 0 0-8a4 4 0 0 0 0 8M4.5 20c1-4 4-5.5 7.5-5.5s6.500 1.500 7.500 5.500' }
 
 function App() {
   const s = useStore(), city = cityById(s.city), t = useMemo(() => tr(s.lang), [s.lang])
@@ -47,8 +48,8 @@ function App() {
   return (
     <AppCtx.Provider value={{ s, t, lang: s.lang, city, now, clock, open, close }}>
       {!s.ready ? <Welcome /> : F || <>
-        {tab === 'today' ? <Today /> : tab === 'dhikr' ? <Library /> : tab === 'duas' ? <Duas /> : tab === 'garden' ? <Garden /> : <Me preview={preview} setPreview={setPreview} />}
-        <nav>{(['today', 'dhikr', 'duas', 'garden', 'me'] as Tab[]).map((x) => <button key={x} aria-current={tab === x ? 'page' : undefined} onClick={() => { setTab(x); scrollTo(0, 0) }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[x]} /></svg>{t(x as Key)}</button>)}</nav>
+        {tab === 'today' ? <Today /> : tab === 'dhikr' ? <Library /> : tab === 'duas' ? <Duas /> : tab === 'learnT' ? <LearnTab /> : <Me preview={preview} setPreview={setPreview} />}
+        <nav>{(['today', 'dhikr', 'duas', 'learnT', 'me'] as Tab[]).map((x) => <button key={x} aria-current={tab === x ? 'page' : undefined} onClick={() => { history.replaceState(null, ''); dispatchEvent(new PopStateEvent('popstate')); setTab(x); scrollTo(0, 0) }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[x]} /></svg>{t(x as Key)}</button>)}</nav>
       </>}
     </AppCtx.Provider>
   )

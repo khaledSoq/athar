@@ -5,6 +5,9 @@ import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, 
 import { opening } from '../src/lib/content'
 import { DUAS, duasIn, findDuas, HADITH_DUAS, isQuran, linked, MANNERS, QURAN_DUAS, SECTIONS, titleOf } from '../src/lib/duas'
 import { tr } from '../src/lib/i18n'
+import { ayahById, choices, findLessons, LESSONS, PILLARS } from '../src/lib/lessons'
+import { amount, pure, zakat, type Wealth } from '../src/lib/zakat'
+import { dhikrById } from '../src/lib/content'
 import { addDays, isRamadan, timesFor, whereAreWe } from '../src/lib/time'
 
 const S = (x: Partial<State> = {}): State => ({ v: 1, lang: 'ar', city: 'riyadh', ready: true, trees: {}, days: {}, deeds: [], ...x })
@@ -155,5 +158,68 @@ describe('duas', () => {
   it('search finds duas by need, word and speaker', () => {
     const f = (q: string) => findDuas(q, (s) => [tr('ar')(`d_${s}` as never), tr('en')(`d_${s}` as never)]).map((d) => d.id)
     expect(f('parents')).toContain('q-rabbayani'); expect(f('علما')).toContain('q-ilma'); expect(f('musa')).toContain('q-sadri'); expect(f('الرزق')).toContain('wassi'); expect(f('والدي')).not.toContain('ghalaba'); expect(f('')).toEqual([]); expect(f('zzzz')).toEqual([])
+  })
+})
+
+describe('lessons', () => {
+  const both = (x: { ar: string; en: string }) => !!x.ar && !!x.en
+  it('have unique ids, both languages, and links that lead somewhere', () => {
+    expect(new Set(LESSONS.map((l) => l.id)).size).toBe(LESSONS.length)
+    for (const l of LESSONS) {
+      expect(both(l.title) && l.blocks.length > 0, l.id).toBe(true)
+      for (const b of l.blocks) {
+        if (b.k === 'ayah') { const a = ayahById(b.id); expect(a?.en && a.tafsir.length && a.ayat.every((x) => x.text), b.id).toBeTruthy(); continue }
+        const parts: { ar: string; en: string }[] = 'items' in b ? b.items : 'rows' in b ? [...b.cols, ...b.rows.flat()] : [b]
+        for (const x of parts) { expect(both(x), `${l.id} ${x.ar}`).toBe(true); expect(x.en, l.id).not.toMatch(/[\u0600-\u06FF]/); expect(x.ar + x.en, l.id).not.toMatch(/[\u2014⦗⦘¬_*]/) }
+        if (b.k === 'list' || b.k === 'steps') for (const x of b.items) for (const id of x.say ?? []) expect(dhikrById(id), id).toBeTruthy()
+        if (b.k === 'table') for (const r of b.rows) expect(r).toHaveLength(b.cols.length)
+      }
+    }
+  })
+  it('name the page behind every quotation and hadith', () => {
+    for (const l of LESSONS) for (const b of l.blocks) {
+      if (b.k === 'hadith' || b.k === 'quote') expect(b.ref && both(b.ref) && b.src!.length >= 2, `${l.id} ${b.k}`).toBe(true)
+      if (b.k === 'matn') expect(b.src).toEqual([239, b.p])
+      if (b.k === 'hadith' && ![735, 711].includes(b.src![0])) expect(b.grade?.ar, l.id).toBeTruthy()
+    }
+    // Every pillar but the first carries rulings with a page of 'Umdat al-Fiqh, a hadith and an ayah.
+    for (const c of PILLARS.slice(1)) for (const want of ['11315', 'hadith', 'ayah']) expect(c.lessons.some((l) => l.blocks.some((b) => b.k === want || String(b.src?.[0]) === want)), `${c.id} ${want}`).toBe(true)
+  })
+  it('questions have one right answer and do not always show it first', () => {
+    const firsts = LESSONS.flatMap((l) => l.quiz.map((q, i) => { const xs = choices(l, i); expect(xs.filter((x) => x.right)).toHaveLength(1); expect(new Set(q.o.map((o) => o.ar)).size).toBe(q.o.length); return xs[0].right }))
+    expect(firsts.filter(Boolean).length / firsts.length).toBeLessThan(0.6)
+  })
+  it('keeps the hard passages of the text whole and marked', () => {
+    for (const id of ['u2', 'u5', 'u7', 'u9']) expect(LESSONS.find((l) => l.id === id)!.blocks.some((b) => b.k === 'teacher'), id).toBe(true)
+  })
+  it('search finds a lesson by its title first and by its text', () => {
+    expect(findLessons('الوضوء')[0].id).toBe('p2'); expect(findLessons('umrah')[0].id).toBe('h4'); expect(findLessons('nisab').map((l) => l.id)).toContain('z2'); expect(findLessons('')).toEqual([])
+  })
+})
+
+describe('zakat', () => {
+  const none: Wealth = { goldPrice: 400, silverPrice: 5, cash: 0, goods: 0, owedToMe: 0, silver: 0, gold: {}, worn: {}, debts: 0, countWorn: false, lessDebts: true }
+  const z = (w: Partial<Wealth>) => zakat({ ...none, ...w })
+  it('uses the lower nisab for money and goods', () => {
+    expect(z({ cash: 2974 })).toMatchObject({ by: 'silver', nisab: 2975, due: false, zakat: 0 })
+    expect(z({ cash: 2975 }).zakat).toBeCloseTo(74.375); expect(z({ cash: 10000 }).zakat).toBeCloseTo(250)
+    expect(z({ cash: 10000, silverPrice: 90 })).toMatchObject({ by: 'gold', nisab: 34000, due: false })
+    expect(z({ cash: 1000, goods: 1500, owedToMe: 500 }).zakat).toBeCloseTo(75)
+  })
+  it('measures metal alone by its own weight, and by karat', () => {
+    expect(z({ gold: { 24: 84.9 } }).due).toBe(false); expect(z({ gold: { 24: 85 } }).zakat).toBeCloseTo(850)
+    expect(pure({ 21: 80, 18: 40 })).toBeCloseTo(100); expect(z({ gold: { 21: 97 } }).due).toBe(false); expect(z({ gold: { 21: 98 } }).due).toBe(true)
+    expect(z({ silver: 594 }).due).toBe(false); expect(z({ silver: 595 }).zakat).toBeCloseTo(74.375)
+    expect(z({ gold: { 24: 42.5 }, silver: 297.5 })).toMatchObject({ by: 'parts', due: true }); expect(z({ gold: { 24: 42 }, silver: 297 }).due).toBe(false)
+    expect(z({ gold: { 24: 85 }, silverPrice: 0 }).due).toBe(true)
+  })
+  it('lets the person choose on worn gold and on debts', () => {
+    expect(z({ worn: { 24: 100 } }).due).toBe(false); expect(z({ worn: { 24: 100 }, countWorn: true }).zakat).toBeCloseTo(1000)
+    expect(z({ cash: 5000, debts: 2500 }).due).toBe(false); expect(z({ cash: 5000, debts: 2500, lessDebts: false }).zakat).toBeCloseTo(125); expect(z({ cash: 100, debts: 900 }).net).toBe(0)
+    expect(z({ gold: { 24: 100 }, debts: 8000 }).due).toBe(false)
+  })
+  it('waits for both prices before judging money', () => expect(z({ cash: 9999, silverPrice: 0 })).toMatchObject({ ready: false, due: false, zakat: 0 }))
+  it('reads Arabic and Latin digits and refuses words', () => {
+    expect(amount('١٢٬٥٠٠٫٧٥')).toBe(12500.75); expect(amount('12,500.75')).toBe(12500.75); expect(amount('')).toBe(0); expect(amount('abc')).toBeNull(); expect(amount('-5')).toBeNull(); expect(amount('1.2.3')).toBeNull()
   })
 })

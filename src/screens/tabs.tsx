@@ -74,14 +74,14 @@ function Door({ title, text, reward, src, did, go }: { title: string; text?: str
 }
 export const Chevron = () => <svg viewBox="0 0 24 24" class="chev" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
 
-export function Garden() {
+export function Garden({ back }: { back?: preact.ComponentChildren }) {
   const { s, t, lang, now, open } = useApp()
   const [sel, setSel] = useState<string | null>(null)
   const due = new Set(dueTrees(s, now.day)), planted = PASSAGES.filter((p) => s.trees[p.id]), rest = PASSAGES.filter((p) => !s.trees[p.id])
   const room = Math.max(0, ...planted.map((p) => s.trees[p.id].stage))
   const cur = sel ? passageById(sel) : null, tree = sel ? s.trees[sel] : null
   return (
-    <main class="garden">
+    <main class="garden">{back}
       <h1>{t('garden')}</h1>
       {planted.length === 0 ? <div class="end"><Palm stage={0} health={1} /><h2>{t('gardenEmpty')}</h2><p>{t('gardenEmptyB')}</p></div> : <>
         <p class="hint">{t('gardenHow')} {t('palmNote')}</p>
@@ -165,7 +165,7 @@ export function Me({ preview, setPreview }: { preview: Window | null; setPreview
         <ul class="deeds">{s.deeds.map((d) => <li key={d.id}><span dir="auto">{d.text}</span><button class="quiet" aria-label={`${t('remove')}: ${d.text}`} onClick={() => update((x) => ({ ...x, deeds: x.deeds.filter((y) => y.id !== d.id) }))}>{t('remove')}</button></li>)}</ul></section>
       <section><h2>{t('settings')}</h2><LangPick /><CityPick /><p class="hint">{t('timesNote')}</p>
         <label class="field"><span>{t('preview')}</span><select value={preview ?? ''} onChange={(e) => setPreview((e.currentTarget.value || null) as Window | null)}><option value="">{t('realTime')}</option>{(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as Window[]).map((w) => <option key={w} value={w}>{t(`w_${w}` as Key)}</option>)}</select></label></section>
-      <section><h2>{t('sources')}</h2>{(['srcText', 'srcAr', 'srcEn', 'srcAudio'] as Key[]).map((k) => <p key={k} class="note">{t(k, { v: EDITIONS.en.version ?? '' })}</p>)}</section>
+      <section><h2>{t('sources')}</h2>{(['srcText', 'srcAr', 'srcEn', 'srcAudio', 'srcLessons'] as Key[]).map((k) => <p key={k} class="note">{t(k, { v: EDITIONS.en.version ?? '' })}</p>)}</section>
       <section><p class="hint">{t('privacy')}</p>
         {ask ? <div class="danger"><p>{t('eraseQ')}</p><div class="two"><button class="line" onClick={() => setAsk(false)}>{t('cancel')}</button><button class="line red" onClick={eraseAll}>{t('eraseYes')}</button></div></div> : <button class="line red" onClick={() => setAsk(true)}>{t('erase')}</button>}</section>
       <Draft />

@@ -1,0 +1,6323 @@
+{
+ "courses": [
+  {
+   "id": "usul",
+   "title": {
+    "ar": "الأصول الثلاثة",
+    "en": "The Three Principles"
+   },
+   "sub": {
+    "ar": "كتاب الشيخ محمد بن عبد الوهاب بلفظه، مع شرح قصير",
+    "en": "Ibn Abd al-Wahhab’s text in his own words, with short explanations"
+   },
+   "lessons": [
+    {
+     "id": "u1",
+     "title": {
+      "ar": "المسائل الأربع",
+      "en": "The four matters"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "اعْلمْ رَحِمَكَ اللهُ أنه يجب علينا تعلم أربع مسائل",
+       "en": "Know, may Allah have mercy on you, that we must learn four matters.",
+       "src": [
+        239,
+        6
+       ],
+       "p": 6
+      },
+      {
+       "k": "matn",
+       "ar": "الأُولَى الْعِلْمُ وَهُوَ مَعْرِفَةُ اللهِ، وَمَعْرِفَةُ نَبِيِّهِ، ومعرفة دين الإسلام بالأدلة",
+       "en": "The first is knowledge: knowing Allah, knowing His Prophet, and knowing the religion of Islam with its evidence.",
+       "src": [
+        239,
+        6
+       ],
+       "p": 6
+      },
+      {
+       "k": "matn",
+       "ar": "الثانية العمل به. الثالثة الدعوة إليه. الرَّابِعَةُ الصَّبْرُ عَلَى الأَذَى فِيهِ",
+       "en": "The second is acting on it. The third is calling to it. The fourth is patience with the harm met along the way.",
+       "src": [
+        239,
+        6
+       ],
+       "p": 6
+      },
+      {
+       "k": "ayah",
+       "id": "a103-1-3"
+      },
+      {
+       "k": "matn",
+       "ar": "قال الشافعي رحمه الله تَعَالَى: لَوْ مَا أَنْزَلَ اللهُ حُجَّةً عَلَى خَلْقِهِ إِلا هَذِهِ السُّورَةَ لَكَفَتْهُمْ",
+       "en": "Al-Shafi‘i, may Allah have mercy on him, said: if Allah had sent down no proof to His creation but this surah, it would have been enough for them.",
+       "src": [
+        239,
+        6
+       ],
+       "p": 6
+      },
+      {
+       "k": "quote",
+       "ar": "مراده رحمه الله أن هذه السورة كافية للخلق في الحث على التمسك بدين الله بالإيمان، والعمل الصالح، والدعوة إلى الله، والصبر على ذلك، وليس مراده أن هذه السورة كافية للخلق في جميع الشريعة",
+       "en": "He means that this surah is enough to urge people to hold to the religion of Allah through faith, good deeds, calling to Allah and patience. He does not mean that it is enough for the whole of the law.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٢٧",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 27"
+       },
+       "src": [
+        11257,
+        23
+       ]
+      },
+      {
+       "k": "matn",
+       "ar": "العِلْمُ قَبْلَ القَوْلِ وَالْعَمَلِ",
+       "en": "Al-Bukhari said: knowledge comes before speech and action.",
+       "src": [
+        239,
+        6
+       ],
+       "p": 6
+      },
+      {
+       "k": "ayah",
+       "id": "a47-19p"
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما أول المسائل الأربع؟",
+        "en": "What is the first of the four matters?"
+       },
+       "o": [
+        {
+         "ar": "العلم",
+         "en": "Knowledge"
+        },
+        {
+         "ar": "الصبر",
+         "en": "Patience"
+        },
+        {
+         "ar": "الدعوة",
+         "en": "Calling to it"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "أي سورة جمعت المسائل الأربع؟",
+        "en": "Which surah gathers the four matters?"
+       },
+       "o": [
+        {
+         "ar": "العصر",
+         "en": "Al-Asr"
+        },
+        {
+         "ar": "الكوثر",
+         "en": "Al-Kawthar"
+        },
+        {
+         "ar": "الفلق",
+         "en": "Al-Falaq"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u2",
+     "title": {
+      "ar": "المسائل الثلاث",
+      "en": "The three matters"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "اعْلَمْ رَحِمَكَ اللهُ أَنَّه يَجِبُ عَلَى كُلِّ مُسْلِمٍ وَمُسْلِمَةٍ تَعَلُّمُ هَذِهِ الثَّلاثِ مَسَائِل والْعَمَلُ بِهِنَّ",
+       "en": "Know, may Allah have mercy on you, that every Muslim man and woman must learn these three matters and act on them.",
+       "src": [
+        239,
+        7
+       ],
+       "p": 7
+      },
+      {
+       "k": "matn",
+       "ar": "الأُولَى أَنَّ اللهَ خَلَقَنَا وَرَزَقَنَا وَلَمْ يَتْرُكْنَا هَمَلا بَلْ أَرْسَلَ إِلَيْنَا رَسُولاً فَمَنْ أَطَاعَهُ دَخَلَ الجَنَّةَ وَمَنْ عَصَاهُ دَخَلَ النَّارَ",
+       "en": "The first: Allah created us, provided for us and did not leave us without purpose. He sent us a Messenger. Whoever obeys him enters Paradise and whoever disobeys him enters the Fire.",
+       "src": [
+        239,
+        7
+       ],
+       "p": 7
+      },
+      {
+       "k": "ayah",
+       "id": "a73-15-16"
+      },
+      {
+       "k": "matn",
+       "ar": "الثَّانِيَةُ أَنَّ الله لا يَرْضَى أَنْ يُشْرَكَ معه في عبادته أحد لا مَلَكٌ مُقَرَّبٌ وَلا نَبِيٌّ مُرْسَلٌ",
+       "en": "The second: Allah does not accept that anyone be made a partner with Him in His worship, not an angel brought near and not a prophet who was sent.",
+       "src": [
+        239,
+        7
+       ],
+       "p": 7
+      },
+      {
+       "k": "ayah",
+       "id": "a72-18"
+      },
+      {
+       "k": "matn",
+       "ar": "الثَّالِثَةُ أَنَّ مَنْ أَطَاعَ الرَّسُولَ وَوَحَّدَ اللهَ لا يجوز له موالاة من حَادَّ اللهَ وَرَسُولَهُ وَلَوْ كَانَ أَقْرَبَ قَرِيبٍ",
+       "en": "The third: whoever obeys the Messenger and worships Allah alone may not give his allegiance to those who oppose Allah and His Messenger, even the closest relative.",
+       "src": [
+        239,
+        7
+       ],
+       "p": 7
+      },
+      {
+       "k": "ayah",
+       "id": "a58-22"
+      },
+      {
+       "k": "teacher",
+       "ar": "هذه المسألة يُساء فهمها كثيرًا. ليست إذنًا بالظلم ولا بالقطيعة، والآيتان بعدها تبيّنان ذلك. اقرأها مع معلم.",
+       "en": "This matter is often misunderstood. It does not permit injustice or cutting people off, as the next two ayat show. Read it with a teacher."
+      },
+      {
+       "k": "ayah",
+       "id": "a60-8"
+      },
+      {
+       "k": "ayah",
+       "id": "a31-15p"
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "لمن تكون العبادة؟",
+        "en": "Who is worship for?"
+       },
+       "o": [
+        {
+         "ar": "لله وحده",
+         "en": "Allah alone"
+        },
+        {
+         "ar": "لله وللملائكة",
+         "en": "Allah and the angels"
+        },
+        {
+         "ar": "لله وللأنبياء",
+         "en": "Allah and the prophets"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "كيف يعامل المسلم والديه إن لم يكونا مسلمين؟",
+        "en": "How does a Muslim treat parents who are not Muslim?"
+       },
+       "o": [
+        {
+         "ar": "يصاحبهما بالمعروف",
+         "en": "With kindness, keeping good company"
+        },
+        {
+         "ar": "يقاطعهما",
+         "en": "He cuts them off"
+        },
+        {
+         "ar": "لا يكلمهما",
+         "en": "He does not speak to them"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u3",
+     "title": {
+      "ar": "التوحيد والشرك",
+      "en": "Tawhid and shirk"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "اعْلَمْ أَرْشَدَكَ اللهُ لِطَاعَتِهِ أَنَّ الْحَنِيفِيَّةَ مِلَّةَ إِبْرَاهِيمَ أَنْ تَعْبُدَ اللهَ وَحْدَهُ مُخْلِصًا لَهُ الدِّينَ! وَبِذَلِكَ أَمَرَ اللهُ جَمِيعَ النَّاسِ وَخَلَقَهُمْ لَهَا",
+       "en": "Know, may Allah guide you to obey Him, that the hanifiyyah, the way of Ibrahim, is that you worship Allah alone, sincere to Him in religion. This is what Allah commanded all people, and He created them for it.",
+       "src": [
+        239,
+        8
+       ],
+       "p": 8
+      },
+      {
+       "k": "ayah",
+       "id": "a51-56"
+      },
+      {
+       "k": "matn",
+       "ar": "وَمَعْنَى يَعْبُدُونِ: يُوَحِّدُونِ",
+       "en": "“Worship Me” means: single Me out alone.",
+       "src": [
+        239,
+        8
+       ],
+       "p": 8
+      },
+      {
+       "k": "matn",
+       "ar": "وَأَعْظَمُ مَا أَمَرَ اللهُ بِهِ التَّوْحيِدُ، وَهُوَ إِفْرَادُ اللهِ بِالْعِبَادَةِ",
+       "en": "The greatest thing Allah commanded is tawhid, which is to single Allah out in worship.",
+       "src": [
+        239,
+        8
+       ],
+       "p": 8
+      },
+      {
+       "k": "matn",
+       "ar": "وَأَعْظَمُ مَا نَهَى عَنْه الشِّركُ وَهُوَ دَعْوَةُ غَيْرِهِ مَعَهُ",
+       "en": "The greatest thing He forbade is shirk, which is to call on others along with Him.",
+       "src": [
+        239,
+        8
+       ],
+       "p": 8
+      },
+      {
+       "k": "ayah",
+       "id": "a4-36p"
+      },
+      {
+       "k": "quote",
+       "ar": "وإنما كان التوحيد أعظم ما أمر الله لأنه الأصل الذي ينبني عليه الدين كله، ولهذا بدأ به النبي صلى الله عليه وسلم في الدعوة إلى الله، وأمر من أرسله للدعوة أن يبدأ به",
+       "en": "Tawhid is the greatest thing Allah commanded because the whole religion is built on it. This is why the Prophet ﷺ began with it, and told those he sent out to begin with it.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٤١",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 41"
+       },
+       "src": [
+        11257,
+        40
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "لماذا خلقنا الله؟",
+        "en": "Why did Allah create us?"
+       },
+       "o": [
+        {
+         "ar": "لنعبده وحده",
+         "en": "To worship Him alone"
+        },
+        {
+         "ar": "لنجمع المال",
+         "en": "To collect wealth"
+        },
+        {
+         "ar": "بلا غاية",
+         "en": "For no purpose"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ما التوحيد؟",
+        "en": "What is tawhid?"
+       },
+       "o": [
+        {
+         "ar": "إفراد الله بالعبادة",
+         "en": "Singling out Allah in worship"
+        },
+        {
+         "ar": "كثرة الصيام",
+         "en": "Fasting a lot"
+        },
+        {
+         "ar": "حفظ القرآن",
+         "en": "Memorizing the Quran"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u4",
+     "title": {
+      "ar": "من ربك؟",
+      "en": "Who is your Lord?"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "مَا الأُصُولُ الثَّلاثَةُ التِي يَجِبُ عَلَى الإِنْسَانِ مَعْرِفَتُهَا؟ فَقُلْ: مَعْرِفَةُ الْعَبْدِ رَبَّهُ، وَدِينَهُ وَنَبِيَّهُ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وسلم",
+       "en": "What are the three principles that a person must know? Say: a servant’s knowledge of his Lord, his religion, and his Prophet Muhammad ﷺ.",
+       "src": [
+        239,
+        9
+       ],
+       "p": 9
+      },
+      {
+       "k": "matn",
+       "ar": "مَنْ رَبُّكَ؟ فَقُلْ: رَبِّيَ اللهُ الَّذِي رَبَّانِي وَرَبَّى جَمِيعَ الْعَالَمِينَ بِنِعَمِهِ وَهُوَ مَعْبُودِي لَيْسَ لِي مَعْبُودٌ سِوَاهُ",
+       "en": "Who is your Lord? Say: my Lord is Allah, who raised me and raised all the worlds with His blessings. He is the One I worship, and I worship no one else.",
+       "src": [
+        239,
+        9
+       ],
+       "p": 9
+      },
+      {
+       "k": "ayah",
+       "id": "a1-2"
+      },
+      {
+       "k": "matn",
+       "ar": "وكل ما سِوَى اللهِ عَالَمٌ وَأَنَا وَاحِدٌ مِنْ ذَلِكَ الْعَالَمِ",
+       "en": "Everything other than Allah is “the worlds”, and I am one of them.",
+       "src": [
+        239,
+        9
+       ],
+       "p": 9
+      },
+      {
+       "k": "matn",
+       "ar": "بِمَ عَرَفْتَ رَبَّكَ؟ فَقُلْ: بِآيَاتِهِ وَمَخْلُوقَاتِهِ وَمِنْ آيَاتِهِ اللَّيْلُ وَالنَّهَارُ وَالشَّمْسُ وَالْقَمَرُ وَمِنْ مَخْلُوقَاتِهِ السَّمَاوَاتُ السَّبْعُ وَالأَرَضُونَ السَّبْعُ وَمَنْ فِيهِنَّ وَمَا بَيْنَهُمَا",
+       "en": "How did you come to know your Lord? Say: by His signs and His creation. Among His signs are the night and the day, the sun and the moon. Among His creation are the seven heavens and the seven earths, all who are in them and all that is between them.",
+       "src": [
+        239,
+        9
+       ],
+       "p": 9
+      },
+      {
+       "k": "ayah",
+       "id": "a41-37"
+      },
+      {
+       "k": "ayah",
+       "id": "a7-54"
+      },
+      {
+       "k": "matn",
+       "ar": "وَالرَّبُ هُوَ الْمَعْبُودُ",
+       "en": "The Lord is the One who is worshipped.",
+       "src": [
+        239,
+        10
+       ],
+       "p": 10
+      },
+      {
+       "k": "ayah",
+       "id": "a2-21-22"
+      },
+      {
+       "k": "matn",
+       "ar": "الخَالِقُ لهذه الأشياء هو المستحق للعبادة",
+       "en": "Ibn Kathir said: the Creator of these things is the One who deserves worship.",
+       "src": [
+        239,
+        10
+       ],
+       "p": 10
+      },
+      {
+       "k": "quote",
+       "ar": "ففي كل شيء آية لله تدل على أنه واحد",
+       "en": "In everything there is a sign of Allah that shows that He is One.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٤٧",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 47"
+       },
+       "src": [
+        11257,
+        62
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما الأصول الثلاثة؟",
+        "en": "What are the three principles?"
+       },
+       "o": [
+        {
+         "ar": "معرفة الرب والدين والنبي",
+         "en": "Knowing the Lord, the religion and the Prophet"
+        },
+        {
+         "ar": "الصلاة والزكاة والصوم",
+         "en": "Prayer, zakah and fasting"
+        },
+        {
+         "ar": "العلم والعمل والصبر",
+         "en": "Knowledge, action and patience"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "بم عرفنا ربنا؟",
+        "en": "How do we know our Lord?"
+       },
+       "o": [
+        {
+         "ar": "بآياته ومخلوقاته",
+         "en": "By His signs and creation"
+        },
+        {
+         "ar": "بالتخمين",
+         "en": "By guessing"
+        },
+        {
+         "ar": "بالأحلام",
+         "en": "By dreams"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u5",
+     "title": {
+      "ar": "أنواع العبادة",
+      "en": "Kinds of worship"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "وَأَنْوَاعُ الْعِبَادَةِ الَّتِي أَمَرَ اللهُ بِهَا مِثْلُ الإِسْلامِ وَالإِيمَانِ، وَالإِحْسَانِ، وَمِنْهُ الدُّعَاءُ وَالْخَوْفُ وَالرَّجَاءُ وَالتَّوَكُّلُ وَالرَّغْبَةُ، وَالرَّهْبَةُ، وَالْخُشُوعُ، وَالْخَشْيَةُ، وَالإِنَابَةُ، وَالاسْتِعَانَةُ، والاستعاذة، والاستغاثة",
+       "en": "The kinds of worship Allah commanded include islam, iman and ihsan, and also du‘a, fear, hope, reliance, longing, awe, humility, reverence, turning back to Him, seeking His help, His refuge and His rescue,",
+       "src": [
+        239,
+        10
+       ],
+       "p": 10
+      },
+      {
+       "k": "matn",
+       "ar": "والذبح، والنذر، وغير ذلك من الْعِبَادَةِ الَّتِي أَمَرَ اللهُ بِهَا كُلُّهَا للهِ",
+       "en": "sacrifice, vows and the other kinds of worship that Allah commanded. All of them are for Allah.",
+       "src": [
+        239,
+        11
+       ],
+       "p": 11
+      },
+      {
+       "k": "ayah",
+       "id": "a72-18"
+      },
+      {
+       "k": "matn",
+       "ar": "فَمَنْ صَرَفَ مِنْهَا شَيْئًا لِغَيْرِ اللهِ فَهُوَ مُشْرِكٌ كَافِرٌ",
+       "en": "Whoever gives any of them to someone other than Allah has committed shirk and disbelief.",
+       "src": [
+        239,
+        11
+       ],
+       "p": 11
+      },
+      {
+       "k": "ayah",
+       "id": "a23-117"
+      },
+      {
+       "k": "teacher",
+       "ar": "هذا حكم على الفعل. أما الحكم على شخص بعينه فللعلماء والقضاة وليس لك ولا للتطبيق.",
+       "en": "This is a ruling on the act. Judging a particular person belongs to scholars and judges, not to you and not to this app."
+      },
+      {
+       "k": "head",
+       "ar": "الدعاء",
+       "en": "Du‘a"
+      },
+      {
+       "k": "matn",
+       "ar": "الدُّعَاءُ مخ الْعِبَادَةِ",
+       "en": "In the hadith: du‘a is the core of worship.",
+       "src": [
+        239,
+        11
+       ],
+       "p": 11
+      },
+      {
+       "k": "diff",
+       "ar": "حديث «الدعاء مخ العبادة» ضعيف بحسب حاشية طبعة سنن الترمذي (٣٣٧١). والصحيح: «الدعاء هو العبادة»، سنن أبي داود ١٤٧٩.",
+       "en": "The edition of al-Tirmidhi (3371) grades “du‘a is the core of worship” weak. The sahih wording is “du‘a is worship”, Abu Dawud 1479."
+      },
+      {
+       "k": "ayah",
+       "id": "a40-60"
+      },
+      {
+       "k": "head",
+       "ar": "الخوف والرجاء",
+       "en": "Fear and hope"
+      },
+      {
+       "k": "ayah",
+       "id": "a3-175p"
+      },
+      {
+       "k": "ayah",
+       "id": "a18-110p"
+      },
+      {
+       "k": "head",
+       "ar": "التوكل",
+       "en": "Reliance"
+      },
+      {
+       "k": "ayah",
+       "id": "a5-23p"
+      },
+      {
+       "k": "ayah",
+       "id": "a65-3p"
+      },
+      {
+       "k": "head",
+       "ar": "الرغبة والرهبة والخشوع",
+       "en": "Longing, awe and humility"
+      },
+      {
+       "k": "ayah",
+       "id": "a21-90p"
+      },
+      {
+       "k": "head",
+       "ar": "الخشية والإنابة",
+       "en": "Reverence and turning back"
+      },
+      {
+       "k": "ayah",
+       "id": "a2-150p"
+      },
+      {
+       "k": "ayah",
+       "id": "a39-54p"
+      },
+      {
+       "k": "head",
+       "ar": "الاستعانة والاستعاذة والاستغاثة",
+       "en": "Seeking help, refuge and rescue"
+      },
+      {
+       "k": "ayah",
+       "id": "a1-5"
+      },
+      {
+       "k": "matn",
+       "ar": "إذا اسْتَعَنْتَ فَاسْتَعِنْ بِاللهِ",
+       "en": "In the hadith: when you seek help, seek it from Allah.",
+       "src": [
+        239,
+        12
+       ],
+       "p": 12
+      },
+      {
+       "k": "ayah",
+       "id": "a114-1-2"
+      },
+      {
+       "k": "ayah",
+       "id": "a8-9p"
+      },
+      {
+       "k": "quote",
+       "ar": "الاستغاثة بالأحياء العالمين القادرين على الإغاثة فهذا جائز",
+       "en": "Asking for rescue from living people who know and are able to help is allowed.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٦٦",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 66"
+       },
+       "src": [
+        11257,
+        94
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الذبح والنذر",
+       "en": "Sacrifice and vows"
+      },
+      {
+       "k": "ayah",
+       "id": "a6-162-163"
+      },
+      {
+       "k": "matn",
+       "ar": "لعَنَ اللهُ مَنْ ذَبَحَ لِغَيْرِ اللهِ",
+       "en": "From the Sunnah: Allah has cursed the one who sacrifices to other than Allah.",
+       "src": [
+        239,
+        13
+       ],
+       "p": 13
+      },
+      {
+       "k": "ayah",
+       "id": "a76-7"
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "أي هذه من العبادة؟",
+        "en": "Which of these is worship?"
+       },
+       "o": [
+        {
+         "ar": "الدعاء والتوكل والخوف من الله",
+         "en": "Du‘a, reliance on Allah and fear of Him"
+        },
+        {
+         "ar": "الصلاة والصوم فقط",
+         "en": "Only prayer and fasting"
+        },
+        {
+         "ar": "الزكاة فقط",
+         "en": "Only zakah"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ناديت صديقك القادر ليسحبك من الماء. ما الحكم؟",
+        "en": "You call a friend who is able to pull you out of the water. What is the ruling?"
+       },
+       "o": [
+        {
+         "ar": "جائز",
+         "en": "It is allowed"
+        },
+        {
+         "ar": "شرك",
+         "en": "It is shirk"
+        },
+        {
+         "ar": "مكروه",
+         "en": "It is disliked"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u6",
+     "title": {
+      "ar": "من نبيك؟",
+      "en": "Who is your Prophet?"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "وَهُوَ مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ عَبْدِ الْمُطَّلِبِ بْنِ هَاشِمٍ، وَهَاشِمٌ مِنْ قُرَيْشٍ، وَقُرَيْشٌ مِنَ الْعَرَبِ، وَالْعَرَبُ مِنْ ذُرِّيَّةِ إِسْمَاعِيلَ بْنِ إِبْرَاهِيمَ الْخَلِيلِ",
+       "en": "He is Muhammad, son of Abdullah, son of Abd al-Muttalib, son of Hashim. Hashim is from Quraysh, Quraysh are Arabs, and the Arabs descend from Ismail, son of Ibrahim, the close friend of Allah.",
+       "src": [
+        239,
+        20
+       ],
+       "p": 20
+      },
+      {
+       "k": "matn",
+       "ar": "وَلَهُ مِنَ الِعُمُرِ ثَلاثٌ وَسِتُّونَ سَنَةً مِنْهَا أَرْبَعُونَ قَبْلَ النُّبُوَّةِ وَثَلاثٌ وعشرون نبيا رسولا",
+       "en": "He lived sixty-three years: forty before prophethood and twenty-three as a prophet and messenger.",
+       "src": [
+        239,
+        20
+       ],
+       "p": 20
+      },
+      {
+       "k": "matn",
+       "ar": "نبئ باقرأ. وأرسل بالمدثر. وَبَلَدُهُ مَكَّةُ بَعَثَهُ اللهُ بِالنِّذَارَةِ عَنِ الشِّرْكِ ويدعو إِلَى التَّوْحِيدِ",
+       "en": "He became a prophet with “Read” and a messenger with al-Muddaththir. His town was Makkah. Allah sent him to warn against shirk and call to tawhid.",
+       "src": [
+        239,
+        20
+       ],
+       "p": 20
+      },
+      {
+       "k": "ayah",
+       "id": "a74-1-7"
+      },
+      {
+       "k": "matn",
+       "ar": "وَمَعْنَى قُمْ فَأَنذِرْ: يُنْذِرُ عَنِ الشِّرْكِ وَيَدْعُو إلى التوحيد، وربك فكبر عَظِّمْهُ بِالتَّوْحِيدِ",
+       "en": "“Arise and warn” means: he warns against shirk and calls to tawhid. “Glorify your Lord” means: honour Him with tawhid.",
+       "src": [
+        239,
+        20
+       ],
+       "p": 20
+      },
+      {
+       "k": "matn",
+       "ar": "أَخَذَ عَلَى هَذَا عَشْرَ سِنِينَ يَدْعُو إِلَى التَّوْحِيدِ، وَبَعْدَ الْعَشْرِ عُرِجَ بِهِ إِلَى السَّمَاءِ وَفُرِضَتْ عَلَيْهِ الصَّلَواتُ الْخَمْسُ، وَصَلَّى فِي مَكَّةَ ثلاث سنين وبعدها أمر بالهجرة",
+       "en": "He spent ten years calling to tawhid. After the ten he was taken up to heaven and the five prayers were made obligatory, and he prayed in Makkah for three years. Then he was told to emigrate.",
+       "src": [
+        239,
+        21
+       ],
+       "p": 21
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم عاش النبي ﷺ؟",
+        "en": "How long did the Prophet ﷺ live?"
+       },
+       "o": [
+        {
+         "ar": "ثلاثًا وستين سنة",
+         "en": "Sixty-three years"
+        },
+        {
+         "ar": "أربعين سنة",
+         "en": "Forty years"
+        },
+        {
+         "ar": "سبعين سنة",
+         "en": "Seventy years"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "أين فُرضت الصلوات الخمس؟",
+        "en": "Where were the five prayers made obligatory?"
+       },
+       "o": [
+        {
+         "ar": "في السماء ليلة المعراج",
+         "en": "In heaven, on the night of the ascension"
+        },
+        {
+         "ar": "في المدينة",
+         "en": "In Madinah"
+        },
+        {
+         "ar": "في غار حراء",
+         "en": "In the cave of Hira"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u7",
+     "title": {
+      "ar": "الهجرة",
+      "en": "The hijrah"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "وَالْهِجْرَةُ الانْتِقَالُ مِنْ بَلَدِ الشِّرْكِ إِلَى بَلَدِ الإِسْلامِ، وَالْهِجْرَةُ فَرِيضَةٌ عَلَى هَذِهِ الأُمَّةِ مِنْ بَلَدِ الشِّرْكِ إِلَى بلد الإِسْلامِ، وَهِيَ بَاقِيَةٌ إِلَى أَنْ تَقُومَ السَّاعَةُ",
+       "en": "Hijrah is to move from a land of shirk to a land of Islam. It is an obligation on this community, and it remains until the Hour comes.",
+       "src": [
+        239,
+        21
+       ],
+       "p": 21
+      },
+      {
+       "k": "ayah",
+       "id": "a4-97-99"
+      },
+      {
+       "k": "ayah",
+       "id": "a29-56"
+      },
+      {
+       "k": "matn",
+       "ar": "لا تَنْقَطِعُ الْهِجْرَةُ حَتَّى تَنْقَطِعَ التَّوْبَةُ وَلا تَنْقَطِعُ التَّوْبَةُ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مغربها",
+       "en": "From the Sunnah: hijrah does not end until repentance ends, and repentance does not end until the sun rises from the west.",
+       "src": [
+        239,
+        22
+       ],
+       "p": 22
+      },
+      {
+       "k": "teacher",
+       "ar": "لأحكام الهجرة والسفر والإقامة شروط وتفصيل عند العلماء، واستثنت الآية من لا يستطيع. لا تتخذ قرارًا من هذا الدرس وحده. اسأل عالمًا مع أهلك.",
+       "en": "The rulings on hijrah, travel and residence have conditions and detail with the scholars, and the ayah itself excuses those who are not able. Do not decide anything from this lesson alone. Ask a scholar, together with your family."
+      },
+      {
+       "k": "quote",
+       "ar": "أن يقيم لحاجة خاصة مباحة كالتجارة والعلاج فتباح الإقامة بقدر الحاجة",
+       "en": "On living in a non-Muslim land for a permitted need such as trade or treatment: it is allowed for as long as it is needed.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ١٣٥",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 135"
+       },
+       "src": [
+        11257,
+        196
+       ]
+      },
+      {
+       "k": "matn",
+       "ar": "فَلَمَّا اسْتَقَرَّ فِي الْمَدِينَةِ أُمِرَ بِبَقِيَّةِ شَرَائِعِ الإِسْلامِ مِثلِ الزَّكَاةِ، وَالصَّوْمِ، وَالْحَجِّ، وَالأَذَانِ، وَالْجِهَادِ، وَالأَمْرِ بِالْمَعْرُوفِ، وَالنَّهْيِ عَنِ الْمُنْكَرِ",
+       "en": "When he settled in Madinah he was given the rest of the laws of Islam, such as zakah, fasting, hajj, the adhan, jihad, and commanding good and forbidding wrong.",
+       "src": [
+        239,
+        22
+       ],
+       "p": 22
+      },
+      {
+       "k": "matn",
+       "ar": "وَتُوُفِّيَ صَلواتُ اللهِ وَسَلامُهُ عَلَيْهِ وَدِينُهُ بَاقٍ، وَهَذَا دِينُهُ، لا خَيْرَ إِلا دَلَّ الأُمَّةَ عَلَيْهِ وَلا شَرَّ إِلا حَذَّرَهَا مِنْهُ",
+       "en": "He died, may the prayers and peace of Allah be upon him, and his religion remains. There is no good that he did not guide his community to, and no evil that he did not warn it about.",
+       "src": [
+        239,
+        22
+       ],
+       "p": 22
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "متى أُمر النبي ﷺ ببقية الشرائع كالزكاة والصوم؟",
+        "en": "When was the Prophet ﷺ given laws such as zakah and fasting?"
+       },
+       "o": [
+        {
+         "ar": "بعد استقراره في المدينة",
+         "en": "After he settled in Madinah"
+        },
+        {
+         "ar": "قبل البعثة",
+         "en": "Before prophethood"
+        },
+        {
+         "ar": "في أول يوم من الوحي",
+         "en": "On the first day of revelation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u8",
+     "title": {
+      "ar": "كمال الدين والبعث",
+      "en": "A complete religion, and rising again"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "بَعَثَهُ الله في النَّاسِ كَافَّةً، وَافْتَرَضَ طَاعَتَهُ عَلَى جَمِيعِ الثَّقَلَيْنِ الْجِنِّ وَالإِنْسِ",
+       "en": "Allah sent him to all people, and made it a duty on both jinn and humans to obey him.",
+       "src": [
+        239,
+        22
+       ],
+       "p": 22
+      },
+      {
+       "k": "ayah",
+       "id": "a7-158p"
+      },
+      {
+       "k": "matn",
+       "ar": "وَكَمَّلَ اللهُ بِهِ الدِّينَ",
+       "en": "Allah completed the religion through him.",
+       "src": [
+        239,
+        23
+       ],
+       "p": 23
+      },
+      {
+       "k": "ayah",
+       "id": "a5-3p"
+      },
+      {
+       "k": "matn",
+       "ar": "وَالدَّلِيلُ عَلَى مَوْتِهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى",
+       "en": "The evidence of his death is the word of Allah:",
+       "src": [
+        239,
+        23
+       ],
+       "p": 23
+      },
+      {
+       "k": "ayah",
+       "id": "a39-30-31"
+      },
+      {
+       "k": "matn",
+       "ar": "وَالنَّاسُ إِذَا مَاتُواْ يُبْعَثُونَ",
+       "en": "When people die, they are raised again.",
+       "src": [
+        239,
+        23
+       ],
+       "p": 23
+      },
+      {
+       "k": "ayah",
+       "id": "a20-55"
+      },
+      {
+       "k": "ayah",
+       "id": "a71-17-18"
+      },
+      {
+       "k": "matn",
+       "ar": "وَبَعْدَ الْبَعْثِ مُحَاسَبُونَ وَمَجْزِيُّونَ بِأَعْمَالِهِمْ",
+       "en": "After they are raised they are called to account and repaid for their deeds.",
+       "src": [
+        239,
+        23
+       ],
+       "p": 23
+      },
+      {
+       "k": "ayah",
+       "id": "a53-31"
+      },
+      {
+       "k": "matn",
+       "ar": "وَمَنْ كَذَّبَ بِالْبَعْثِ كَفَرَ",
+       "en": "Whoever denies the rising has disbelieved.",
+       "src": [
+        239,
+        23
+       ],
+       "p": 23
+      },
+      {
+       "k": "ayah",
+       "id": "a64-7"
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "إلى من أُرسل النبي ﷺ؟",
+        "en": "Who was the Prophet ﷺ sent to?"
+       },
+       "o": [
+        {
+         "ar": "إلى الناس كافة",
+         "en": "All people"
+        },
+        {
+         "ar": "إلى العرب",
+         "en": "The Arabs"
+        },
+        {
+         "ar": "إلى قريش",
+         "en": "Quraysh"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ماذا بعد الموت؟",
+        "en": "What comes after death?"
+       },
+       "o": [
+        {
+         "ar": "البعث ثم الحساب",
+         "en": "Rising, then account"
+        },
+        {
+         "ar": "لا شيء",
+         "en": "Nothing"
+        },
+        {
+         "ar": "العودة إلى الدنيا",
+         "en": "Coming back to this world"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u9",
+     "title": {
+      "ar": "الرسل والكفر بالطاغوت",
+      "en": "The messengers and rejecting taghut"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "وَأَرْسَلَ اللهُ جَمِيعَ الرُّسُلِ مُبَشِّرِينَ وَمُنْذِرِينَ",
+       "en": "Allah sent all the messengers with good news and warnings.",
+       "src": [
+        239,
+        24
+       ],
+       "p": 24
+      },
+      {
+       "k": "ayah",
+       "id": "a4-165p"
+      },
+      {
+       "k": "matn",
+       "ar": "وَأَّولُهُمْ نُوحٌ عَلَيْهِ السَّلامُ وَآخِرُهُمْ مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ خَاتَمُ النَّبِيِّينَ",
+       "en": "The first of them is Nuh, peace be upon him, and the last is Muhammad ﷺ, the seal of the prophets.",
+       "src": [
+        239,
+        24
+       ],
+       "p": 24
+      },
+      {
+       "k": "ayah",
+       "id": "a4-163p"
+      },
+      {
+       "k": "matn",
+       "ar": "وكل أمة بعث الله إليهم رسولا من نوح إلى محمد يَأْمُرُهُمْ بِعِبَادَةِ اللهِ وَحْدَهُ وَيَنْهَاهُمْ عَنْ عِبَادَةِ الطَّاغُوتِ",
+       "en": "Allah sent every community a messenger, from Nuh to Muhammad, telling them to worship Allah alone and forbidding them to worship taghut.",
+       "src": [
+        239,
+        24
+       ],
+       "p": 24
+      },
+      {
+       "k": "ayah",
+       "id": "a16-36p"
+      },
+      {
+       "k": "matn",
+       "ar": "مَعْنَى الطَّاغُوتِ مَا تَجَاوَزَ بِهِ الْعَبْدُ حَدَّهُ مِنْ مَعْبُودٍ أَوْ مَتْبُوعٍ أَوْ مُطَاعٍ",
+       "en": "Ibn al-Qayyim said: taghut is anything by which a servant goes beyond his limit, whether it is worshipped, followed or obeyed.",
+       "src": [
+        239,
+        24
+       ],
+       "p": 24
+      },
+      {
+       "k": "matn",
+       "ar": "وَالطَّوَاغِيتُ كَثِيرُونَ. وَرُؤُوسُهُمْ خَمْسَةٌ، إِبْلِيسُ لَعَنَهُ اللهُ",
+       "en": "There are many, and their heads are five: Iblis, may Allah curse him;",
+       "src": [
+        239,
+        24
+       ],
+       "p": 24
+      },
+      {
+       "k": "matn",
+       "ar": "وَمَنْ عُبِدَ وَهُوَ رَاضٍ، وَمَنْ دَعَا النَّاسَ إِلَى عِبَادَةِ نَفْسِهِ، وَمَنْ ادَّعَى شَيْئًا مِنْ عِلْمِ الْغَيْبِ، وَمَنْ حَكَمَ بِغَيْرِ مَا أَنْزَلَ اللهُ",
+       "en": "one who is worshipped and is pleased with it; one who calls people to worship him; one who claims any knowledge of the unseen; and one who rules by other than what Allah sent down.",
+       "src": [
+        239,
+        25
+       ],
+       "p": 25
+      },
+      {
+       "k": "ayah",
+       "id": "a2-256"
+      },
+      {
+       "k": "teacher",
+       "ar": "الحكم على الأشخاص والحكام مسألة خطيرة لها شروط، وليست لك ولا للتطبيق. اقرأ هذا الدرس مع معلم.",
+       "en": "Judging particular people or rulers is a grave matter with conditions. It is not for you or for this app. Read this lesson with a teacher."
+      },
+      {
+       "k": "quote",
+       "ar": "فعلى المرء أن لا يتسرع في الحكم عليهم بما لا يستحقونه حتى يتبين له الحق لأن المسألة خطيرة",
+       "en": "Ibn Uthaymin on the last of the five: a person must not rush to judge them with what they do not deserve until the truth is clear to him, because the matter is grave.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ١٥٩",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 159"
+       },
+       "src": [
+        11257,
+        234
+       ]
+      },
+      {
+       "k": "matn",
+       "ar": "رَأْسُ الأَمْرِ الإِسْلامِ وَعَمُودُهُ الصَّلاةُ وَذِرْوَةُ سَنَامِهِ الْجِهَادُ فِي سَبِيلِ اللهِ",
+       "en": "In the hadith: the head of the matter is Islam, its pillar is prayer, and its highest point is jihad in the way of Allah.",
+       "src": [
+        239,
+        25
+       ],
+       "p": 25
+      },
+      {
+       "k": "teacher",
+       "ar": "للجهاد شروط، ومرجعه ولي الأمر والعلماء، وليس لأفراد يخرجون من عند أنفسهم. وعمود هذا الدين الذي بين يديك كل يوم هو الصلاة.",
+       "en": "Jihad has conditions and is decided by those in authority and the scholars, not by individuals acting on their own. The pillar you hold every day is prayer."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "من أول الرسل؟",
+        "en": "Who is the first of the messengers?"
+       },
+       "o": [
+        {
+         "ar": "نوح",
+         "en": "Nuh"
+        },
+        {
+         "ar": "إبراهيم",
+         "en": "Ibrahim"
+        },
+        {
+         "ar": "موسى",
+         "en": "Musa"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "سمعت من يكفّر شخصًا بعينه. ماذا تفعل؟",
+        "en": "You hear someone call a particular person a disbeliever. What do you do?"
+       },
+       "o": [
+        {
+         "ar": "لا أشارك، فهذا للعلماء",
+         "en": "I stay out of it, this belongs to scholars"
+        },
+        {
+         "ar": "أوافقه",
+         "en": "I agree with him"
+        },
+        {
+         "ar": "أنشر كلامه",
+         "en": "I spread what he said"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "din",
+   "title": {
+    "ar": "الإسلام والإيمان والإحسان",
+    "en": "Islam, iman and ihsan"
+   },
+   "sub": {
+    "ar": "مراتب الدين الثلاث وحديث جبريل",
+    "en": "The three levels of the religion and the hadith of Jibril"
+   },
+   "lessons": [
+    {
+     "id": "d1",
+     "title": {
+      "ar": "الإسلام",
+      "en": "Islam"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "وَهُوَ الاستسلام لله بالتوحيد، والانقياد له بالطاعة، والخلوص من الشرك",
+       "en": "Islam is to surrender to Allah by worshipping Him alone, to submit to Him by obeying Him, and to be free of shirk.",
+       "src": [
+        239,
+        14
+       ],
+       "p": 14
+      },
+      {
+       "k": "matn",
+       "ar": "وهو ثلاث مراتب: الإسلام و الإيمان و الإحسان، وكل مرتبة لها أركان",
+       "en": "It has three levels, islam, iman and ihsan, and each level has its pillars.",
+       "src": [
+        239,
+        14
+       ],
+       "p": 14
+      },
+      {
+       "k": "matn",
+       "ar": "فَأَرْكَانُ الإِسْلامِ خَمْسَةٌ شَهَادَةُ أَن لا إِلَه إلا الله وأن محمدا رسول الله و إقام الصلاة و إيتاء الزكاة و صوم رمضان و حج بَيْتِ اللهِ الْحَرَامِ",
+       "en": "The pillars of Islam are five: to bear witness that there is no god but Allah and that Muhammad is the Messenger of Allah, to establish prayer, to give zakah, to fast Ramadan, and to make hajj to the sacred House of Allah.",
+       "src": [
+        239,
+        14
+       ],
+       "p": 14
+      },
+      {
+       "k": "hadith",
+       "ar": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+       "en": "Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing prayer, giving zakah, hajj, and fasting Ramadan",
+       "ref": {
+        "ar": "صحيح البخاري ٨",
+        "en": "Sahih al-Bukhari 8"
+       },
+       "src": [
+        735,
+        23
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "دليل الشهادة",
+       "en": "Evidence for the shahadah"
+      },
+      {
+       "k": "ayah",
+       "id": "a3-18"
+      },
+      {
+       "k": "matn",
+       "ar": "ومعناها لا معبود بحق إلا الله وحده",
+       "en": "It means: no one is rightly worshipped but Allah alone.",
+       "src": [
+        239,
+        14
+       ],
+       "p": 14
+      },
+      {
+       "k": "head",
+       "ar": "دليل الصلاة والزكاة",
+       "en": "Evidence for prayer and zakah"
+      },
+      {
+       "k": "ayah",
+       "id": "a98-5"
+      },
+      {
+       "k": "head",
+       "ar": "دليل الصيام",
+       "en": "Evidence for fasting"
+      },
+      {
+       "k": "ayah",
+       "id": "a2-183"
+      },
+      {
+       "k": "head",
+       "ar": "دليل الحج",
+       "en": "Evidence for hajj"
+      },
+      {
+       "k": "ayah",
+       "id": "a3-97p"
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم أركان الإسلام؟",
+        "en": "How many pillars does Islam have?"
+       },
+       "o": [
+        {
+         "ar": "خمسة",
+         "en": "Five"
+        },
+        {
+         "ar": "ستة",
+         "en": "Six"
+        },
+        {
+         "ar": "ثلاثة",
+         "en": "Three"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ما معنى لا إله إلا الله؟",
+        "en": "What does la ilaha illa Allah mean?"
+       },
+       "o": [
+        {
+         "ar": "لا معبود بحق إلا الله",
+         "en": "No one is rightly worshipped but Allah"
+        },
+        {
+         "ar": "الله موجود",
+         "en": "Allah exists"
+        },
+        {
+         "ar": "الله قوي",
+         "en": "Allah is strong"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "title": {
+      "ar": "الإيمان",
+      "en": "Iman"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "الإِيمَانُ: وَهُوَ بِضْعٌ وَسَبْعُونَ شُعْبَةً. فَأَعْلاهَا قَوْلُ لا إِلَه إِلا اللهُ وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ وَالْحَيَاءُ شُعْبَةٌ مِنْ الإيمان",
+       "en": "Iman has over seventy branches. The highest is saying: there is no god but Allah. The lowest is removing something harmful from the road. Modesty is a branch of iman.",
+       "src": [
+        239,
+        16
+       ],
+       "p": 16
+      },
+      {
+       "k": "matn",
+       "ar": "وأركانه ستة: أَنْ تُؤْمِنَ بِاللهِ وَمَلائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخر وبالقدر خَيْرِهِ وَشَرِّهِ",
+       "en": "Its pillars are six: to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.",
+       "src": [
+        239,
+        16
+       ],
+       "p": 16
+      },
+      {
+       "k": "ayah",
+       "id": "a2-177p"
+      },
+      {
+       "k": "ayah",
+       "id": "a54-49"
+      },
+      {
+       "k": "head",
+       "ar": "ماذا يغيّر الإيمان فيك؟",
+       "en": "What does iman change in you?"
+      },
+      {
+       "k": "head",
+       "ar": "بالله",
+       "en": "In Allah"
+      },
+      {
+       "k": "quote",
+       "ar": "تحقيق توحيد الله تعالى بحيث لا يتعلق بغيره رجاء، ولا خوفاً، ولا يعبد غيره",
+       "en": "You worship Allah alone, so your heart is not attached to anyone else in hope or in fear.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٩٠",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 90"
+       },
+       "src": [
+        11257,
+        119
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "بالملائكة",
+       "en": "In the angels"
+      },
+      {
+       "k": "quote",
+       "ar": "شكر الله تعالى على عنايته ببني آدم، حيث وكل من هؤلاء الملائكة من يقوم بحفظهم، وكتابة أعمالهم، وغير ذلك من مصالحهم",
+       "en": "You thank Allah for His care of people, since He gave angels the task of guarding them, writing down their deeds and looking after their good.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٩٢",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 92"
+       },
+       "src": [
+        11257,
+        126
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "بالكتب",
+       "en": "In the books"
+      },
+      {
+       "k": "quote",
+       "ar": "العلم بعناية الله تعالى بعباده حيث أنزل لكل قوم كتاباً يهديهم به",
+       "en": "You learn how Allah cares for His servants, since He sent every people a book to guide them.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٩٥",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 95"
+       },
+       "src": [
+        11257,
+        135
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "بالرسل",
+       "en": "In the messengers"
+      },
+      {
+       "k": "quote",
+       "ar": "العلم برحمة الله تعالى وعنايته بعباده حيث أرسل إليهم الرسل ليهدوهم إلى صراط الله تعالى، ويبينوا لهم كيف يعبدون الله",
+       "en": "You learn of Allah’s mercy and care, since He sent messengers to guide people to His path and show them how to worship Him.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ٩٩",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 99"
+       },
+       "src": [
+        11257,
+        144
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "باليوم الآخر",
+       "en": "In the Last Day"
+      },
+      {
+       "k": "quote",
+       "ar": "تسلية المؤمن عما يفوته من الدنيا بما يرجوه من نعيم الآخرة وثوابها",
+       "en": "A believer is comforted for what he misses in this world by what he hopes for in the Hereafter.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ١٠٥",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 105"
+       },
+       "src": [
+        11257,
+        151
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "بالقدر",
+       "en": "In the decree"
+      },
+      {
+       "k": "quote",
+       "ar": "الطمأنينة، والراحة النفسية بما يجرى عليه من أقدار الله تعالى فلا يقلق بفوات محبوب، أو حصول مكروه",
+       "en": "You find peace and rest with what Allah has decreed, so you are not shaken when you lose something you love or meet something you dislike.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ١١٥",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 115"
+       },
+       "src": [
+        11257,
+        169
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم أركان الإيمان؟",
+        "en": "How many pillars does iman have?"
+       },
+       "o": [
+        {
+         "ar": "ستة",
+         "en": "Six"
+        },
+        {
+         "ar": "خمسة",
+         "en": "Five"
+        },
+        {
+         "ar": "سبعون",
+         "en": "Seventy"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ما أدنى شعب الإيمان؟",
+        "en": "What is the lowest branch of iman?"
+       },
+       "o": [
+        {
+         "ar": "إماطة الأذى عن الطريق",
+         "en": "Removing harm from the road"
+        },
+        {
+         "ar": "الحج",
+         "en": "Hajj"
+        },
+        {
+         "ar": "الجهاد",
+         "en": "Jihad"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ماذا يثمر الإيمان بالقدر؟",
+        "en": "What does belief in the decree bring?"
+       },
+       "o": [
+        {
+         "ar": "الطمأنينة",
+         "en": "Peace of heart"
+        },
+        {
+         "ar": "ترك العمل",
+         "en": "Giving up on effort"
+        },
+        {
+         "ar": "الغرور",
+         "en": "Pride"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "title": {
+      "ar": "الإحسان",
+      "en": "Ihsan"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "الإحسان ركن واحد: وهو أن تعبد الله كأنك تراه فإن لم تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+       "en": "Ihsan has one pillar: that you worship Allah as though you see Him. If you do not see Him, He sees you.",
+       "src": [
+        239,
+        17
+       ],
+       "p": 17
+      },
+      {
+       "k": "ayah",
+       "id": "a16-128"
+      },
+      {
+       "k": "ayah",
+       "id": "a26-217-220"
+      },
+      {
+       "k": "ayah",
+       "id": "a10-61p"
+      },
+      {
+       "k": "quote",
+       "ar": "الإحسان ضد الإساءة وهو أن يبذل الإنسان المعروف ويكف الأذى فيبذل المعروف لعباد الله في ماله، وجاهه، وعلمه، وبدنه",
+       "en": "Ihsan is the opposite of doing harm. It is to do good and hold back harm. You give good to Allah’s servants from your wealth, your standing, your knowledge and your body.",
+       "ref": {
+        "ar": "ابن عثيمين، شرح ثلاثة الأصول، ص ١١٨",
+        "en": "Ibn Uthaymin, Sharh Thalathat al-Usul, p. 118"
+       },
+       "src": [
+        11257,
+        173
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "جرّبها اليوم: قبل أن تكبّر للصلاة القادمة، تذكّر لحظة أن الله يراك.",
+       "en": "Try it today: before the takbir of your next prayer, pause and remember that Allah sees you."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم ركنًا للإحسان؟",
+        "en": "How many pillars does ihsan have?"
+       },
+       "o": [
+        {
+         "ar": "ركن واحد",
+         "en": "One"
+        },
+        {
+         "ar": "ثلاثة",
+         "en": "Three"
+        },
+        {
+         "ar": "خمسة",
+         "en": "Five"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "title": {
+      "ar": "حديث جبريل",
+      "en": "The hadith of Jibril"
+     },
+     "blocks": [
+      {
+       "k": "text",
+       "ar": "حديث واحد جمع المراتب الثلاث. قال النبي ﷺ في آخره: هذا جبريل أتاكم يعلمكم دينكم.",
+       "en": "One hadith gathers the three levels. At its end the Prophet ﷺ said: this was Jibril, who came to teach you your religion."
+      },
+      {
+       "k": "hadith",
+       "ar": "بَيْنَمَا نَحْنُ عِنْدَ رَسُولِ اللهِ ﷺ ذَاتَ يَوْمٍ إِذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ، شَدِيدُ سَوَادِ الشَّعَرِ، لَا يُرَى عَلَيْهِ أَثَرُ السَّفَرِ، وَلَا يَعْرِفُهُ مِنَّا أَحَدٌ، حَتَّى جَلَسَ إِلَى النَّبِيِّ ﷺ، فَأَسْنَدَ رُكْبَتَيْهِ إِلَى رُكْبَتَيْهِ، وَوَضَعَ كَفَّيْهِ عَلَى فَخِذَيْهِ",
+       "en": "Umar said: one day, while we were with the Messenger of Allah ﷺ, a man came to us whose clothes were very white and whose hair was very black. No sign of travel could be seen on him and none of us knew him. He sat down by the Prophet ﷺ, put his knees against his knees and placed his hands on his thighs",
+       "ref": {
+        "ar": "صحيح مسلم ٨",
+        "en": "Sahih Muslim 8"
+       },
+       "src": [
+        711,
+        80
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "أخبرني عن الإسلام",
+       "en": "Tell me about islam"
+      },
+      {
+       "k": "hadith",
+       "ar": "الْإِسْلَامُ أَنْ تَشْهَدَ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَتُقِيمَ الصَّلَاةَ، وَتُؤْتِيَ الزَّكَاةَ، وَتَصُومَ رَمَضَانَ، وَتَحُجَّ الْبَيْتَ إِنِ اسْتَطَعْتَ إِلَيْهِ سَبِيلًا",
+       "en": "Islam is that you bear witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establish prayer, give zakah, fast Ramadan, and make hajj to the House if you are able to find a way",
+       "ref": {
+        "ar": "صحيح مسلم ٨",
+        "en": "Sahih Muslim 8"
+       },
+       "src": [
+        711,
+        80
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "فأخبرني عن الإيمان",
+       "en": "Tell me about iman"
+      },
+      {
+       "k": "hadith",
+       "ar": "أَنْ تُؤْمِنَ بِاللهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ، خَيْرِهِ وَشَرِّهِ",
+       "en": "That you believe in Allah, His angels, His books, His messengers and the Last Day, and that you believe in the decree, its good and its bad",
+       "ref": {
+        "ar": "صحيح مسلم ٨",
+        "en": "Sahih Muslim 8"
+       },
+       "src": [
+        711,
+        80
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "فأخبرني عن الإحسان",
+       "en": "Tell me about ihsan"
+      },
+      {
+       "k": "hadith",
+       "ar": "أَنْ تَعْبُدَ اللهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+       "en": "That you worship Allah as though you see Him. If you do not see Him, He sees you",
+       "ref": {
+        "ar": "صحيح مسلم ٨",
+        "en": "Sahih Muslim 8"
+       },
+       "src": [
+        711,
+        80
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "فأخبرني عن الساعة",
+       "en": "Tell me about the Hour"
+      },
+      {
+       "k": "hadith",
+       "ar": "مَا الْمَسْؤُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ",
+       "en": "The one who is asked knows no more about it than the one who asks",
+       "ref": {
+        "ar": "صحيح مسلم ٨",
+        "en": "Sahih Muslim 8"
+       },
+       "src": [
+        711,
+        80
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "من السائل في الحديث؟",
+        "en": "Who was the man asking?"
+       },
+       "o": [
+        {
+         "ar": "جبريل",
+         "en": "Jibril"
+        },
+        {
+         "ar": "عمر",
+         "en": "Umar"
+        },
+        {
+         "ar": "أبو بكر",
+         "en": "Abu Bakr"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "متى الساعة؟",
+        "en": "When is the Hour?"
+       },
+       "o": [
+        {
+         "ar": "لا يعلمها إلا الله",
+         "en": "Only Allah knows"
+        },
+        {
+         "ar": "يعلمها جبريل",
+         "en": "Jibril knows"
+        },
+        {
+         "ar": "بعد ألف سنة",
+         "en": "In a thousand years"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shahadah",
+   "title": {
+    "ar": "الشهادتان",
+    "en": "The shahadah"
+   },
+   "sub": {
+    "ar": "معناها وشروطها وفضلها",
+    "en": "Its meaning, conditions and virtue"
+   },
+   "lessons": [
+    {
+     "id": "s1",
+     "title": {
+      "ar": "معنى الشهادتين",
+      "en": "What the shahadah means"
+     },
+     "blocks": [
+      {
+       "k": "matn",
+       "ar": "ومعناها لا معبود بحق إلا الله وحده، و لا إِلَه نَافِيًا جَمِيعَ مَا يُعْبَدُ مِنْ دُونِ اللهِ، إِلا اللهُ مُثْبِتًا الْعِبَادَةَ للهِ وَحْدَهُ لا شَرِيكَ لَهُ فِي عِبَادَتِهِ كَمَا أَنَّهُ لَيْسَ لَهُ شَرِيكٌ فِي مُلْكِهِ",
+       "en": "It means: no one is rightly worshipped but Allah alone. “There is no god” denies everything that is worshipped besides Allah. “But Allah” affirms worship for Allah alone. He has no partner in His worship, just as He has no partner in His dominion.",
+       "src": [
+        239,
+        14
+       ],
+       "p": 14
+      },
+      {
+       "k": "ayah",
+       "id": "a43-26-28"
+      },
+      {
+       "k": "ayah",
+       "id": "a3-64"
+      },
+      {
+       "k": "matn",
+       "ar": "وَمَعْنَى شَهَادَة أَنَّ مُحَمَّدًا رَسُولُ اللهِ: طَاعَتُهُ فِيمَا أَمَرَ، وَتَصْدِيقُهُ فِيمَا أَخْبَرَ، واجْتِنَابُ مَا عنه نهى وزجر، وأن لا يُعْبَدَ اللهُ إِلا بِمَا شَرَعَ",
+       "en": "To bear witness that Muhammad is the Messenger of Allah means: to obey him in what he commanded, to believe him in what he told us, to avoid what he forbade, and to worship Allah only in the way he taught.",
+       "src": [
+        239,
+        15
+       ],
+       "p": 15
+      },
+      {
+       "k": "ayah",
+       "id": "a9-128"
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ماذا تنفي «لا إله»؟",
+        "en": "What does “there is no god” deny?"
+       },
+       "o": [
+        {
+         "ar": "كل ما يُعبد من دون الله",
+         "en": "Everything worshipped besides Allah"
+        },
+        {
+         "ar": "وجود الملائكة",
+         "en": "That angels exist"
+        },
+        {
+         "ar": "عبادة الله",
+         "en": "Worship of Allah"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ما معنى شهادة أن محمدًا رسول الله؟",
+        "en": "What does it mean that Muhammad is the Messenger of Allah?"
+       },
+       "o": [
+        {
+         "ar": "طاعته وتصديقه واتباعه",
+         "en": "To obey, believe and follow him"
+        },
+        {
+         "ar": "دعاؤه من دون الله",
+         "en": "To call on him besides Allah"
+        },
+        {
+         "ar": "حفظ اسمه فقط",
+         "en": "Only to know his name"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "title": {
+      "ar": "شروطها السبعة",
+      "en": "Its seven conditions"
+     },
+     "blocks": [
+      {
+       "k": "text",
+       "ar": "كلمة الشهادة مفتاح، ولها شروط جمعها العلماء من الكتاب والسنة. المطلوب أن تكون في قلبك وعملك، لا أن تحفظ عددها.",
+       "en": "The shahadah is a key, and scholars gathered its conditions from the Quran and Sunnah. What matters is that they live in your heart and actions, not that you memorize the number."
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "العلم بمعناها، وضده الجهل",
+         "en": "Knowing what it means. Its opposite is ignorance"
+        },
+        {
+         "ar": "اليقين بها، وضده الشك",
+         "en": "Being certain of it. Its opposite is doubt"
+        },
+        {
+         "ar": "القبول لما تقتضيه، وضده الرد",
+         "en": "Accepting what it asks. Its opposite is rejection"
+        },
+        {
+         "ar": "الانقياد لها، وضده الترك",
+         "en": "Submitting to it. Its opposite is leaving it"
+        },
+        {
+         "ar": "الصدق فيها، وضده الكذب",
+         "en": "Being truthful in it. Its opposite is lying"
+        },
+        {
+         "ar": "الإخلاص، وضده الشرك",
+         "en": "Sincerity. Its opposite is shirk"
+        },
+        {
+         "ar": "المحبة لها ولأهلها",
+         "en": "Loving it and its people"
+        }
+       ],
+       "ref": {
+        "ar": "حافظ الحكمي، معارج القبول، ج ٢، ص ٤١٩-٤٢٤",
+        "en": "Hafiz al-Hakami, Ma‘arij al-Qabul, vol. 2, pp. 419-424"
+       },
+       "src": [
+        20854,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413
+       ]
+      },
+      {
+       "k": "ayah",
+       "id": "a47-19p"
+      },
+      {
+       "k": "diff",
+       "ar": "أحيانًا تخطر في البال أسئلة وشكوك، وهذا يقع لكثير من الناس. اسأل عنها من تثق بعلمه، ولا تحملها وحدك.",
+       "en": "Questions and doubts sometimes come to mind, and this happens to many people. Ask someone whose knowledge you trust. Do not carry them alone."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما ضد اليقين؟",
+        "en": "What is the opposite of certainty?"
+       },
+       "o": [
+        {
+         "ar": "الشك",
+         "en": "Doubt"
+        },
+        {
+         "ar": "الكذب",
+         "en": "Lying"
+        },
+        {
+         "ar": "الجهل",
+         "en": "Ignorance"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "title": {
+      "ar": "فضلها",
+      "en": "Its virtue"
+     },
+     "blocks": [
+      {
+       "k": "hadith",
+       "ar": "مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لَا إِلَهَ إِلَّا اللهُ دَخَلَ الْجَنَّةَ",
+       "en": "Whoever dies knowing that there is no god but Allah enters Paradise",
+       "ref": {
+        "ar": "صحيح مسلم ٢٦",
+        "en": "Sahih Muslim 26"
+       },
+       "src": [
+        711,
+        134
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "وهي أول ما يُدعى إليه الناس. قال النبي ﷺ لمعاذ حين بعثه إلى اليمن:",
+       "en": "It is the first thing people are called to. The Prophet ﷺ told Mu‘adh when he sent him to Yemen:"
+      },
+      {
+       "k": "hadith",
+       "ar": "ادْعُهُمْ إِلَى: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنِّي رَسُولُ اللَّهِ",
+       "en": "Call them to bear witness that there is no god but Allah and that I am the Messenger of Allah",
+       "ref": {
+        "ar": "صحيح البخاري ١٣٩٥",
+        "en": "Sahih al-Bukhari 1395"
+       },
+       "src": [
+        735,
+        2265
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "ومن الأذكار الثابتة أن تقولها كل يوم.",
+       "en": "Saying it every day is among the authentic adhkar."
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "لا إله إلا الله وحده لا شريك له",
+         "en": "There is no god but Allah alone",
+         "say": [
+          "tahlil-100"
+         ]
+        },
+        {
+         "ar": "الشهادة بعد الوضوء",
+         "en": "The shahadah after wudu",
+         "say": [
+          "wudu"
+         ]
+        }
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما أول ما يُدعى إليه الناس؟",
+        "en": "What are people called to first?"
+       },
+       "o": [
+        {
+         "ar": "الشهادتان",
+         "en": "The shahadah"
+        },
+        {
+         "ar": "الزكاة",
+         "en": "Zakah"
+        },
+        {
+         "ar": "الحج",
+         "en": "Hajj"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salah",
+   "title": {
+    "ar": "الصلاة",
+    "en": "Prayer"
+   },
+   "sub": {
+    "ar": "الطهارة والأوقات وصفة الصلاة",
+    "en": "Purification, times and how to pray"
+   },
+   "lessons": [
+    {
+     "id": "p1",
+     "title": {
+      "ar": "مكانة الصلاة",
+      "en": "Why prayer matters"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a29-45p"
+      },
+      {
+       "k": "ayah",
+       "id": "a4-103p"
+      },
+      {
+       "k": "hadith",
+       "ar": "أَرَأَيْتُمْ لَوْ أَنَّ نَهَرًا بِبَابِ أَحَدِكُمْ، يَغْتَسِلُ فِيهِ كُلَّ يَوْمٍ خَمْسًا، مَا تَقُولُ: ذَلِكَ يُبْقِي مِنْ دَرَنِهِ. قَالُوا: لَا يُبْقِي مِنْ دَرَنِهِ شَيْئًا، قَالَ: فَذَلِكَ مِثْلُ الصَّلَوَاتِ الْخَمْسِ، يَمْحُو اللَّهُ بها الْخَطَايَا",
+       "en": "“If there were a river at your door and you washed in it five times a day, would any dirt stay on you?” They said: no dirt would stay. He said: “That is like the five prayers. Allah wipes away sins by them”",
+       "ref": {
+        "ar": "صحيح البخاري ٥٢٨",
+        "en": "Sahih al-Bukhari 528"
+       },
+       "src": [
+        735,
+        886
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "إِنَّ بَيْنَ الرَّجُلِ وَبَيْنَ الشِّرْكِ وَالْكُفْرِ تَرْكَ الصَّلَاةِ",
+       "en": "Between a man and shirk and disbelief is leaving the prayer",
+       "ref": {
+        "ar": "صحيح مسلم ٨٢",
+        "en": "Sahih Muslim 82"
+       },
+       "src": [
+        711,
+        268
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "على من تجب؟",
+       "en": "Who must pray?"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "كل مسلم بالغ عاقل",
+         "en": "Every Muslim who is of age and sane"
+        },
+        {
+         "ar": "الحائض والنفساء لا تصليان ولا تقضيان الصلاة",
+         "en": "A woman in her period or in postnatal bleeding does not pray and does not make it up"
+        },
+        {
+         "ar": "لا يجوز تأخيرها عن وقتها إلا لمن يجمع بعذر أو يشتغل بشرط من شروطها",
+         "en": "It may not be delayed past its time, except by someone combining for a valid reason or busy completing one of its conditions"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٨-٢١",
+        "en": "‘Umdat al-Fiqh, p. 18-21"
+       },
+       "src": [
+        11315,
+        14,
+        16
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "فاتتك صلوات؟ ابدأ من الصلاة القادمة. باب التوبة مفتوح، واسأل من تثق بعلمه عن القضاء.",
+       "en": "Have you missed prayers? Start with the next one. The door of repentance is open. Ask someone whose knowledge you trust about making them up."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "بمَ شبّه النبي ﷺ الصلوات الخمس؟",
+        "en": "What did the Prophet ﷺ compare the five prayers to?"
+       },
+       "o": [
+        {
+         "ar": "نهر تغتسل فيه كل يوم",
+         "en": "A river you wash in every day"
+        },
+        {
+         "ar": "شجرة مثمرة",
+         "en": "A fruit tree"
+        },
+        {
+         "ar": "سراج",
+         "en": "A lamp"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "title": {
+      "ar": "الوضوء خطوة بخطوة",
+      "en": "Wudu, step by step"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a5-6p"
+      },
+      {
+       "k": "hadith",
+       "ar": "لَا تُقْبَلُ صَلَاةٌ بِغَيْرِ طُهُورٍ",
+       "en": "No prayer is accepted without purification",
+       "ref": {
+        "ar": "صحيح مسلم ٢٢٤",
+        "en": "Sahih Muslim 224"
+       },
+       "src": [
+        711,
+        625
+       ]
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "انوِ الوضوء بقلبك",
+         "en": "Intend wudu in your heart"
+        },
+        {
+         "ar": "قل: بسم الله",
+         "en": "Say: bismillah"
+        },
+        {
+         "ar": "اغسل كفيك ثلاثًا",
+         "en": "Wash your hands three times"
+        },
+        {
+         "ar": "تمضمض واستنشق ثلاثًا",
+         "en": "Rinse your mouth and nose three times"
+        },
+        {
+         "ar": "اغسل وجهك ثلاثًا، من منبت الشعر إلى الذقن، ومن الأذن إلى الأذن",
+         "en": "Wash your face three times, from the hairline to the chin and from ear to ear"
+        },
+        {
+         "ar": "اغسل يديك مع المرفقين ثلاثًا، اليمنى ثم اليسرى",
+         "en": "Wash your arms with the elbows three times, right then left"
+        },
+        {
+         "ar": "امسح رأسك مرة: من مقدمه إلى قفاه ثم ارجع، ومعه الأذنان",
+         "en": "Wipe your head once, from the front to the nape and back, together with the ears"
+        },
+        {
+         "ar": "اغسل رجليك مع الكعبين ثلاثًا، اليمنى ثم اليسرى، وخلّل الأصابع",
+         "en": "Wash your feet with the ankles three times, right then left, and between the toes"
+        },
+        {
+         "ar": "قل الشهادة بعد الوضوء",
+         "en": "Say the shahadah after wudu",
+         "say": [
+          "wudu"
+         ]
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٥-١٦",
+        "en": "‘Umdat al-Fiqh, p. 15-16"
+       },
+       "src": [
+        11315,
+        6,
+        7
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "ما لا يصح الوضوء بدونه",
+       "en": "What wudu is not valid without"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "النية",
+         "en": "The intention"
+        },
+        {
+         "ar": "غسل الأعضاء مرة واحدة على الأقل، ومسح الرأس كله",
+         "en": "Washing each part at least once and wiping the whole head"
+        },
+        {
+         "ar": "الترتيب",
+         "en": "Keeping the order"
+        },
+        {
+         "ar": "الموالاة: لا تؤخر عضوًا حتى يجف ما قبله",
+         "en": "Not leaving a part so long that the one before it dries"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٦",
+        "en": "‘Umdat al-Fiqh, p. 16"
+       },
+       "src": [
+        11315,
+        7
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "التسمية سنة في عمدة الفقه (ص ١٦)، وواجبة على من تذكّرها في رسالة الشيخ محمد بن عبد الوهاب (ص ٢٩). فقلها دائمًا.",
+       "en": "Saying bismillah is a sunnah in ‘Umdat al-Fiqh (p. 16) and required of whoever remembers it in Ibn Abd al-Wahhab’s treatise (p. 29). So always say it."
+      },
+      {
+       "k": "hadith",
+       "ar": "مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا، ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+       "en": "Whoever performs wudu like this wudu of mine and then prays two rak‘ahs in which his mind does not wander, his past sins are forgiven",
+       "ref": {
+        "ar": "صحيح البخاري ١٥٩",
+        "en": "Sahih al-Bukhari 159"
+       },
+       "src": [
+        735,
+        292
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ماذا تغسل بعد الوجه؟",
+        "en": "What do you wash after the face?"
+       },
+       "o": [
+        {
+         "ar": "اليدين مع المرفقين",
+         "en": "The arms with the elbows"
+        },
+        {
+         "ar": "الرجلين",
+         "en": "The feet"
+        },
+        {
+         "ar": "الرأس",
+         "en": "The head"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "كم مرة تمسح رأسك؟",
+        "en": "How many times do you wipe your head?"
+       },
+       "o": [
+        {
+         "ar": "مرة",
+         "en": "Once"
+        },
+        {
+         "ar": "ثلاثًا",
+         "en": "Three times"
+        },
+        {
+         "ar": "سبعًا",
+         "en": "Seven times"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "title": {
+      "ar": "ما ينقض الوضوء",
+      "en": "What breaks wudu"
+     },
+     "blocks": [
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "كل ما خرج من السبيلين",
+         "en": "Anything that leaves the private parts, front or back"
+        },
+        {
+         "ar": "خروج نجس كثير من غيرهما، كالدم الكثير",
+         "en": "A large amount of impurity from elsewhere, such as a lot of blood"
+        },
+        {
+         "ar": "زوال العقل بنوم أو إغماء، إلا نومًا يسيرًا جالسًا أو قائمًا",
+         "en": "Losing awareness by sleep or fainting, except a light doze while sitting or standing"
+        },
+        {
+         "ar": "مس الفرج باليد",
+         "en": "Touching the private part with the hand"
+        },
+        {
+         "ar": "اللمس بشهوة",
+         "en": "Touching with desire"
+        },
+        {
+         "ar": "أكل لحم الإبل",
+         "en": "Eating camel meat"
+        },
+        {
+         "ar": "الردة عن الإسلام",
+         "en": "Leaving Islam"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٦-١٧",
+        "en": "‘Umdat al-Fiqh, p. 16-17"
+       },
+       "src": [
+        11315,
+        9,
+        10
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "ذكر الشيخ محمد بن عبد الوهاب ناقضًا ثامنًا: تغسيل الميت (شروط الصلاة، ص ٢٩).",
+       "en": "Ibn Abd al-Wahhab lists an eighth: washing a dead body (Conditions of Prayer, p. 29)."
+      },
+      {
+       "k": "head",
+       "ar": "إذا شككت",
+       "en": "If you are not sure"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "من تيقن أنه متوضئ ثم شك فهو على وضوئه",
+         "en": "If you are certain you had wudu and then doubt it, you still have wudu"
+        },
+        {
+         "ar": "ومن تيقن أنه أحدث ثم شك هل توضأ فليتوضأ",
+         "en": "If you are certain it broke and doubt whether you renewed it, make wudu"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٧",
+        "en": "‘Umdat al-Fiqh, p. 17"
+       },
+       "src": [
+        11315,
+        10
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كنت متوضئًا ثم شككت. ماذا تفعل؟",
+        "en": "You had wudu, then you began to doubt it. What do you do?"
+       },
+       "o": [
+        {
+         "ar": "أصلي، فاليقين لا يزول بالشك",
+         "en": "I pray, certainty is not removed by doubt"
+        },
+        {
+         "ar": "أعيد الوضوء وجوبًا",
+         "en": "I must repeat wudu"
+        },
+        {
+         "ar": "أترك الصلاة",
+         "en": "I leave the prayer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "title": {
+      "ar": "الغسل والتيمم والمسح",
+      "en": "Ghusl, tayammum and wiping"
+     },
+     "blocks": [
+      {
+       "k": "head",
+       "ar": "متى يجب الغسل؟",
+       "en": "When is ghusl required?"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "خروج المني، ومنه الاحتلام",
+         "en": "When maniy is released, including in a wet dream"
+        },
+        {
+         "ar": "الجماع",
+         "en": "Marital relations"
+        },
+        {
+         "ar": "انتهاء الحيض أو النفاس",
+         "en": "When a period or postnatal bleeding ends"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٧-١٩",
+        "en": "‘Umdat al-Fiqh, p. 17-19"
+       },
+       "src": [
+        11315,
+        11,
+        14,
+        15
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "كيف تغتسل؟",
+       "en": "How do you do ghusl?"
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "انوِ وقل: بسم الله",
+         "en": "Intend it and say: bismillah"
+        },
+        {
+         "ar": "اغسل يديك ثم ما أصابك من أثر",
+         "en": "Wash your hands, then any traces on your body"
+        },
+        {
+         "ar": "توضأ وضوءك للصلاة",
+         "en": "Make wudu as you do for prayer"
+        },
+        {
+         "ar": "أفض الماء على جسدك كله، وأوصله إلى أصول الشعر",
+         "en": "Pour water over your whole body and let it reach the roots of your hair"
+        },
+        {
+         "ar": "ثم اغسل رجليك",
+         "en": "Then wash your feet"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٧",
+        "en": "‘Umdat al-Fiqh, p. 17"
+       },
+       "src": [
+        11315,
+        11
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "الواجب منه النية وتعميم البدن بالماء مع المضمضة والاستنشاق، والباقي سنة.",
+       "en": "What is required is the intention and water over the whole body, with rinsing the mouth and nose. The rest is sunnah."
+      },
+      {
+       "k": "head",
+       "ar": "التيمم",
+       "en": "Tayammum"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "يجوز إذا لم تجد الماء، أو خفت الضرر من استعماله لمرض أو برد شديد",
+         "en": "Allowed when you find no water, or fear harm from it because of illness or severe cold"
+        },
+        {
+         "ar": "بتراب طاهر له غبار، بعد دخول وقت الصلاة، وبنية",
+         "en": "With clean earth that has dust, after the time of prayer begins, and with an intention"
+        },
+        {
+         "ar": "يبطل بما يبطل الوضوء، وبخروج الوقت، وبوجود الماء",
+         "en": "It ends with whatever breaks wudu, when the time passes, or when you find water"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٧-١٨",
+        "en": "‘Umdat al-Fiqh, p. 17-18"
+       },
+       "src": [
+        11315,
+        12,
+        13
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا. فَضَرَبَ النَّبِيُّ ﷺ بِكَفَّيْهِ الْأَرْضَ، وَنَفَخَ فِيهِمَا، ثُمَّ مَسَحَ بِهِمَا وَجْهَهُ وَكَفَّيْهِ",
+       "en": "“This would have been enough for you.” Then the Prophet ﷺ struck the earth with his palms, blew on them, and wiped his face and hands with them",
+       "ref": {
+        "ar": "صحيح البخاري ٣٣٨",
+        "en": "Sahih al-Bukhari 338"
+       },
+       "src": [
+        735,
+        584
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "المسح على الخفين والجوارب",
+       "en": "Wiping over shoes and socks"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "البسها على طهارة كاملة، وأن تكون صفيقة تغطي الكعبين وتثبت في القدم",
+         "en": "Put them on with full purity. They must be thick, cover the ankles and stay up on the foot"
+        },
+        {
+         "ar": "المدة تبدأ من أول حدث بعد اللبس",
+         "en": "The time starts from the first time wudu breaks after you put them on"
+        },
+        {
+         "ar": "تبطل الطهارة إذا خلعتها أو انتهت المدة",
+         "en": "Your purity ends if you take them off or the time runs out"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٦",
+        "en": "‘Umdat al-Fiqh, p. 16"
+       },
+       "src": [
+        11315,
+        8
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "جَعَلَ رَسُولُ اللهِ ﷺ ثَلَاثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ لِلْمُسَافِرِ، وَيَوْمًا وَلَيْلَةً لِلْمُقِيمِ",
+       "en": "The Messenger of Allah ﷺ gave the traveller three days and nights, and the resident a day and a night",
+       "ref": {
+        "ar": "صحيح مسلم ٢٧٦",
+        "en": "Sahih Muslim 276"
+       },
+       "src": [
+        711,
+        752
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم يمسح المقيم على جواربه؟",
+        "en": "How long may a resident wipe over socks?"
+       },
+       "o": [
+        {
+         "ar": "يومًا وليلة",
+         "en": "A day and a night"
+        },
+        {
+         "ar": "ثلاثة أيام",
+         "en": "Three days"
+        },
+        {
+         "ar": "أسبوعًا",
+         "en": "A week"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "كيف التيمم؟",
+        "en": "How is tayammum done?"
+       },
+       "o": [
+        {
+         "ar": "ضربة على التراب ثم مسح الوجه والكفين",
+         "en": "Strike the earth, then wipe face and hands"
+        },
+        {
+         "ar": "مسح الرأس والرجلين",
+         "en": "Wipe head and feet"
+        },
+        {
+         "ar": "رش التراب على الجسم",
+         "en": "Sprinkle earth on the body"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "title": {
+      "ar": "المواقيت الخمسة",
+      "en": "The five times"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a17-78"
+      },
+      {
+       "k": "table",
+       "cols": [
+        {
+         "ar": "الصلاة",
+         "en": "Prayer"
+        },
+        {
+         "ar": "من",
+         "en": "From"
+        },
+        {
+         "ar": "إلى",
+         "en": "Until"
+        }
+       ],
+       "rows": [
+        [
+         {
+          "ar": "الفجر",
+          "en": "Fajr"
+         },
+         {
+          "ar": "طلوع الفجر الثاني",
+          "en": "True dawn"
+         },
+         {
+          "ar": "طلوع الشمس",
+          "en": "Sunrise"
+         }
+        ],
+        [
+         {
+          "ar": "الظهر",
+          "en": "Dhuhr"
+         },
+         {
+          "ar": "زوال الشمس",
+          "en": "When the sun passes its peak"
+         },
+         {
+          "ar": "أن يصير ظل كل شيء مثله",
+          "en": "When a shadow equals its object"
+         }
+        ],
+        [
+         {
+          "ar": "العصر",
+          "en": "Asr"
+         },
+         {
+          "ar": "نهاية وقت الظهر",
+          "en": "End of Dhuhr"
+         },
+         {
+          "ar": "اصفرار الشمس، وللضرورة إلى الغروب",
+          "en": "When the sun yellows; in necessity, sunset"
+         }
+        ],
+        [
+         {
+          "ar": "المغرب",
+          "en": "Maghrib"
+         },
+         {
+          "ar": "غروب الشمس",
+          "en": "Sunset"
+         },
+         {
+          "ar": "مغيب الشفق الأحمر",
+          "en": "When the red glow fades"
+         }
+        ],
+        [
+         {
+          "ar": "العشاء",
+          "en": "Isha"
+         },
+         {
+          "ar": "مغيب الشفق الأحمر",
+          "en": "When the red glow fades"
+         },
+         {
+          "ar": "نصف الليل، وللضرورة إلى الفجر",
+          "en": "Midnight; in necessity, dawn"
+         }
+        ]
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٢",
+        "en": "‘Umdat al-Fiqh, p. 22"
+       },
+       "src": [
+        11315,
+        19
+       ]
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "أول الوقت أفضل، إلا العشاء، وإلا الظهر في شدة الحر",
+         "en": "The start of the time is best, except for Isha, and Dhuhr in severe heat"
+        },
+        {
+         "ar": "من كبّر قبل خروج الوقت فقد أدرك الصلاة",
+         "en": "Whoever says the opening takbir before the time ends has caught the prayer"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٢",
+        "en": "‘Umdat al-Fiqh, p. 22"
+       },
+       "src": [
+        11315,
+        19
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "وَقْتُ الظُّهْرِ إِذَا زَالَتِ الشَّمْسُ، وَكَانَ ظِلُّ الرَّجُلِ كَطُولِهِ مَا لَمْ يَحْضُرِ الْعَصْرُ. وَوَقْتُ الْعَصْرِ مَا لَمْ تَصْفَرَّ الشَّمْسُ، وَوَقْتُ صَلَاةِ الْمَغْرِبِ مَا لَمْ يَغِبِ الشَّفَقُ، وَوَقْتُ صَلَاةِ الْعِشَاءِ إِلَى نِصْفِ اللَّيْلِ الْأَوْسَطِ. وَوَقْتُ صَلَاةِ الصُّبْحِ مِنْ طُلُوعِ الْفَجْرِ مَا لَمْ تَطْلُعِ الشَّمْسُ",
+       "en": "The time of Dhuhr is when the sun passes its peak and a man’s shadow equals his height, until Asr comes. The time of Asr lasts until the sun yellows. The time of Maghrib lasts until the glow fades. The time of Isha lasts until the middle of the night. The time of Subh is from the break of dawn until the sun rises",
+       "ref": {
+        "ar": "صحيح مسلم ٦١٢",
+        "en": "Sahih Muslim 612"
+       },
+       "src": [
+        711,
+        1640
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "أوقات لا تصلِّ فيها النافلة",
+       "en": "Times to avoid extra prayers"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "بعد الفجر حتى تطلع الشمس، ثم حتى ترتفع قدر رمح",
+         "en": "After Fajr until sunrise, then until the sun has risen a spear’s height"
+        },
+        {
+         "ar": "عند توسط الشمس حتى تزول",
+         "en": "When the sun is at its peak until it passes"
+        },
+        {
+         "ar": "بعد العصر حتى الغروب",
+         "en": "After Asr until sunset"
+        },
+        {
+         "ar": "أما الفرائض الفائتة فتُقضى في أي وقت",
+         "en": "Missed obligatory prayers are made up at any time"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٨",
+        "en": "‘Umdat al-Fiqh, p. 28"
+       },
+       "src": [
+        11315,
+        30
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "متى يبدأ وقت الظهر؟",
+        "en": "When does Dhuhr begin?"
+       },
+       "o": [
+        {
+         "ar": "زوال الشمس",
+         "en": "When the sun passes its peak"
+        },
+        {
+         "ar": "شروق الشمس",
+         "en": "At sunrise"
+        },
+        {
+         "ar": "اصفرار الشمس",
+         "en": "When the sun yellows"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "title": {
+      "ar": "شروط الصلاة وأركانها",
+      "en": "Conditions and pillars of prayer"
+     },
+     "blocks": [
+      {
+       "k": "text",
+       "ar": "الشرط قبل الصلاة. الركن داخلها ولا تصح بدونه. الواجب داخلها، وإن نسيته جبره سجود السهو.",
+       "en": "A condition comes before the prayer. A pillar is inside it, and the prayer is not valid without it. An obligation is inside it, and if you forget one, the prostration of forgetfulness makes up for it."
+      },
+      {
+       "k": "head",
+       "ar": "الشروط التسعة",
+       "en": "The nine conditions"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الإسلام",
+         "en": "Islam"
+        },
+        {
+         "ar": "العقل",
+         "en": "Sanity"
+        },
+        {
+         "ar": "التمييز",
+         "en": "The age of understanding"
+        },
+        {
+         "ar": "رفع الحدث",
+         "en": "Wudu or ghusl"
+        },
+        {
+         "ar": "إزالة النجاسة من البدن والثوب والمكان",
+         "en": "Removing impurity from body, clothes and place"
+        },
+        {
+         "ar": "ستر العورة",
+         "en": "Covering what must be covered"
+        },
+        {
+         "ar": "دخول الوقت",
+         "en": "The time having begun"
+        },
+        {
+         "ar": "استقبال القبلة",
+         "en": "Facing the qiblah"
+        },
+        {
+         "ar": "النية، ومحلها القلب",
+         "en": "The intention, and its place is the heart"
+        }
+       ],
+       "ref": {
+        "ar": "محمد بن عبد الوهاب، شروط الصلاة، ص ٢٧-٣١",
+        "en": "Ibn Abd al-Wahhab, Conditions of Prayer, p. 27-31"
+       },
+       "src": [
+        239,
+        27,
+        31
+       ]
+      },
+      {
+       "k": "ayah",
+       "id": "a7-31p"
+      },
+      {
+       "k": "ayah",
+       "id": "a2-144p"
+      },
+      {
+       "k": "hadith",
+       "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+       "en": "Deeds are by intentions, and each person has what he intended",
+       "ref": {
+        "ar": "صحيح البخاري ١",
+        "en": "Sahih al-Bukhari 1"
+       },
+       "src": [
+        735,
+        13
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الأركان الأربعة عشر",
+       "en": "The fourteen pillars"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "القيام مع القدرة",
+         "en": "Standing, if you are able"
+        },
+        {
+         "ar": "تكبيرة الإحرام",
+         "en": "The opening takbir"
+        },
+        {
+         "ar": "قراءة الفاتحة",
+         "en": "Reciting al-Fatihah"
+        },
+        {
+         "ar": "الركوع",
+         "en": "Bowing"
+        },
+        {
+         "ar": "الرفع منه",
+         "en": "Rising from it"
+        },
+        {
+         "ar": "السجود على الأعضاء السبعة",
+         "en": "Prostrating on the seven parts"
+        },
+        {
+         "ar": "الاعتدال منه",
+         "en": "Rising from it"
+        },
+        {
+         "ar": "الجلسة بين السجدتين",
+         "en": "Sitting between the two prostrations"
+        },
+        {
+         "ar": "الطمأنينة في جميع الأركان",
+         "en": "Stillness in every pillar"
+        },
+        {
+         "ar": "الترتيب",
+         "en": "Keeping the order"
+        },
+        {
+         "ar": "التشهد الأخير",
+         "en": "The final tashahhud"
+        },
+        {
+         "ar": "الجلوس له",
+         "en": "Sitting for it"
+        },
+        {
+         "ar": "الصلاة على النبي ﷺ",
+         "en": "Sending prayers on the Prophet ﷺ"
+        },
+        {
+         "ar": "التسليمتان",
+         "en": "The two salams"
+        }
+       ],
+       "ref": {
+        "ar": "محمد بن عبد الوهاب، شروط الصلاة، ص ٣١",
+        "en": "Ibn Abd al-Wahhab, Conditions of Prayer, p. 31"
+       },
+       "src": [
+        239,
+        31
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الواجبات الثمانية",
+       "en": "The eight obligations"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "كل التكبيرات غير تكبيرة الإحرام",
+         "en": "Every takbir other than the opening one"
+        },
+        {
+         "ar": "سبحان ربي العظيم في الركوع",
+         "en": "“Glory be to my Lord the Great” in bowing"
+        },
+        {
+         "ar": "سمع الله لمن حمده، للإمام والمنفرد",
+         "en": "“Allah hears the one who praises Him”, for the imam and one who prays alone"
+        },
+        {
+         "ar": "ربنا ولك الحمد، للكل",
+         "en": "“Our Lord, praise is Yours”, for everyone"
+        },
+        {
+         "ar": "سبحان ربي الأعلى في السجود",
+         "en": "“Glory be to my Lord the Most High” in prostration"
+        },
+        {
+         "ar": "رب اغفر لي بين السجدتين",
+         "en": "“My Lord, forgive me” between the two prostrations"
+        },
+        {
+         "ar": "التشهد الأول",
+         "en": "The first tashahhud"
+        },
+        {
+         "ar": "الجلوس له",
+         "en": "Sitting for it"
+        }
+       ],
+       "ref": {
+        "ar": "محمد بن عبد الوهاب، شروط الصلاة، ص ٣٨",
+        "en": "Ibn Abd al-Wahhab, Conditions of Prayer, p. 38"
+       },
+       "src": [
+        239,
+        38
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "العدد يختلف بين كتب المذهب. في عمدة الفقه (ص ٢٦) اثنا عشر ركنًا وسبعة واجبات، والصلاة على النبي ﷺ فيه واجب، والركن تسليمة واحدة. أدِّها كلها فتسلم من الخلاف.",
+       "en": "The count differs between books of the same school. ‘Umdat al-Fiqh (p. 26) has twelve pillars and seven obligations, with the prayers on the Prophet ﷺ as an obligation and one salam as the pillar. Do them all and you are safe from the difference."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "نسيت التشهد الأول. ما الذي يجبره؟",
+        "en": "You forgot the first tashahhud. What makes up for it?"
+       },
+       "o": [
+        {
+         "ar": "سجود السهو",
+         "en": "The prostration of forgetfulness"
+        },
+        {
+         "ar": "إعادة الوضوء",
+         "en": "Repeating wudu"
+        },
+        {
+         "ar": "لا شيء يجبره",
+         "en": "Nothing can"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "أين محل النية؟",
+        "en": "Where is the intention?"
+       },
+       "o": [
+        {
+         "ar": "القلب",
+         "en": "In the heart"
+        },
+        {
+         "ar": "اللسان",
+         "en": "On the tongue"
+        },
+        {
+         "ar": "اليد",
+         "en": "In the hand"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "title": {
+      "ar": "كيف تصلي",
+      "en": "How to pray"
+     },
+     "blocks": [
+      {
+       "k": "hadith",
+       "ar": "وَصَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي",
+       "en": "Pray as you have seen me pray",
+       "ref": {
+        "ar": "صحيح البخاري ٦٣١",
+        "en": "Sahih al-Bukhari 631"
+       },
+       "src": [
+        735,
+        1041
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "هذه صلاة من ركعتين كالفجر. اضغط الذكر لتقرأه كاملًا وتعرف متى يقال.",
+       "en": "This is a prayer of two rak‘ahs, such as Fajr. Tap a dhikr to read it in full."
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "قف مستقبل القبلة، وانظر إلى موضع سجودك",
+         "en": "Stand facing the qiblah and look at the place of your prostration"
+        },
+        {
+         "ar": "قل: الله أكبر، وارفع يديك حذو منكبيك أو أذنيك",
+         "en": "Say Allahu akbar and raise your hands level with your shoulders or ears"
+        },
+        {
+         "ar": "اقرأ دعاء الاستفتاح سرًا",
+         "en": "Say the opening dua quietly",
+         "say": [
+          "subhanaka"
+         ]
+        },
+        {
+         "ar": "استعذ بالله، ثم بسمل سرًا",
+         "en": "Seek refuge in Allah, then say the basmala quietly"
+        },
+        {
+         "ar": "اقرأ الفاتحة، ثم سورة",
+         "en": "Recite al-Fatihah, then a surah"
+        },
+        {
+         "ar": "كبّر واركع: يداك على ركبتيك وظهرك ممدود، وقل ذكر الركوع ثلاثًا",
+         "en": "Say the takbir and bow with your hands on your knees and your back straight, and say the dhikr three times",
+         "say": [
+          "ruku"
+         ]
+        },
+        {
+         "ar": "ارفع قائلًا: سمع الله لمن حمده، رافعًا يديك، ثم احمد ربك",
+         "en": "Rise saying “Allah hears the one who praises Him”, raising your hands, then praise your Lord",
+         "say": [
+          "mil"
+         ]
+        },
+        {
+         "ar": "كبّر واسجد على سبعة أعضاء، وقل ذكر السجود ثلاثًا",
+         "en": "Say the takbir and prostrate on seven parts, and say the dhikr three times",
+         "say": [
+          "sujud"
+         ]
+        },
+        {
+         "ar": "كبّر واجلس على رجلك اليسرى وانصب اليمنى، واستغفر",
+         "en": "Say the takbir, sit on your left foot with the right upright, and ask forgiveness",
+         "say": [
+          "rabbighfir"
+         ]
+        },
+        {
+         "ar": "كبّر واسجد الثانية كالأولى",
+         "en": "Say the takbir and prostrate a second time like the first"
+        },
+        {
+         "ar": "كبّر وقم للركعة الثانية، وافعل كالأولى بلا استفتاح",
+         "en": "Say the takbir, stand for the second rak‘ah and do as in the first, without the opening dua"
+        },
+        {
+         "ar": "اجلس للتشهد وأشر بالسبابة",
+         "en": "Sit for the tashahhud and point with your index finger",
+         "say": [
+          "tashahhud"
+         ]
+        },
+        {
+         "ar": "صلِّ على النبي ﷺ",
+         "en": "Send prayers on the Prophet ﷺ",
+         "say": [
+          "ibrahimiyya"
+         ]
+        },
+        {
+         "ar": "استعذ بالله من أربع",
+         "en": "Seek refuge in Allah from four things",
+         "say": [
+          "four-refuge"
+         ]
+        },
+        {
+         "ar": "سلّم عن يمينك ثم عن يسارك: السلام عليكم ورحمة الله",
+         "en": "Give salam to your right, then your left: peace be upon you and the mercy of Allah"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٤-٢٥",
+        "en": "‘Umdat al-Fiqh, p. 24-25"
+       },
+       "src": [
+        11315,
+        23,
+        24
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "إن كانت ثلاثًا أو أربعًا",
+       "en": "If it has three or four rak‘ahs"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "بعد الركعتين اجلس للتشهد الأول ثم قم",
+         "en": "After two rak‘ahs sit for the first tashahhud, then stand"
+        },
+        {
+         "ar": "اقرأ في الباقي الفاتحة وحدها",
+         "en": "Recite only al-Fatihah in the rest"
+        },
+        {
+         "ar": "في الجلوس الأخير تورّك: أخرج رجلك اليسرى من تحتك واجلس على الأرض",
+         "en": "In the last sitting, bring your left foot out from under you and sit on the ground"
+        },
+        {
+         "ar": "الجهر للإمام في الفجر وأول ركعتين من المغرب والعشاء",
+         "en": "The imam recites aloud in Fajr and the first two rak‘ahs of Maghrib and Isha"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٥",
+        "en": "‘Umdat al-Fiqh, p. 25"
+       },
+       "src": [
+        11315,
+        24
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ، عَلَى الْجَبْهَةِ - وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ - وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ، وَأَطْرَافِ الْقَدَمَيْنِ",
+       "en": "I was commanded to prostrate on seven bones: the forehead (and he pointed to his nose), the two hands, the two knees and the tips of the feet",
+       "ref": {
+        "ar": "صحيح البخاري ٨١٢",
+        "en": "Sahih al-Bukhari 812"
+       },
+       "src": [
+        735,
+        1332
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "لا تستعجل",
+       "en": "Do not rush"
+      },
+      {
+       "k": "hadith",
+       "ar": "إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا، وَافْعَلْ ذَلِكَ فِي صَلَاتِكَ كُلِّهَا",
+       "en": "To the man who prayed too fast: when you stand to pray, say the takbir, then recite what is easy for you of the Quran. Then bow until you are at rest bowing, then rise until you stand straight, then prostrate until you are at rest prostrating, then rise until you are at rest sitting. Do this in all of your prayer",
+       "ref": {
+        "ar": "صحيح البخاري ٧٥٧",
+        "en": "Sahih al-Bukhari 757"
+       },
+       "src": [
+        735,
+        1240
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "موضع اليدين في القيام: تحت السرة في عمدة الفقه (ص ٢٤)، وعند غيره على الصدر. وكذلك أول ما يصل الأرض في السجود: الركبتان أم اليدان. الأمر واسع والصلاة صحيحة.",
+       "en": "Where the hands rest while standing: below the navel in ‘Umdat al-Fiqh (p. 24), on the chest according to others. Scholars also differ on whether the knees or the hands reach the ground first. There is room in this and the prayer is valid."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما أول ما تقوله في الصلاة؟",
+        "en": "What do you say first in prayer?"
+       },
+       "o": [
+        {
+         "ar": "الله أكبر",
+         "en": "Allahu akbar"
+        },
+        {
+         "ar": "سبحان ربي العظيم",
+         "en": "Glory be to my Lord the Great"
+        },
+        {
+         "ar": "السلام عليكم",
+         "en": "Peace be upon you"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "لماذا أمر النبي ﷺ الرجل أن يعيد صلاته؟",
+        "en": "Why did the Prophet ﷺ tell the man to pray again?"
+       },
+       "o": [
+        {
+         "ar": "لأنه لم يطمئن",
+         "en": "He was not still in it"
+        },
+        {
+         "ar": "لأنه أطال",
+         "en": "He made it long"
+        },
+        {
+         "ar": "لأنه جهر",
+         "en": "He recited aloud"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "title": {
+      "ar": "إذا أخطأت: سجود السهو",
+      "en": "If you slip: sujud al-sahw"
+     },
+     "blocks": [
+      {
+       "k": "table",
+       "cols": [
+        {
+         "ar": "ماذا حدث؟",
+         "en": "What happened?"
+        },
+        {
+         "ar": "ماذا تفعل؟",
+         "en": "What do you do?"
+        }
+       ],
+       "rows": [
+        [
+         {
+          "ar": "زدت ركعة أو ركنًا ناسيًا",
+          "en": "You added a rak‘ah or a pillar by mistake"
+         },
+         {
+          "ar": "اجلس فور ما تتذكر، واسجد للسهو",
+          "en": "Sit as soon as you remember, and prostrate for it"
+         }
+        ],
+        [
+         {
+          "ar": "سلّمت قبل أن تكمل",
+          "en": "You gave salam too early"
+         },
+         {
+          "ar": "أكمل ما بقي ثم اسجد بعد السلام",
+          "en": "Complete what is left, then prostrate after the salam"
+         }
+        ],
+        [
+         {
+          "ar": "نسيت التشهد الأول ولم تنتصب قائمًا",
+          "en": "You forgot the first tashahhud and are not yet upright"
+         },
+         {
+          "ar": "ارجع واجلس له",
+          "en": "Go back and sit for it"
+         }
+        ],
+        [
+         {
+          "ar": "نسيته واستويت قائمًا",
+          "en": "You forgot it and are already standing"
+         },
+         {
+          "ar": "لا ترجع، واسجد للسهو",
+          "en": "Do not go back. Prostrate for it"
+         }
+        ],
+        [
+         {
+          "ar": "نسيت ركنًا وتذكرته قبل قراءة الركعة التالية",
+          "en": "You forgot a pillar and remember before reciting in the next rak‘ah"
+         },
+         {
+          "ar": "ارجع وائت به وبما بعده",
+          "en": "Go back and do it and what follows it"
+         }
+        ],
+        [
+         {
+          "ar": "تذكرت الركن بعد بدء القراءة",
+          "en": "You remember the pillar after you began reciting"
+         },
+         {
+          "ar": "بطلت تلك الركعة، فائت ببدلها",
+          "en": "That rak‘ah does not count. Pray another in its place"
+         }
+        ],
+        [
+         {
+          "ar": "شككت في عدد الركعات",
+          "en": "You are unsure how many you prayed"
+         },
+         {
+          "ar": "ابنِ على الأقل، واسجد للسهو",
+          "en": "Go by the lower number, and prostrate for it"
+         }
+        ]
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٦-٢٧",
+        "en": "‘Umdat al-Fiqh, p. 26-27"
+       },
+       "src": [
+        11315,
+        26,
+        27
+       ]
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "سجود السهو سجدتان، قبل السلام في الغالب",
+         "en": "It is two prostrations, usually before the salam"
+        },
+        {
+         "ar": "إن سها الإمام فسجد فاسجد معه",
+         "en": "If the imam slips and prostrates, prostrate with him"
+        },
+        {
+         "ar": "لتنبيه الإمام: التسبيح للرجال والتصفيق للنساء",
+         "en": "To alert the imam, men say subhanallah and women clap"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٧",
+        "en": "‘Umdat al-Fiqh, p. 27"
+       },
+       "src": [
+        11315,
+        27
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "هل صليت ثلاثًا أم أربعًا؟ لست متأكدًا.",
+        "en": "Did you pray three or four? You are not sure."
+       },
+       "o": [
+        {
+         "ar": "أحسبها ثلاثًا وأكمل",
+         "en": "Count three and go on"
+        },
+        {
+         "ar": "أحسبها أربعًا",
+         "en": "Count four"
+        },
+        {
+         "ar": "أقطع الصلاة",
+         "en": "Stop praying"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p9",
+     "title": {
+      "ar": "الجماعة والجمعة",
+      "en": "Praying together and Jumu‘ah"
+     },
+     "blocks": [
+      {
+       "k": "hadith",
+       "ar": "صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً",
+       "en": "Prayer in congregation is better than prayer alone by twenty-seven degrees",
+       "ref": {
+        "ar": "صحيح البخاري ٦٤٥",
+        "en": "Sahih al-Bukhari 645"
+       },
+       "src": [
+        735,
+        1069
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الأذان والمشي",
+       "en": "The adhan and the walk"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "ردّد مع المؤذن",
+         "en": "Repeat after the caller",
+         "say": [
+          "adhan-repeat"
+         ]
+        },
+        {
+         "ar": "ثم قل دعاء الأذان",
+         "en": "Then say the dua after the adhan",
+         "say": [
+          "adhan-dua"
+         ]
+        },
+        {
+         "ar": "امشِ بهدوء ولا تركض، ولو سمعت الإقامة",
+         "en": "Walk calmly and do not run, even if you hear the iqamah"
+        },
+        {
+         "ar": "ادخل المسجد باليمنى مع دعائه",
+         "en": "Enter the mosque with your right foot and its dua",
+         "say": [
+          "mosque-in"
+         ]
+        },
+        {
+         "ar": "واخرج باليسرى",
+         "en": "Leave with your left foot",
+         "say": [
+          "mosque-out"
+         ]
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٢-٢٤",
+        "en": "‘Umdat al-Fiqh, p. 22-24"
+       },
+       "src": [
+        11315,
+        18,
+        22
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "في الصف",
+       "en": "In the row"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "إن كنت وحدك مع الإمام فقف عن يمينه، وإن كنتم جماعة فخلفه",
+         "en": "If you are alone with the imam, stand to his right. If you are a group, stand behind him"
+        },
+        {
+         "ar": "من أدرك الركوع أدرك الركعة",
+         "en": "Whoever catches the bowing has caught the rak‘ah"
+        },
+        {
+         "ar": "أكمل ما فاتك بعد سلام الإمام",
+         "en": "Complete what you missed after the imam’s salam"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٤-٢٩",
+        "en": "‘Umdat al-Fiqh, p. 24-29"
+       },
+       "src": [
+        11315,
+        22,
+        32
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الجمعة",
+       "en": "Jumu‘ah"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "ركعتان بعد خطبتين، وتجب على الرجل المقيم",
+         "en": "Two rak‘ahs after two sermons, required of resident men"
+        },
+        {
+         "ar": "لا تجب على المرأة والمسافر والمريض، وإن حضروها أجزأتهم",
+         "en": "Not required of women, travellers or the sick. If they attend, it counts for them"
+        },
+        {
+         "ar": "اغتسل والبس النظيف وتطيب وبكّر",
+         "en": "Bathe, wear clean clothes, put on scent and go early"
+        },
+        {
+         "ar": "إن دخلت والإمام يخطب فصلِّ ركعتين خفيفتين ثم اجلس",
+         "en": "If you enter during the sermon, pray two short rak‘ahs, then sit"
+        },
+        {
+         "ar": "لا تتكلم أثناء الخطبة",
+         "en": "Do not talk during the sermon"
+        },
+        {
+         "ar": "من أدرك ركعة أتمها جمعة، ومن أدرك أقل صلاها ظهرًا",
+         "en": "Whoever catches one rak‘ah completes it as Jumu‘ah. Whoever catches less prays Dhuhr"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٣٠-٣١",
+        "en": "‘Umdat al-Fiqh, p. 30-31"
+       },
+       "src": [
+        11315,
+        36,
+        37
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "سمعت الإقامة وأنت في الطريق. ماذا تفعل؟",
+        "en": "You hear the iqamah on your way. What do you do?"
+       },
+       "o": [
+        {
+         "ar": "أمشي بهدوء",
+         "en": "Walk calmly"
+        },
+        {
+         "ar": "أركض",
+         "en": "Run"
+        },
+        {
+         "ar": "أرجع إلى البيت",
+         "en": "Go home"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "بمَ تدرك الركعة مع الإمام؟",
+        "en": "What do you need to catch to count the rak‘ah?"
+       },
+       "o": [
+        {
+         "ar": "الركوع",
+         "en": "The bowing"
+        },
+        {
+         "ar": "السجود",
+         "en": "The prostration"
+        },
+        {
+         "ar": "التشهد",
+         "en": "The tashahhud"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p10",
+     "title": {
+      "ar": "السنن والوتر والعيد",
+      "en": "Sunnah prayers, witr and Eid"
+     },
+     "blocks": [
+      {
+       "k": "table",
+       "cols": [
+        {
+         "ar": "الصلاة",
+         "en": "Prayer"
+        },
+        {
+         "ar": "السنن الراتبة",
+         "en": "Regular sunnahs"
+        }
+       ],
+       "rows": [
+        [
+         {
+          "ar": "الفجر",
+          "en": "Fajr"
+         },
+         {
+          "ar": "ركعتان قبلها، وهما آكدها",
+          "en": "2 before, the most stressed"
+         }
+        ],
+        [
+         {
+          "ar": "الظهر",
+          "en": "Dhuhr"
+         },
+         {
+          "ar": "ركعتان قبلها وركعتان بعدها",
+          "en": "2 before and 2 after"
+         }
+        ],
+        [
+         {
+          "ar": "المغرب",
+          "en": "Maghrib"
+         },
+         {
+          "ar": "ركعتان بعدها",
+          "en": "2 after"
+         }
+        ],
+        [
+         {
+          "ar": "العشاء",
+          "en": "Isha"
+         },
+         {
+          "ar": "ركعتان بعدها",
+          "en": "2 after"
+         }
+        ]
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٧",
+        "en": "‘Umdat al-Fiqh, p. 27"
+       },
+       "src": [
+        11315,
+        28
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الوتر",
+       "en": "Witr"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "وقته من العشاء إلى الفجر",
+         "en": "Its time is from Isha until Fajr"
+        },
+        {
+         "ar": "أقله ركعة، وأدنى الكمال ثلاث",
+         "en": "At least one rak‘ah, and three is the least complete form"
+        },
+        {
+         "ar": "دعاء القنوت في الركعة الأخيرة",
+         "en": "The qunut dua in the last rak‘ah",
+         "say": [
+          "qunut"
+         ]
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٧",
+        "en": "‘Umdat al-Fiqh, p. 27"
+       },
+       "src": [
+        11315,
+        28
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "التراويح والعيد",
+       "en": "Tarawih and Eid"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "التراويح في ليالي رمضان، جماعة",
+         "en": "Tarawih is prayed in the nights of Ramadan, in congregation"
+        },
+        {
+         "ar": "صلاة العيد ركعتان: سبع تكبيرات في الأولى مع تكبيرة الإحرام، وخمس في الثانية سوى تكبيرة القيام",
+         "en": "Eid prayer is two rak‘ahs: seven takbirs in the first with the opening one, and five in the second besides the takbir of standing"
+        },
+        {
+         "ar": "كُل قبل صلاة عيد الفطر",
+         "en": "Eat before the Eid al-Fitr prayer"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٧-٣١",
+        "en": "‘Umdat al-Fiqh, p. 27-31"
+       },
+       "src": [
+        11315,
+        28,
+        38
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "عدد التراويح في عمدة الفقه عشرون ركعة، ومن العلماء من يختار إحدى عشرة. صلِّ مع إمامك حتى ينصرف.",
+       "en": "‘Umdat al-Fiqh gives twenty rak‘ahs for tarawih, and some scholars choose eleven. Pray with your imam until he finishes."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما آكد السنن الراتبة؟",
+        "en": "Which regular sunnah is the most stressed?"
+       },
+       "o": [
+        {
+         "ar": "ركعتا الفجر",
+         "en": "The two before Fajr"
+        },
+        {
+         "ar": "ركعتا العشاء",
+         "en": "The two after Isha"
+        },
+        {
+         "ar": "ركعتا المغرب",
+         "en": "The two after Maghrib"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p11",
+     "title": {
+      "ar": "المسافر والمريض",
+      "en": "Travel and illness"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a4-101p"
+      },
+      {
+       "k": "hadith",
+       "ar": "صَدَقَةٌ تَصَدَّقَ اللهُ بِهَا عَلَيْكُمْ، فَاقْبَلُوا صَدَقَتَهُ",
+       "en": "It is a gift that Allah has given you, so accept His gift",
+       "ref": {
+        "ar": "صحيح مسلم ٦٨٦",
+        "en": "Sahih Muslim 686"
+       },
+       "src": [
+        711,
+        1850
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "في السفر",
+       "en": "On a journey"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "اقصر الظهر والعصر والعشاء إلى ركعتين",
+         "en": "Shorten Dhuhr, Asr and Isha to two rak‘ahs"
+        },
+        {
+         "ar": "لا يُقصر الفجر ولا المغرب",
+         "en": "Fajr and Maghrib are not shortened"
+        },
+        {
+         "ar": "إن صليت خلف مقيم فأتم معه",
+         "en": "If you pray behind a resident, complete it with him"
+        },
+        {
+         "ar": "لك أن تجمع الظهر مع العصر، والمغرب مع العشاء",
+         "en": "You may combine Dhuhr with Asr, and Maghrib with Isha"
+        },
+        {
+         "ar": "المسافة في المذهب ستة عشر فرسخًا، وتقدّر بنحو ثمانين كيلومترًا",
+         "en": "The distance in this school is sixteen farsakhs, often estimated at about eighty kilometres"
+        },
+        {
+         "ar": "إن نويت الإقامة أكثر من إحدى وعشرين صلاة، أي نحو أربعة أيام، فأتم",
+         "en": "If you intend to stay for more than twenty-one prayers, about four days, pray in full"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٩-٣٠",
+        "en": "‘Umdat al-Fiqh, p. 29-30"
+       },
+       "src": [
+        11315,
+        33,
+        34
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "في المرض",
+       "en": "When you are ill"
+      },
+      {
+       "k": "hadith",
+       "ar": "صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ",
+       "en": "Pray standing. If you are not able, then sitting. If you are not able, then on your side",
+       "ref": {
+        "ar": "صحيح البخاري ١١١٧",
+        "en": "Sahih al-Bukhari 1117"
+       },
+       "src": [
+        735,
+        1822
+       ]
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "إن عجزت عن الركوع والسجود فأومئ برأسك",
+         "en": "If you cannot bow and prostrate, gesture with your head"
+        },
+        {
+         "ar": "إن شق عليك كل فرض في وقته فلك الجمع",
+         "en": "If praying each on time is hard for you, you may combine"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٢٩",
+        "en": "‘Umdat al-Fiqh, p. 29"
+       },
+       "src": [
+        11315,
+        33
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "مسافة القصر ومدة الإقامة مما اختلف فيه العلماء. هذا قول عمدة الفقه.",
+       "en": "Scholars differ on the distance and the length of stay. This is the view in ‘Umdat al-Fiqh."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم ركعة العشاء في السفر؟",
+        "en": "How many rak‘ahs is Isha on a journey?"
+       },
+       "o": [
+        {
+         "ar": "ركعتان",
+         "en": "Two"
+        },
+        {
+         "ar": "أربع",
+         "en": "Four"
+        },
+        {
+         "ar": "ركعة",
+         "en": "One"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "أي هذه لا تُقصر؟",
+        "en": "Which of these is not shortened?"
+       },
+       "o": [
+        {
+         "ar": "المغرب",
+         "en": "Maghrib"
+        },
+        {
+         "ar": "الظهر",
+         "en": "Dhuhr"
+        },
+        {
+         "ar": "العصر",
+         "en": "Asr"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zakah",
+   "title": {
+    "ar": "الزكاة",
+    "en": "Zakah"
+   },
+   "sub": {
+    "ar": "ما تجب فيه ولمن، مع الحاسبة",
+    "en": "What it is due on, who receives it, and the calculator"
+   },
+   "lessons": [
+    {
+     "id": "z1",
+     "title": {
+      "ar": "معنى الزكاة وحكمها",
+      "en": "What zakah is"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a9-103p"
+      },
+      {
+       "k": "ayah",
+       "id": "a98-5"
+      },
+      {
+       "k": "hadith",
+       "ar": "أَنَّ اللَّهَ افْتَرَضَ عَلَيْهِمْ صَدَقَةً فِي أَمْوَالِهِمْ، تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ وَتُرَدُّ عَلَى فُقَرَائِهِمْ",
+       "en": "Allah has made a charity obligatory on them from their wealth, taken from their rich and given back to their poor",
+       "ref": {
+        "ar": "صحيح البخاري ١٣٩٥",
+        "en": "Sahih al-Bukhari 1395"
+       },
+       "src": [
+        735,
+        2265
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "متى تجب؟",
+       "en": "When is it due?"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "على كل مسلم يملك النصاب ملكًا تامًا، والنصاب أقل قدر تجب فيه",
+         "en": "On every Muslim who fully owns the nisab, the least amount on which zakah is due"
+        },
+        {
+         "ar": "بعد أن تمر على المال سنة هجرية كاملة",
+         "en": "After a full lunar year has passed over the wealth"
+        },
+        {
+         "ar": "إلا الزروع فعند الحصاد، وربح التجارة فيتبع سنة أصله",
+         "en": "Except crops, which are due at harvest, and trade profit, which follows the year of its capital"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٣٥",
+        "en": "‘Umdat al-Fiqh, p. 35"
+       },
+       "src": [
+        11315,
+        42
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "مال الصغير: اختلف فيه العلماء، ورجّح ابن عثيمين أن الزكاة تجب فيه إذا بلغ النصاب، ويخرجها وليه. فإن كان لك مال مدخر فاسأل والديك عنه.",
+       "en": "A young person’s own wealth: scholars differ. Ibn Uthaymin held that zakah is due on it when it reaches the nisab, and the guardian pays it. If you have savings, ask your parents about them.",
+       "ref": {
+        "ar": "ابن عثيمين، فتاوى أركان الإسلام، ص ٤٢٣",
+        "en": "Ibn Uthaymin, Fatawa Arkan al-Islam, p. 423"
+       },
+       "src": [
+        9924,
+        415
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "من له راتب أو مصروف يدخره كل شهر: الأسهل أن يختار يومًا هجريًا واحدًا في السنة، ويزكي كل ما عنده فيه.",
+       "en": "For a salary or allowance saved each month, the easiest way is to choose one lunar date a year and pay zakah on everything you have on that day.",
+       "ref": {
+        "ar": "ابن عثيمين، فتاوى أركان الإسلام، ص ٤٢٢",
+        "en": "Ibn Uthaymin, Fatawa Arkan al-Islam, p. 422"
+       },
+       "src": [
+        9924,
+        414
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما النصاب؟",
+        "en": "What is the nisab?"
+       },
+       "o": [
+        {
+         "ar": "أقل مال تجب فيه الزكاة",
+         "en": "The least wealth on which zakah is due"
+        },
+        {
+         "ar": "اسم شهر",
+         "en": "The name of a month"
+        },
+        {
+         "ar": "مقدار ما تخرجه",
+         "en": "The amount you pay"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "title": {
+      "ar": "أموال الزكاة ومقاديرها",
+      "en": "What is zakatable, and how much"
+     },
+     "blocks": [
+      {
+       "k": "table",
+       "cols": [
+        {
+         "ar": "المال",
+         "en": "Wealth"
+        },
+        {
+         "ar": "النصاب",
+         "en": "Nisab"
+        },
+        {
+         "ar": "الواجب",
+         "en": "Due"
+        }
+       ],
+       "rows": [
+        [
+         {
+          "ar": "الذهب",
+          "en": "Gold"
+         },
+         {
+          "ar": "٢٠ مثقالًا، نحو ٨٥ جرامًا",
+          "en": "20 mithqals, about 85 g"
+         },
+         {
+          "ar": "ربع العشر، ٢٫٥٪",
+          "en": "2.5%"
+         }
+        ],
+        [
+         {
+          "ar": "الفضة",
+          "en": "Silver"
+         },
+         {
+          "ar": "٢٠٠ درهم، نحو ٥٩٥ جرامًا",
+          "en": "200 dirhams, about 595 g"
+         },
+         {
+          "ar": "ربع العشر، ٢٫٥٪",
+          "en": "2.5%"
+         }
+        ],
+        [
+         {
+          "ar": "عروض التجارة",
+          "en": "Trade goods"
+         },
+         {
+          "ar": "قيمة أقل النصابين",
+          "en": "Value of the lower of the two"
+         },
+         {
+          "ar": "٢٫٥٪ من قيمتها",
+          "en": "2.5% of value"
+         }
+        ],
+        [
+         {
+          "ar": "الحبوب والثمار",
+          "en": "Grain and dates"
+         },
+         {
+          "ar": "خمسة أوسق",
+          "en": "Five awsuq"
+         },
+         {
+          "ar": "العشر، أو نصفه إن سُقيت بكلفة",
+          "en": "10%, or 5% if watered at a cost"
+         }
+        ],
+        [
+         {
+          "ar": "الغنم السائمة",
+          "en": "Grazing sheep and goats"
+         },
+         {
+          "ar": "٤٠",
+          "en": "40"
+         },
+         {
+          "ar": "شاة",
+          "en": "One sheep"
+         }
+        ],
+        [
+         {
+          "ar": "البقر السائمة",
+          "en": "Grazing cattle"
+         },
+         {
+          "ar": "٣٠",
+          "en": "30"
+         },
+         {
+          "ar": "تبيع له سنة",
+          "en": "A one-year-old calf"
+         }
+        ],
+        [
+         {
+          "ar": "الإبل السائمة",
+          "en": "Grazing camels"
+         },
+         {
+          "ar": "٥",
+          "en": "5"
+         },
+         {
+          "ar": "شاة",
+          "en": "One sheep"
+         }
+        ]
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٣٥-٣٨",
+        "en": "‘Umdat al-Fiqh, p. 35-38"
+       },
+       "src": [
+        11315,
+        43,
+        44,
+        45,
+        46,
+        48
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "وزن الذهب والفضة بالجرامات من حساب ابن عثيمين.",
+       "en": "The gram weights of gold and silver are Ibn Uthaymin’s calculation.",
+       "ref": {
+        "ar": "ابن عثيمين، رسالة في زكاة الحلي، ص ٢٦",
+        "en": "Ibn Uthaymin, Risalah fi Zakat al-Huli, p. 26"
+       },
+       "src": [
+        11224,
+        24
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "الأوراق النقدية اليوم تقوم مقام الذهب والفضة، فتُحسب زكاتها كزكاتهما.",
+       "en": "Today’s banknotes stand in the place of gold and silver, so their zakah is worked out the same way."
+      },
+      {
+       "k": "head",
+       "ar": "ما لا زكاة فيه",
+       "en": "What has no zakah"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "ما تستعمله أنت: بيتك وسيارتك وأثاثك وهاتفك",
+         "en": "What you use yourself: your home, car, furniture and phone"
+        },
+        {
+         "ar": "العروض التي لم تنوِ بها التجارة",
+         "en": "Goods you did not intend for trade"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٣٨",
+        "en": "‘Umdat al-Fiqh, p. 38"
+       },
+       "src": [
+        11315,
+        48
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الذهب الذي يُلبس",
+       "en": "Gold that is worn"
+      },
+      {
+       "k": "diff",
+       "ar": "اختلف العلماء في حلي النساء المعد للبس. في عمدة الفقه (ص ٣٧): لا زكاة فيه. واختار ابن باز وابن عثيمين وجوبها إذا بلغ النصاب. اسأل من تثق بعلمه، والحاسبة تتيح لك الاختيارين.",
+       "en": "Scholars differ on women’s jewellery meant to be worn. ‘Umdat al-Fiqh (p. 37): no zakah on it. Ibn Baz and Ibn Uthaymin held it is due when it reaches the nisab. Ask someone whose knowledge you trust. The calculator allows both."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم زكاة النقود؟",
+        "en": "How much is the zakah on money?"
+       },
+       "o": [
+        {
+         "ar": "٢٫٥٪",
+         "en": "2.5%"
+        },
+        {
+         "ar": "١٠٪",
+         "en": "10%"
+        },
+        {
+         "ar": "٥٪",
+         "en": "5%"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "هل في السيارة التي تركبونها زكاة؟",
+        "en": "Is there zakah on the car you drive?"
+       },
+       "o": [
+        {
+         "ar": "لا",
+         "en": "No"
+        },
+        {
+         "ar": "نعم",
+         "en": "Yes"
+        },
+        {
+         "ar": "نصف الزكاة",
+         "en": "Half the zakah"
+        }
+       ]
+      }
+     ],
+     "go": "zakat"
+    },
+    {
+     "id": "z3",
+     "title": {
+      "ar": "لمن تُعطى؟",
+      "en": "Who receives it?"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a9-60"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الفقراء: لا يجدون كفايتهم ولا ما يقاربها",
+         "en": "The poor, who have little or nothing of what they need"
+        },
+        {
+         "ar": "المساكين: يجدون بعضها ولا تتم",
+         "en": "The needy, who have some but not enough"
+        },
+        {
+         "ar": "العاملون عليها",
+         "en": "Those who collect and manage it"
+        },
+        {
+         "ar": "المؤلفة قلوبهم",
+         "en": "Those whose hearts are to be won"
+        },
+        {
+         "ar": "في الرقاب: تحرير الرقيق",
+         "en": "Freeing slaves"
+        },
+        {
+         "ar": "الغارمون: من أثقلتهم الديون المباحة",
+         "en": "People burdened by permissible debt"
+        },
+        {
+         "ar": "في سبيل الله",
+         "en": "In the way of Allah"
+        },
+        {
+         "ar": "ابن السبيل: المسافر المنقطع، ولو كان غنيًا في بلده",
+         "en": "A stranded traveller, even if rich at home"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٣٩-٤٠",
+        "en": "‘Umdat al-Fiqh, p. 39-40"
+       },
+       "src": [
+        11315,
+        51,
+        52
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "لمن لا تُعطى؟",
+       "en": "Who may not receive it?"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الغني، والقوي القادر على الكسب",
+         "en": "Someone who is well off, or strong and able to earn"
+        },
+        {
+         "ar": "والداك وأجدادك، وأولادك وأولادهم",
+         "en": "Your parents and grandparents, your children and theirs"
+        },
+        {
+         "ar": "كل من تلزمك نفقته",
+         "en": "Anyone you are obliged to support"
+        },
+        {
+         "ar": "آل النبي ﷺ من بني هاشم",
+         "en": "The family of the Prophet ﷺ, Banu Hashim"
+        },
+        {
+         "ar": "غير المسلم، وتجوز له صدقة التطوع",
+         "en": "A non-Muslim, who may be given voluntary charity"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٠",
+        "en": "‘Umdat al-Fiqh, p. 40"
+       },
+       "src": [
+        11315,
+        53
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "ولا بد من نية عند الدفع، ولا تؤخرها عن وقتها إذا قدرت.",
+       "en": "You need the intention when you pay, and do not delay it once it is due and you are able."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "هل تعطي زكاتك لأمك؟",
+        "en": "Can you give your zakah to your mother?"
+       },
+       "o": [
+        {
+         "ar": "لا، نفقتها واجبة عليك إن احتاجت",
+         "en": "No, supporting her is already your duty if she is in need"
+        },
+        {
+         "ar": "نعم دائمًا",
+         "en": "Yes, always"
+        },
+        {
+         "ar": "نعم في رمضان فقط",
+         "en": "Yes, only in Ramadan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "title": {
+      "ar": "زكاة الفطر",
+      "en": "Zakat al-fitr"
+     },
+     "blocks": [
+      {
+       "k": "hadith",
+       "ar": "فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ، صَاعًا مِنْ تَمْرٍ أَوْ صَاعًا مِنْ شَعِيرٍ، عَلَى الْعَبْدِ وَالْحُرِّ، وَالذَّكَرِ وَالْأُنْثَى، وَالصَّغِيرِ وَالْكَبِيرِ، مِنَ الْمُسْلِمِينَ، وَأَمَرَ بِهَا أَنْ تُؤَدَّى قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلَاةِ",
+       "en": "The Messenger of Allah ﷺ made zakat al-fitr obligatory, one sa‘ of dates or one sa‘ of barley, on the slave and the free, male and female, young and old among the Muslims. He ordered that it be given before people go out to the prayer",
+       "ref": {
+        "ar": "صحيح البخاري ١٥٠٣",
+        "en": "Sahih al-Bukhari 1503"
+       },
+       "src": [
+        735,
+        2436
+       ]
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "تجب على كل مسلم عنده ما يزيد على قوته وقوت أهله ليلة العيد ويومه",
+         "en": "Due from every Muslim who has more than the food he and his family need for the night and day of Eid"
+        },
+        {
+         "ar": "يخرجها عن نفسه وعمن تلزمه نفقته",
+         "en": "He gives it for himself and for those he must support"
+        },
+        {
+         "ar": "مقدارها صاع من قوت البلد عن كل شخص",
+         "en": "One sa‘ of the local staple food for each person"
+        },
+        {
+         "ar": "الأفضل صباح العيد قبل الصلاة، ويجوز قبله بيوم أو يومين",
+         "en": "Best on the morning of Eid before the prayer. A day or two earlier is allowed"
+        },
+        {
+         "ar": "لا تؤخرها عن يوم العيد",
+         "en": "Do not delay it past the day of Eid"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٣٨",
+        "en": "‘Umdat al-Fiqh, p. 38"
+       },
+       "src": [
+        11315,
+        49
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "قدّر ابن عثيمين الصاع بكيلوين وأربعين جرامًا من البر الجيد، ويختلف الوزن باختلاف الطعام.",
+       "en": "Ibn Uthaymin put the sa‘ at 2.04 kg of good wheat. The weight changes with the kind of food.",
+       "ref": {
+        "ar": "ابن عثيمين، فتاوى أركان الإسلام، ص ٤٢٩",
+        "en": "Ibn Uthaymin, Fatawa Arkan al-Islam, p. 429"
+       },
+       "src": [
+        9924,
+        421
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "متى أفضل وقت لزكاة الفطر؟",
+        "en": "When is the best time for zakat al-fitr?"
+       },
+       "o": [
+        {
+         "ar": "صباح العيد قبل الصلاة",
+         "en": "Eid morning before the prayer"
+        },
+        {
+         "ar": "بعد العيد بأسبوع",
+         "en": "A week after Eid"
+        },
+        {
+         "ar": "أول رمضان",
+         "en": "The start of Ramadan"
+        }
+       ]
+      }
+     ],
+     "go": "zakat"
+    }
+   ]
+  },
+  {
+   "id": "sawm",
+   "title": {
+    "ar": "الصيام",
+    "en": "Fasting"
+   },
+   "sub": {
+    "ar": "رمضان وأحكامه وسننه",
+    "en": "Ramadan, its rulings and sunnahs"
+   },
+   "lessons": [
+    {
+     "id": "f1",
+     "title": {
+      "ar": "فرض الصيام وفضله",
+      "en": "Fasting: its duty and virtue"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a2-183"
+      },
+      {
+       "k": "ayah",
+       "id": "a2-185"
+      },
+      {
+       "k": "hadith",
+       "ar": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+       "en": "Whoever fasts Ramadan out of faith and hoping for reward, his past sins are forgiven",
+       "ref": {
+        "ar": "صحيح البخاري ٣٨",
+        "en": "Sahih al-Bukhari 38"
+       },
+       "src": [
+        735,
+        79
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "الصِّيَامُ جُنَّةٌ، فَلَا يَرْفُثْ وَلَا يَجْهَلْ، وَإِنِ امْرُؤٌ قَاتَلَهُ أَوْ شَاتَمَهُ، فَلْيَقُلْ إِنِّي صَائِمٌ",
+       "en": "Fasting is a shield. So let him not speak indecently or act foolishly. If someone fights or insults him, let him say: I am fasting",
+       "ref": {
+        "ar": "صحيح البخاري ١٨٩٤",
+        "en": "Sahih al-Bukhari 1894"
+       },
+       "src": [
+        735,
+        3038
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "على من يجب؟",
+       "en": "Who must fast?"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "كل مسلم بالغ عاقل قادر",
+         "en": "Every Muslim who is of age, sane and able"
+        },
+        {
+         "ar": "ويُدرَّب عليه الصغير إذا أطاقه",
+         "en": "A child who can manage it is trained to fast"
+        },
+        {
+         "ar": "يبدأ برؤية الهلال أو بإتمام شعبان ثلاثين",
+         "en": "It begins when the new moon is seen, or when Sha‘ban completes thirty days",
+         "say": [
+          "crescent"
+         ]
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤١",
+        "en": "‘Umdat al-Fiqh, p. 41"
+       },
+       "src": [
+        11315,
+        54
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "إذا حال غيم دون رؤية الهلال ففي عمدة الفقه (ص ٤١) قول بالصوم احتياطًا. واليوم اتبع إعلان الجهة الرسمية في بلدك.",
+       "en": "When clouds hide the moon, ‘Umdat al-Fiqh (p. 41) has a view that one fasts to be safe. Today, follow the official announcement in your country."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "سبّك شخص وأنت صائم. ماذا تقول؟",
+        "en": "Someone insults you while you fast. What do you say?"
+       },
+       "o": [
+        {
+         "ar": "إني صائم",
+         "en": "I am fasting"
+        },
+        {
+         "ar": "أردّ بمثلها",
+         "en": "I answer in kind"
+        },
+        {
+         "ar": "أفطر",
+         "en": "I break my fast"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "title": {
+      "ar": "من يجوز له الفطر؟",
+      "en": "Who may break the fast?"
+     },
+     "blocks": [
+      {
+       "k": "table",
+       "cols": [
+        {
+         "ar": "من؟",
+         "en": "Who?"
+        },
+        {
+         "ar": "ماذا عليه؟",
+         "en": "What is due?"
+        }
+       ],
+       "rows": [
+        [
+         {
+          "ar": "المريض الذي يضره الصوم، والمسافر",
+          "en": "Someone ill whom fasting harms, and the traveller"
+         },
+         {
+          "ar": "يفطر ويقضي بعد رمضان",
+          "en": "Does not fast, and makes it up later"
+         }
+        ],
+        [
+         {
+          "ar": "الحائض والنفساء",
+          "en": "A woman in her period or postnatal bleeding"
+         },
+         {
+          "ar": "تفطر وجوبًا وتقضي",
+          "en": "Must not fast, and makes it up"
+         }
+        ],
+        [
+         {
+          "ar": "الحامل والمرضع إن خافتا على نفسيهما",
+          "en": "A pregnant or nursing woman who fears for herself"
+         },
+         {
+          "ar": "تقضي",
+          "en": "Makes it up"
+         }
+        ],
+        [
+         {
+          "ar": "الحامل والمرضع إن خافتا على الولد",
+          "en": "A pregnant or nursing woman who fears for the child"
+         },
+         {
+          "ar": "تقضي وتطعم عن كل يوم مسكينًا",
+          "en": "Makes it up and feeds a needy person for each day"
+         }
+        ],
+        [
+         {
+          "ar": "الكبير والمريض الذي لا يُرجى شفاؤه",
+          "en": "The very old, and one whose illness is not expected to heal"
+         },
+         {
+          "ar": "يطعم عن كل يوم مسكينًا",
+          "en": "Feeds a needy person for each day"
+         }
+        ]
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤١",
+        "en": "‘Umdat al-Fiqh, p. 41"
+       },
+       "src": [
+        11315,
+        55
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "إن كنت مريضًا أو تأخذ دواءً، أو كان الصوم يؤذي صحتك، فاسأل طبيبك وأهلك قبل أن تصوم. الرخصة من الله، وأخذها ليس نقصًا في إيمانك.",
+       "en": "If you are ill, take medicine, or fasting harms your health, ask your doctor and your family before you fast. The allowance is from Allah, and taking it does not make your faith any less."
+      },
+      {
+       "k": "head",
+       "ar": "القضاء",
+       "en": "Making it up"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "اقضِ قبل رمضان التالي",
+         "en": "Make it up before the next Ramadan"
+        },
+        {
+         "ar": "من أخّره بلا عذر حتى جاء رمضان آخر قضى وأطعم عن كل يوم مسكينًا",
+         "en": "Whoever delays without an excuse until another Ramadan makes it up and feeds a needy person for each day"
+        },
+        {
+         "ar": "ومن أخّره لعذر فعليه القضاء فقط",
+         "en": "Whoever delays with an excuse only makes it up"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٢",
+        "en": "‘Umdat al-Fiqh, p. 42"
+       },
+       "src": [
+        11315,
+        56
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "مرضت في رمضان وأضرّ بك الصوم. ماذا تفعل؟",
+        "en": "You fall ill in Ramadan and fasting harms you. What do you do?"
+       },
+       "o": [
+        {
+         "ar": "أفطر وأقضي",
+         "en": "I break the fast and make it up"
+        },
+        {
+         "ar": "أصوم رغم الضرر",
+         "en": "I fast despite the harm"
+        },
+        {
+         "ar": "لا شيء عليّ أبدًا",
+         "en": "Nothing is due from me"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f3",
+     "title": {
+      "ar": "ما يفسد الصيام",
+      "en": "What breaks the fast"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a2-187p"
+      },
+      {
+       "k": "head",
+       "ar": "يفسده إذا كنت عامدًا ذاكرًا",
+       "en": "It breaks if done on purpose while you remember"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الأكل والشرب، وما يصل إلى الجوف",
+         "en": "Eating, drinking and what reaches the inside of the body"
+        },
+        {
+         "ar": "تعمّد القيء",
+         "en": "Making yourself vomit"
+        },
+        {
+         "ar": "الجماع، وفيه كفارة مغلظة",
+         "en": "Marital relations, which also carry a heavy expiation"
+        },
+        {
+         "ar": "تعمّد ما يوجب الغسل",
+         "en": "Deliberately doing what makes ghusl necessary"
+        },
+        {
+         "ar": "الحجامة، وفيها خلاف بين العلماء",
+         "en": "Cupping, on which scholars differ"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤١-٤٢",
+        "en": "‘Umdat al-Fiqh, p. 41-42"
+       },
+       "src": [
+        11315,
+        55,
+        57
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "لا يفسده",
+       "en": "It does not break with"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الأكل أو الشرب نسيانًا",
+         "en": "Eating or drinking by forgetting"
+        },
+        {
+         "ar": "ما فعلته مكرهًا",
+         "en": "What you were forced to do"
+        },
+        {
+         "ar": "الاحتلام أثناء النوم",
+         "en": "A wet dream"
+        },
+        {
+         "ar": "القيء إذا غلبك",
+         "en": "Vomiting you could not help"
+        },
+        {
+         "ar": "غبار أو ذباب طار إلى حلقك",
+         "en": "Dust or a fly that flew into your throat"
+        },
+        {
+         "ar": "ماء سبق إلى حلقك من المضمضة",
+         "en": "Water that slipped down while rinsing"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٢",
+        "en": "‘Umdat al-Fiqh, p. 42"
+       },
+       "src": [
+        11315,
+        57
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "مَنْ نَسِيَ وَهُوَ صَائِمٌ فَأَكَلَ، أَوْ شَرِبَ، فَلْيُتِمَّ صَوْمَهُ فَإِنَّمَا أَطْعَمَهُ اللهُ وَسَقَاهُ",
+       "en": "Whoever forgets that he is fasting and eats or drinks, let him complete his fast. It was only Allah who fed him and gave him drink",
+       "ref": {
+        "ar": "صحيح مسلم ١١٥٥",
+        "en": "Sahih Muslim 1155"
+       },
+       "src": [
+        711,
+        3228
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "ومن أكل يظن الشمس غربت ثم تبين أنها لم تغرب قضى ذلك اليوم. تأكد من الوقت.",
+       "en": "Whoever eats thinking the sun has set, then learns that it had not, makes up that day. Check the time."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "شربت ماءً ناسيًا وأنت صائم. ما حكم صومك؟",
+        "en": "You drank water, forgetting you were fasting. Is your fast valid?"
+       },
+       "o": [
+        {
+         "ar": "صحيح، أكمله",
+         "en": "Yes, complete it"
+        },
+        {
+         "ar": "فسد وأقضيه",
+         "en": "No, I make it up"
+        },
+        {
+         "ar": "عليّ كفارة",
+         "en": "I owe an expiation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f4",
+     "title": {
+      "ar": "سنن الصيام وآدابه",
+      "en": "Sunnahs and manners of fasting"
+     },
+     "blocks": [
+      {
+       "k": "hadith",
+       "ar": "تَسَحَّرُوا، فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+       "en": "Eat suhur, for there is blessing in suhur",
+       "ref": {
+        "ar": "صحيح البخاري ١٩٢٣",
+        "en": "Sahih al-Bukhari 1923"
+       },
+       "src": [
+        735,
+        3084
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "لَا يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ",
+       "en": "People will remain upon good as long as they hasten to break the fast",
+       "ref": {
+        "ar": "صحيح البخاري ١٩٥٧",
+        "en": "Sahih al-Bukhari 1957"
+       },
+       "src": [
+        735,
+        3141
+       ]
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "قل دعاء الإفطار",
+         "en": "Say the dua for breaking the fast",
+         "say": [
+          "iftar"
+         ]
+        },
+        {
+         "ar": "ادعُ لمن أفطرت عنده",
+         "en": "Pray for the one who gave you iftar",
+         "say": [
+          "iftar-host"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "صم عن أذى الناس",
+       "en": "Fast from harming people"
+      },
+      {
+       "k": "hadith",
+       "ar": "مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ، فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ",
+       "en": "Whoever does not leave false speech and acting on it, Allah has no need of him leaving his food and drink",
+       "ref": {
+        "ar": "صحيح البخاري ١٩٠٣",
+        "en": "Sahih al-Bukhari 1903"
+       },
+       "src": [
+        735,
+        3053
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "صيام التطوع",
+       "en": "Voluntary fasts"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "ستة أيام من شوال",
+         "en": "Six days of Shawwal"
+        },
+        {
+         "ar": "يوم عرفة لغير الحاج",
+         "en": "The day of Arafah, for those not on hajj"
+        },
+        {
+         "ar": "يوم عاشوراء",
+         "en": "The day of Ashura"
+        },
+        {
+         "ar": "الاثنين والخميس",
+         "en": "Mondays and Thursdays"
+        },
+        {
+         "ar": "أيام البيض: ١٣ و١٤ و١٥ من كل شهر هجري",
+         "en": "The white days: the 13th, 14th and 15th of each lunar month"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٢",
+        "en": "‘Umdat al-Fiqh, p. 42"
+       },
+       "src": [
+        11315,
+        57,
+        58
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "مَنْ صَامَ رَمَضَانَ، ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ، كَانَ كَصِيَامِ الدَّهْرِ",
+       "en": "Whoever fasts Ramadan and then follows it with six days of Shawwal, it is like fasting the whole year",
+       "ref": {
+        "ar": "صحيح مسلم ١١٦٤",
+        "en": "Sahih Muslim 1164"
+       },
+       "src": [
+        711,
+        3277
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ، وَالسَّنَةَ الَّتِي بَعْدَهُ",
+       "en": "Fasting the day of Arafah: I hope that Allah will wipe away by it the year before it and the year after it",
+       "ref": {
+        "ar": "صحيح مسلم ١١٦٢",
+        "en": "Sahih Muslim 1162"
+       },
+       "src": [
+        711,
+        3262
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "ولا يُصام يوما العيد، ولا أيام التشريق إلا لحاج لم يجد الهدي. وفي التطوع أنت أمير نفسك: إن شئت أتممت وإن شئت أفطرت.",
+       "en": "The two days of Eid are not fasted, nor the three days after Eid al-Adha, except by a pilgrim who has no sacrifice. In a voluntary fast you are free to complete it or to stop."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما الأفضل عند الغروب؟",
+        "en": "What is best at sunset?"
+       },
+       "o": [
+        {
+         "ar": "تعجيل الفطر",
+         "en": "Break the fast without delay"
+        },
+        {
+         "ar": "تأخيره ساعة",
+         "en": "Delay it an hour"
+        },
+        {
+         "ar": "انتظار العشاء",
+         "en": "Wait until Isha"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f5",
+     "title": {
+      "ar": "ليلة القدر والاعتكاف",
+      "en": "Laylat al-Qadr and i‘tikaf"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a97-1-5"
+      },
+      {
+       "k": "hadith",
+       "ar": "مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+       "en": "Whoever stands in prayer on Laylat al-Qadr out of faith and hoping for reward, his past sins are forgiven",
+       "ref": {
+        "ar": "صحيح البخاري ١٩٠١",
+        "en": "Sahih al-Bukhari 1901"
+       },
+       "src": [
+        735,
+        3049
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ، مِنَ الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ",
+       "en": "Seek Laylat al-Qadr in the odd nights of the last ten of Ramadan",
+       "ref": {
+        "ar": "صحيح البخاري ٢٠١٧",
+        "en": "Sahih al-Bukhari 2017"
+       },
+       "src": [
+        735,
+        3228
+       ]
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الدعاء الذي علّمه النبي ﷺ لعائشة",
+         "en": "The dua the Prophet ﷺ taught Aishah",
+         "say": [
+          "qadr"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الاعتكاف",
+       "en": "I‘tikaf"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "لزوم المسجد لطاعة الله، وهو سنة",
+         "en": "Staying in the mosque to worship Allah. It is a sunnah"
+        },
+        {
+         "ar": "يكون في مسجد تقام فيه الجماعة",
+         "en": "It is done in a mosque where congregational prayer is held"
+        },
+        {
+         "ar": "لا يخرج المعتكف إلا لما لا بد منه",
+         "en": "One leaves only for what cannot be avoided"
+        },
+        {
+         "ar": "اشتغل بالقرآن والذكر والصلاة، واترك ما لا يعنيك",
+         "en": "Spend it in Quran, dhikr and prayer, and leave what does not concern you"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٣",
+        "en": "‘Umdat al-Fiqh, p. 43"
+       },
+       "src": [
+        11315,
+        60
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "استأذن أهلك ونسّق مع المسجد قبل أن تعتكف.",
+       "en": "Ask your family and arrange it with the mosque before you begin."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "أين تُلتمس ليلة القدر؟",
+        "en": "Where do you look for Laylat al-Qadr?"
+       },
+       "o": [
+        {
+         "ar": "الليالي الوتر من العشر الأواخر",
+         "en": "The odd nights of the last ten"
+        },
+        {
+         "ar": "أول ليلة من رمضان",
+         "en": "The first night of Ramadan"
+        },
+        {
+         "ar": "ليلة العيد",
+         "en": "The night of Eid"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hajj",
+   "title": {
+    "ar": "الحج والعمرة",
+    "en": "Hajj and umrah"
+   },
+   "sub": {
+    "ar": "خطوة بخطوة من الإحرام إلى الوداع",
+    "en": "Step by step, from ihram to farewell"
+   },
+   "lessons": [
+    {
+     "id": "h1",
+     "title": {
+      "ar": "فرض الحج وشروطه",
+      "en": "Hajj: its duty and conditions"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a3-97q"
+      },
+      {
+       "k": "ayah",
+       "id": "a2-196p"
+      },
+      {
+       "k": "hadith",
+       "ar": "أَيُّهَا النَّاسُ، قَدْ فَرَضَ اللهُ عَلَيْكُمُ الْحَجَّ فَحُجُّوا",
+       "en": "People, Allah has made hajj obligatory on you, so perform hajj",
+       "ref": {
+        "ar": "صحيح مسلم ١٣٣٧",
+        "en": "Sahih Muslim 1337"
+       },
+       "src": [
+        711,
+        3862
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا، وَالْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلَّا الْجَنَّةُ",
+       "en": "One umrah to the next wipes away what is between them, and an accepted hajj has no reward but Paradise",
+       "ref": {
+        "ar": "صحيح البخاري ١٧٧٣",
+        "en": "Sahih al-Bukhari 1773"
+       },
+       "src": [
+        735,
+        2850
+       ]
+      },
+      {
+       "k": "hadith",
+       "ar": "مَنْ حَجَّ لِلَّهِ، فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ، رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ",
+       "en": "Whoever performs hajj for Allah and does not speak indecently or do wrong returns as on the day his mother bore him",
+       "ref": {
+        "ar": "صحيح البخاري ١٥٢١",
+        "en": "Sahih al-Bukhari 1521"
+       },
+       "src": [
+        735,
+        2467
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "على من يجب؟",
+       "en": "Who must do it?"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "مرة في العمر على المسلم البالغ العاقل المستطيع",
+         "en": "Once in a lifetime, on a Muslim who is of age, sane and able"
+        },
+        {
+         "ar": "المستطيع من يجد نفقة السفر زائدة على دينه ونفقة أهله",
+         "en": "Able means having the cost of the journey beyond his debts and his family’s support"
+        },
+        {
+         "ar": "حج الصغير صحيح، ثم يحج حجة الفريضة إذا بلغ واستطاع",
+         "en": "A child’s hajj is valid, and he still owes the obligatory hajj once he is of age and able"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٥",
+        "en": "‘Umdat al-Fiqh, p. 45"
+       },
+       "src": [
+        11315,
+        61
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "في عمدة الفقه (ص ٤٥) يشترط للمرأة وجود محرم، ومن العلماء من يرى سفرها في رفقة آمنة. اسألي أهلك وعالمًا، واتبعي النظام المعمول به.",
+       "en": "‘Umdat al-Fiqh (p. 45) requires a mahram for a woman, and some scholars allow a safe group. Ask your family and a scholar, and follow the official rules."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "كم مرة يجب الحج؟",
+        "en": "How many times is hajj required?"
+       },
+       "o": [
+        {
+         "ar": "مرة في العمر",
+         "en": "Once in a lifetime"
+        },
+        {
+         "ar": "كل سنة",
+         "en": "Every year"
+        },
+        {
+         "ar": "كل عشر سنين",
+         "en": "Every ten years"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "title": {
+      "ar": "الإحرام والمواقيت",
+      "en": "Ihram and the miqats"
+     },
+     "blocks": [
+      {
+       "k": "hadith",
+       "ar": "وَقَّتَ لِأَهْلِ الْمَدِينَةِ ذَا الْحُلَيْفَةِ، وَلِأَهْلِ الشَّأْمِ الْجُحْفَةَ، وَلِأَهْلِ الْيَمَنِ يَلَمْلَمَ، وَلِأَهْلِ نَجْدٍ قَرْنًا، فَهُنَّ لَهُنَّ، وَلِمَنْ أَتَى عَلَيْهِنَّ مِنْ غَيْرِ أَهْلِهِنَّ، مِمَّنْ كَانَ يُرِيدُ الْحَجَّ وَالْعُمْرَةَ",
+       "en": "He set Dhul-Hulayfah as the miqat for the people of Madinah, al-Juhfah for the people of Sham, Yalamlam for the people of Yemen and Qarn for the people of Najd. They are for those places and for anyone else who comes through them intending hajj or umrah",
+       "ref": {
+        "ar": "صحيح البخاري ١٥٢٦",
+        "en": "Sahih al-Bukhari 1526"
+       },
+       "src": [
+        735,
+        2481
+       ]
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "أهل العراق والمشرق: ذات عرق",
+         "en": "People of Iraq and the east: Dhat Irq"
+        },
+        {
+         "ar": "من بيته أقرب إلى مكة من الميقات أحرم من بيته",
+         "en": "Whoever lives closer to Makkah than the miqat enters ihram from home"
+        },
+        {
+         "ar": "من في مكة يحرم للحج منها، وللعمرة من خارج الحرم كالتنعيم",
+         "en": "Whoever is in Makkah enters ihram for hajj there, and for umrah from outside the sacred area, such as al-Tan‘im"
+        },
+        {
+         "ar": "في الطائرة: البس قبل الركوب، وانوِ عند محاذاة الميقات أو قبلها بقليل",
+         "en": "On a plane: dress before boarding, and make the intention when level with the miqat or shortly before"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٥",
+        "en": "‘Umdat al-Fiqh, p. 45"
+       },
+       "src": [
+        11315,
+        62
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "كيف تحرم؟",
+       "en": "How do you enter ihram?"
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "اغتسل وتنظف وتطيب في بدنك",
+         "en": "Bathe, clean yourself and put scent on your body"
+        },
+        {
+         "ar": "الرجل: إزار ورداء أبيضان. المرأة: ما شاءت من اللباس الساتر",
+         "en": "Men wear two white sheets. Women wear any modest clothing"
+        },
+        {
+         "ar": "انوِ النسك بقلبك وقل: لبيك عمرة، أو لبيك حجًا",
+         "en": "Intend it in your heart and say: labbayka ‘umrah, or labbayka hajj"
+        },
+        {
+         "ar": "أكثر من التلبية",
+         "en": "Repeat the talbiyah often",
+         "say": [
+          "talbiyah"
+         ]
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٦",
+        "en": "‘Umdat al-Fiqh, p. 46"
+       },
+       "src": [
+        11315,
+        63
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "أنواع النسك",
+       "en": "The three ways"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "التمتع: عمرة في أشهر الحج، ثم تتحلل، ثم حج في العام نفسه. وهو الأفضل في المذهب",
+         "en": "Tamattu‘: umrah in the months of hajj, leave ihram, then hajj the same year. It is the best in this school"
+        },
+        {
+         "ar": "الإفراد: الحج وحده",
+         "en": "Ifrad: hajj alone"
+        },
+        {
+         "ar": "القران: الحج والعمرة معًا بإحرام واحد",
+         "en": "Qiran: hajj and umrah together in one ihram"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٦",
+        "en": "‘Umdat al-Fiqh, p. 46"
+       },
+       "src": [
+        11315,
+        63
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "على المتمتع والقارن هدي.",
+       "en": "Tamattu‘ and qiran require a sacrifice."
+      },
+      {
+       "k": "ayah",
+       "id": "a2-196q"
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما ميقات أهل المدينة؟",
+        "en": "What is the miqat for the people of Madinah?"
+       },
+       "o": [
+        {
+         "ar": "ذو الحليفة",
+         "en": "Dhul-Hulayfah"
+        },
+        {
+         "ar": "الجحفة",
+         "en": "Al-Juhfah"
+        },
+        {
+         "ar": "يلملم",
+         "en": "Yalamlam"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "ما التمتع؟",
+        "en": "What is tamattu‘?"
+       },
+       "o": [
+        {
+         "ar": "عمرة ثم حج في العام نفسه",
+         "en": "Umrah, then hajj the same year"
+        },
+        {
+         "ar": "حج بلا عمرة",
+         "en": "Hajj without umrah"
+        },
+        {
+         "ar": "عمرة بلا حج",
+         "en": "Umrah without hajj"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "title": {
+      "ar": "محظورات الإحرام",
+      "en": "What ihram forbids"
+     },
+     "blocks": [
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "حلق الشعر أو إزالته",
+         "en": "Removing hair"
+        },
+        {
+         "ar": "قص الأظفار",
+         "en": "Cutting nails"
+        },
+        {
+         "ar": "لبس المخيط للرجل",
+         "en": "Tailored clothing, for men"
+        },
+        {
+         "ar": "تغطية الرأس للرجل",
+         "en": "Covering the head, for men"
+        },
+        {
+         "ar": "الطيب بعد الإحرام",
+         "en": "Scent after entering ihram"
+        },
+        {
+         "ar": "صيد البر",
+         "en": "Hunting land animals"
+        },
+        {
+         "ar": "عقد النكاح",
+         "en": "Contracting a marriage"
+        },
+        {
+         "ar": "المباشرة بشهوة",
+         "en": "Touching with desire"
+        },
+        {
+         "ar": "الجماع، وهو أشدها",
+         "en": "Marital relations, the gravest of them"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٦-٤٧",
+        "en": "‘Umdat al-Fiqh, p. 46-47"
+       },
+       "src": [
+        11315,
+        64,
+        65
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "المخيط ما فُصّل على قدر العضو كالقميص والسراويل، وليس كل ما فيه خيط. والمرأة تلبس ثيابها، وإحرامها في وجهها.",
+       "en": "Tailored means cut to fit the body, such as shirts and trousers, not anything with stitches in it. A woman wears her own clothes, and her ihram is in her face."
+      },
+      {
+       "k": "head",
+       "ar": "إن فعلت شيئًا منها",
+       "en": "If you did one of them"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "في الحلق واللبس والطيب تختار: صيام ثلاثة أيام، أو إطعام ستة مساكين لكل مسكين نصف صاع، أو ذبح شاة",
+         "en": "For hair, clothing and scent you choose: fast three days, feed six needy people half a sa‘ each, or sacrifice a sheep"
+        },
+        {
+         "ar": "من لبس أو تطيب ناسيًا فلا شيء عليه",
+         "en": "Whoever wore something or used scent by forgetting owes nothing"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٦-٤٧",
+        "en": "‘Umdat al-Fiqh, p. 46-47"
+       },
+       "src": [
+        11315,
+        64,
+        66
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "في عمدة الفقه (ص ٤٧) يستوي العمد والنسيان في الشعر والأظفار والصيد، ومن العلماء من يعذر الناسي فيها أيضًا. اسأل في حالتك.",
+       "en": "In ‘Umdat al-Fiqh (p. 47), hair, nails and hunting are the same whether deliberate or by forgetting. Some scholars excuse the one who forgets in these too. Ask about your case."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "تطيبت ناسيًا وأنت محرم. ماذا عليك؟",
+        "en": "You used scent by forgetting while in ihram. What is due?"
+       },
+       "o": [
+        {
+         "ar": "لا شيء، وأزيله",
+         "en": "Nothing, and I remove it"
+        },
+        {
+         "ar": "ذبح شاة",
+         "en": "A sheep"
+        },
+        {
+         "ar": "أعيد النسك",
+         "en": "Repeat it all"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h4",
+     "title": {
+      "ar": "العمرة خطوة بخطوة",
+      "en": "Umrah, step by step"
+     },
+     "blocks": [
+      {
+       "k": "ayah",
+       "id": "a2-158p"
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "أحرم من الميقات ولبِّ",
+         "en": "Enter ihram from the miqat and say the talbiyah",
+         "say": [
+          "talbiyah"
+         ]
+        },
+        {
+         "ar": "ادخل المسجد الحرام باليمنى مع دعاء الدخول",
+         "en": "Enter the Sacred Mosque with your right foot and the dua",
+         "say": [
+          "mosque-in"
+         ]
+        },
+        {
+         "ar": "الرجل يكشف كتفه الأيمن في الطواف",
+         "en": "Men uncover the right shoulder for tawaf"
+        },
+        {
+         "ar": "ابدأ من الحجر الأسود: استلمه وقبّله إن تيسر، وإلا فأشر إليه وكبّر. لا تزاحم",
+         "en": "Begin at the Black Stone. Touch and kiss it if that is easy. If not, point to it and say Allahu akbar. Do not push"
+        },
+        {
+         "ar": "طف سبعة أشواط والكعبة عن يسارك. الرجل يسرع في الثلاثة الأولى",
+         "en": "Walk around seven times with the Ka‘bah on your left. Men walk briskly in the first three"
+        },
+        {
+         "ar": "قل بين الركن اليماني والحجر الأسود",
+         "en": "Say this between the Yemeni corner and the Black Stone",
+         "say": [
+          "corners"
+         ]
+        },
+        {
+         "ar": "وادعُ في الباقي بما تحب",
+         "en": "In the rest, ask for whatever you wish"
+        },
+        {
+         "ar": "صلِّ ركعتين خلف مقام إبراهيم، أو في أي مكان من المسجد إن كان زحام",
+         "en": "Pray two rak‘ahs behind Maqam Ibrahim, or anywhere in the mosque if it is crowded"
+        },
+        {
+         "ar": "اخرج إلى الصفا، واصعده واستقبل القبلة",
+         "en": "Go to al-Safa, go up it and face the qiblah",
+         "say": [
+          "safa"
+         ]
+        },
+        {
+         "ar": "امشِ إلى المروة، والرجل يسرع بين العلمين الأخضرين",
+         "en": "Walk to al-Marwah. Men hurry between the two green markers"
+        },
+        {
+         "ar": "افعل على المروة كما فعلت على الصفا",
+         "en": "Do on al-Marwah as you did on al-Safa"
+        },
+        {
+         "ar": "أكمل سبعة أشواط: الذهاب شوط والرجوع شوط، وتنتهي بالمروة",
+         "en": "Complete seven: going is one and returning is one, so you end at al-Marwah"
+        },
+        {
+         "ar": "الرجل يحلق أو يقصر، والمرأة تقصر قدر أنملة. تمت عمرتك",
+         "en": "Men shave or shorten their hair. Women cut a fingertip’s length. Your umrah is complete"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٨",
+        "en": "‘Umdat al-Fiqh, p. 48"
+       },
+       "src": [
+        11315,
+        67
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "أركانها وواجباتها",
+       "en": "Its pillars and obligations"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الأركان: الإحرام والطواف والسعي",
+         "en": "Pillars: ihram, tawaf and sa‘i"
+        },
+        {
+         "ar": "الواجبات: الإحرام من الميقات، والحلق أو التقصير",
+         "en": "Obligations: entering ihram from the miqat, and shaving or shortening"
+        }
+       ],
+       "ref": {
+        "ar": "زاد المستقنع، ص ٩٤",
+        "en": "Zad al-Mustaqni‘, p. 94"
+       },
+       "src": [
+        11230,
+        105
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "في عمدة الفقه (ص ٥١) ركن العمرة الطواف وحده، والإحرام والسعي والحلق واجبات. وفي زاد المستقنع، وهو من كتب المذهب المتأخرة، ثلاثة أركان. لا تترك شيئًا منها.",
+       "en": "In ‘Umdat al-Fiqh (p. 51) the only pillar of umrah is tawaf, and ihram, sa‘i and shaving are obligations. Zad al-Mustaqni‘, a later book of the school, has three pillars. Leave none of them out."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "من أين يبدأ الطواف؟",
+        "en": "Where does tawaf begin?"
+       },
+       "o": [
+        {
+         "ar": "الحجر الأسود",
+         "en": "The Black Stone"
+        },
+        {
+         "ar": "الصفا",
+         "en": "Al-Safa"
+        },
+        {
+         "ar": "مقام إبراهيم",
+         "en": "Maqam Ibrahim"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "أين ينتهي السعي؟",
+        "en": "Where does sa‘i end?"
+       },
+       "o": [
+        {
+         "ar": "المروة",
+         "en": "Al-Marwah"
+        },
+        {
+         "ar": "الصفا",
+         "en": "Al-Safa"
+        },
+        {
+         "ar": "الكعبة",
+         "en": "The Ka‘bah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h5",
+     "title": {
+      "ar": "الحج يومًا بيوم",
+      "en": "Hajj, day by day"
+     },
+     "blocks": [
+      {
+       "k": "hadith",
+       "ar": "لِتَأْخُذُوا مَنَاسِكَكُمْ، فَإِنِّي لَا أَدْرِي لَعَلِّي لَا أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ",
+       "en": "Learn your rites from me, for I do not know, perhaps I will not perform hajj after this hajj of mine",
+       "ref": {
+        "ar": "صحيح مسلم ١٢٩٧",
+        "en": "Sahih Muslim 1297"
+       },
+       "src": [
+        711,
+        3715
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "٨ ذو الحجة: يوم التروية",
+       "en": "8 Dhul-Hijjah: the day of Tarwiyah"
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "أحرم بالحج من مكانك ولبِّ",
+         "en": "Enter ihram for hajj from where you are and say the talbiyah",
+         "say": [
+          "talbiyah"
+         ]
+        },
+        {
+         "ar": "اذهب إلى منى وصلِّ فيها الظهر والعصر والمغرب والعشاء والفجر",
+         "en": "Go to Mina and pray Dhuhr, Asr, Maghrib, Isha and Fajr there"
+        }
+       ],
+       "ref": {
+        "ar": "صحيح مسلم ١٢١٨",
+        "en": "Sahih Muslim 1218"
+       },
+       "src": [
+        711,
+        3495
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "٩ ذو الحجة: يوم عرفة",
+       "en": "9 Dhul-Hijjah: the day of Arafah"
+      },
+      {
+       "k": "hadith",
+       "ar": "الحَجُّ عَرَفَةُ",
+       "en": "Hajj is Arafah",
+       "ref": {
+        "ar": "سنن الترمذي ٨٨٩",
+        "en": "Sunan al-Tirmidhi 889"
+       },
+       "src": [
+        1435,
+        1540
+       ],
+       "grade": {
+        "ar": "صحيح، بحسب حاشية الطبعة",
+        "en": "Sahih, by the edition's note"
+       }
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "بعد طلوع الشمس اذهب إلى عرفة، وتأكد أنك داخل حدودها",
+         "en": "After sunrise go to Arafah and make sure you are inside its boundaries"
+        },
+        {
+         "ar": "صلِّ الظهر والعصر جمعًا وقصرًا بأذان وإقامتين",
+         "en": "Pray Dhuhr and Asr combined and shortened, with one adhan and two iqamahs"
+        },
+        {
+         "ar": "ادعُ حتى تغرب الشمس مستقبلًا القبلة",
+         "en": "Make dua until sunset, facing the qiblah",
+         "say": [
+          "arafah"
+         ]
+        },
+        {
+         "ar": "بعد الغروب اذهب إلى مزدلفة بهدوء",
+         "en": "After sunset go calmly to Muzdalifah"
+        },
+        {
+         "ar": "صلِّ المغرب والعشاء جمعًا، وبِت هناك",
+         "en": "Pray Maghrib and Isha combined, and spend the night there"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٨-٤٩",
+        "en": "‘Umdat al-Fiqh, p. 48-49"
+       },
+       "src": [
+        11315,
+        68,
+        69
+       ]
+      },
+      {
+       "k": "ayah",
+       "id": "a2-198p"
+      },
+      {
+       "k": "head",
+       "ar": "١٠ ذو الحجة: يوم النحر",
+       "en": "10 Dhul-Hijjah: the day of sacrifice"
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "صلِّ الفجر في مزدلفة واذكر الله حتى يسفر الصبح، ثم اذهب إلى منى قبل الشروق",
+         "en": "Pray Fajr in Muzdalifah and remember Allah until it is bright, then leave for Mina before sunrise"
+        },
+        {
+         "ar": "ارمِ جمرة العقبة بسبع حصيات صغيرة، وكبّر مع كل حصاة",
+         "en": "Throw seven small pebbles at Jamrat al-‘Aqabah, saying Allahu akbar with each"
+        },
+        {
+         "ar": "اذبح الهدي إن كان عليك",
+         "en": "Offer your sacrifice if one is due"
+        },
+        {
+         "ar": "احلق أو قصّر، والمرأة تقصر. حل لك كل شيء إلا ما بين الزوجين",
+         "en": "Shave or shorten, and women shorten. Everything is lawful again except marital relations"
+        },
+        {
+         "ar": "طف طواف الإفاضة، ثم اسعَ إن كان عليك سعي. حل لك كل شيء",
+         "en": "Do the tawaf of ifadah, then sa‘i if it is due from you. Now everything is lawful"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٩",
+        "en": "‘Umdat al-Fiqh, p. 49"
+       },
+       "src": [
+        11315,
+        69
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "١١ و١٢ و١٣: أيام التشريق",
+       "en": "11, 12 and 13: the days of Tashriq"
+      },
+      {
+       "k": "steps",
+       "items": [
+        {
+         "ar": "بِت في منى",
+         "en": "Spend the nights in Mina"
+        },
+        {
+         "ar": "ارمِ الجمرات الثلاث كل يوم بعد الزوال: الأولى ثم الوسطى ثم العقبة، سبعًا لكل واحدة",
+         "en": "Each day after the sun passes its peak, stone the three jamarat: the first, the middle, then al-‘Aqabah, seven each"
+        },
+        {
+         "ar": "ادعُ بعد الأولى والوسطى، ولا تقف بعد العقبة",
+         "en": "Make dua after the first and the middle, and do not stop after al-‘Aqabah"
+        },
+        {
+         "ar": "إن أردت التعجل فاخرج من منى يوم ١٢ قبل الغروب",
+         "en": "If you want to leave early, leave Mina on the 12th before sunset"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٩-٥٠",
+        "en": "‘Umdat al-Fiqh, p. 49-50"
+       },
+       "src": [
+        11315,
+        70,
+        71
+       ]
+      },
+      {
+       "k": "ayah",
+       "id": "a2-203p"
+      },
+      {
+       "k": "head",
+       "ar": "قبل السفر",
+       "en": "Before you travel home"
+      },
+      {
+       "k": "hadith",
+       "ar": "أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بالبيت، إِلَّا أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ",
+       "en": "People were commanded that the last thing they do be at the House, but this was eased for a woman in her period",
+       "ref": {
+        "ar": "صحيح البخاري ١٧٥٥",
+        "en": "Sahih al-Bukhari 1755"
+       },
+       "src": [
+        735,
+        2825
+       ]
+      },
+      {
+       "k": "text",
+       "ar": "اتبع توقيت حملتك وتعليمات الجهات المنظمة في التنقل والرمي، فسلامتك وسلامة الناس أولى من الزحام على سنة. وخذ حاجتك من الماء ودوائك.",
+       "en": "Follow your group’s timing and the authorities’ instructions for moving and stoning. Your safety and that of others comes before crowding for a sunnah. Carry the water and medicine you need."
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما أعظم أيام الحج الذي لا يصح الحج بدونه؟",
+        "en": "Which day can hajj not do without?"
+       },
+       "o": [
+        {
+         "ar": "يوم عرفة",
+         "en": "The day of Arafah"
+        },
+        {
+         "ar": "يوم التروية",
+         "en": "The day of Tarwiyah"
+        },
+        {
+         "ar": "اليوم الثاني عشر",
+         "en": "The 12th"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "أين تبيت ليلة العاشر؟",
+        "en": "Where do you spend the night before the 10th?"
+       },
+       "o": [
+        {
+         "ar": "مزدلفة",
+         "en": "Muzdalifah"
+        },
+        {
+         "ar": "مكة",
+         "en": "Makkah"
+        },
+        {
+         "ar": "عرفة",
+         "en": "Arafah"
+        }
+       ]
+      },
+      {
+       "q": {
+        "ar": "كم حصاة لكل جمرة؟",
+        "en": "How many pebbles for each jamrah?"
+       },
+       "o": [
+        {
+         "ar": "سبع",
+         "en": "Seven"
+        },
+        {
+         "ar": "ثلاث",
+         "en": "Three"
+        },
+        {
+         "ar": "عشر",
+         "en": "Ten"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h6",
+     "title": {
+      "ar": "أركان الحج وواجباته",
+      "en": "Pillars and obligations of hajj"
+     },
+     "blocks": [
+      {
+       "k": "head",
+       "ar": "الأركان",
+       "en": "The pillars"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الإحرام",
+         "en": "Ihram"
+        },
+        {
+         "ar": "الوقوف بعرفة",
+         "en": "Standing at Arafah"
+        },
+        {
+         "ar": "طواف الإفاضة",
+         "en": "The tawaf of ifadah"
+        },
+        {
+         "ar": "السعي",
+         "en": "Sa‘i"
+        }
+       ],
+       "ref": {
+        "ar": "زاد المستقنع، ص ٩٤",
+        "en": "Zad al-Mustaqni‘, p. 94"
+       },
+       "src": [
+        11230,
+        105
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "الواجبات",
+       "en": "The obligations"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "الإحرام من الميقات",
+         "en": "Entering ihram from the miqat"
+        },
+        {
+         "ar": "البقاء في عرفة إلى الغروب",
+         "en": "Staying at Arafah until sunset"
+        },
+        {
+         "ar": "المبيت بمزدلفة",
+         "en": "Spending the night at Muzdalifah"
+        },
+        {
+         "ar": "المبيت بمنى",
+         "en": "Spending the nights at Mina"
+        },
+        {
+         "ar": "رمي الجمرات",
+         "en": "Stoning the jamarat"
+        },
+        {
+         "ar": "الحلق أو التقصير",
+         "en": "Shaving or shortening"
+        },
+        {
+         "ar": "طواف الوداع",
+         "en": "The farewell tawaf"
+        }
+       ],
+       "ref": {
+        "ar": "زاد المستقنع، ص ٩٤",
+        "en": "Zad al-Mustaqni‘, p. 94"
+       },
+       "src": [
+        11230,
+        105
+       ]
+      },
+      {
+       "k": "head",
+       "ar": "إن فاتك شيء",
+       "en": "If you miss something"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "من ترك ركنًا لم يتم نسكه حتى يأتي به",
+         "en": "Whoever leaves a pillar has not completed the rite until he does it"
+        },
+        {
+         "ar": "من فاته الوقوف بعرفة فاته الحج",
+         "en": "Whoever misses Arafah has missed hajj"
+        },
+        {
+         "ar": "من ترك واجبًا فعليه دم: شاة تُذبح في الحرم",
+         "en": "Whoever leaves an obligation owes a sacrifice: a sheep slaughtered in the sacred area"
+        },
+        {
+         "ar": "من ترك سنة فلا شيء عليه",
+         "en": "Whoever leaves a sunnah owes nothing"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ٤٧-٥١",
+        "en": "‘Umdat al-Fiqh, p. 47-51"
+       },
+       "src": [
+        11315,
+        66,
+        73
+       ]
+      },
+      {
+       "k": "diff",
+       "ar": "في عمدة الفقه (ص ٥٠) ركنان فقط: الوقوف وطواف الزيارة، والسعي واجب. وفي زاد المستقنع أربعة أركان.",
+       "en": "‘Umdat al-Fiqh (p. 50) has only two pillars, Arafah and the tawaf of ifadah, and counts sa‘i as an obligation. Zad al-Mustaqni‘ has four."
+      },
+      {
+       "k": "head",
+       "ar": "ما تختلف فيه المرأة",
+       "en": "What differs for women"
+      },
+      {
+       "k": "list",
+       "items": [
+        {
+         "ar": "تلبس ثيابها المعتادة، ولا ترفع صوتها بالتلبية",
+         "en": "She wears her own clothes and does not raise her voice in the talbiyah"
+        },
+        {
+         "ar": "لا تسرع في الطواف ولا في السعي",
+         "en": "She does not walk briskly in tawaf or hurry in sa‘i"
+        },
+        {
+         "ar": "إن حاضت فعلت كل المناسك وأخّرت الطواف حتى تطهر",
+         "en": "If her period comes, she does all the rites and delays the tawaf until it ends"
+        },
+        {
+         "ar": "يسقط طواف الوداع عن الحائض",
+         "en": "The farewell tawaf is not required during her period"
+        }
+       ],
+       "ref": {
+        "ar": "عمدة الفقه، ص ١٨-٥٠",
+        "en": "‘Umdat al-Fiqh, p. 18-50"
+       },
+       "src": [
+        11315,
+        14,
+        63,
+        65,
+        67,
+        71
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": {
+        "ar": "ترك حاج رمي الجمرات. ماذا عليه؟",
+        "en": "A pilgrim left out the stoning. What is due?"
+       },
+       "o": [
+        {
+         "ar": "دم",
+         "en": "A sacrifice"
+        },
+        {
+         "ar": "يعيد الحج",
+         "en": "Repeat hajj"
+        },
+        {
+         "ar": "لا شيء",
+         "en": "Nothing"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
