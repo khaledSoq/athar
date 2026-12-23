@@ -4,7 +4,7 @@ import { useApp } from './ctx'
 
 /** The day as a sky: the sun or moon sits where it really is between sunrise, sunset and Fajr. */
 export function Sky() {
-  const { now, clock, t, lang, city } = useApp()
+  const { s, now, clock, t, lang, city, open } = useApp()
   const { times, window: w } = now
   const day = clock >= times.sunrise && clock < times.maghrib
   const [from, to] = day ? [+times.sunrise, +times.maghrib] : clock >= times.maghrib || clock < times.fajr || w === 'isha' ? [+times.maghrib, +times.maghrib + 12 * 36e5] : [+times.fajr - 9 * 36e5, +times.sunrise]
@@ -21,6 +21,7 @@ export function Sky() {
         <path d="M0 184Q90 168 190 180T400 176V190H0Z" class="dune" />
       </svg>
       <p class="place">{city.name[lang]}</p>
+      {s.ready && <button class="to-qibla" onClick={() => open({ kind: 'qibla' })}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M15.500 8.500l-2 5l-5 2l2-5z" /></svg>{t('qibla')}</button>}
       <ol class="times">
         {PRAYERS.map((q) => (
           <li key={q} class={q === next ? 'next' : now.times[q] <= clock && now.day ? 'past' : ''} aria-current={q === next ? 'time' : undefined}>

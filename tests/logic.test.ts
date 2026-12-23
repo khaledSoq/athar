@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { CITIES, cityById } from '../src/lib/cities'
+import { CITIES, cityById, cityOf, kmBetween, methodFor, placeAt } from '../src/lib/cities'
+import { declination, kmToKaaba, pointOf, qiblaFrom, trueHeading, turnTo } from '../src/lib/qibla'
 import { choicesFor, DHIKR, findDhikr, fullAfterPrayer, fullSet, GROUPS, inSet, stepsOf, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
 import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, type State } from '../src/lib/model'
 import { opening } from '../src/lib/content'
@@ -249,4 +250,46 @@ describe('reminders', () => {
     }
   })
   it('never blames or counts', () => { for (const l of ['ar', 'en'] as const) for (const x of plan(all, now, l)) expect(x.title + x.body).not.toMatch(/miss|late|streak|فات|تأخر|نسيت/i) })
+})
+
+describe('place', () => {
+  const khobar = placeAt(26.28734, 50.20812, 'Asia/Riyadh')
+  it('is rounded, and named after a city only when one is near', () => {
+    expect(khobar).toEqual({ lat: 26.287, lng: 50.208, tz: 'Asia/Riyadh', method: 'UmmAlQura' })
+    expect(cityOf({ city: 'riyadh', place: khobar }).name.en).toMatch(/\(my location\)$/)
+    expect(cityOf({ city: 'riyadh', place: placeAt(20, 50, 'Asia/Riyadh') }).name.en).toBe('My location')
+    expect(cityOf({ city: 'jeddah' }).id).toBe('jeddah')
+  })
+  it('gives the same times as the city it stands in, within a minute', () => {
+    const a = timesFor('2027-02-20', cityOf({ city: 'riyadh', place: placeAt(26.2172, 50.1971, 'Asia/Riyadh') })), b = timesFor('2027-02-20', cityById('khobar'))
+    for (const k of ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const) expect(Math.abs(+a[k] - +b[k])).toBeLessThanOrEqual(6e4)
+  })
+  it('uses the method of the country, and every listed city agrees with it', () => {
+    for (const c of CITIES) expect(methodFor(c.tz), c.id).toBe(c.method)
+    expect(methodFor('America/New_York')).toBe('NorthAmerica'); expect(methodFor('Africa/Lagos')).toBe('MuslimWorldLeague')
+  })
+})
+
+describe('qibla', () => {
+  // The same bearing worked out a second way, with vectors instead of the library's formula.
+  const second = (p: { lat: number; lng: number }) => {
+    const r = Math.PI / 180, v = (a: number, o: number) => [Math.cos(a * r) * Math.cos(o * r), Math.cos(a * r) * Math.sin(o * r), Math.sin(a * r)], k = v(21.4225241, 39.8261818)
+    const n = [-Math.sin(p.lat * r) * Math.cos(p.lng * r), -Math.sin(p.lat * r) * Math.sin(p.lng * r), Math.cos(p.lat * r)], e = [-Math.sin(p.lng * r), Math.cos(p.lng * r), 0], dot = (a: number[], b: number[]) => a.reduce((s, x, i) => s + x * b[i], 0)
+    return ((Math.atan2(dot(k, e), dot(k, n)) / r) + 360) % 360
+  }
+  it('points to the Kabah from every city, checked by a second method', () => {
+    for (const c of CITIES) if (kmToKaaba(c) > 5) expect(Math.abs(turnTo(qiblaFrom(c), second(c))), c.id).toBeLessThan(0.05)
+    expect(qiblaFrom(cityById('london'))).toBeCloseTo(119, 0); expect(qiblaFrom({ lat: 40.7128, lng: -74.0059 })).toBeCloseTo(58.5, 0)
+  })
+  it('knows distances and points of the compass', () => {
+    expect(kmToKaaba(cityById('jeddah'))).toBeGreaterThan(60); expect(kmToKaaba(cityById('jeddah'))).toBeLessThan(75); expect(kmBetween(cityById('riyadh'), cityById('khobar'))).toBeCloseTo(390, -1.5)
+    expect(pointOf(qiblaFrom(cityById('riyadh')))).toBe('sw'); expect(pointOf(359)).toBe('n'); expect(pointOf(qiblaFrom(cityById('jakarta')))).toBe('nw')
+  })
+  it('corrects the compass to true north with the current magnetic model', () => {
+    // First line of NOAA's published test values for WMM2025: 80 N, 0 E, sea level, 2025.0.
+    expect(declination({ lat: 80, lng: 0 }, new Date('2025-01-01T00:00:00Z'))).toBeCloseTo(1.28, 1)
+    const d = declination(cityById('riyadh'), new Date('2026-12-23')); expect(d).toBeGreaterThan(2); expect(d).toBeLessThan(5)
+    expect(trueHeading(359, cityById('riyadh'), new Date('2026-12-23'))).toBeCloseTo(359 + d - 360, 5)
+  })
+  it('turns the shorter way', () => { expect(turnTo(350, 10)).toBe(20); expect(turnTo(10, 350)).toBe(-20); expect(turnTo(0, 244)).toBe(-116); expect(turnTo(730, 10)).toBe(0) })
 })

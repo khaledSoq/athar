@@ -1,5 +1,5 @@
 import type { Lang } from './i18n'
-export type Method = 'UmmAlQura' | 'Kuwait' | 'Dubai' | 'Qatar' | 'Egyptian' | 'Karachi' | 'Singapore' | 'MoonsightingCommittee'
+export type Method = 'UmmAlQura' | 'Kuwait' | 'Dubai' | 'Qatar' | 'Egyptian' | 'Karachi' | 'Singapore' | 'MoonsightingCommittee' | 'MuslimWorldLeague' | 'NorthAmerica' | 'Turkey' | 'Tehran'
 export interface City { id: string; name: Record<Lang, string>; lat: number; lng: number; tz: string; method: Method }
 const sa = (id: string, ar: string, en: string, lat: number, lng: number): City =>
   ({ id, name: { ar, en }, lat, lng, tz: 'Asia/Riyadh', method: 'UmmAlQura' })
@@ -21,3 +21,26 @@ export const CITIES: City[] = [
   { id: 'london', name: { ar: 'لندن', en: 'London' }, lat: 51.5072, lng: -0.1276, tz: 'Europe/London', method: 'MoonsightingCommittee' },
 ]
 export const cityById = (id: string) => CITIES.find((c) => c.id === id) ?? CITIES[0]
+
+/** Where the phone says it is, when the person chose that instead of a city. Kept on the phone, to about 100 metres. */
+export interface Place { lat: number; lng: number; tz: string; method: Method }
+const METHODS: [RegExp, Method][] = [
+  [/^Asia\/(Riyadh|Aden)$/, 'UmmAlQura'], [/^Asia\/Kuwait$/, 'Kuwait'], [/^Asia\/Dubai$/, 'Dubai'], [/^Asia\/Qatar$/, 'Qatar'], [/^Africa\/Cairo$/, 'Egyptian'],
+  [/^Asia\/(Karachi|Kolkata|Calcutta|Dhaka|Kabul)$/, 'Karachi'], [/^Asia\/(Jakarta|Pontianak|Makassar|Jayapura|Kuala_Lumpur|Kuching|Singapore|Brunei)$/, 'Singapore'],
+  [/^(Europe|Asia)\/Istanbul$/, 'Turkey'], [/^Asia\/Tehran$/, 'Tehran'], [/^Europe\/(London|Dublin|Belfast)$/, 'MoonsightingCommittee'], [/^America\//, 'NorthAmerica'],
+]
+/** The method commonly used where this time zone is. The Muslim World League's where we have no better answer. */
+export const methodFor = (tz: string): Method => METHODS.find(([r]) => r.test(tz))?.[1] ?? 'MuslimWorldLeague'
+export const placeAt = (lat: number, lng: number, tz: string): Place => ({ lat: Math.round(lat * 1e3) / 1e3, lng: Math.round(lng * 1e3) / 1e3, tz, method: methodFor(tz) })
+
+/** Kilometres between two points on the earth. */
+export function kmBetween(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
+  const r = Math.PI / 180, h = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lng - a.lng) * r) / 2) ** 2
+  return 12742 * Math.asin(Math.min(1, Math.sqrt(h)))
+}
+/** The chosen city, or the saved place named after a city within 40 km of it. */
+export function cityOf(s: { city: string; place?: Place }): City {
+  if (!s.place) return cityById(s.city)
+  const near = CITIES.map((c) => ({ c, km: kmBetween(c, s.place!) })).sort((a, b) => a.km - b.km)[0]
+  return { id: 'here', ...s.place, name: near.km <= 40 ? { ar: `${near.c.name.ar} (موقعي)`, en: `${near.c.name.en} (my location)` } : { ar: 'موقعي', en: 'My location' } }
+}

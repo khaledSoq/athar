@@ -8,7 +8,7 @@ import '@fontsource/ibm-plex-sans-arabic/latin-400.css'
 import '@fontsource/ibm-plex-sans-arabic/latin-600.css'
 import '@fontsource/ibm-plex-sans-arabic/latin-ext-400.css'
 import './style.css'
-import { cityById } from './lib/cities'
+import { cityOf } from './lib/cities'
 import { tr, type Key } from './lib/i18n'
 import { barsFor, startApp, syncReminders } from './lib/native'
 import { useStore } from './lib/store'
@@ -16,6 +16,7 @@ import { addDays, timesFor, whereAreWe, type Window } from './lib/time'
 import { AppCtx, type Flow } from './ui/ctx'
 import { AfterPrayer, Close, DhikrSet, Learn, Practice, Recall, Say } from './screens/flows'
 import { Duas } from './screens/duas'
+import { Qibla } from './screens/qibla'
 import { LearnTab } from './screens/learn'
 import { Library, Me, Today, Welcome } from './screens/tabs'
 
@@ -23,7 +24,7 @@ type Tab = 'today' | 'dhikr' | 'duas' | 'learnT' | 'me'
 const ICONS: Record<Tab, string> = { today: 'M4 17h16M7 17a5 5 0 0 1 10 0M12 5v3M4.5 9.5l2 1.6M19.5 9.5l-2 1.6', dhikr: 'M12 4.500a1.700 1.700 0 1 0 0 .01M17.300 7a1.700 1.700 0 1 0 0 .01M18.800 12.500a1.700 1.700 0 1 0 0 .01M6.700 7a1.700 1.700 0 1 0 0 .01M5.200 12.500a1.700 1.700 0 1 0 0 .01M8.500 17a1.700 1.700 0 1 0 0 .01M15.500 17a1.700 1.700 0 1 0 0 .01M12 18v4', duas: 'M11 20c-4-1.200-6.500-4.200-6.500-8.500V7.500c0-1.800 2.500-1.800 2.500 0V11c1.500 1 4 3 4 5.500zM13 20c4-1.200 6.500-4.200 6.500-8.500V7.500c0-1.800-2.500-1.800-2.500 0V11c-1.500 1-4 3-4 5.500zM12 3v3M9 4.500l1 1.500M15 4.500l-1 1.500', learnT: 'M12 6.500C10 5 7 4.500 3.500 4.800V18c3.500-.3 6.500.2 8.500 1.700c2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500V19.700', me: 'M12 12a4 4 0 1 0 0-8a4 4 0 0 0 0 8M4.5 20c1-4 4-5.5 7.5-5.5s6.500 1.500 7.500 5.500' }
 
 function App() {
-  const s = useStore(), city = cityById(s.city), t = useMemo(() => tr(s.lang), [s.lang])
+  const s = useStore(), city = useMemo(() => cityOf(s), [s.city, s.place]), t = useMemo(() => tr(s.lang), [s.lang])
   const [tab, setTab] = useState<Tab>('today'), [flow, setFlow] = useState<Flow | null>(null)
   const [real, setReal] = useState(() => new Date()), [preview, setPreview] = useState<Window | null>(null)
   useEffect(() => {
@@ -39,16 +40,16 @@ function App() {
     const day = whereAreWe(real, city).day, x = timesFor(day, city)
     const span: Record<Window, [Date, Date]> = { fajr: [x.fajr, x.sunrise], morning: [x.sunrise, x.dhuhr], dhuhr: [x.dhuhr, x.asr], asr: [x.asr, x.maghrib], maghrib: [x.maghrib, x.isha], isha: [x.isha, timesFor(addDays(day, 1), city).fajr] }
     const [a, b] = span[preview]; return new Date(+a + (+b - +a) * 0.35)
-  }, [real, preview, s.city])
-  const now = useMemo(() => whereAreWe(clock, city), [clock, s.city])
+  }, [real, preview, city])
+  const now = useMemo(() => whereAreWe(clock, city), [clock, city])
   const open = (f: Flow) => { history.pushState({ flow: 1 }, ''); setFlow(f); scrollTo(0, 0) }
   const close = () => { if (history.state?.flow) history.back(); else setFlow(null) }
   // Reminders follow the chosen city and language, and stop when the data is erased.
   useEffect(() => { startApp((id) => open({ kind: 'set', id })) }, [])
-  useEffect(() => { syncReminders() }, [s.city, s.lang, !s.remind])
+  useEffect(() => { syncReminders() }, [city, s.lang, !s.remind])
   const dark = now.window === 'isha' || now.window === 'fajr'
   useEffect(() => { barsFor(dark); document.documentElement.dataset.sky = dark ? 'night' : 'day'; document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0F1B2B' : '#EDF2EC') }, [dark])
-  const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall id={flow.id} /> : flow.kind === 'adhkar' ? <AfterPrayer prayer={flow.prayer} /> : flow.kind === 'set' ? <DhikrSet id={flow.id} /> : flow.kind === 'say' ? <Say id={flow.id} /> : <Close />)
+  const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall id={flow.id} /> : flow.kind === 'adhkar' ? <AfterPrayer prayer={flow.prayer} /> : flow.kind === 'set' ? <DhikrSet id={flow.id} /> : flow.kind === 'say' ? <Say id={flow.id} /> : flow.kind === 'qibla' ? <Qibla /> : <Close />)
   return (
     <AppCtx.Provider value={{ s, t, lang: s.lang, city, now, clock, open, close }}>
       {!s.ready ? <Welcome /> : F || <>

@@ -1,12 +1,12 @@
 import { App } from '@capacitor/app'
-import { Capacitor, SystemBars, SystemBarsStyle } from '@capacitor/core'
+import { Capacitor, registerPlugin, SystemBars, SystemBarsStyle, type PluginListenerHandle } from '@capacitor/core'
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { Share } from '@capacitor/share'
-import { cityById } from './cities'
+import { cityOf, kmBetween, placeAt } from './cities'
 import type { SetId } from './content'
 import { tr } from './i18n'
 import { anyOn, NONE, planReminders } from './reminders'
-import { getState } from './store'
+import { getState, update } from './store'
 
 /** True in the installed Android app, false on the web. Everything here is a no-op or a web fallback there. */
 export const isApp = Capacitor.isNativePlatform()
@@ -19,6 +19,52 @@ export const askToNotify = async (): Promise<Allowed> => (isApp ? word((await Lo
 export const isExact = async () => !isApp || (await LocalNotifications.checkExactNotificationSetting()).exact_alarm === 'granted'
 export const askExact = async () => { if (isApp) await LocalNotifications.changeExactNotificationSetting() }
 
+export interface Heading { heading: number; tilt: number; accuracy: number }
+/** android/app/src/main/java/.../DevicePlugin.java */
+const Device = registerPlugin<{
+  locate(o: { ask: boolean }): Promise<{ lat: number; lng: number }>
+  startHeading(): Promise<{ available: boolean }>
+  stopHeading(): Promise<void>
+  addListener(e: 'heading', f: (h: Heading) => void): Promise<PluginListenerHandle>
+}>('AtharDevice')
+
+export type NoPlace = 'denied' | 'off' | 'none'
+/** Saves the phone's approximate place in the app. Nothing is sent anywhere. Null when it worked. */
+export async function savePlace(ask = true): Promise<NoPlace | null> {
+  try {
+    const p = isApp ? await Device.locate({ ask }) : await new Promise<{ lat: number; lng: number }>((ok, no) => navigator.geolocation.getCurrentPosition((x) => ok({ lat: x.coords.latitude, lng: x.coords.longitude }), (e) => no({ code: e.code === 1 ? 'denied' : 'none' }), { timeout: 30000, maximumAge: 6e5 }))
+    const next = placeAt(p.lat, p.lng, Intl.DateTimeFormat().resolvedOptions().timeZone), old = getState().place
+    if (ask || !old || old.tz !== next.tz || kmBetween(old, next) > 5) update((s) => ({ ...s, place: next }))
+    return null
+  } catch (e) { const code = (e as { code?: string }).code; return code === 'denied' || code === 'off' ? code : 'none' }
+}
+/** When the app opens and a place is in use: follow the phone if it has moved, without asking anything. */
+async function refreshPlace() {
+  if (!getState().place) return
+  if (!isApp && (await navigator.permissions?.query({ name: 'geolocation' }).catch(() => null))?.state !== 'granted') return
+  await savePlace(false)
+}
+
+/** Starts the compass. Calls back with the heading from magnetic north, or null when there is no compass. Returns a stop function. */
+export function watchHeading(f: (h: Heading | null) => void): () => void {
+  let live = true
+  if (isApp) {
+    const on = Device.addListener('heading', (h) => live && f(h)), start = () => Device.startHeading().then((r) => { if (!r.available && live) f(null) }).catch(() => live && f(null))
+    start(); const again = App.addListener('resume', start)
+    return () => { live = false; on.then((x) => x.remove()); again.then((x) => x.remove()); Device.stopHeading().catch(() => {}) }
+  }
+  const see = (e: Event) => {
+    const o = e as DeviceOrientationEvent & { webkitCompassHeading?: number }
+    const heading = o.webkitCompassHeading ?? (o.absolute && o.alpha !== null ? 360 - o.alpha : null)
+    if (heading !== null && live) f({ heading, tilt: Math.max(Math.abs(o.beta ?? 0), Math.abs(o.gamma ?? 0)), accuracy: -1 })
+  }
+  const names = ['deviceorientationabsolute', 'deviceorientation']
+  const Ask = globalThis.DeviceOrientationEvent as unknown as { requestPermission?: () => Promise<string> } | undefined
+  const start = () => names.forEach((n) => addEventListener(n, see))
+  if (Ask?.requestPermission) Ask.requestPermission().then((x) => (x === 'granted' ? start() : f(null))).catch(() => f(null)); else start()
+  return () => { live = false; names.forEach((n) => removeEventListener(n, see)) }
+}
+
 let queue: Promise<unknown> = Promise.resolve()
 /** Replaces every planned reminder with a fresh plan from the current settings. One run at a time. */
 export function syncReminders() {
@@ -29,7 +75,7 @@ export function syncReminders() {
     if (!anyOn(r) || (await allowed()) !== 'yes') return
     await LocalNotifications.createChannel({ id: 'prayer', name: t('rPrayers'), importance: 4 })
     await LocalNotifications.createChannel({ id: 'adhkar', name: t('dhikr'), importance: 3 })
-    await LocalNotifications.schedule({ notifications: planReminders(r, cityById(s.city), s.lang, new Date()).map((x) => note(x.id, x.title, x.body, x.at, x.channel, x.set)) })
+    await LocalNotifications.schedule({ notifications: planReminders(r, cityOf(s), s.lang, new Date()).map((x) => note(x.id, x.title, x.body, x.at, x.channel, x.set)) })
   }).catch((e) => console.warn('reminders', e))
   return queue
 }
@@ -53,9 +99,10 @@ export const barsFor = (dark: boolean) => { if (isApp) SystemBars.setStyle({ sty
 
 /** Back button, coming back to the app, and tapping a reminder. */
 export function startApp(openSet: (id: SetId) => void) {
+  refreshPlace()
   if (!isApp) return
   App.addListener('backButton', () => { const s = history.state; if (s && Object.values(s).some(Boolean)) history.back(); else App.minimizeApp() })
-  App.addListener('resume', () => { syncReminders() })
+  App.addListener('resume', () => { refreshPlace(); syncReminders() })
   LocalNotifications.addListener('localNotificationActionPerformed', (a) => { const id = a.notification.extra?.set as SetId | null; if (id) openSet(id) })
   syncReminders()
 }

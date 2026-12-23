@@ -20,6 +20,7 @@
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
     "@fontsource/reem-kufi": "^5.3.1",
     "adhan": "^4.4.6",
+    "geomagnetism": "^0.2.0",
     "preact": "^11.3.0"
   },
   "devDependencies": {

@@ -1,5 +1,4 @@
 import { useState } from 'preact/hooks'
-import { CITIES } from '../lib/cities'
 import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, findDhikr, GROUPS, inSet, opening, passageById, PASSAGES, quranById, type Dhikr, type Group, type Unit } from '../lib/content'
 import { clock as fmt, num, type Key, type Lang } from '../lib/i18n'
 import { claim, dhikrOfDay, dueTrees, isReturn, last30, nextSet, openSet, pickTask, RAWATIB } from '../lib/model'
@@ -12,7 +11,7 @@ import { Draft } from '../ui/Shell'
 import { Passage_ } from '../ui/Quran'
 import { usePage } from '../ui/page'
 import { dayName, nameOf, rangeOf } from './flows'
-import { Feedback, Reminders } from './settings'
+import { Feedback, PlacePick, Reminders } from './settings'
 
 export function Today() {
   const { s, t, lang, now, city, open } = useApp()
@@ -150,7 +149,6 @@ export function Library() {
 }
 
 const LangPick = () => { const { lang } = useApp(); return <div class="chips">{(['ar', 'en'] as Lang[]).map((l) => <button key={l} lang={l} aria-pressed={lang === l} onClick={() => update((s) => ({ ...s, lang: l }))}>{l === 'ar' ? 'العربية' : 'English'}</button>)}</div> }
-const CityPick = () => { const { s, t, lang } = useApp(); return <label class="field"><span>{t('yourCity')}</span><select value={s.city} onChange={(e) => { const city = e.currentTarget.value; update((x) => ({ ...x, city })) }}>{CITIES.map((c) => <option key={c.id} value={c.id}>{c.name[lang]}</option>)}</select></label> }
 
 export function Me({ preview, setPreview }: { preview: Window | null; setPreview: (w: Window | null) => void }) {
   const { s, t, now } = useApp()
@@ -165,7 +163,7 @@ export function Me({ preview, setPreview }: { preview: Window | null; setPreview
       <section><h2>{t('deeds')}</h2><p class="hint">{t('deedsB')}</p>
         <form class="add" onSubmit={add}><input value={text} maxLength={120} dir="auto" placeholder={t('deedPh')} aria-label={t('deedPh')} onInput={(e) => setText(e.currentTarget.value)} /><button class="line">{t('add')}</button></form>
         <ul class="deeds">{s.deeds.map((d) => <li key={d.id}><span dir="auto">{d.text}</span><button class="quiet" aria-label={`${t('remove')}: ${d.text}`} onClick={() => update((x) => ({ ...x, deeds: x.deeds.filter((y) => y.id !== d.id) }))}>{t('remove')}</button></li>)}</ul></section>
-      <section><h2>{t('settings')}</h2><LangPick /><CityPick /><p class="hint">{t('timesNote')}</p>
+      <section><h2>{t('settings')}</h2><LangPick /><PlacePick /><p class="hint">{t('timesNote')}</p>
         <label class="field"><span>{t('preview')}</span><select value={preview ?? ''} onChange={(e) => setPreview((e.currentTarget.value || null) as Window | null)}><option value="">{t('realTime')}</option>{(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as Window[]).map((w) => <option key={w} value={w}>{t(`w_${w}` as Key)}</option>)}</select></label></section>
       <Reminders />
       <Feedback />
@@ -184,7 +182,7 @@ export function Welcome() {
   return (
     <div class="welcome">
       <Sky />
-      {step === 0 ? <div class="body"><h1>{t('hi')}</h1><p class="lead">{t('hi2')}</p><LangPick /><CityPick /><p class="hint">{t('cityWhy')}</p></div>
+      {step === 0 ? <div class="body"><h1>{t('hi')}</h1><p class="lead">{t('hi2')}</p><LangPick /><PlacePick /><p class="hint">{t('cityWhy')}</p></div>
         : <div class="body"><h1>{t('known')}</h1><p class="hint">{t('knownWhy')}</p><div class="known">{PASSAGES.map((p) => { const on = known.includes(p.id); return <label key={p.id} class="row"><span>{nameOf(p, lang)} {rangeOf(p, t)}</span><input type="checkbox" checked={on} onChange={() => setKnown(on ? known.filter((x) => x !== p.id) : [...known, p.id])} /></label> })}</div><p class="hint">{t('privacy')}</p></div>}
       <div class="foot">{step > 0 && <button class="quiet" onClick={() => setStep(0)}>{t('back')}</button>}<button class="go" onClick={() => (step ? start() : setStep(1))}>{step ? t('start') : t('next')}</button></div>
     </div>

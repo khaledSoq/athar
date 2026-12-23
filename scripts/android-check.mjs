@@ -51,10 +51,25 @@ sh(`date -u ${String(stamp.getUTCMonth() + 1).padStart(2, '0')}${String(stamp.ge
 const came = await until(async () => /أذكار المساء/.test(shade()) && Number(sh('date +%s')) * 1000, 90000); check('evening adhkar arrives on time with the screen off', !!came && came - at < 15000, `${(came - at) / 1000}s after`)
 sh('input keyevent 224; wm dismiss-keyguard'); await wait(800); sh('cmd statusbar expand-notifications'); await wait(1800); shot('07-evening')
 const tapAt = (text) => { sh('uiautomator dump /sdcard/u.xml'); const m = sh('cat /sdcard/u.xml').match(new RegExp(`text="${text}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`)); if (!m) return false; sh(`input tap ${(+m[1] + +m[3]) / 2} ${(+m[2] + +m[4]) / 2}`); return true }
-check('the reminder can be tapped', tapAt('أذكار المساء')); await wait(3000); await connect(); await page.locator('h1').first().waitFor(); check('tapping it opens the evening adhkar', (await page.locator('.flow').count()) === 1, await h1()); shot('08-opened')
+check('the reminder can be tapped', tapAt('أذكار المساء')); await wait(3000); await connect(); await page.locator('h1').first().waitFor(); check('tapping it opens the evening adhkar', (await page.locator('.flow').count()) === 1, await h1()); shot('08-opened'); await back(); check('back closes the adhkar', (await page.locator('nav').count()) === 1)
+
+// place and qibla
+await tab(4); await page.locator('.place-pick > .line').click(); await wait(2500); shot('12-place-ask')
+check('asks for approximate place only', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')) && !/ACCESS_FINE_LOCATION|ACCESS_BACKGROUND/.test(sh(`dumpsys package ${PKG}`)))
+await back(); await wait(800); console.log('     after closing the question:', await page.locator('.place-pick [role=status]').innerText().catch(() => 'nothing shown'))
+sh(`pm grant ${PKG} android.permission.ACCESS_COARSE_LOCATION`); sh('cmd location set-location-enabled true'); await wait(1000)
+for (let i = 0; i < 5; i++) { adb('emu', 'geo', 'fix', '50.2081', '26.2874'); await wait(300) }
+await page.locator('.place-pick > .line').click()
+const feed = setInterval(() => { try { adb('emu', 'geo', 'fix', '50.2081', '26.2874') } catch {} }, 1500)
+const here = await until(async () => { const x = await page.evaluate(() => JSON.parse(localStorage['athar.v1']).place); return x ?? null }, 40000); clearInterval(feed)
+check('finds the place', !!here && Math.abs(here.lat - 26.29) < 0.1 && Math.abs(here.lng - 50.21) < 0.1 && here.method === 'UmmAlQura', JSON.stringify(here)); if (!here) console.log('     says:', await page.locator('.place-pick').innerText())
+await page.locator('.place-pick').scrollIntoViewIfNeeded(); await wait(400); shot('13-place')
+await tab(0); await page.locator('.to-qibla').click(); await wait(3500); shot('14-qibla'); const q1 = await page.locator('.dial .turning').getAttribute('transform'); console.log('     qibla:', q1, '|', (await page.locator('.qibla').innerText()).replace(/\n+/g, ' | ').slice(0, 220))
+adb('emu', 'sensor', 'set', 'magnetic-field', '22:5:-43'); await wait(4000); const q2 = await page.locator('.dial .turning').getAttribute('transform'); console.log('     turned:', q2); check('the dial follows the phone', q1 !== q2 && /rotate\(-?\d/.test(q2)); shot('15-qibla-turned')
+await back(); check('back closes the qibla', (await page.locator('nav').count()) === 1); const sensors = sh('dumpsys sensorservice'); check('the compass stops when closed', !new RegExp(`${PKG}[^\\n]*\\n?`).test(sensors.split('Previous Registrations')[0].split('active connections')[1] ?? ''))
 
 // back button
-await back(); check('back closes the adhkar', (await page.locator('nav').count()) === 1)
+start(); await wait(800); check('app still open', (await page.locator('nav').count()) === 1)
 await tab(3); const home = await h1(); await page.locator('.row').nth(3).click(); const course = await h1(); await page.locator('.row').first().click(); const lesson = await h1(); await wait(500); shot('09-lesson')
 await back(); const b1 = await h1(); await back(); const b2 = await h1(); check('back goes up one page at a time', b1 === course && b2 === home && lesson !== course, `${lesson} > ${b1} > ${b2}`)
 await tab(1); await page.locator('.row').first().click(); await back(); check('back works in the adhkar tab', (await page.locator('.find').count()) === 1)

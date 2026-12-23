@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
+import { CITIES } from '../lib/cities'
 import { num, type Key } from '../lib/i18n'
-import { allowed, askExact, askToNotify, isApp, isExact, shareText, syncReminders, tryReminder, type Allowed } from '../lib/native'
+import { allowed, askExact, askToNotify, isApp, isExact, shareText, syncReminders, tryReminder, savePlace, type Allowed, type NoPlace } from '../lib/native'
 import { anyOn, NONE, type Remind } from '../lib/reminders'
 import { once, update } from '../lib/store'
 import { PRAYERS } from '../lib/time'
@@ -54,5 +55,21 @@ export function Feedback() {
       <form onSubmit={send}><textarea rows={4} maxLength={2000} dir="auto" value={text} placeholder={t('fbPh')} aria-label={t('fbT')} onInput={(e) => { setText(e.currentTarget.value); setWent(null) }} /><button class="line" disabled={!text.trim()}>{t('fbSend')}</button></form>
       {went && <p class="hint" role="status">{t(went)}</p>}
     </section>
+  )
+}
+
+/** A city from the list, or the phone's own approximate place. Location is asked for only on a tap here. */
+export function PlacePick() {
+  const { s, t, lang, city } = useApp(), [state, setState] = useState<'idle' | 'busy' | NoPlace>('idle')
+  const find = async () => { setState('busy'); setState((await savePlace()) ?? 'idle') }
+  const ask = <button class="line" disabled={state === 'busy'} onClick={find}>{t(state === 'busy' ? 'gpsBusy' : s.place ? 'gpsAgain' : 'gpsUse')}</button>
+  return (
+    <div class="place-pick">
+      {s.place
+        ? <><p class="field"><span>{t('yourPlace')}</span></p><p>{city.name[lang]}</p><p class="hint">{t('gpsOn', { m: t(`m_${city.method}` as Key) })}</p>
+            <div class="two">{ask}<button class="line" onClick={() => { setState('idle'); update((x) => ({ ...x, place: undefined })) }}>{t('gpsOff')}</button></div></>
+        : <><label class="field"><span>{t('yourCity')}</span><select value={s.city} onChange={(e) => { const v = e.currentTarget.value; update((x) => ({ ...x, city: v })) }}>{CITIES.map((c) => <option key={c.id} value={c.id}>{c.name[lang]}</option>)}</select></label>{ask}</>}
+      {state !== 'idle' && state !== 'busy' && <p class="hint" role="status">{t(`gps_${state}` as Key)}</p>}
+    </div>
   )
 }
