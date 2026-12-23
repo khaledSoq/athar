@@ -1,0 +1,22 @@
+/** Small line drawings for the stops. Things and places only. */
+const P: Record<string, string> = {
+  bag: 'M5 9h14l1 11H4zM9 9V7a3 3 0 0 1 6 0v2M4.500 14h15', cave: 'M3 20L9 7l4 5 3-3 5 11zM10 20v-3a2 2 0 0 1 4 0v3', waves: 'M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0',
+  shoe: 'M7 20H4.500C3 10 6 4 12 4s9 6 7.500 16H17c1-8-1-12.500-5-12.500S6 12 7 20zM7 13h.01M17 13h.01M9 8.500h.01M15 8.500h.01', mosque: 'M4 20v-7c0-4 5-5 8-9 3 4 8 5 8 9v7zM10 20v-4a2 2 0 0 1 4 0v4M12 4V2', palm: 'M12 21c1-5 .5-8 0-11M12 10C9 6 5 7 4 10c3-1 5-1 8 0zM12 10c3-4 7-3 8 0-3-1-5-1-8 0zM12 10c-1-4 0-6 2-7 1 3 0 5-2 7zM12 10c-3 0-5 2-5 5 2-1 4-2 5-5zM12 10c3 0 5 2 5 5-2-1-4-2-5-5z',
+  leaf: 'M5 19C4 9 10 4 20 4c0 10-5 16-15 15zM5 19l8-8', ship: 'M3 14h18l-3 6H6zM12 14V3l6 7h-6M9 14V7', cube: 'M4 7l8-3 8 3v11l-8 3-8-3zM4 7l8 3 8-3M12 10v11M4 11l8 3 8-3', star: 'M12 3l2.600 6 6.400.5-4.900 4.200 1.500 6.300-5.600-3.400L6.400 20l1.500-6.300L3 9.500 9.400 9z',
+  sea: 'M3 5c3 2 5 5 5 15H3zM21 5c-3 2-5 5-5 15h5zM12 20v-4M12 13v-3M12 7V5', moon: 'M19 14A8 8 0 1 1 10 4a6.500 6.500 0 0 0 9 10zM3 21c3-1.500 6-1.500 9 0 3-1.500 6-1.500 9 0', scroll: 'M7 4h11v13a3 3 0 0 0 3 3H9a3 3 0 0 1-3-3V6a2 2 0 1 0-3 0v2h3M10 9h5M10 13h5', sun: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.500V5M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300L7 7M17 17l1.700 1.700M18.700 5.300L17 7M7 17l-1.700 1.700',
+  stone: 'M3 13c4 6 14 6 18 0M3 13l3-2M21 13l-3-2M7 13c0-5 2-7 5-7s5 2 5 7c-3 2-7 2-10 0z', dome: 'M4 20v-6h16v6zM5 14a7 7 0 0 1 14 0M12 7V3M8 20v-3M12 20v-3M16 20v-3', well: 'M5 11h14v2a7 3 0 0 1-14 0zM6 14v6h12v-6M6 11V5l6-2 6 2v6M12 5v5', mount: 'M2 20L9 6l4 7 2.500-4L22 20zM7 10l2 2 2-2',
+  shovel: 'M14 3l7 7M17.500 6.500L10 14M6 12l6 6c-2 3-5 3-8 3 0-3 0-6 2-9z', tree: 'M12 21v-8M12 13c-5 1-8-1-8-4s3-4 4-4c1-2 7-2 8 0 1 0 4 1 4 4s-3 5-8 4zM12 16l3-2', key: 'M8 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 12h9v4M17 12v3', tent: 'M12 5L2.500 20h19zM12 5V3M12 11l-4 9M12 11l4 9',
+  shield: 'M12 3l8 3c0 7-2 12-8 15-6-3-8-8-8-15zM9 12l2.200 2.200L15.500 10', scale: 'M12 4v16M7 20h10M4 7h16M4 7l-2.500 6h5zM20 7l-2.500 6h5zM1.500 13a2.500 2.500 0 0 0 5 0M17.500 13a2.500 2.500 0 0 0 5 0', flag: 'M6 21V3M6 4c5-2 8 2 13 0v9c-5 2-8-2-13 0', house: 'M4 11l8-7 8 7v9H4zM10 20v-5h4v5',
+  stars: 'M8 4l1.300 3.200 3.400.3-2.600 2.200.8 3.300L8 11.200 5.100 13l.8-3.300L3.300 7.500l3.400-.3zM17 11l1 2.500 2.700.2-2 1.700.6 2.600-2.300-1.400-2.300 1.400.6-2.600-2-1.700 2.700-.2zM16 4v.01M7 18v.01', book: 'M12 6.500C10 5 7 4.500 3.500 4.800V18c3.500-.3 6.500.2 8.500 1.700 2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500V19.700',
+  arch: 'M4 21V10a8 7 0 0 1 16 0v11M8 21V12a4 4 0 0 1 8 0v9M4 14h4M16 14h4', compass: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 3v18M3 12h18', wall: 'M3 20V9h3v3h3V9h6v3h3V9h3v11zM10 20v-4a2 2 0 0 1 4 0v4M12 9V4l4 1.500-4 1.500',
+  race: 'M12 6a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15zM12 9.500V14l3 1.500M10 3h4M12 3v3', order: 'M9 6h11M9 12h11M9 18h11M4.500 4.500L4 5M4.500 4.500v3M3.500 11h2l-2 3h2M3.500 17h2v3h-2M3.500 18.500h2', catch: 'M4 4h5v4H4zM15 7h5v4h-5zM8 12h6v4H8zM4 20h16', trivia: 'M9 9.500a3 3 0 1 1 4.500 2.600c-1 .6-1.500 1.200-1.500 2.400M12 17.500v.01M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z',
+}
+const OF: Record<string, string> = {
+  hj1: 'bag', hj2: 'cave', hj3: 'waves', hj4: 'shoe', hj5: 'mosque', hj6: 'palm', pr1: 'leaf', pr2: 'ship', pr3: 'cube', pr4: 'star', pr5: 'sea', pr6: 'moon', pr7: 'scroll', pr8: 'sun',
+  se1: 'stone', se2: 'cave', se3: 'dome', se4: 'well', se5: 'mount', se6: 'shovel', se7: 'tree', se8: 'key', se9: 'tent', sa1: 'shield', sa2: 'scale', sa3: 'well', sa4: 'flag', sa5: 'house', sa6: 'stars',
+  hi1: 'book', hi2: 'dome', hi3: 'arch', hi4: 'compass', hi5: 'flag', hi6: 'wall', hijrah: 'palm', prophets: 'ship', seerah: 'cube', sahabah: 'stars', history: 'compass',
+}
+/** Every stop with a drawing of its own. */
+export const DRAWN = new Set(Object.keys(OF))
+export const Glyph = ({ of }: { of: string }) => <svg viewBox="0 0 24 24" class="glyph" aria-hidden="true"><path d={P[OF[of] ?? of]} /></svg>
+export const Stars = ({ n, label }: { n: number; label: string }) => <span class="stars" role="img" aria-label={label}>{[1, 2, 3].map((i) => <svg key={i} viewBox="0 0 24 24" class={i <= n ? 'on' : ''} aria-hidden="true"><path d={P.star} /></svg>)}</span>

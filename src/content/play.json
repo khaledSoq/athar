@@ -1,0 +1,7891 @@
+{
+"journeys": [
+{
+"id": "hijrah",
+"title": {
+"ar": "الهجرة",
+"en": "The Hijrah"
+},
+"sub": {
+"ar": "من مكة إلى المدينة",
+"en": "From Makkah to Madinah"
+},
+"stops": [
+{
+"id": "hj1",
+"title": {
+"ar": "الاستعداد في مكة",
+"en": "Getting ready in Makkah"
+},
+"story": {
+"ar": "اشتد الأذى على المسلمين في مكة، ورأى النبي ﷺ دار الهجرة: أرضًا ذات نخل بين حرّتين. فخرج أصحابه إلى المدينة، وأراد أبو بكر أن يخرج، فطلب منه النبي ﷺ أن ينتظر. ففهم أبو بكر، وجهّز راحلتين وعلفهما أربعة أشهر.",
+"en": "The harm to the Muslims in Makkah grew. The Prophet ﷺ was shown the land of the Hijrah: a place of palms between two tracts of black stone. His companions left for Madinah. Abu Bakr wanted to go too, but the Prophet ﷺ asked him to wait. Abu Bakr understood, got two camels ready and fed them for four months."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥",
+"en": "Sahih al-Bukhari 3905"
+},
+"qs": [
+{
+"id": "hj1-1",
+"l": 1,
+"q": {
+"ar": "من رافق النبي ﷺ في الهجرة؟",
+"en": "Who travelled with the Prophet ﷺ on the Hijrah?"
+},
+"o": [
+{
+"ar": "أبو بكر الصديق",
+"en": "Abu Bakr al-Siddiq"
+},
+{
+"ar": "عمر بن الخطاب",
+"en": "Umar ibn al-Khattab"
+},
+{
+"ar": "علي بن أبي طالب",
+"en": "Ali ibn Abi Talib"
+},
+{
+"ar": "عثمان بن عفان",
+"en": "Uthman ibn Affan"
+}
+],
+"why": {
+"ar": "سماه القرآن «صاحبه» في آية الغار. فأي شرف!",
+"en": "The Quran calls Abu Bakr “his companion” in the ayah about the cave. What an honour!"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥، سورة التوبة ٤٠",
+"en": "Sahih al-Bukhari 3905, At-Tawbah 9:40"
+}
+},
+{
+"id": "hj1-2",
+"l": 2,
+"q": {
+"ar": "كم شهرًا علف أبو بكر الراحلتين استعدادًا للهجرة؟",
+"en": "For how many months did Abu Bakr feed the two camels before the journey?"
+},
+"o": [
+{
+"ar": "أربعة أشهر",
+"en": "Four months"
+},
+{
+"ar": "شهرًا",
+"en": "One month"
+},
+{
+"ar": "سنة",
+"en": "A year"
+},
+{
+"ar": "أسبوعين",
+"en": "Two weeks"
+}
+],
+"why": {
+"ar": "التوكل على الله لا يمنع التخطيط. جهّز أبو بكر كل شيء قبل أن يأتي الإذن.",
+"en": "Relying on Allah does not stop you planning. Abu Bakr had everything ready before permission came."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥",
+"en": "Sahih al-Bukhari 3905"
+}
+},
+{
+"id": "hj1-3",
+"l": 1,
+"q": {
+"ar": "لماذا سُميت أسماء بنت أبي بكر ذات النطاقين؟",
+"en": "Why was Asma bint Abi Bakr called “she of the two belts”?"
+},
+"o": [
+{
+"ar": "شقت نطاقها لتربط به طعام السفر",
+"en": "She tore her belt to tie the travel food"
+},
+{
+"ar": "كانت تلبس نطاقين دائمًا",
+"en": "She always wore two belts"
+},
+{
+"ar": "أهدت نطاقها إلى فقيرة",
+"en": "She gave her belt to a poor woman"
+},
+{
+"ar": "كانت تصنع الأحزمة",
+"en": "She made belts"
+}
+],
+"why": {
+"ar": "لم تجد ما تربط به السفرة والسقاء إلا نطاقها، فقال أبوها: شقيه باثنين.",
+"en": "She found nothing to tie the food and the water skin with but her belt, so her father told her to tear it in two."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٩٧٩",
+"en": "Sahih al-Bukhari 2979"
+}
+},
+{
+"id": "hj1-4",
+"l": 2,
+"q": {
+"ar": "كيف وصف النبي ﷺ دار الهجرة التي أُريها؟",
+"en": "How did the Prophet ﷺ describe the land he was shown?"
+},
+"o": [
+{
+"ar": "ذات نخل بين لابتين",
+"en": "Palms between two tracts of black stone"
+},
+{
+"ar": "جزيرة في البحر",
+"en": "An island in the sea"
+},
+{
+"ar": "جبال من ثلج",
+"en": "Mountains of snow"
+},
+{
+"ar": "سهل بلا شجر",
+"en": "A plain without trees"
+}
+],
+"why": {
+"ar": "اللابة أرض فيها حجارة سود. والمدينة بين لابتين: الشرقية والغربية.",
+"en": "A “labah” is ground covered in black stones. Madinah lies between an eastern and a western one."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥",
+"en": "Sahih al-Bukhari 3905"
+}
+},
+{
+"id": "hj1-5",
+"l": 3,
+"q": {
+"ar": "من أقام بمكة حتى رد الودائع التي كانت عند النبي ﷺ إلى أهلها؟",
+"en": "Who stayed in Makkah to return the things people had left with the Prophet ﷺ?"
+},
+"o": [
+{
+"ar": "علي بن أبي طالب",
+"en": "Ali ibn Abi Talib"
+},
+{
+"ar": "زيد بن حارثة",
+"en": "Zayd ibn Harithah"
+},
+{
+"ar": "بلال بن رباح",
+"en": "Bilal ibn Rabah"
+},
+{
+"ar": "مصعب بن عمير",
+"en": "Mus‘ab ibn Umayr"
+}
+],
+"why": {
+"ar": "كان أهل مكة يؤذونه ﷺ ومع ذلك يضعون أماناتهم عنده، فردها إليهم كلها.",
+"en": "The people of Makkah harmed him ﷺ and still trusted him with their valuables. All of it was returned."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١١٩",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 119"
+}
+}
+]
+},
+{
+"id": "hj2",
+"title": {
+"ar": "غار ثور",
+"en": "The cave of Thawr"
+},
+"story": {
+"ar": "خرج النبي ﷺ وأبو بكر إلى غار في جبل ثور، فبقيا فيه ثلاث ليال. كان عبد الله بن أبي بكر يأتيهما بالأخبار ليلًا، وعامر بن فهيرة يمر بغنمه فيشربان من لبنها. ووصل الطالبون إلى الغار، فقال أبو بكر: لو نظر أحدهم تحت قدميه لأبصرنا. فقال ﷺ: ما ظنك باثنين الله ثالثهما؟",
+"en": "The Prophet ﷺ and Abu Bakr went to a cave in Mount Thawr and stayed three nights. Abdullah ibn Abi Bakr brought them news by night, and Amir ibn Fuhayrah passed with his sheep so they could drink milk. The trackers reached the cave. Abu Bakr said: “If one of them looked under his feet he would see us.” He ﷺ said: “What do you think of two, when Allah is the third with them?”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥، صحيح البخاري ٣٦٥٣",
+"en": "Sahih al-Bukhari 3905, Sahih al-Bukhari 3653"
+},
+"qs": [
+{
+"id": "hj2-1",
+"l": 1,
+"q": {
+"ar": "كم ليلة بقي النبي ﷺ وأبو بكر في الغار؟",
+"en": "How many nights did the Prophet ﷺ and Abu Bakr stay in the cave?"
+},
+"o": [
+{
+"ar": "ثلاث ليال",
+"en": "Three nights"
+},
+{
+"ar": "ليلة",
+"en": "One night"
+},
+{
+"ar": "سبع ليال",
+"en": "Seven nights"
+},
+{
+"ar": "أربعين ليلة",
+"en": "Forty nights"
+}
+],
+"why": {
+"ar": "انتظرا حتى هدأ البحث عنهما، ثم خرجا إلى الطريق.",
+"en": "They waited until the search calmed down, then set out."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥",
+"en": "Sahih al-Bukhari 3905"
+}
+},
+{
+"id": "hj2-2",
+"l": 1,
+"q": {
+"ar": "ما اسم الجبل الذي فيه غار الهجرة؟",
+"en": "What is the name of the mountain with the cave of the Hijrah?"
+},
+"o": [
+{
+"ar": "ثور",
+"en": "Thawr"
+},
+{
+"ar": "أحد",
+"en": "Uhud"
+},
+{
+"ar": "النور",
+"en": "al-Nur"
+},
+{
+"ar": "عرفات",
+"en": "Arafat"
+}
+],
+"why": {
+"ar": "غار حراء في جبل آخر، وهو الذي نزل فيه أول الوحي.",
+"en": "The cave of Hira is in another mountain. That is where the first revelation came."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥",
+"en": "Sahih al-Bukhari 3905"
+}
+},
+{
+"id": "hj2-3",
+"l": 2,
+"q": {
+"ar": "من كان يأتيهما بأخبار قريش كل ليلة؟",
+"en": "Who brought them news of Quraysh every night?"
+},
+"o": [
+{
+"ar": "عبد الله بن أبي بكر",
+"en": "Abdullah ibn Abi Bakr"
+},
+{
+"ar": "عبد الله بن عمر",
+"en": "Abdullah ibn Umar"
+},
+{
+"ar": "أسامة بن زيد",
+"en": "Usamah ibn Zayd"
+},
+{
+"ar": "أنس بن مالك",
+"en": "Anas ibn Malik"
+}
+],
+"why": {
+"ar": "كان شابًا فطنًا، يبيت عندهما ثم يصبح في مكة كأنه نام فيها.",
+"en": "He was a sharp young man. He slept near them, then was back in Makkah by morning as if he had spent the night there."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥",
+"en": "Sahih al-Bukhari 3905"
+}
+},
+{
+"id": "hj2-4",
+"l": 2,
+"q": {
+"ar": "في أي سورة ذُكر الغار و«لا تحزن إن الله معنا»؟",
+"en": "Which surah mentions the cave and “Do not grieve, Allah is with us”?"
+},
+"o": [
+{
+"ar": "التوبة",
+"en": "al-Tawbah"
+},
+{
+"ar": "الكهف",
+"en": "al-Kahf"
+},
+{
+"ar": "الأنفال",
+"en": "al-Anfal"
+},
+{
+"ar": "الإسراء",
+"en": "al-Isra"
+}
+],
+"why": {
+"ar": "سورة الكهف عن فتية آخرين، أما غار الهجرة ففي سورة التوبة، الآية ٤٠.",
+"en": "Al-Kahf is about other young men. The cave of the Hijrah is in al-Tawbah, ayah 40."
+},
+"ref": {
+"ar": "سورة التوبة ٤٠",
+"en": "At-Tawbah 9:40"
+}
+},
+{
+"id": "hj2-5",
+"l": 3,
+"q": {
+"ar": "من كان يرعى الغنم قربهما ليشربا من لبنها؟",
+"en": "Who grazed sheep near them so that they could drink the milk?"
+},
+"o": [
+{
+"ar": "عامر بن فهيرة",
+"en": "Amir ibn Fuhayrah"
+},
+{
+"ar": "سراقة بن مالك",
+"en": "Suraqah ibn Malik"
+},
+{
+"ar": "أبو ذر",
+"en": "Abu Dharr"
+},
+{
+"ar": "سلمان الفارسي",
+"en": "Salman al-Farisi"
+}
+],
+"why": {
+"ar": "كان مولى أبي بكر، ثم خرج معهما في الطريق إلى المدينة.",
+"en": "He had been freed by Abu Bakr, and then travelled with them to Madinah."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥",
+"en": "Sahih al-Bukhari 3905"
+}
+}
+]
+},
+{
+"id": "hj3",
+"title": {
+"ar": "طريق الساحل",
+"en": "The coast road"
+},
+"story": {
+"ar": "استأجرا دليلًا ماهرًا من بني الديل، ولم يكن مسلمًا، لكنه كان أمينًا فأمناه على سرهما وعلى راحلتيهما. فجاءهما بعد ثلاث ليال، وأخذ بهما طريق الساحل.",
+"en": "They hired a skilled guide from Banu al-Dil. He was not a Muslim, but he was honest, so they trusted him with their secret and their camels. He came to them after three nights and led them along the coast road."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٢٦٣",
+"en": "Sahih al-Bukhari 2263"
+},
+"qs": [
+{
+"id": "hj3-1",
+"l": 1,
+"q": {
+"ar": "أي طريق سلكه الدليل؟",
+"en": "Which road did the guide take?"
+},
+"o": [
+{
+"ar": "طريق الساحل",
+"en": "The coast road"
+},
+{
+"ar": "طريق اليمن",
+"en": "The road to Yemen"
+},
+{
+"ar": "طريق العراق",
+"en": "The road to Iraq"
+},
+{
+"ar": "طريق الطائف",
+"en": "The road to Ta’if"
+}
+],
+"why": {
+"ar": "ابتعد عن الطريق المعروف الذي تبحث فيه قريش.",
+"en": "It kept away from the usual road where Quraysh were searching."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٢٦٣",
+"en": "Sahih al-Bukhari 2263"
+}
+},
+{
+"id": "hj3-2",
+"l": 2,
+"q": {
+"ar": "ما دين الدليل الذي استأجراه؟",
+"en": "What was the religion of the guide they hired?"
+},
+"o": [
+{
+"ar": "كان على دين قريش، لكنه أمين",
+"en": "That of Quraysh, but he was honest"
+},
+{
+"ar": "كان مسلمًا سرًا",
+"en": "He was secretly Muslim"
+},
+{
+"ar": "كان نصرانيًا",
+"en": "He was a Christian"
+},
+{
+"ar": "لا يُعرف عنه شيء",
+"en": "Nothing is known of him"
+}
+],
+"why": {
+"ar": "أخذ العلماء من هذا جواز الاستعانة بخبرة غير المسلم الأمين.",
+"en": "Scholars took from this that you may use the skill of an honest non-Muslim."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٢٦٣",
+"en": "Sahih al-Bukhari 2263"
+}
+},
+{
+"id": "hj3-3",
+"l": 2,
+"q": {
+"ar": "سُئل أبو بكر في الطريق: من هذا معك؟ فماذا قال؟",
+"en": "On the road Abu Bakr was asked: “Who is this with you?” What did he say?"
+},
+"o": [
+{
+"ar": "رجل يهديني السبيل",
+"en": "A man who shows me the way"
+},
+{
+"ar": "أخي",
+"en": "My brother"
+},
+{
+"ar": "تاجر من الشام",
+"en": "A merchant from Syria"
+},
+{
+"ar": "سكت ولم يجب",
+"en": "He stayed silent"
+}
+],
+"why": {
+"ar": "ظنوا أنه يعني الطريق، وكان يعني سبيل الخير. فحفظ السر ولم يكذب.",
+"en": "They thought he meant the road. He meant the way to good. He kept the secret and did not lie."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩١١",
+"en": "Sahih al-Bukhari 3911"
+}
+},
+{
+"id": "hj3-4",
+"l": 3,
+"q": {
+"ar": "بعد كم ليلة واعدا الدليل عند الغار؟",
+"en": "After how many nights did they agree to meet the guide at the cave?"
+},
+"o": [
+{
+"ar": "ثلاث ليال",
+"en": "Three nights"
+},
+{
+"ar": "ليلتين",
+"en": "Two nights"
+},
+{
+"ar": "عشر ليال",
+"en": "Ten nights"
+},
+{
+"ar": "شهر",
+"en": "A month"
+}
+],
+"why": {
+"ar": "دفعا إليه الراحلتين مسبقًا، فجاء بهما في الموعد.",
+"en": "They gave him the camels in advance, and he brought them on time."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٢٦٣",
+"en": "Sahih al-Bukhari 2263"
+}
+}
+]
+},
+{
+"id": "hj4",
+"title": {
+"ar": "سراقة بن مالك",
+"en": "Suraqah ibn Malik"
+},
+"story": {
+"ar": "جعلت قريش مالًا كثيرًا لمن يأتي بهما. فلحقهما سراقة على فرسه، حتى سمع قراءة النبي ﷺ، فغاصت يدا فرسه في الأرض إلى الركبتين. فعلم أن أمر النبي ﷺ سيظهر، وطلب منه كتاب أمان، ورجع يخفي أمرهما.",
+"en": "Quraysh promised a large sum to whoever brought them back. Suraqah caught up on his horse until he could hear the Prophet ﷺ reciting, then its front legs sank into the ground to the knees. He knew the Prophet ﷺ would prevail, asked him for a letter of safety, and went back hiding what he had seen."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+},
+"qs": [
+{
+"id": "hj4-1",
+"l": 1,
+"q": {
+"ar": "ماذا حدث لفرس سراقة حين اقترب؟",
+"en": "What happened to Suraqah’s horse when he came near?"
+},
+"o": [
+{
+"ar": "غاصت يداها في الأرض",
+"en": "Its front legs sank into the ground"
+},
+{
+"ar": "هربت منه",
+"en": "It ran away"
+},
+{
+"ar": "رفضت أن تجري",
+"en": "It refused to run"
+},
+{
+"ar": "نامت",
+"en": "It fell asleep"
+}
+],
+"why": {
+"ar": "حدث ذلك وهو يسمع قراءة النبي ﷺ، وكان ﷺ لا يلتفت.",
+"en": "It happened as he heard the Prophet ﷺ reciting, and he ﷺ did not even turn around."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj4-2",
+"l": 2,
+"q": {
+"ar": "ماذا طلب سراقة من النبي ﷺ في النهاية؟",
+"en": "What did Suraqah ask the Prophet ﷺ for in the end?"
+},
+"o": [
+{
+"ar": "كتاب أمان",
+"en": "A letter of safety"
+},
+{
+"ar": "مالًا",
+"en": "Money"
+},
+{
+"ar": "فرسًا جديدة",
+"en": "A new horse"
+},
+{
+"ar": "أن يرافقهم",
+"en": "To travel with them"
+}
+],
+"why": {
+"ar": "خرج يطلب الجائزة، فرجع يطلب الأمان ممن كان يطارده.",
+"en": "He set out for a prize, and ended by asking for safety from the one he was chasing."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj4-3",
+"l": 3,
+"q": {
+"ar": "من كتب لسراقة كتاب الأمان؟",
+"en": "Who wrote the letter of safety for Suraqah?"
+},
+"o": [
+{
+"ar": "عامر بن فهيرة",
+"en": "Amir ibn Fuhayrah"
+},
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "زيد بن ثابت",
+"en": "Zayd ibn Thabit"
+},
+{
+"ar": "علي بن أبي طالب",
+"en": "Ali ibn Abi Talib"
+}
+],
+"why": {
+"ar": "كتبه في رقعة من جلد، بأمر النبي ﷺ.",
+"en": "He wrote it on a piece of leather, as the Prophet ﷺ told him."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj4-4",
+"l": 2,
+"q": {
+"ar": "من كان يكثر الالتفات في الطريق خوفًا على النبي ﷺ؟",
+"en": "Who kept looking back on the road, worried for the Prophet ﷺ?"
+},
+"o": [
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "الدليل",
+"en": "The guide"
+},
+{
+"ar": "سراقة",
+"en": "Suraqah"
+},
+{
+"ar": "عمر",
+"en": "Umar"
+}
+],
+"why": {
+"ar": "خاف أبو بكر على النبي ﷺ، ومضى النبي ﷺ يقرأ مطمئنًا.",
+"en": "Abu Bakr feared for the Prophet ﷺ, while the Prophet ﷺ went on reciting calmly."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+}
+]
+},
+{
+"id": "hj5",
+"title": {
+"ar": "قباء",
+"en": "Quba"
+},
+"story": {
+"ar": "كان أهل المدينة يخرجون كل صباح إلى الحرة ينتظرون حتى يردهم الحر. فلما وصل ﷺ استقبلوه، ونزل في بني عمرو بن عوف بضع عشرة ليلة، وأسس المسجد الذي أُسس على التقوى وصلى فيه.",
+"en": "The people of Madinah went out to the stony ground every morning and waited until the heat drove them back. When he ﷺ arrived they welcomed him. He stayed with Banu Amr ibn Awf for more than ten nights, and founded the mosque built on taqwa and prayed in it."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+},
+"qs": [
+{
+"id": "hj5-1",
+"l": 1,
+"q": {
+"ar": "ماذا أسس النبي ﷺ في قباء؟",
+"en": "What did the Prophet ﷺ found in Quba?"
+},
+"o": [
+{
+"ar": "مسجدًا",
+"en": "A mosque"
+},
+{
+"ar": "سوقًا",
+"en": "A market"
+},
+{
+"ar": "حصنًا",
+"en": "A fort"
+},
+{
+"ar": "بئرًا",
+"en": "A well"
+}
+],
+"why": {
+"ar": "أول ما بدأ به مكان للصلاة. ومسجد قباء قائم إلى اليوم.",
+"en": "The first thing he began with was a place to pray. The mosque of Quba still stands today."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj5-2",
+"l": 2,
+"q": {
+"ar": "عند من نزل النبي ﷺ في قباء؟",
+"en": "With whom did the Prophet ﷺ stay in Quba?"
+},
+"o": [
+{
+"ar": "بني عمرو بن عوف",
+"en": "Banu Amr ibn Awf"
+},
+{
+"ar": "بني هاشم",
+"en": "Banu Hashim"
+},
+{
+"ar": "بني تميم",
+"en": "Banu Tamim"
+},
+{
+"ar": "ثقيف",
+"en": "Thaqif"
+}
+],
+"why": {
+"ar": "أقام عندهم بضع عشرة ليلة، ثم ركب إلى المدينة.",
+"en": "He stayed with them for more than ten nights, then rode on to Madinah."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj5-3",
+"l": 3,
+"q": {
+"ar": "كيف عرف الناس النبي ﷺ حين وصل، وكان بعضهم لم يره من قبل؟",
+"en": "How did people who had never seen the Prophet ﷺ know him when he arrived?"
+},
+"o": [
+{
+"ar": "ظلله أبو بكر بردائه من الشمس",
+"en": "Abu Bakr shaded him from the sun with his cloak"
+},
+{
+"ar": "كان على رأسه تاج",
+"en": "He wore a crown"
+},
+{
+"ar": "ركب فرسًا أبيض",
+"en": "He rode a white horse"
+},
+{
+"ar": "نادى باسمه",
+"en": "He called out his own name"
+}
+],
+"why": {
+"ar": "كان ﷺ يجلس كغيره بلا علامة تميزه، حتى ظلله أبو بكر.",
+"en": "He ﷺ sat like everyone else with nothing to mark him out, until Abu Bakr shaded him."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj5-4",
+"l": 2,
+"q": {
+"ar": "ماذا كان يفعل أهل المدينة كل صباح قبل وصوله ﷺ؟",
+"en": "What did the people of Madinah do every morning before he ﷺ arrived?"
+},
+"o": [
+{
+"ar": "يخرجون إلى الحرة ينتظرونه",
+"en": "Go out to the stony ground to wait for him"
+},
+{
+"ar": "يجمعون التمر",
+"en": "Pick dates"
+},
+{
+"ar": "يبنون سورًا",
+"en": "Build a wall"
+},
+{
+"ar": "يسافرون إلى مكة",
+"en": "Travel to Makkah"
+}
+],
+"why": {
+"ar": "لا يردهم إلا حر الظهيرة، ثم يعودون في اليوم التالي.",
+"en": "Only the midday heat sent them home, and they came back the next day."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+}
+]
+},
+{
+"id": "hj6",
+"title": {
+"ar": "المدينة",
+"en": "Madinah"
+},
+"story": {
+"ar": "سارت ناقته ﷺ والناس معه حتى بركت عند موضع مسجده، وكان مكانًا لتجفيف التمر ليتيمين: سهل وسهيل. فبناه مسجدًا، وآخى بين المهاجرين والأنصار. ولم ير أهل المدينة فرحًا كفرحهم به.",
+"en": "His camel walked on with the people until it knelt where his mosque would be. It was a place for drying dates that belonged to two orphans, Sahl and Suhayl. He built the mosque there, and paired the emigrants with the people of Madinah as brothers. The city had never been so happy."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦، صحيح البخاري ٣٩٢٥، صحيح البخاري ٢٠٤٨",
+"en": "Sahih al-Bukhari 3906, Sahih al-Bukhari 3925, Sahih al-Bukhari 2048"
+},
+"qs": [
+{
+"id": "hj6-1",
+"l": 1,
+"q": {
+"ar": "كيف عُرف مكان المسجد النبوي؟",
+"en": "How was the place of the Prophet’s Mosque known?"
+},
+"o": [
+{
+"ar": "بركت الناقة عنده",
+"en": "The camel knelt there"
+},
+{
+"ar": "اختاره الأنصار بالقرعة",
+"en": "The Ansar drew lots"
+},
+{
+"ar": "كان فيه مسجد قديم",
+"en": "An old mosque stood there"
+},
+{
+"ar": "أشار إليه عمر",
+"en": "Umar pointed to it"
+}
+],
+"why": {
+"ar": "قال ﷺ حين بركت: هذا إن شاء الله المنزل.",
+"en": "When it knelt he ﷺ said: “This, if Allah wills, is the place to stay.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj6-2",
+"l": 2,
+"q": {
+"ar": "لمن كانت أرض المسجد النبوي قبل بنائه؟",
+"en": "Who owned the land before the Prophet’s Mosque was built?"
+},
+"o": [
+{
+"ar": "غلامين يتيمين",
+"en": "Two orphan boys"
+},
+{
+"ar": "ملك الحيرة",
+"en": "The king of al-Hirah"
+},
+{
+"ar": "أبي سفيان",
+"en": "Abu Sufyan"
+},
+{
+"ar": "عثمان بن عفان",
+"en": "Uthman ibn Affan"
+}
+],
+"why": {
+"ar": "لم يأخذ ﷺ الأرض لأنه النبي، بل طلب من الغلامين أن يبيعاها، فقالا: لا بل نهبه لك يا رسول الله.",
+"en": "He ﷺ did not just take the land. He asked the two boys to sell it, and they said: “No, we give it to you, Messenger of Allah.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3906"
+}
+},
+{
+"id": "hj6-3",
+"l": 1,
+"q": {
+"ar": "ماذا فعل النبي ﷺ بين المهاجرين والأنصار؟",
+"en": "What did the Prophet ﷺ do between the emigrants and the Ansar?"
+},
+"o": [
+{
+"ar": "آخى بينهم",
+"en": "Paired them as brothers"
+},
+{
+"ar": "قسم بينهم المدينة",
+"en": "Divided the city between them"
+},
+{
+"ar": "جعل بينهم سباقًا",
+"en": "Held a race between them"
+},
+{
+"ar": "أسكنهم خارجها",
+"en": "Housed them outside the city"
+}
+],
+"why": {
+"ar": "عرض سعد بن الربيع على عبد الرحمن بن عوف نصف ماله، فشكره وقال: دلوني على السوق.",
+"en": "Sa‘d ibn al-Rabi‘ offered Abd al-Rahman ibn Awf half his wealth. He thanked him and said: “Show me the market.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٢٠٤٨، صحيح البخاري ٢٠٤٩",
+"en": "Sahih al-Bukhari 2048, Sahih al-Bukhari 2049"
+}
+},
+{
+"id": "hj6-4",
+"l": 3,
+"q": {
+"ar": "من أول من قدم المدينة من المهاجرين يعلّم الناس القرآن؟",
+"en": "Who were the first emigrants to reach Madinah, teaching people the Quran?"
+},
+"o": [
+{
+"ar": "مصعب بن عمير وابن أم مكتوم",
+"en": "Mus‘ab ibn Umayr and Ibn Umm Maktum"
+},
+{
+"ar": "عمر وعثمان",
+"en": "Umar and Uthman"
+},
+{
+"ar": "بلال وصهيب",
+"en": "Bilal and Suhayb"
+},
+{
+"ar": "حمزة وزيد",
+"en": "Hamzah and Zayd"
+}
+],
+"why": {
+"ar": "كان ابن أم مكتوم رجلًا أعمى، ومع ذلك كان من أول المعلمين.",
+"en": "Ibn Umm Maktum was blind, and he was still one of the first teachers."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٢٥",
+"en": "Sahih al-Bukhari 3925"
+}
+},
+{
+"id": "hj6-5",
+"l": 2,
+"q": {
+"ar": "من أي حدث يبدأ التاريخ الهجري؟",
+"en": "From which event does the Hijri calendar begin?"
+},
+"o": [
+{
+"ar": "قدوم النبي ﷺ المدينة",
+"en": "The Prophet’s ﷺ arrival in Madinah"
+},
+{
+"ar": "ولادته",
+"en": "His birth"
+},
+{
+"ar": "أول الوحي",
+"en": "The first revelation"
+},
+{
+"ar": "فتح مكة",
+"en": "The conquest of Makkah"
+}
+],
+"why": {
+"ar": "لم يعدّوا من البعثة ولا من الوفاة، بل من مقدمه المدينة.",
+"en": "They did not count from the first revelation or his death, but from his arrival in Madinah."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٣٤",
+"en": "Sahih al-Bukhari 3934"
+}
+}
+]
+}
+]
+},
+{
+"id": "prophets",
+"title": {
+"ar": "قصص الأنبياء",
+"en": "Stories of the prophets"
+},
+"sub": {
+"ar": "من آدم إلى عيسى عليهم السلام",
+"en": "From Adam to Isa, peace be upon them"
+},
+"stops": [
+{
+"id": "pr1",
+"title": {
+"ar": "آدم",
+"en": "Adam"
+},
+"story": {
+"ar": "خلق الله آدم من طين، وعلّمه الأسماء كلها، وأمر الملائكة أن يسجدوا له تكريمًا، فسجدوا إلا إبليس تكبر. وأكل آدم وزوجه من الشجرة، ثم ندما وتابا، فتاب الله عليهما.",
+"en": "Allah created Adam from clay, taught him all the names, and told the angels to bow to him in honour. They all did except Iblis, who was too proud. Adam and his wife ate from the tree, then regretted it and repented, and Allah accepted their repentance."
+},
+"ref": {
+"ar": "سورة البقرة ٣١-٣٧، سورة ص ٧١-٧٢",
+"en": "Al-Baqarah 2:31-37, Sād 38:71-72"
+},
+"qs": [
+{
+"id": "pr1-1",
+"l": 1,
+"q": {
+"ar": "من رفض السجود لآدم؟",
+"en": "Who refused to bow to Adam?"
+},
+"o": [
+{
+"ar": "إبليس",
+"en": "Iblis"
+},
+{
+"ar": "جبريل",
+"en": "Jibril"
+},
+{
+"ar": "هاروت",
+"en": "Harut"
+},
+{
+"ar": "قابيل",
+"en": "Qabil"
+}
+],
+"why": {
+"ar": "قال: أنا خير منه. فأول ذنب عُصي الله به كان فيه كِبر.",
+"en": "He said: “I am better than him.” Pride was at the root of his disobedience."
+},
+"ref": {
+"ar": "سورة ص ٧٤-٧٦",
+"en": "Sād 38:74-76"
+}
+},
+{
+"id": "pr1-2",
+"l": 1,
+"q": {
+"ar": "مم خُلق آدم؟",
+"en": "What was Adam created from?"
+},
+"o": [
+{
+"ar": "طين",
+"en": "Clay"
+},
+{
+"ar": "نور",
+"en": "Light"
+},
+{
+"ar": "نار",
+"en": "Fire"
+},
+{
+"ar": "ماء البحر",
+"en": "Sea water"
+}
+],
+"why": {
+"ar": "خُلقت الملائكة من نور، وخُلق الجان من نار، وخُلق آدم من طين.",
+"en": "Angels were created from light, jinn from fire, and Adam from clay."
+},
+"ref": {
+"ar": "سورة ص ٧١، صحيح مسلم ٢٩٩٦",
+"en": "Sād 38:71, Sahih Muslim 2996"
+}
+},
+{
+"id": "pr1-3",
+"l": 2,
+"q": {
+"ar": "ماذا علّم الله آدم؟",
+"en": "What did Allah teach Adam?"
+},
+"o": [
+{
+"ar": "الأسماء كلها",
+"en": "All the names"
+},
+{
+"ar": "بناء السفن",
+"en": "How to build ships"
+},
+{
+"ar": "لغة الطير",
+"en": "The speech of birds"
+},
+{
+"ar": "صنع الدروع",
+"en": "How to make armour"
+}
+],
+"why": {
+"ar": "فُضّل آدم على الملائكة في هذا الموقف بالعلم.",
+"en": "In that scene it was knowledge that set Adam above the angels."
+},
+"ref": {
+"ar": "سورة البقرة ٣١",
+"en": "Al-Baqarah 2:31"
+}
+},
+{
+"id": "pr1-4",
+"l": 3,
+"q": {
+"ar": "في أي يوم خُلق آدم؟",
+"en": "On which day was Adam created?"
+},
+"o": [
+{
+"ar": "الجمعة",
+"en": "Friday"
+},
+{
+"ar": "الإثنين",
+"en": "Monday"
+},
+{
+"ar": "السبت",
+"en": "Saturday"
+},
+{
+"ar": "الخميس",
+"en": "Thursday"
+}
+],
+"why": {
+"ar": "هو خير يوم طلعت عليه الشمس، وفيه خُلق آدم وأُدخل الجنة.",
+"en": "It is the best day the sun has risen on. Adam was created and entered Paradise on it."
+},
+"ref": {
+"ar": "صحيح مسلم ٨٥٤",
+"en": "Sahih Muslim 854"
+}
+},
+{
+"id": "pr1-5",
+"l": 2,
+"q": {
+"ar": "ما أول ما أُمر آدم أن يقوله للملائكة؟",
+"en": "What was Adam first told to say to a group of angels?"
+},
+"o": [
+{
+"ar": "السلام عليكم",
+"en": "Peace be upon you"
+},
+{
+"ar": "من أنتم؟",
+"en": "Who are you?"
+},
+{
+"ar": "الحمد لله",
+"en": "Praise be to Allah"
+},
+{
+"ar": "أين الجنة؟",
+"en": "Where is Paradise?"
+}
+],
+"why": {
+"ar": "قيل له: هي تحيتك وتحية ذريتك. فنحن نقولها إلى اليوم.",
+"en": "He was told: this is your greeting and that of your children. We still say it today."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٣٢٦",
+"en": "Sahih al-Bukhari 3326"
+}
+}
+]
+},
+{
+"id": "pr2",
+"title": {
+"ar": "نوح",
+"en": "Nuh"
+},
+"story": {
+"ar": "دعا نوح قومه ليلًا ونهارًا، ولبث فيهم ألف سنة إلا خمسين عامًا، فلم يؤمن إلا قليل. فأمره الله أن يصنع السفينة، فسخر منه قومه. ثم جاء الطوفان، ونجّى الله من في السفينة، واستوت على الجودي.",
+"en": "Nuh called his people by night and day and stayed among them a thousand years less fifty, but only a few believed. Allah told him to build the ship, and his people mocked him. Then the flood came, Allah saved those on board, and the ship came to rest on al-Judi."
+},
+"ref": {
+"ar": "سورة العنكبوت ١٤، سورة هود ٣٧-٤٤، سورة نوح ٥",
+"en": "Al-‘Ankabūt 29:14, Hūd 11:37-44, Nūh 71:5"
+},
+"qs": [
+{
+"id": "pr2-1",
+"l": 1,
+"q": {
+"ar": "ماذا أمر الله نوحًا أن يصنع؟",
+"en": "What did Allah tell Nuh to build?"
+},
+"o": [
+{
+"ar": "سفينة",
+"en": "A ship"
+},
+{
+"ar": "سدًّا",
+"en": "A dam"
+},
+{
+"ar": "مسجدًا",
+"en": "A mosque"
+},
+{
+"ar": "برجًا",
+"en": "A tower"
+}
+],
+"why": {
+"ar": "كان قومه يمرون به ويسخرون، وهو يعمل ولا يتوقف.",
+"en": "His people passed by and mocked him, and he kept working."
+},
+"ref": {
+"ar": "سورة هود ٣٨",
+"en": "Hūd 11:38"
+}
+},
+{
+"id": "pr2-2",
+"l": 2,
+"q": {
+"ar": "كم لبث نوح في قومه؟",
+"en": "How long did Nuh stay among his people?"
+},
+"o": [
+{
+"ar": "٩٥٠ سنة",
+"en": "950 years"
+},
+{
+"ar": "١٠٠ سنة",
+"en": "100 years"
+},
+{
+"ar": "٤٠ سنة",
+"en": "40 years"
+},
+{
+"ar": "٥٠٠ سنة",
+"en": "500 years"
+}
+],
+"why": {
+"ar": "ألف سنة إلا خمسين عامًا، وما آمن معه إلا قليل. فالنجاح ليس بالعدد.",
+"en": "A thousand years less fifty, and only a few believed. Success is not about numbers."
+},
+"ref": {
+"ar": "سورة العنكبوت ١٤، سورة هود ٤٠",
+"en": "Al-‘Ankabūt 29:14, Hūd 11:40"
+}
+},
+{
+"id": "pr2-3",
+"l": 2,
+"q": {
+"ar": "على أي شيء استقرت السفينة؟",
+"en": "Where did the ship come to rest?"
+},
+"o": [
+{
+"ar": "الجودي",
+"en": "al-Judi"
+},
+{
+"ar": "الطور",
+"en": "al-Tur"
+},
+{
+"ar": "أحد",
+"en": "Uhud"
+},
+{
+"ar": "الصفا",
+"en": "al-Safa"
+}
+],
+"why": {
+"ar": "قال الله: يا أرض ابلعي ماءك ويا سماء أقلعي، فانتهى الطوفان.",
+"en": "Allah told the earth to swallow its water and the sky to stop, and the flood ended."
+},
+"ref": {
+"ar": "سورة هود ٤٤",
+"en": "Hūd 11:44"
+}
+},
+{
+"id": "pr2-4",
+"l": 3,
+"q": {
+"ar": "بماذا يصف الناس نوحًا يوم القيامة حين يطلبون شفاعته؟",
+"en": "What will people call Nuh on the Day of Resurrection when they ask him to intercede?"
+},
+"o": [
+{
+"ar": "أول الرسل إلى أهل الأرض",
+"en": "The first messenger to the people of the earth"
+},
+{
+"ar": "خليل الله",
+"en": "The close friend of Allah"
+},
+{
+"ar": "كليم الله",
+"en": "The one Allah spoke to"
+},
+{
+"ar": "خاتم الأنبياء",
+"en": "The last of the prophets"
+}
+],
+"why": {
+"ar": "آدم نبي قبله، ونوح أول رسول أُرسل إلى قوم كفروا.",
+"en": "Adam was a prophet before him. Nuh was the first messenger sent to people who had disbelieved."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٣٤٠",
+"en": "Sahih al-Bukhari 3340"
+}
+}
+]
+},
+{
+"id": "pr3",
+"title": {
+"ar": "إبراهيم",
+"en": "Ibrahim"
+},
+"story": {
+"ar": "كسر إبراهيم الأصنام، فألقاه قومه في النار، فقال الله: يا نار كوني بردًا وسلامًا. ثم ترك زوجه هاجر وابنه إسماعيل في وادٍ بلا زرع بأمر الله، فنبعت زمزم. ولما كبر إسماعيل بنيا الكعبة معًا.",
+"en": "Ibrahim broke the idols, so his people threw him into a fire. Allah said: “O fire, be coolness and safety.” Later, by Allah’s command, he left his wife Hajar and son Isma‘il in a valley with no crops, and Zamzam sprang up. When Isma‘il grew up, they built the Kaaba together."
+},
+"ref": {
+"ar": "سورة الأنبياء ٥٨-٦٩، سورة إبراهيم ٣٧، صحيح البخاري ٣٣٦٤، سورة البقرة ١٢٧",
+"en": "Al-Anbiyā’ 21:58-69, Ibrāhīm 14:37, Sahih al-Bukhari 3364, Al-Baqarah 2:127"
+},
+"qs": [
+{
+"id": "pr3-1",
+"l": 1,
+"q": {
+"ar": "من بنى الكعبة مع إبراهيم؟",
+"en": "Who built the Kaaba with Ibrahim?"
+},
+"o": [
+{
+"ar": "إسماعيل",
+"en": "Isma‘il"
+},
+{
+"ar": "إسحاق",
+"en": "Ishaq"
+},
+{
+"ar": "لوط",
+"en": "Lut"
+},
+{
+"ar": "يعقوب",
+"en": "Ya‘qub"
+}
+],
+"why": {
+"ar": "كان إبراهيم يبني وإسماعيل يناوله الحجارة، ويدعوان: ربنا تقبل منا.",
+"en": "Ibrahim built while Isma‘il handed him the stones, and they prayed: “Our Lord, accept this from us.”"
+},
+"ref": {
+"ar": "سورة البقرة ١٢٧، صحيح البخاري ٣٣٦٥",
+"en": "Al-Baqarah 2:127, Sahih al-Bukhari 3365"
+}
+},
+{
+"id": "pr3-2",
+"l": 1,
+"q": {
+"ar": "ماذا حدث حين أُلقي إبراهيم في النار؟",
+"en": "What happened when Ibrahim was thrown into the fire?"
+},
+"o": [
+{
+"ar": "صارت بردًا وسلامًا",
+"en": "It became coolness and safety"
+},
+{
+"ar": "نزل المطر",
+"en": "Rain fell"
+},
+{
+"ar": "هرب منها",
+"en": "He escaped"
+},
+{
+"ar": "انطفأت بالماء",
+"en": "It was put out with water"
+}
+],
+"why": {
+"ar": "النار لا تحرق إلا بأمر الله، فأمرها أن تكون سلامًا عليه.",
+"en": "Fire burns only by Allah’s command, and He told it to be safe for him."
+},
+"ref": {
+"ar": "سورة الأنبياء ٦٩",
+"en": "Al-Anbiyā’ 21:69"
+}
+},
+{
+"id": "pr3-3",
+"l": 2,
+"q": {
+"ar": "أي بئر نبعت لهاجر وإسماعيل؟",
+"en": "Which well sprang up for Hajar and Isma‘il?"
+},
+"o": [
+{
+"ar": "زمزم",
+"en": "Zamzam"
+},
+{
+"ar": "رومة",
+"en": "Rumah"
+},
+{
+"ar": "أريس",
+"en": "Aris"
+},
+{
+"ar": "بدر",
+"en": "Badr"
+}
+],
+"why": {
+"ar": "سعت هاجر بين الصفا والمروة سبع مرات تبحث عن الماء، ومن ذلك سعي الناس.",
+"en": "Hajar ran between Safa and Marwah seven times looking for water. The sa‘y of pilgrims goes back to this."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٣٦٤",
+"en": "Sahih al-Bukhari 3364"
+}
+},
+{
+"id": "pr3-4",
+"l": 2,
+"q": {
+"ar": "ما لقب إبراهيم في القرآن؟",
+"en": "What title does the Quran give Ibrahim?"
+},
+"o": [
+{
+"ar": "خليل الله",
+"en": "The close friend of Allah"
+},
+{
+"ar": "كليم الله",
+"en": "The one Allah spoke to"
+},
+{
+"ar": "روح الله",
+"en": "A spirit from Allah"
+},
+{
+"ar": "ذبيح الله",
+"en": "The one to be sacrificed"
+}
+],
+"why": {
+"ar": "الخُلّة أعلى المحبة. واتخذ الله محمدًا ﷺ خليلًا أيضًا كما في صحيح مسلم.",
+"en": "Khullah is the highest love. Allah took Muhammad ﷺ as a khalil too, as in Sahih Muslim."
+},
+"ref": {
+"ar": "سورة النساء ١٢٥، صحيح مسلم ٥٣٢",
+"en": "An-Nisā’ 4:125, Sahih Muslim 532"
+}
+},
+{
+"id": "pr3-5",
+"l": 3,
+"q": {
+"ar": "من أول من يُكسى يوم القيامة؟",
+"en": "Who will be the first to be clothed on the Day of Resurrection?"
+},
+"o": [
+{
+"ar": "إبراهيم",
+"en": "Ibrahim"
+},
+{
+"ar": "آدم",
+"en": "Adam"
+},
+{
+"ar": "موسى",
+"en": "Musa"
+},
+{
+"ar": "نوح",
+"en": "Nuh"
+}
+],
+"why": {
+"ar": "يُحشر الناس حفاة عراة، وأول من يُكسى إبراهيم.",
+"en": "People will be gathered barefoot and unclothed, and Ibrahim will be the first to be clothed."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٣٤٩",
+"en": "Sahih al-Bukhari 3349"
+}
+}
+]
+},
+{
+"id": "pr4",
+"title": {
+"ar": "يوسف",
+"en": "Yusuf"
+},
+"story": {
+"ar": "رأى يوسف أحد عشر كوكبًا والشمس والقمر له ساجدين. فحسده إخوته وألقوه في البئر، وبيع في مصر، وسُجن مظلومًا. ثم فسّر رؤيا الملك فأنقذ البلاد من المجاعة. ولما جاءه إخوته عفا عنهم وقال: لا تثريب عليكم اليوم.",
+"en": "Yusuf dreamed that eleven stars, the sun and the moon bowed to him. His brothers envied him and threw him into a well. He was sold in Egypt and jailed though innocent. Then he explained the king’s dream and saved the land from famine. When his brothers came to him he forgave them and said: “No blame on you today.”"
+},
+"ref": {
+"ar": "سورة يوسف ٤، سورة يوسف ١٥، سورة يوسف ٩٢",
+"en": "Yūsuf 12:4, Yūsuf 12:15, Yūsuf 12:92"
+},
+"qs": [
+{
+"id": "pr4-1",
+"l": 1,
+"q": {
+"ar": "أين ألقى الإخوة يوسف؟",
+"en": "Where did the brothers throw Yusuf?"
+},
+"o": [
+{
+"ar": "في البئر",
+"en": "Into a well"
+},
+{
+"ar": "في البحر",
+"en": "Into the sea"
+},
+{
+"ar": "في السجن",
+"en": "Into prison"
+},
+{
+"ar": "في الصحراء",
+"en": "Into the desert"
+}
+],
+"why": {
+"ar": "سماه القرآن «غيابة الجب»، والجب بئر لم تُبن جوانبها.",
+"en": "The Quran calls it “the depths of the jubb”, a well whose sides are not built up."
+},
+"ref": {
+"ar": "سورة يوسف ١٥",
+"en": "Yūsuf 12:15"
+}
+},
+{
+"id": "pr4-2",
+"l": 1,
+"q": {
+"ar": "كم كوكبًا رأى يوسف في منامه؟",
+"en": "How many stars did Yusuf see in his dream?"
+},
+"o": [
+{
+"ar": "أحد عشر",
+"en": "Eleven"
+},
+{
+"ar": "سبعة",
+"en": "Seven"
+},
+{
+"ar": "أربعة",
+"en": "Four"
+},
+{
+"ar": "مئة",
+"en": "A hundred"
+}
+],
+"why": {
+"ar": "كان ليوسف أحد عشر أخًا، فتحققت الرؤيا بعد سنين طويلة.",
+"en": "Yusuf had eleven brothers, and the dream came true many years later."
+},
+"ref": {
+"ar": "سورة يوسف ٤، سورة يوسف ١٠٠",
+"en": "Yūsuf 12:4, Yūsuf 12:100"
+}
+},
+{
+"id": "pr4-3",
+"l": 2,
+"q": {
+"ar": "ماذا رأى الملك في منامه؟",
+"en": "What did the king see in his dream?"
+},
+"o": [
+{
+"ar": "سبع بقرات سمان يأكلهن سبع عجاف",
+"en": "Seven fat cows eaten by seven thin ones"
+},
+{
+"ar": "سبع سفن تغرق",
+"en": "Seven sinking ships"
+},
+{
+"ar": "سبعة أسود",
+"en": "Seven lions"
+},
+{
+"ar": "سبعة أنهار تجف",
+"en": "Seven rivers drying up"
+}
+],
+"why": {
+"ar": "فسرها يوسف بسبع سنين خصبة ثم سبع شداد، ووضع خطة لتخزين الحبوب.",
+"en": "Yusuf explained it as seven good years, then seven hard ones, and planned how to store the grain."
+},
+"ref": {
+"ar": "سورة يوسف ٤٣-٤٨",
+"en": "Yūsuf 12:43-48"
+}
+},
+{
+"id": "pr4-4",
+"l": 2,
+"q": {
+"ar": "ماذا قال يوسف لإخوته حين قدر عليهم؟",
+"en": "What did Yusuf say to his brothers when he had power over them?"
+},
+"o": [
+{
+"ar": "لا تثريب عليكم اليوم",
+"en": "No blame on you today"
+},
+{
+"ar": "سأسجنكم",
+"en": "I will jail you"
+},
+{
+"ar": "ارجعوا ولا تعودوا",
+"en": "Go and never come back"
+},
+{
+"ar": "أعطوني حقي",
+"en": "Give me my due"
+}
+],
+"why": {
+"ar": "كان يستطيع أن ينتقم، فعفا ودعا لهم بالمغفرة.",
+"en": "He could have taken revenge. He forgave them and prayed for them."
+},
+"ref": {
+"ar": "سورة يوسف ٩٢",
+"en": "Yūsuf 12:92"
+}
+},
+{
+"id": "pr4-5",
+"l": 3,
+"q": {
+"ar": "كيف عاد البصر إلى يعقوب؟",
+"en": "How did Ya‘qub’s sight come back?"
+},
+"o": [
+{
+"ar": "أُلقي قميص يوسف على وجهه",
+"en": "Yusuf’s shirt was laid on his face"
+},
+{
+"ar": "شرب من زمزم",
+"en": "He drank Zamzam"
+},
+{
+"ar": "رأى يوسف في المنام",
+"en": "He saw Yusuf in a dream"
+},
+{
+"ar": "عالجه طبيب مصر",
+"en": "Egypt’s doctor treated him"
+}
+],
+"why": {
+"ar": "كان قميص يوسف سبب حزنه أولًا، ثم صار سبب فرحه.",
+"en": "Yusuf’s shirt first brought him grief, and later brought him joy."
+},
+"ref": {
+"ar": "سورة يوسف ٩٣-٩٦",
+"en": "Yūsuf 12:93-96"
+}
+}
+]
+},
+{
+"id": "pr5",
+"title": {
+"ar": "موسى",
+"en": "Musa"
+},
+"story": {
+"ar": "وُلد موسى في زمن يقتل فيه فرعون الأبناء، فألقته أمه في اليم، والتقطه آل فرعون وربوه. ثم كلمه الله وأرسله إلى فرعون ومعه أخوه هارون. ولما لحقهم فرعون ضرب موسى البحر بعصاه فانفلق، ونجا المؤمنون.",
+"en": "Musa was born when Pharaoh was killing baby boys. His mother put him in the river, and Pharaoh’s household found and raised him. Then Allah spoke to him and sent him to Pharaoh with his brother Harun. When Pharaoh chased them, Musa struck the sea with his staff, it split, and the believers were saved."
+},
+"ref": {
+"ar": "سورة القصص ٤-٨، سورة الشعراء ٦٣، سورة النساء ١٦٤",
+"en": "Al-Qasas 28:4-8, Ash-Shu‘arā’ 26:63, An-Nisā’ 4:164"
+},
+"qs": [
+{
+"id": "pr5-1",
+"l": 1,
+"q": {
+"ar": "أي نبي شق الله له البحر؟",
+"en": "For which prophet did Allah split the sea?"
+},
+"o": [
+{
+"ar": "موسى",
+"en": "Musa"
+},
+{
+"ar": "نوح",
+"en": "Nuh"
+},
+{
+"ar": "يونس",
+"en": "Yunus"
+},
+{
+"ar": "سليمان",
+"en": "Sulayman"
+}
+],
+"why": {
+"ar": "قال أصحابه: إنا لمدركون. فقال: كلا إن معي ربي سيهدين.",
+"en": "His people said: “We are caught!” He said: “No. My Lord is with me and will guide me.”"
+},
+"ref": {
+"ar": "سورة الشعراء ٦١-٦٣",
+"en": "Ash-Shu‘arā’ 26:61-63"
+}
+},
+{
+"id": "pr5-2",
+"l": 1,
+"q": {
+"ar": "من أخو موسى الذي أُرسل معه؟",
+"en": "Which brother was sent with Musa?"
+},
+"o": [
+{
+"ar": "هارون",
+"en": "Harun"
+},
+{
+"ar": "لوط",
+"en": "Lut"
+},
+{
+"ar": "يوشع",
+"en": "Yusha‘"
+},
+{
+"ar": "شعيب",
+"en": "Shu‘ayb"
+}
+],
+"why": {
+"ar": "طلب موسى من ربه أن يعينه بأخيه لأنه أفصح منه لسانًا.",
+"en": "Musa asked his Lord to support him with his brother, who was the better speaker."
+},
+"ref": {
+"ar": "سورة القصص ٣٤",
+"en": "Al-Qasas 28:34"
+}
+},
+{
+"id": "pr5-3",
+"l": 2,
+"q": {
+"ar": "إلى ماذا تحولت عصا موسى؟",
+"en": "What did Musa’s staff turn into?"
+},
+"o": [
+{
+"ar": "حية تسعى",
+"en": "A moving snake"
+},
+{
+"ar": "سيف",
+"en": "A sword"
+},
+{
+"ar": "شجرة",
+"en": "A tree"
+},
+{
+"ar": "أسد",
+"en": "A lion"
+}
+],
+"why": {
+"ar": "سأله الله أولًا: وما تلك بيمينك يا موسى؟",
+"en": "First Allah asked him: “What is that in your right hand, Musa?”"
+},
+"ref": {
+"ar": "سورة طه ١٧-٢٠",
+"en": "Tā-ha 20:17-20"
+}
+},
+{
+"id": "pr5-4",
+"l": 2,
+"q": {
+"ar": "في قصة سورة الكهف، ممن طلب موسى أن يتعلم؟",
+"en": "In the story in Surah al-Kahf, from whom did Musa ask to learn?"
+},
+"o": [
+{
+"ar": "الخضر",
+"en": "al-Khadir"
+},
+{
+"ar": "إدريس",
+"en": "Idris"
+},
+{
+"ar": "لقمان",
+"en": "Luqman"
+},
+{
+"ar": "داود",
+"en": "Dawud"
+}
+],
+"why": {
+"ar": "سافر موسى وهو نبي من أجل العلم، وصبر على التعب في طلبه.",
+"en": "Musa was a prophet and still travelled to learn, bearing hardship for it."
+},
+"ref": {
+"ar": "سورة الكهف ٦٦، صحيح البخاري ١٢٢",
+"en": "Al-Kahf 18:66, Sahih al-Bukhari 122"
+}
+},
+{
+"id": "pr5-5",
+"l": 3,
+"q": {
+"ar": "من كان فتى موسى في رحلته إلى الخضر؟",
+"en": "Who was the young man with Musa on his journey to al-Khadir?"
+},
+"o": [
+{
+"ar": "يوشع بن نون",
+"en": "Yusha‘ ibn Nun"
+},
+{
+"ar": "هارون",
+"en": "Harun"
+},
+{
+"ar": "كالب",
+"en": "Kalib"
+},
+{
+"ar": "سامري",
+"en": "al-Samiri"
+}
+],
+"why": {
+"ar": "لم يذكر القرآن اسمه، وذكره النبي ﷺ في الحديث.",
+"en": "The Quran does not name him. The Prophet ﷺ named him in the hadith."
+},
+"ref": {
+"ar": "صحيح البخاري ١٢٢",
+"en": "Sahih al-Bukhari 122"
+}
+}
+]
+},
+{
+"id": "pr6",
+"title": {
+"ar": "يونس",
+"en": "Yunus"
+},
+"story": {
+"ar": "ترك يونس قومه مغاضبًا، وركب السفينة، فأُلقي في البحر والتقمه الحوت. فنادى في الظلمات: لا إله إلا أنت سبحانك إني كنت من الظالمين. فنجاه الله، وأنبت عليه شجرة من يقطين، وأرسله إلى مئة ألف أو يزيدون فآمنوا.",
+"en": "Yunus left his people in anger and boarded a ship. He was thrown into the sea and the whale swallowed him. In the darkness he called out: “There is no god but You. Glory be to You. I was one of the wrongdoers.” Allah saved him, grew a gourd plant over him, and sent him to a hundred thousand or more, and they believed."
+},
+"ref": {
+"ar": "سورة الأنبياء ٨٧، سورة الصافات ١٣٩-١٤٨",
+"en": "Al-Anbiyā’ 21:87, As-Sāffāt 37:139-148"
+},
+"qs": [
+{
+"id": "pr6-1",
+"l": 1,
+"q": {
+"ar": "أي نبي التقمه الحوت؟",
+"en": "Which prophet was swallowed by the whale?"
+},
+"o": [
+{
+"ar": "يونس",
+"en": "Yunus"
+},
+{
+"ar": "أيوب",
+"en": "Ayyub"
+},
+{
+"ar": "إلياس",
+"en": "Ilyas"
+},
+{
+"ar": "هود",
+"en": "Hud"
+}
+],
+"why": {
+"ar": "سماه القرآن أيضًا «ذا النون»، والنون هو الحوت.",
+"en": "The Quran also calls him “Dhu al-Nun”, and nun means whale."
+},
+"ref": {
+"ar": "سورة الصافات ١٤٢، سورة الأنبياء ٨٧",
+"en": "As-Sāffāt 37:142, Al-Anbiyā’ 21:87"
+}
+},
+{
+"id": "pr6-2",
+"l": 2,
+"q": {
+"ar": "ما أول دعاء يونس في بطن الحوت؟",
+"en": "How does the prayer of Yunus inside the whale begin?"
+},
+"o": [
+{
+"ar": "لا إله إلا أنت سبحانك",
+"en": "There is no god but You, glory be to You"
+},
+{
+"ar": "ربنا آتنا في الدنيا حسنة",
+"en": "Our Lord, give us good in this world"
+},
+{
+"ar": "رب زدني علمًا",
+"en": "My Lord, increase me in knowledge"
+},
+{
+"ar": "ربنا تقبل منا",
+"en": "Our Lord, accept from us"
+}
+],
+"why": {
+"ar": "توحيد وتسبيح واعتراف بالخطأ. وهو من أدعية الكرب التي تجدها في تبويب الأدعية.",
+"en": "It holds tawhid, praise and admitting a mistake. You will find it in the Duas tab, for hard times."
+},
+"ref": {
+"ar": "سورة الأنبياء ٨٧",
+"en": "Al-Anbiyā’ 21:87"
+}
+},
+{
+"id": "pr6-3",
+"l": 3,
+"q": {
+"ar": "أي شجرة أنبتها الله على يونس؟",
+"en": "What plant did Allah grow over Yunus?"
+},
+"o": [
+{
+"ar": "يقطين",
+"en": "Gourd"
+},
+{
+"ar": "زيتون",
+"en": "Olive"
+},
+{
+"ar": "نخلة",
+"en": "Palm"
+},
+{
+"ar": "سدر",
+"en": "Lote tree"
+}
+],
+"why": {
+"ar": "خرج مريضًا إلى أرض خالية، فظللته الشجرة.",
+"en": "He came out ill on bare land, and the plant shaded him."
+},
+"ref": {
+"ar": "سورة الصافات ١٤٥-١٤٦",
+"en": "As-Sāffāt 37:145-146"
+}
+},
+{
+"id": "pr6-4",
+"l": 3,
+"q": {
+"ar": "كم كان عدد قوم يونس الذين آمنوا؟",
+"en": "How many were the people of Yunus who believed?"
+},
+"o": [
+{
+"ar": "مئة ألف أو يزيدون",
+"en": "A hundred thousand or more"
+},
+{
+"ar": "سبعون",
+"en": "Seventy"
+},
+{
+"ar": "ثلاثمئة",
+"en": "Three hundred"
+},
+{
+"ar": "اثنا عشر",
+"en": "Twelve"
+}
+],
+"why": {
+"ar": "آمن قومه كلهم، فكشف الله عنهم العذاب.",
+"en": "All his people believed, and Allah lifted the punishment from them."
+},
+"ref": {
+"ar": "سورة الصافات ١٤٧-١٤٨، سورة يونس ٩٨",
+"en": "As-Sāffāt 37:147-148, Yūnus 10:98"
+}
+}
+]
+},
+{
+"id": "pr7",
+"title": {
+"ar": "داود وسليمان",
+"en": "Dawud and Sulayman"
+},
+"story": {
+"ar": "آتى الله داود الزبور، وألان له الحديد، وكان يأكل من عمل يده. وورثه ابنه سليمان، وعُلّم منطق الطير، وسُخرت له الريح والجن. وجاءه الهدهد بخبر ملكة سبأ، فدعاها إلى الله فأسلمت.",
+"en": "Allah gave Dawud the Zabur and made iron soft for him, and he ate from the work of his own hands. His son Sulayman followed him. He was taught the speech of birds, and the wind and jinn served him. The hoopoe brought him news of the queen of Sheba, and he called her to Allah and she submitted."
+},
+"ref": {
+"ar": "سورة الإسراء ٥٥، سورة سبإ ١٠-١٢، سورة النمل ١٦-٤٤، صحيح البخاري ٢٠٧٢",
+"en": "Al-Isrā’ 17:55, Saba’ 34:10-12, An-Naml 27:16-44, Sahih al-Bukhari 2072"
+},
+"qs": [
+{
+"id": "pr7-1",
+"l": 1,
+"q": {
+"ar": "أي طائر جاء سليمان بخبر سبأ؟",
+"en": "Which bird brought Sulayman the news of Sheba?"
+},
+"o": [
+{
+"ar": "الهدهد",
+"en": "The hoopoe"
+},
+{
+"ar": "الغراب",
+"en": "The crow"
+},
+{
+"ar": "الصقر",
+"en": "The falcon"
+},
+{
+"ar": "الحمامة",
+"en": "The dove"
+}
+],
+"why": {
+"ar": "قال الهدهد لنبي وملك: أحطت بما لم تحط به. فلم يغضب سليمان، بل تأكد من الخبر.",
+"en": "The hoopoe told a prophet and king: “I have learned something you have not.” Sulayman was not angry. He checked the news."
+},
+"ref": {
+"ar": "سورة النمل ٢٠-٢٧",
+"en": "An-Naml 27:20-27"
+}
+},
+{
+"id": "pr7-2",
+"l": 1,
+"q": {
+"ar": "أي كتاب أنزله الله على داود؟",
+"en": "Which book was revealed to Dawud?"
+},
+"o": [
+{
+"ar": "الزبور",
+"en": "The Zabur"
+},
+{
+"ar": "التوراة",
+"en": "The Torah"
+},
+{
+"ar": "الإنجيل",
+"en": "The Injil"
+},
+{
+"ar": "الصحف",
+"en": "The scrolls"
+}
+],
+"why": {
+"ar": "كان داود حسن الصوت، تسبح معه الجبال والطير.",
+"en": "The mountains and birds praised Allah along with Dawud."
+},
+"ref": {
+"ar": "سورة الإسراء ٥٥، سورة سبإ ١٠",
+"en": "Al-Isrā’ 17:55, Saba’ 34:10"
+}
+},
+{
+"id": "pr7-3",
+"l": 2,
+"q": {
+"ar": "ممَّ كان يأكل داود؟",
+"en": "From what did Dawud eat?"
+},
+"o": [
+{
+"ar": "من عمل يده",
+"en": "The work of his own hands"
+},
+{
+"ar": "من هدايا الملوك",
+"en": "Gifts from kings"
+},
+{
+"ar": "من خزائن سليمان",
+"en": "Sulayman’s treasury"
+},
+{
+"ar": "من الصدقات",
+"en": "Charity"
+}
+],
+"why": {
+"ar": "كان ملكًا ونبيًا، ومع ذلك يعمل ويأكل من كسبه.",
+"en": "He was a king and a prophet, and he still worked for his living."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٠٧٢",
+"en": "Sahih al-Bukhari 2072"
+}
+},
+{
+"id": "pr7-4",
+"l": 2,
+"q": {
+"ar": "ممن سمع سليمان قولًا فتبسم ضاحكًا؟",
+"en": "Whose words made Sulayman smile and laugh?"
+},
+"o": [
+{
+"ar": "نملة",
+"en": "An ant"
+},
+{
+"ar": "نحلة",
+"en": "A bee"
+},
+{
+"ar": "عنكبوت",
+"en": "A spider"
+},
+{
+"ar": "جرادة",
+"en": "A locust"
+}
+],
+"why": {
+"ar": "حذرت النملة قومها من الجيش، والتمست له العذر: وهم لا يشعرون.",
+"en": "The ant warned the others about the army and excused it: “without noticing you”."
+},
+"ref": {
+"ar": "سورة النمل ١٨-١٩",
+"en": "An-Naml 27:18-19"
+}
+},
+{
+"id": "pr7-5",
+"l": 3,
+"q": {
+"ar": "ما أحب الصيام إلى الله؟",
+"en": "Which fasting is dearest to Allah?"
+},
+"o": [
+{
+"ar": "صيام داود: يوم ويوم",
+"en": "The fast of Dawud: every other day"
+},
+{
+"ar": "صيام كل يوم",
+"en": "Fasting every day"
+},
+{
+"ar": "صيام أسبوع متصل",
+"en": "Fasting a week without a break"
+},
+{
+"ar": "صيام يوم في السنة",
+"en": "Fasting one day a year"
+}
+],
+"why": {
+"ar": "كان يصوم يومًا ويفطر يومًا، وينام نصف الليل ويقوم ثلثه.",
+"en": "He fasted one day and ate the next, slept half the night and prayed a third of it."
+},
+"ref": {
+"ar": "صحيح البخاري ١١٣١",
+"en": "Sahih al-Bukhari 1131"
+}
+}
+]
+},
+{
+"id": "pr8",
+"title": {
+"ar": "عيسى",
+"en": "Isa"
+},
+"story": {
+"ar": "ولدت مريم عيسى بلا أب، آية من الله. وتكلم في المهد فقال: إني عبد الله. وآتاه الله الإنجيل، وأجرى على يديه المعجزات بإذنه. وأراد أعداؤه قتله فرفعه الله إليه. وبشّر برسول يأتي من بعده اسمه أحمد.",
+"en": "Maryam gave birth to Isa without a father, as a sign from Allah. He spoke in the cradle and said: “I am the servant of Allah.” Allah gave him the Injil and miracles by His permission. His enemies wanted to kill him, but Allah raised him to Himself. He gave good news of a messenger after him named Ahmad."
+},
+"ref": {
+"ar": "سورة مريم ٢٩-٣٠، سورة المائدة ٤٦، سورة النساء ١٥٧-١٥٨، سورة الصف ٦",
+"en": "Maryam 19:29-30, Al-Mā’idah 5:46, An-Nisā’ 4:157-158, As-Saff 61:6"
+},
+"qs": [
+{
+"id": "pr8-1",
+"l": 1,
+"q": {
+"ar": "ما أول ما قاله عيسى في المهد؟",
+"en": "What were the first words of Isa in the cradle?"
+},
+"o": [
+{
+"ar": "إني عبد الله",
+"en": "I am the servant of Allah"
+},
+{
+"ar": "أنا ملك",
+"en": "I am a king"
+},
+{
+"ar": "أين أبي؟",
+"en": "Where is my father?"
+},
+{
+"ar": "أنا جائع",
+"en": "I am hungry"
+}
+],
+"why": {
+"ar": "دافع بذلك عن أمه، وبيّن من أول لحظة أنه عبد لله.",
+"en": "He defended his mother, and made clear from the first moment that he is Allah’s servant."
+},
+"ref": {
+"ar": "سورة مريم ٣٠",
+"en": "Maryam 19:30"
+}
+},
+{
+"id": "pr8-2",
+"l": 1,
+"q": {
+"ar": "أي كتاب أُنزل على عيسى؟",
+"en": "Which book was revealed to Isa?"
+},
+"o": [
+{
+"ar": "الإنجيل",
+"en": "The Injil"
+},
+{
+"ar": "الزبور",
+"en": "The Zabur"
+},
+{
+"ar": "القرآن",
+"en": "The Quran"
+},
+{
+"ar": "التوراة",
+"en": "The Torah"
+}
+],
+"why": {
+"ar": "نؤمن بالكتب كلها كما أنزلها الله.",
+"en": "We believe in all the books as Allah revealed them."
+},
+"ref": {
+"ar": "سورة المائدة ٤٦",
+"en": "Al-Mā’idah 5:46"
+}
+},
+{
+"id": "pr8-3",
+"l": 2,
+"q": {
+"ar": "بماذا شبّه القرآن خلق عيسى؟",
+"en": "What does the Quran compare the creation of Isa to?"
+},
+"o": [
+{
+"ar": "خلق آدم",
+"en": "The creation of Adam"
+},
+{
+"ar": "خلق الملائكة",
+"en": "The creation of angels"
+},
+{
+"ar": "خلق السماء",
+"en": "The creation of the sky"
+},
+{
+"ar": "خلق الجبال",
+"en": "The creation of mountains"
+}
+],
+"why": {
+"ar": "خُلق آدم بلا أب ولا أم، فخلق عيسى بلا أب ليس أعجب.",
+"en": "Adam was created with no father and no mother, so Isa having no father is no stranger."
+},
+"ref": {
+"ar": "سورة آل عمران ٥٩",
+"en": "Āl-‘Imrān 3:59"
+}
+},
+{
+"id": "pr8-4",
+"l": 2,
+"q": {
+"ar": "من المرأة الوحيدة التي ذُكرت باسمها في القرآن؟",
+"en": "Which woman is the only one named in the Quran?"
+},
+"o": [
+{
+"ar": "مريم",
+"en": "Maryam"
+},
+{
+"ar": "خديجة",
+"en": "Khadijah"
+},
+{
+"ar": "آسية",
+"en": "Asiyah"
+},
+{
+"ar": "هاجر",
+"en": "Hajar"
+}
+],
+"why": {
+"ar": "وفي القرآن سورة كاملة باسمها. وغيرها من النساء ذُكرن بالوصف، مثل «امرأة فرعون».",
+"en": "A whole surah carries her name. Other women are described, such as “the wife of Pharaoh”."
+},
+"ref": {
+"ar": "سورة مريم ١٦، سورة التحريم ١١",
+"en": "Maryam 19:16, At-Tahrīm 66:11"
+}
+},
+{
+"id": "pr8-5",
+"l": 3,
+"q": {
+"ar": "بأي اسم بشّر عيسى بالرسول الذي يأتي بعده؟",
+"en": "By what name did Isa give news of the messenger after him?"
+},
+"o": [
+{
+"ar": "أحمد",
+"en": "Ahmad"
+},
+{
+"ar": "محمود",
+"en": "Mahmud"
+},
+{
+"ar": "صالح",
+"en": "Salih"
+},
+{
+"ar": "ياسين",
+"en": "Yasin"
+}
+],
+"why": {
+"ar": "محمد وأحمد كلاهما من أسماء نبينا ﷺ، ومعناهما من الحمد.",
+"en": "Muhammad and Ahmad are both names of our Prophet ﷺ, and both come from praise."
+},
+"ref": {
+"ar": "سورة الصف ٦، صحيح البخاري ٣٥٣٢",
+"en": "As-Saff 61:6, Sahih al-Bukhari 3532"
+}
+}
+]
+}
+]
+},
+{
+"id": "seerah",
+"title": {
+"ar": "السيرة والغزوات",
+"en": "The Prophet’s ﷺ life"
+},
+"sub": {
+"ar": "من عام الفيل إلى حجة الوداع",
+"en": "From the Year of the Elephant to the farewell hajj"
+},
+"stops": [
+{
+"id": "se1",
+"title": {
+"ar": "قبل البعثة",
+"en": "Before the first revelation"
+},
+"story": {
+"ar": "وُلد النبي ﷺ يوم الإثنين عام الفيل، ونشأ يتيمًا. وعُرف بين قومه بالأمين. ولما كان عمره خمسًا وثلاثين سنة اختلفت قريش فيمن يضع الحجر الأسود، فجعله ﷺ في ثوب، وأمر كل قبيلة أن ترفع بجانب، ثم وضعه بيده.",
+"en": "The Prophet ﷺ was born on a Monday in the Year of the Elephant and grew up an orphan. His people knew him as “the trustworthy”. When he was thirty-five, Quraysh argued over who would set the Black Stone. He ﷺ put it on a cloth, told each tribe to lift a side, then set it in place with his own hand."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٩١، ابن كثير، الفصول في السيرة، ص ٩٥",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 91, Ibn Kathir, al-Fusul fi al-Sirah, p. 95"
+},
+"qs": [
+{
+"id": "se1-1",
+"l": 1,
+"q": {
+"ar": "بماذا عُرف النبي ﷺ بين قومه قبل البعثة؟",
+"en": "What did his people call the Prophet ﷺ before the first revelation?"
+},
+"o": [
+{
+"ar": "الأمين",
+"en": "The trustworthy"
+},
+{
+"ar": "الشاعر",
+"en": "The poet"
+},
+{
+"ar": "الفارس",
+"en": "The horseman"
+},
+{
+"ar": "الغني",
+"en": "The rich one"
+}
+],
+"why": {
+"ar": "حين دخل عليهم ليحكم بينهم قالوا: جاء الأمين، فرضوا به.",
+"en": "When he walked in to judge between them they said: “Here is the trustworthy one”, and accepted him."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٩٥",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 95"
+}
+},
+{
+"id": "se1-2",
+"l": 1,
+"q": {
+"ar": "في أي عام وُلد النبي ﷺ؟",
+"en": "In which year was the Prophet ﷺ born?"
+},
+"o": [
+{
+"ar": "عام الفيل",
+"en": "The Year of the Elephant"
+},
+{
+"ar": "عام الحزن",
+"en": "The Year of Sorrow"
+},
+{
+"ar": "عام الرمادة",
+"en": "The Year of Ashes"
+},
+{
+"ar": "عام الفتح",
+"en": "The Year of the Conquest"
+}
+],
+"why": {
+"ar": "عام جاء أبرهة بالفيل لهدم الكعبة، فرده الله. وفيه سورة الفيل.",
+"en": "It was the year Abrahah came with an elephant to destroy the Kaaba and Allah turned him back. Surah al-Fil is about it."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٩١، سورة الفيل ١",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 91, Al-Feel 105:1"
+}
+},
+{
+"id": "se1-3",
+"l": 2,
+"q": {
+"ar": "كيف حل النبي ﷺ خلاف قريش على الحجر الأسود؟",
+"en": "How did the Prophet ﷺ settle the argument over the Black Stone?"
+},
+"o": [
+{
+"ar": "وضعه في ثوب ورفعه الجميع",
+"en": "He put it on a cloth and everyone lifted it"
+},
+{
+"ar": "أجرى قرعة",
+"en": "He drew lots"
+},
+{
+"ar": "وضعه وحده وانصرف",
+"en": "He set it alone and left"
+},
+{
+"ar": "تركهم يتقاتلون",
+"en": "He let them fight"
+}
+],
+"why": {
+"ar": "حل عادل: شاركت القبائل كلها في الشرف، ولم يغضب أحد.",
+"en": "It was a fair answer. Every tribe shared the honour and no one was angry."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٩٥",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 95"
+}
+},
+{
+"id": "se1-4",
+"l": 2,
+"q": {
+"ar": "كم كان عمر النبي ﷺ حين تزوج خديجة؟",
+"en": "How old was the Prophet ﷺ when he married Khadijah?"
+},
+"o": [
+{
+"ar": "٢٥ سنة",
+"en": "25"
+},
+{
+"ar": "٤٠ سنة",
+"en": "40"
+},
+{
+"ar": "٣٥ سنة",
+"en": "35"
+},
+{
+"ar": "١٨ سنة",
+"en": "18"
+}
+],
+"why": {
+"ar": "خرج في تجارتها إلى الشام، فأخبرها غلامها ميسرة بما رأى من أمانته.",
+"en": "He had travelled to Syria with her goods, and her servant Maysarah told her what he had seen of him."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٩٥، ابن كثير، الفصول في السيرة، ص ٩٤",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 95, Ibn Kathir, al-Fusul fi al-Sirah, p. 94"
+}
+}
+]
+},
+{
+"id": "se2",
+"title": {
+"ar": "غار حراء",
+"en": "The cave of Hira"
+},
+"story": {
+"ar": "كان ﷺ يتعبد في غار حراء، فجاءه جبريل وقال: اقرأ. فرجع إلى خديجة يرجف فؤاده وقال: زملوني. فقالت: كلا والله ما يخزيك الله أبدًا، إنك لتصل الرحم وتحمل الكَلّ وتعين على نوائب الحق. ثم ذهبت به إلى ابن عمها ورقة بن نوفل، فقال: هذا الناموس الذي نزّل الله على موسى.",
+"en": "He ﷺ used to worship alone in the cave of Hira. Jibril came to him and said: “Read.” He went back to Khadijah, his heart trembling, and said: “Cover me.” She said: “By Allah, He will never disgrace you. You keep family ties, carry the weak and help people in hardship.” She took him to her cousin Waraqah ibn Nawfal, who said: “This is the angel Allah sent to Musa.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣",
+"en": "Sahih al-Bukhari 3"
+},
+"qs": [
+{
+"id": "se2-1",
+"l": 1,
+"q": {
+"ar": "ما أول كلمة نزلت من القرآن؟",
+"en": "What was the first word of the Quran revealed?"
+},
+"o": [
+{
+"ar": "اقرأ",
+"en": "Read"
+},
+{
+"ar": "الحمد",
+"en": "Praise"
+},
+{
+"ar": "قل",
+"en": "Say"
+},
+{
+"ar": "المدثر",
+"en": "The covered one"
+}
+],
+"why": {
+"ar": "أول كلمة أمر بالقراءة، نزلت على نبي أمي.",
+"en": "The first word was an order to read, sent to a prophet who could not read or write."
+},
+"ref": {
+"ar": "صحيح البخاري ٣، سورة الأعراف ١٥٧",
+"en": "Sahih al-Bukhari 3, Al-A‘rāf 7:157"
+}
+},
+{
+"id": "se2-2",
+"l": 1,
+"q": {
+"ar": "كم كان عمر النبي ﷺ حين نزل عليه الوحي؟",
+"en": "How old was the Prophet ﷺ when revelation came?"
+},
+"o": [
+{
+"ar": "أربعين سنة",
+"en": "Forty"
+},
+{
+"ar": "ثلاثين سنة",
+"en": "Thirty"
+},
+{
+"ar": "خمسين سنة",
+"en": "Fifty"
+},
+{
+"ar": "خمسًا وعشرين سنة",
+"en": "Twenty-five"
+}
+],
+"why": {
+"ar": "ثم مكث بمكة ثلاث عشرة سنة، وبالمدينة عشرًا، وتوفي وهو ابن ثلاث وستين.",
+"en": "He then spent thirteen years in Makkah and ten in Madinah, and died at sixty-three."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٢",
+"en": "Sahih al-Bukhari 3902"
+}
+},
+{
+"id": "se2-3",
+"l": 2,
+"q": {
+"ar": "من طمأنت النبي ﷺ بعد أول لقاء بجبريل؟",
+"en": "Who comforted the Prophet ﷺ after he first met Jibril?"
+},
+"o": [
+{
+"ar": "خديجة",
+"en": "Khadijah"
+},
+{
+"ar": "حليمة",
+"en": "Halimah"
+},
+{
+"ar": "عائشة",
+"en": "Aishah"
+},
+{
+"ar": "فاطمة",
+"en": "Fatimah"
+}
+],
+"why": {
+"ar": "استدلت بأخلاقه: من يصل الرحم ويعين الناس لا يخزيه الله.",
+"en": "Her proof was his character: Allah does not disgrace someone who keeps family ties and helps people."
+},
+"ref": {
+"ar": "صحيح البخاري ٣",
+"en": "Sahih al-Bukhari 3"
+}
+},
+{
+"id": "se2-4",
+"l": 3,
+"q": {
+"ar": "ماذا قال ورقة بن نوفل عن الملك الذي جاء النبي ﷺ؟",
+"en": "What did Waraqah ibn Nawfal say about the angel?"
+},
+"o": [
+{
+"ar": "هو الذي نزل على موسى",
+"en": "It is the one sent to Musa"
+},
+{
+"ar": "هو ملك المطر",
+"en": "It is the angel of rain"
+},
+{
+"ar": "هو حلم",
+"en": "It was a dream"
+},
+{
+"ar": "لا أعرفه",
+"en": "I do not know it"
+}
+],
+"why": {
+"ar": "وأخبره أن قومه سيخرجونه، فقال ﷺ: أوَمخرجيّ هم؟ وكان ذلك بعد ثلاث عشرة سنة.",
+"en": "He also told him his people would drive him out. He ﷺ asked: “Will they really?” It happened thirteen years later."
+},
+"ref": {
+"ar": "صحيح البخاري ٣",
+"en": "Sahih al-Bukhari 3"
+}
+}
+]
+},
+{
+"id": "se3",
+"title": {
+"ar": "الإسراء والمعراج",
+"en": "The night journey"
+},
+"story": {
+"ar": "أُسري بالنبي ﷺ ليلًا من المسجد الحرام إلى المسجد الأقصى على البراق، فصلى فيه، ثم عُرج به إلى السماوات ولقي الأنبياء. وفُرضت الصلاة خمسين، فراجع ربه حتى صارت خمسًا في العدد وخمسين في الأجر.",
+"en": "The Prophet ﷺ was taken by night from the Sacred Mosque to al-Aqsa on the Buraq and prayed there. Then he was raised through the heavens and met the prophets. Prayer was made fifty a day, and he kept asking his Lord until it became five in number and fifty in reward."
+},
+"ref": {
+"ar": "سورة الإسراء ١، صحيح مسلم ١٦٢، صحيح البخاري ٣٤٩",
+"en": "Al-Isrā’ 17:1, Sahih Muslim 162, Sahih al-Bukhari 349"
+},
+"qs": [
+{
+"id": "se3-1",
+"l": 1,
+"q": {
+"ar": "إلى أي مسجد أُسري بالنبي ﷺ؟",
+"en": "To which mosque was the Prophet ﷺ taken by night?"
+},
+"o": [
+{
+"ar": "المسجد الأقصى",
+"en": "Al-Aqsa"
+},
+{
+"ar": "المسجد النبوي",
+"en": "The Prophet’s Mosque"
+},
+{
+"ar": "مسجد قباء",
+"en": "The mosque of Quba"
+},
+{
+"ar": "المسجد الحرام",
+"en": "The Sacred Mosque"
+}
+],
+"why": {
+"ar": "والمسجد الأقصى أحد ثلاثة مساجد تُشد إليها الرحال.",
+"en": "Al-Aqsa is one of the three mosques people may set out on a journey to visit."
+},
+"ref": {
+"ar": "سورة الإسراء ١، صحيح البخاري ١١٨٩",
+"en": "Al-Isrā’ 17:1, Sahih al-Bukhari 1189"
+}
+},
+{
+"id": "se3-2",
+"l": 1,
+"q": {
+"ar": "كم صلاة فُرضت أول الأمر؟",
+"en": "How many prayers a day were first made obligatory?"
+},
+"o": [
+{
+"ar": "خمسون",
+"en": "Fifty"
+},
+{
+"ar": "خمس",
+"en": "Five"
+},
+{
+"ar": "عشر",
+"en": "Ten"
+},
+{
+"ar": "مئة",
+"en": "A hundred"
+}
+],
+"why": {
+"ar": "خُففت إلى خمس، وبقي أجرها أجر خمسين.",
+"en": "They were reduced to five, and the reward stayed at fifty."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٤٩",
+"en": "Sahih al-Bukhari 349"
+}
+},
+{
+"id": "se3-3",
+"l": 2,
+"q": {
+"ar": "أي نبي نصح النبي ﷺ أن يسأل ربه التخفيف؟",
+"en": "Which prophet advised him ﷺ to ask for fewer prayers?"
+},
+"o": [
+{
+"ar": "موسى",
+"en": "Musa"
+},
+{
+"ar": "إبراهيم",
+"en": "Ibrahim"
+},
+{
+"ar": "عيسى",
+"en": "Isa"
+},
+{
+"ar": "آدم",
+"en": "Adam"
+}
+],
+"why": {
+"ar": "قال موسى: إن أمتك لا تطيق ذلك، وكان قد جرّب بني إسرائيل.",
+"en": "Musa said: “Your nation cannot bear that.” He had tried the Children of Israel."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٤٩، صحيح البخاري ٣٢٠٧",
+"en": "Sahih al-Bukhari 349, Sahih al-Bukhari 3207"
+}
+},
+{
+"id": "se3-4",
+"l": 2,
+"q": {
+"ar": "ما اسم الدابة التي ركبها النبي ﷺ ليلة الإسراء؟",
+"en": "What was the animal he ﷺ rode on the night journey called?"
+},
+"o": [
+{
+"ar": "البراق",
+"en": "The Buraq"
+},
+{
+"ar": "القصواء",
+"en": "al-Qaswa"
+},
+{
+"ar": "الدلدل",
+"en": "Duldul"
+},
+{
+"ar": "العضباء",
+"en": "al-Adba"
+}
+],
+"why": {
+"ar": "يضع حافره عند منتهى طرفه، أي خطوته على مد بصره.",
+"en": "Each step landed as far as its eye could see."
+},
+"ref": {
+"ar": "صحيح مسلم ١٦٢",
+"en": "Sahih Muslim 162"
+}
+},
+{
+"id": "se3-5",
+"l": 3,
+"q": {
+"ar": "عُرض على النبي ﷺ تلك الليلة خمر ولبن، فماذا اختار؟",
+"en": "That night he ﷺ was offered wine and milk. Which did he choose?"
+},
+"o": [
+{
+"ar": "اللبن",
+"en": "Milk"
+},
+{
+"ar": "الخمر",
+"en": "Wine"
+},
+{
+"ar": "كليهما",
+"en": "Both"
+},
+{
+"ar": "لم يشرب شيئًا",
+"en": "Neither"
+}
+],
+"why": {
+"ar": "فقال له جبريل: اخترت الفطرة.",
+"en": "Jibril told him: “You have chosen the natural way.”"
+},
+"ref": {
+"ar": "صحيح مسلم ١٦٢",
+"en": "Sahih Muslim 162"
+}
+}
+]
+},
+{
+"id": "se4",
+"title": {
+"ar": "بدر",
+"en": "Badr"
+},
+"story": {
+"ar": "في رمضان من السنة الثانية خرج النبي ﷺ في ثلاثمئة وبضعة عشر رجلًا يريدون قافلة قريش، ومعهم فرسان وسبعون بعيرًا يتناوبون عليها. فجاء جيش قريش، ونصر الله المسلمين وأمدهم بالملائكة. وسماه القرآن يوم الفرقان.",
+"en": "In Ramadan of the second year the Prophet ﷺ set out with a little over three hundred men toward a caravan of Quraysh. They had two horses and seventy camels to share. The army of Quraysh came instead. Allah gave the Muslims victory and sent angels to support them. The Quran calls it the Day of Criterion."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٢٨، سورة آل عمران ١٢٣-١٢٤، سورة الأنفال ٤١",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 128, Āl-‘Imrān 3:123-124, Al-Anfāl 8:41"
+},
+"qs": [
+{
+"id": "se4-1",
+"l": 1,
+"q": {
+"ar": "في أي شهر كانت غزوة بدر؟",
+"en": "In which month was the battle of Badr?"
+},
+"o": [
+{
+"ar": "رمضان",
+"en": "Ramadan"
+},
+{
+"ar": "شوال",
+"en": "Shawwal"
+},
+{
+"ar": "محرم",
+"en": "Muharram"
+},
+{
+"ar": "رجب",
+"en": "Rajab"
+}
+],
+"why": {
+"ar": "كانت في السنة الثانية، وهي السنة التي فُرض فيها صيام رمضان.",
+"en": "It was in the second year, the same year the fast of Ramadan was made obligatory."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٢٨، ابن كثير، الفصول في السيرة، ص ١٢٧",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 128, Ibn Kathir, al-Fusul fi al-Sirah, p. 127"
+}
+},
+{
+"id": "se4-2",
+"l": 2,
+"q": {
+"ar": "كم كان عدد المسلمين في بدر تقريبًا؟",
+"en": "About how many Muslims were at Badr?"
+},
+"o": [
+{
+"ar": "٣١٠ أو أكثر قليلًا",
+"en": "A little over 310"
+},
+{
+"ar": "١٠٠٠",
+"en": "1000"
+},
+{
+"ar": "٣٠٠٠",
+"en": "3000"
+},
+{
+"ar": "٧٠",
+"en": "70"
+}
+],
+"why": {
+"ar": "كان الصحابة يقولون إنهم على عدد أصحاب طالوت الذين جاوزوا معه النهر.",
+"en": "The companions used to say it was the same number as those who crossed the river with Talut."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٥٧",
+"en": "Sahih al-Bukhari 3957"
+}
+},
+{
+"id": "se4-3",
+"l": 2,
+"q": {
+"ar": "بمَ سمى القرآن يوم بدر؟",
+"en": "What does the Quran call the day of Badr?"
+},
+"o": [
+{
+"ar": "يوم الفرقان",
+"en": "The Day of Criterion"
+},
+{
+"ar": "يوم الحج الأكبر",
+"en": "The Day of the Greater Hajj"
+},
+{
+"ar": "يوم الزينة",
+"en": "The Day of the Festival"
+},
+{
+"ar": "يوم التلاق",
+"en": "The Day of Meeting"
+}
+],
+"why": {
+"ar": "لأن الله فرّق فيه بين الحق والباطل.",
+"en": "It is where Allah separated truth from falsehood."
+},
+"ref": {
+"ar": "سورة الأنفال ٤١، ابن كثير، الفصول في السيرة، ص ١٢٨",
+"en": "Al-Anfāl 8:41, Ibn Kathir, al-Fusul fi al-Sirah, p. 128"
+}
+},
+{
+"id": "se4-4",
+"l": 3,
+"q": {
+"ar": "كم فرسًا كان مع المسلمين في بدر؟",
+"en": "How many horses did the Muslims have at Badr?"
+},
+"o": [
+{
+"ar": "فرسان",
+"en": "Two"
+},
+{
+"ar": "سبعون",
+"en": "Seventy"
+},
+{
+"ar": "مئة",
+"en": "A hundred"
+},
+{
+"ar": "لا شيء",
+"en": "None"
+}
+],
+"why": {
+"ar": "فرس الزبير وفرس المقداد، والباقون يتناوبون على سبعين بعيرًا.",
+"en": "One was al-Zubayr’s and one al-Miqdad’s. The rest took turns on seventy camels."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٢٨",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 128"
+}
+}
+]
+},
+{
+"id": "se5",
+"title": {
+"ar": "أُحُد",
+"en": "Uhud"
+},
+"story": {
+"ar": "في شوال من السنة الثالثة جاءت قريش بنحو ثلاثة آلاف. وجعل النبي ﷺ خمسين راميًا على الجبل وقال: لا تبرحوا مكانكم حتى أرسل إليكم. فلما رأوا النصر نزل أكثرهم يطلبون الغنيمة، فانقلب الأمر، واستُشهد سبعون من المسلمين.",
+"en": "In Shawwal of the third year Quraysh came with about three thousand. The Prophet ﷺ placed fifty archers on the hill and said: “Do not leave your place until I send for you.” When they saw victory, most went down for the spoils. The battle turned, and seventy Muslims were martyred."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٤٤، صحيح البخاري ٣٠٣٩، صحيح البخاري ٣٩٨٦",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 144, Sahih al-Bukhari 3039, Sahih al-Bukhari 3986"
+},
+"qs": [
+{
+"id": "se5-1",
+"l": 1,
+"q": {
+"ar": "ما الخطأ الذي قلب معركة أحد؟",
+"en": "Which mistake turned the battle of Uhud?"
+},
+"o": [
+{
+"ar": "ترك الرماة أماكنهم",
+"en": "The archers left their places"
+},
+{
+"ar": "نفد الماء",
+"en": "The water ran out"
+},
+{
+"ar": "ضاعت الراية",
+"en": "The banner was lost"
+},
+{
+"ar": "هطل المطر",
+"en": "It rained"
+}
+],
+"why": {
+"ar": "كان الأمر واضحًا: لا تبرحوا. فتعلم الصحابة درسًا لم ينسوه في الطاعة.",
+"en": "The order was clear: do not leave. The companions learned a lesson in obedience they never forgot."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٠٣٩",
+"en": "Sahih al-Bukhari 3039"
+}
+},
+{
+"id": "se5-2",
+"l": 2,
+"q": {
+"ar": "كم راميًا جعل النبي ﷺ على الجبل؟",
+"en": "How many archers did the Prophet ﷺ place on the hill?"
+},
+"o": [
+{
+"ar": "٥٠",
+"en": "50"
+},
+{
+"ar": "١٠",
+"en": "10"
+},
+{
+"ar": "٣٠٠",
+"en": "300"
+},
+{
+"ar": "٧٠٠",
+"en": "700"
+}
+],
+"why": {
+"ar": "وجعل عليهم أميرًا هو عبد الله بن جبير، فثبت مكانه.",
+"en": "Their commander was Abdullah ibn Jubayr, and he told them to remember the order."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٠٣٩",
+"en": "Sahih al-Bukhari 3039"
+}
+},
+{
+"id": "se5-3",
+"l": 1,
+"q": {
+"ar": "ماذا قال النبي ﷺ عن جبل أحد؟",
+"en": "What did the Prophet ﷺ say about Mount Uhud?"
+},
+"o": [
+{
+"ar": "جبل يحبنا ونحبه",
+"en": "A mountain that loves us and we love it"
+},
+{
+"ar": "جبل النار",
+"en": "The mountain of fire"
+},
+{
+"ar": "جبل بعيد",
+"en": "A far mountain"
+},
+{
+"ar": "لا تصعدوه",
+"en": "Do not climb it"
+}
+],
+"why": {
+"ar": "لم يجعل ﷺ المكان سببًا للحزن مع ما حدث عنده.",
+"en": "He ﷺ did not let the place become a cause of sorrow, in spite of what happened there."
+},
+"ref": {
+"ar": "صحيح البخاري ١٤٨٢",
+"en": "Sahih al-Bukhari 1482"
+}
+},
+{
+"id": "se5-4",
+"l": 3,
+"q": {
+"ar": "كم استُشهد من المسلمين يوم أحد؟",
+"en": "How many Muslims were martyred at Uhud?"
+},
+"o": [
+{
+"ar": "سبعون",
+"en": "Seventy"
+},
+{
+"ar": "أربعة عشر",
+"en": "Fourteen"
+},
+{
+"ar": "ثلاثمئة",
+"en": "Three hundred"
+},
+{
+"ar": "ألف",
+"en": "A thousand"
+}
+],
+"why": {
+"ar": "وقال أبو سفيان يومها: يوم بيوم بدر.",
+"en": "That day Abu Sufyan said: “A day for the day of Badr.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٨٦",
+"en": "Sahih al-Bukhari 3986"
+}
+}
+]
+},
+{
+"id": "se6",
+"title": {
+"ar": "الخندق",
+"en": "The Trench"
+},
+"story": {
+"ar": "في السنة الخامسة تجمعت الأحزاب حول المدينة، فحفر المسلمون خندقًا، والنبي ﷺ يحفر معهم وبطنه معصوب بحجر من الجوع. ثم أرسل الله على الأحزاب ريحًا وجنودًا لم يروها، فرجعوا.",
+"en": "In the fifth year the allied tribes gathered around Madinah. The Muslims dug a trench, and the Prophet ﷺ dug with them, a stone tied to his belly from hunger. Then Allah sent a wind and unseen forces against the allies, and they went back."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٦٤، صحيح البخاري ٤١٠١، سورة الأحزاب ٩",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 164, Sahih al-Bukhari 4101, Al-Ahzāb 33:9"
+},
+"qs": [
+{
+"id": "se6-1",
+"l": 1,
+"q": {
+"ar": "كيف دافع المسلمون عن المدينة أمام الأحزاب؟",
+"en": "How did the Muslims defend Madinah from the allied tribes?"
+},
+"o": [
+{
+"ar": "حفروا خندقًا",
+"en": "They dug a trench"
+},
+{
+"ar": "بنوا سفنًا",
+"en": "They built ships"
+},
+{
+"ar": "خرجوا إلى مكة",
+"en": "They went out to Makkah"
+},
+{
+"ar": "أوقدوا النيران",
+"en": "They lit fires"
+}
+],
+"why": {
+"ar": "كان النبي ﷺ يحفر بيده معهم، ولم يجلس وينظر.",
+"en": "The Prophet ﷺ dug with his own hands. He did not sit and watch."
+},
+"ref": {
+"ar": "صحيح البخاري ٤١٠١",
+"en": "Sahih al-Bukhari 4101"
+}
+},
+{
+"id": "se6-2",
+"l": 2,
+"q": {
+"ar": "أي سورة سُميت باسم هذه الغزوة؟",
+"en": "Which surah is named after this battle?"
+},
+"o": [
+{
+"ar": "الأحزاب",
+"en": "al-Ahzab"
+},
+{
+"ar": "الأنفال",
+"en": "al-Anfal"
+},
+{
+"ar": "الفتح",
+"en": "al-Fath"
+},
+{
+"ar": "الحشر",
+"en": "al-Hashr"
+}
+],
+"why": {
+"ar": "الأحزاب هم القبائل التي تجمعت على المدينة.",
+"en": "Al-Ahzab are the allied tribes that gathered against Madinah."
+},
+"ref": {
+"ar": "سورة الأحزاب ٢٠-٢٢",
+"en": "Al-Ahzāb 33:20-22"
+}
+},
+{
+"id": "se6-3",
+"l": 2,
+"q": {
+"ar": "بماذا رد الله الأحزاب؟",
+"en": "With what did Allah turn the allies back?"
+},
+"o": [
+{
+"ar": "ريح وجنود لم يروها",
+"en": "A wind and unseen forces"
+},
+{
+"ar": "زلزال",
+"en": "An earthquake"
+},
+{
+"ar": "طوفان",
+"en": "A flood"
+},
+{
+"ar": "نار",
+"en": "Fire"
+}
+],
+"why": {
+"ar": "رجعوا بلا قتال كبير. قال الله: وكفى الله المؤمنين القتال.",
+"en": "They left without a great battle. Allah said that He spared the believers the fighting."
+},
+"ref": {
+"ar": "سورة الأحزاب ٩، سورة الأحزاب ٢٥",
+"en": "Al-Ahzāb 33:9, Al-Ahzāb 33:25"
+}
+},
+{
+"id": "se6-4",
+"l": 3,
+"q": {
+"ar": "دعا جابر النبي ﷺ إلى طعام قليل يوم الخندق، فماذا حدث؟",
+"en": "Jabir invited the Prophet ﷺ to a little food at the trench. What happened?"
+},
+"o": [
+{
+"ar": "أكل أهل الخندق وبقي منه",
+"en": "Everyone at the trench ate and some was left"
+},
+{
+"ar": "لم يكف إلا ثلاثة",
+"en": "It was enough for only three"
+},
+{
+"ar": "احترق الطعام",
+"en": "The food burned"
+},
+{
+"ar": "اعتذر النبي ﷺ",
+"en": "The Prophet ﷺ could not come"
+}
+],
+"why": {
+"ar": "كان عنده شعير وعناق، فبارك الله فيه بفضله.",
+"en": "He had only barley and a young goat, and Allah put blessing in it."
+},
+"ref": {
+"ar": "صحيح البخاري ٤١٠١",
+"en": "Sahih al-Bukhari 4101"
+}
+}
+]
+},
+{
+"id": "se7",
+"title": {
+"ar": "الحديبية",
+"en": "Al-Hudaybiyah"
+},
+"story": {
+"ar": "في ذي القعدة من السنة السادسة خرج المسلمون للعمرة، فمنعتهم قريش. فبايعوا النبي ﷺ تحت الشجرة، ثم جاء سهيل بن عمرو فكُتب الصلح. ظنه بعض الصحابة خسارة، فسماه الله فتحًا مبينًا.",
+"en": "In Dhu al-Qa‘dah of the sixth year the Muslims set out for umrah, and Quraysh stopped them. They pledged themselves to the Prophet ﷺ under the tree. Then Suhayl ibn Amr came and a treaty was written. Some companions thought it a loss, but Allah called it a clear victory."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٨٤، سورة الفتح ١، سورة الفتح ١٨",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 184, Al-Fat'h 48:1, Al-Fat'h 48:18"
+},
+"qs": [
+{
+"id": "se7-1",
+"l": 2,
+"q": {
+"ar": "بمَ سمى الله صلح الحديبية؟",
+"en": "What did Allah call the treaty of al-Hudaybiyah?"
+},
+"o": [
+{
+"ar": "فتحًا مبينًا",
+"en": "A clear victory"
+},
+{
+"ar": "يوم الحسرة",
+"en": "A day of regret"
+},
+{
+"ar": "عهدًا قديمًا",
+"en": "An old promise"
+},
+{
+"ar": "هدنة قصيرة",
+"en": "A short truce"
+}
+],
+"why": {
+"ar": "بعده أمن الناس وسمعوا القرآن. وقال البراء: نحن نعد الفتح بيعة الرضوان.",
+"en": "People were safe after it and could listen. Al-Bara said: “We count the pledge of al-Ridwan as the victory.”"
+},
+"ref": {
+"ar": "سورة الفتح ١، صحيح البخاري ٤١٥٠",
+"en": "Al-Fat'h 48:1, Sahih al-Bukhari 4150"
+}
+},
+{
+"id": "se7-2",
+"l": 2,
+"q": {
+"ar": "من فاوض النبي ﷺ عن قريش في الحديبية؟",
+"en": "Who negotiated for Quraysh at al-Hudaybiyah?"
+},
+"o": [
+{
+"ar": "سهيل بن عمرو",
+"en": "Suhayl ibn Amr"
+},
+{
+"ar": "أبو جهل",
+"en": "Abu Jahl"
+},
+{
+"ar": "أبو سفيان",
+"en": "Abu Sufyan"
+},
+{
+"ar": "عمرو بن العاص",
+"en": "Amr ibn al-As"
+}
+],
+"why": {
+"ar": "رفض أن تُكتب «الرحمن الرحيم»، فقبل ﷺ أن يُكتب: باسمك اللهم، ليتم الصلح.",
+"en": "He refused the words “the Most Merciful, the Giver of Mercy”. He ﷺ accepted “In Your name, O Allah” so that peace could be made."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٧٣١",
+"en": "Sahih al-Bukhari 2731"
+}
+},
+{
+"id": "se7-3",
+"l": 3,
+"q": {
+"ar": "كم كان عدد المسلمين يوم الحديبية في حديث البراء؟",
+"en": "How many Muslims were at al-Hudaybiyah in al-Bara’s hadith?"
+},
+"o": [
+{
+"ar": "١٤٠٠",
+"en": "1400"
+},
+{
+"ar": "٣١٣",
+"en": "313"
+},
+{
+"ar": "١٠٠٠٠",
+"en": "10,000"
+},
+{
+"ar": "٧٠٠",
+"en": "700"
+}
+],
+"why": {
+"ar": "نفد ماء البئر، فتمضمض ﷺ ومج فيها، فكثر الماء حتى كفاهم.",
+"en": "The well ran dry. He ﷺ rinsed his mouth into it, and there was water enough for them all."
+},
+"ref": {
+"ar": "صحيح البخاري ٤١٥٠، صحيح البخاري ٣٥٧٧",
+"en": "Sahih al-Bukhari 4150, Sahih al-Bukhari 3577"
+}
+},
+{
+"id": "se7-4",
+"l": 1,
+"q": {
+"ar": "تحت أي شيء بايع الصحابة النبي ﷺ يوم الحديبية؟",
+"en": "Under what did the companions pledge to the Prophet ﷺ at al-Hudaybiyah?"
+},
+"o": [
+{
+"ar": "شجرة",
+"en": "A tree"
+},
+{
+"ar": "خيمة",
+"en": "A tent"
+},
+{
+"ar": "سقف المسجد",
+"en": "A mosque roof"
+},
+{
+"ar": "صخرة",
+"en": "A rock"
+}
+],
+"why": {
+"ar": "قال الله: لقد رضي الله عن المؤمنين إذ يبايعونك تحت الشجرة.",
+"en": "Allah said that He was pleased with the believers when they pledged to you under the tree."
+},
+"ref": {
+"ar": "سورة الفتح ١٨",
+"en": "Al-Fat'h 48:18"
+}
+}
+]
+},
+{
+"id": "se8",
+"title": {
+"ar": "فتح مكة",
+"en": "The conquest of Makkah"
+},
+"story": {
+"ar": "نقض حلفاء قريش العهد، فخرج النبي ﷺ في رمضان من السنة الثامنة في عشرة آلاف. ودخل مكة وحول الكعبة ثلاثمئة وستون صنمًا، فجعل يطعنها ويقول: جاء الحق وزهق الباطل. وأمّن الناس وقال: من دخل دار أبي سفيان فهو آمن.",
+"en": "Allies of Quraysh broke the treaty, so in Ramadan of the eighth year the Prophet ﷺ set out with ten thousand. He entered Makkah and found three hundred and sixty idols around the Kaaba. He struck them, saying: “Truth has come and falsehood has gone.” He gave people safety and said: “Whoever enters the house of Abu Sufyan is safe.”"
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٩٨، صحيح البخاري ٤٢٨٧، صحيح مسلم ١٧٨٠",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 198, Sahih al-Bukhari 4287, Sahih Muslim 1780"
+},
+"qs": [
+{
+"id": "se8-1",
+"l": 1,
+"q": {
+"ar": "كم صنمًا كان حول الكعبة يوم الفتح؟",
+"en": "How many idols were around the Kaaba on the day of the conquest?"
+},
+"o": [
+{
+"ar": "٣٦٠",
+"en": "360"
+},
+{
+"ar": "٧",
+"en": "7"
+},
+{
+"ar": "٤٠",
+"en": "40"
+},
+{
+"ar": "١٠٠٠",
+"en": "1000"
+}
+],
+"why": {
+"ar": "عاد البيت كما بناه إبراهيم: لله وحده.",
+"en": "The House went back to what Ibrahim built it for: Allah alone."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٢٨٧",
+"en": "Sahih al-Bukhari 4287"
+}
+},
+{
+"id": "se8-2",
+"l": 2,
+"q": {
+"ar": "كم كان عدد الجيش الذي دخل مكة؟",
+"en": "How large was the army that entered Makkah?"
+},
+"o": [
+{
+"ar": "عشرة آلاف",
+"en": "Ten thousand"
+},
+{
+"ar": "ألفًا",
+"en": "One thousand"
+},
+{
+"ar": "ثلاثمئة",
+"en": "Three hundred"
+},
+{
+"ar": "مئة ألف",
+"en": "A hundred thousand"
+}
+],
+"why": {
+"ar": "خرج ﷺ منها قبل ثماني سنين هو وصاحبه، وعاد إليها بعشرة آلاف.",
+"en": "Eight years earlier he ﷺ had left with one companion. He came back with ten thousand."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٢٧٦",
+"en": "Sahih al-Bukhari 4276"
+}
+},
+{
+"id": "se8-3",
+"l": 2,
+"q": {
+"ar": "ماذا كان يقول النبي ﷺ وهو يكسر الأصنام؟",
+"en": "What did the Prophet ﷺ say as he struck the idols?"
+},
+"o": [
+{
+"ar": "جاء الحق وزهق الباطل",
+"en": "Truth has come and falsehood has gone"
+},
+{
+"ar": "الله أكبر فقط",
+"en": "Only “Allah is the Greatest”"
+},
+{
+"ar": "أين هبل؟",
+"en": "Where is Hubal?"
+},
+{
+"ar": "لم يقل شيئًا",
+"en": "Nothing"
+}
+],
+"why": {
+"ar": "وهي آية من سورة الإسراء نزلت في مكة قبل الفتح بسنين.",
+"en": "It is an ayah of al-Isra, revealed in Makkah years before."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٢٨٧، سورة الإسراء ٨١",
+"en": "Sahih al-Bukhari 4287, Al-Isrā’ 17:81"
+}
+},
+{
+"id": "se8-4",
+"l": 3,
+"q": {
+"ar": "من جاء بمفتاح الكعبة للنبي ﷺ يوم الفتح؟",
+"en": "Who brought the Prophet ﷺ the key of the Kaaba that day?"
+},
+"o": [
+{
+"ar": "عثمان بن طلحة",
+"en": "Uthman ibn Talhah"
+},
+{
+"ar": "عثمان بن عفان",
+"en": "Uthman ibn Affan"
+},
+{
+"ar": "العباس",
+"en": "al-Abbas"
+},
+{
+"ar": "خالد بن الوليد",
+"en": "Khalid ibn al-Walid"
+}
+],
+"why": {
+"ar": "دخلها ﷺ ومعه أسامة وبلال وعثمان بن طلحة.",
+"en": "He ﷺ went in with Usamah, Bilal and Uthman ibn Talhah."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٤٠٠",
+"en": "Sahih al-Bukhari 4400"
+}
+}
+]
+},
+{
+"id": "se9",
+"title": {
+"ar": "حجة الوداع",
+"en": "The farewell hajj"
+},
+"story": {
+"ar": "في السنة العاشرة حج النبي ﷺ بالناس، وخطبهم في عرفة: إن دماءكم وأموالكم حرام عليكم. وهناك نزلت: اليوم أكملت لكم دينكم. ثم توفي ﷺ وهو ابن ثلاث وستين سنة، وترك فينا كتاب الله وسنته.",
+"en": "In the tenth year the Prophet ﷺ led the people in hajj. At Arafah he told them: “Your blood and your wealth are sacred.” There the ayah came down: “Today I have completed your religion for you.” He ﷺ died at sixty-three and left us the Book of Allah and his Sunnah."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٢١٦، صحيح مسلم ١٢١٨، صحيح البخاري ٤٥، صحيح البخاري ٣٩٠٢",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 216, Sahih Muslim 1218, Sahih al-Bukhari 45, Sahih al-Bukhari 3902"
+},
+"qs": [
+{
+"id": "se9-1",
+"l": 1,
+"q": {
+"ar": "أين نزلت آية «اليوم أكملت لكم دينكم»؟",
+"en": "Where was “Today I have completed your religion for you” revealed?"
+},
+"o": [
+{
+"ar": "عرفة",
+"en": "Arafah"
+},
+{
+"ar": "منى",
+"en": "Mina"
+},
+{
+"ar": "المدينة",
+"en": "Madinah"
+},
+{
+"ar": "بدر",
+"en": "Badr"
+}
+],
+"why": {
+"ar": "قال رجل من اليهود لعمر: لو نزلت علينا لاتخذنا ذلك اليوم عيدًا.",
+"en": "A Jewish man told Umar: “Had it come to us, we would have made that day a festival.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٤٥",
+"en": "Sahih al-Bukhari 45"
+}
+},
+{
+"id": "se9-2",
+"l": 2,
+"q": {
+"ar": "في أي سنة هجرية كانت حجة الوداع؟",
+"en": "In which Hijri year was the farewell hajj?"
+},
+"o": [
+{
+"ar": "العاشرة",
+"en": "The tenth"
+},
+{
+"ar": "الثامنة",
+"en": "The eighth"
+},
+{
+"ar": "الأولى",
+"en": "The first"
+},
+{
+"ar": "الخامسة",
+"en": "The fifth"
+}
+],
+"why": {
+"ar": "نقل جابر في صحيح مسلم وصفها خطوة بخطوة، ومنه نتعلم الحج.",
+"en": "Jabir described it step by step in Sahih Muslim, and we still learn hajj from it."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٢١٦، صحيح مسلم ١٢١٨",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 216, Sahih Muslim 1218"
+}
+},
+{
+"id": "se9-3",
+"l": 2,
+"q": {
+"ar": "بماذا شبّه النبي ﷺ نفسه بين الأنبياء؟",
+"en": "What did the Prophet ﷺ compare himself to among the prophets?"
+},
+"o": [
+{
+"ar": "آخر لبنة في بيت جميل",
+"en": "The last brick of a beautiful house"
+},
+{
+"ar": "شجرة في صحراء",
+"en": "A tree in a desert"
+},
+{
+"ar": "نجم في السماء",
+"en": "A star in the sky"
+},
+{
+"ar": "سفينة في البحر",
+"en": "A ship at sea"
+}
+],
+"why": {
+"ar": "قال: فأنا اللبنة، وأنا خاتم النبيين.",
+"en": "He said: “I am the brick, and I am the last of the prophets.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٥٣٥",
+"en": "Sahih al-Bukhari 3535"
+}
+},
+{
+"id": "se9-4",
+"l": 3,
+"q": {
+"ar": "كم سنة أقام النبي ﷺ بالمدينة بعد الهجرة؟",
+"en": "How many years did the Prophet ﷺ live in Madinah after the Hijrah?"
+},
+"o": [
+{
+"ar": "عشر سنين",
+"en": "Ten"
+},
+{
+"ar": "ثلاث عشرة سنة",
+"en": "Thirteen"
+},
+{
+"ar": "خمس سنين",
+"en": "Five"
+},
+{
+"ar": "عشرين سنة",
+"en": "Twenty"
+}
+],
+"why": {
+"ar": "ثلاث عشرة سنة بمكة بعد البعثة، ثم عشر بالمدينة.",
+"en": "Thirteen years in Makkah after the first revelation, then ten in Madinah."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٢",
+"en": "Sahih al-Bukhari 3902"
+}
+}
+]
+}
+]
+},
+{
+"id": "sahabah",
+"title": {
+"ar": "الصحابة والخلفاء",
+"en": "Companions and caliphs"
+},
+"sub": {
+"ar": "أبو بكر وعمر وعثمان وعلي ومن معهم",
+"en": "Abu Bakr, Umar, Uthman, Ali and those with them"
+},
+"stops": [
+{
+"id": "sa1",
+"title": {
+"ar": "أبو بكر الصديق",
+"en": "Abu Bakr al-Siddiq"
+},
+"story": {
+"ar": "من أول من أسلم، وصاحب النبي ﷺ في الغار. قال ﷺ: لو كنت متخذًا من أمتي خليلًا لاتخذت أبا بكر. ولما توفي النبي ﷺ ثبّت الناس وقال: من كان يعبد الله فإن الله حي لا يموت. وخلافته سنتان وأشهر، وفيها جُمع القرآن.",
+"en": "He was among the first to believe, and the Prophet’s ﷺ companion in the cave. He ﷺ said: “If I were to take a closest friend from my nation, I would take Abu Bakr.” When the Prophet ﷺ died, he steadied the people: “Whoever worships Allah, Allah is alive and does not die.” He was caliph for two years and some months, and the Quran was gathered in his time."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٦٦، صحيح البخاري ٣٦٦٨، سبط ابن الجوزي، مرآة الزمان، ج ٧ ص ١٢",
+"en": "Sahih al-Bukhari 466, Sahih al-Bukhari 3668, Sibt ibn al-Jawzi, Mir’at al-Zaman, vol. 7, p. 12"
+},
+"qs": [
+{
+"id": "sa1-1",
+"l": 1,
+"q": {
+"ar": "من أول الخلفاء الراشدين؟",
+"en": "Who was the first of the rightly guided caliphs?"
+},
+"o": [
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "عمر",
+"en": "Umar"
+},
+{
+"ar": "عثمان",
+"en": "Uthman"
+},
+{
+"ar": "علي",
+"en": "Ali"
+}
+],
+"why": {
+"ar": "خلافته سنتان وأشهر، لكنها حفظت الأمة بعد وفاة النبي ﷺ.",
+"en": "He ruled for just over two years, but he held the nation together after the Prophet ﷺ died."
+},
+"ref": {
+"ar": "سبط ابن الجوزي، مرآة الزمان، ج ٧ ص ١٢",
+"en": "Sibt ibn al-Jawzi, Mir’at al-Zaman, vol. 7, p. 12"
+}
+},
+{
+"id": "sa1-2",
+"l": 2,
+"q": {
+"ar": "من أمره النبي ﷺ أن يصلي بالناس في مرضه؟",
+"en": "Whom did the Prophet ﷺ order to lead the prayer when he was ill?"
+},
+"o": [
+{
+"ar": "أبا بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "بلالًا",
+"en": "Bilal"
+},
+{
+"ar": "عليًا",
+"en": "Ali"
+},
+{
+"ar": "معاذًا",
+"en": "Mu‘adh"
+}
+],
+"why": {
+"ar": "قالت عائشة إنه رقيق يبكي إذا قرأ، فأعاد ﷺ الأمر: مروا أبا بكر.",
+"en": "Aishah said he was tender-hearted. He ﷺ repeated: “Tell Abu Bakr to lead the people.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٦٧٨",
+"en": "Sahih al-Bukhari 678"
+}
+},
+{
+"id": "sa1-3",
+"l": 2,
+"q": {
+"ar": "ماذا قال أبو بكر للناس يوم وفاة النبي ﷺ؟",
+"en": "What did Abu Bakr tell people the day the Prophet ﷺ died?"
+},
+"o": [
+{
+"ar": "من كان يعبد الله فإن الله حي لا يموت",
+"en": "Whoever worships Allah, Allah is alive and does not die"
+},
+{
+"ar": "ارجعوا إلى بيوتكم",
+"en": "Go back to your homes"
+},
+{
+"ar": "لم يمت النبي ﷺ",
+"en": "The Prophet ﷺ has not died"
+},
+{
+"ar": "انتظروا ثلاثة أيام",
+"en": "Wait three days"
+}
+],
+"why": {
+"ar": "كان أشدهم حبًا له، وكان أثبتهم. ثم قرأ عليهم آيات فكأنهم يسمعونها أول مرة.",
+"en": "He loved him most, and he was the steadiest. He recited ayat to them, and it was as if they were hearing them for the first time."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٦٨",
+"en": "Sahih al-Bukhari 3668"
+}
+},
+{
+"id": "sa1-4",
+"l": 3,
+"q": {
+"ar": "قال النبي ﷺ على جبل أحد: اثبت، فعليك نبي وصديق وشهيدان. من الصديق؟",
+"en": "On Uhud the Prophet ﷺ said: “Be firm. On you are a prophet, a siddiq and two martyrs.” Who was the siddiq?"
+},
+"o": [
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "عمر",
+"en": "Umar"
+},
+{
+"ar": "عثمان",
+"en": "Uthman"
+},
+{
+"ar": "حمزة",
+"en": "Hamzah"
+}
+],
+"why": {
+"ar": "والشهيدان عمر وعثمان، وقد قُتلا شهيدين كما أخبر ﷺ.",
+"en": "The two martyrs were Umar and Uthman. Both were later killed, as he ﷺ had said."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٧٥",
+"en": "Sahih al-Bukhari 3675"
+}
+}
+]
+},
+{
+"id": "sa2",
+"title": {
+"ar": "عمر بن الخطاب",
+"en": "Umar ibn al-Khattab"
+},
+"story": {
+"ar": "كان شديدًا على الإسلام ثم أسلم، فقال ابن مسعود: ما زلنا أعزة منذ أسلم عمر. وهو أول من سُمي أمير المؤمنين، وأول من كتب التاريخ من الهجرة. وتسلم مفاتيح القدس صلحًا. وطُعن وهو يصلي بالناس الفجر.",
+"en": "He was harsh against Islam, then he accepted it. Ibn Mas‘ud said: “We have been strong ever since Umar became Muslim.” He was the first to be called Commander of the Believers and the first to date years from the Hijrah. Jerusalem surrendered to him in peace. He was stabbed while leading the people in Fajr."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٨٤، السيوطي، تاريخ الخلفاء، ص ٢٤٥، صحيح البخاري ٣٧٠٠",
+"en": "Sahih al-Bukhari 3684, al-Suyuti, Tarikh al-Khulafa’, p. 245, Sahih al-Bukhari 3700"
+},
+"qs": [
+{
+"id": "sa2-1",
+"l": 1,
+"q": {
+"ar": "من أول من سُمي أمير المؤمنين؟",
+"en": "Who was first called Commander of the Believers?"
+},
+"o": [
+{
+"ar": "عمر بن الخطاب",
+"en": "Umar ibn al-Khattab"
+},
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "علي بن أبي طالب",
+"en": "Ali ibn Abi Talib"
+},
+{
+"ar": "معاوية",
+"en": "Mu‘awiyah"
+}
+],
+"why": {
+"ar": "كان أبو بكر يُدعى خليفة رسول الله.",
+"en": "Abu Bakr was called the successor of the Messenger of Allah."
+},
+"ref": {
+"ar": "السيوطي، تاريخ الخلفاء، ص ٢٤٥",
+"en": "al-Suyuti, Tarikh al-Khulafa’, p. 245"
+}
+},
+{
+"id": "sa2-2",
+"l": 2,
+"q": {
+"ar": "من أول من جعل التاريخ من الهجرة؟",
+"en": "Who first dated years from the Hijrah?"
+},
+"o": [
+{
+"ar": "عمر بن الخطاب",
+"en": "Umar ibn al-Khattab"
+},
+{
+"ar": "هارون الرشيد",
+"en": "Harun al-Rashid"
+},
+{
+"ar": "عثمان بن عفان",
+"en": "Uthman ibn Affan"
+},
+{
+"ar": "عبد الملك بن مروان",
+"en": "Abd al-Malik ibn Marwan"
+}
+],
+"why": {
+"ar": "كبرت الدولة واحتاجت رسائلها إلى تواريخ، فاختاروا الهجرة بداية.",
+"en": "The state had grown and its letters needed dates, so the Hijrah was chosen as the start."
+},
+"ref": {
+"ar": "السيوطي، تاريخ الخلفاء، ص ٢٤٥",
+"en": "al-Suyuti, Tarikh al-Khulafa’, p. 245"
+}
+},
+{
+"id": "sa2-3",
+"l": 2,
+"q": {
+"ar": "ماذا قال النبي ﷺ عن الشيطان وعمر؟",
+"en": "What did the Prophet ﷺ say about the devil and Umar?"
+},
+"o": [
+{
+"ar": "إذا رآك في طريق سلك غيره",
+"en": "If he meets you on a road he takes another"
+},
+{
+"ar": "إنه يحسدك",
+"en": "He envies you"
+},
+{
+"ar": "إنه يتبعك",
+"en": "He follows you"
+},
+{
+"ar": "إنه لا يعرفك",
+"en": "He does not know you"
+}
+],
+"why": {
+"ar": "ما لقيك الشيطان سالكًا فجًا إلا سلك فجًا غير فجك. والفج هو الطريق الواسع.",
+"en": "He told Umar that the devil never met him on a path without turning to another."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٨٣",
+"en": "Sahih al-Bukhari 3683"
+}
+},
+{
+"id": "sa2-4",
+"l": 3,
+"q": {
+"ar": "نزل القرآن موافقًا لرأي عمر في مواضع، منها:",
+"en": "The Quran came down in agreement with Umar on some matters, such as:"
+},
+"o": [
+{
+"ar": "الصلاة عند مقام إبراهيم",
+"en": "Praying at the Station of Ibrahim"
+},
+{
+"ar": "فرض الزكاة",
+"en": "Making zakah obligatory"
+},
+{
+"ar": "صيام عاشوراء",
+"en": "Fasting Ashura"
+},
+{
+"ar": "غزوة تبوك",
+"en": "The march to Tabuk"
+}
+],
+"why": {
+"ar": "قال عمر: وافقت ربي في ثلاث، وذكر المقام والحجاب وآية في أمهات المؤمنين.",
+"en": "Umar said: “I agreed with my Lord in three things”, and named the Station, the hijab, and an ayah about the Prophet’s wives."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٠٢",
+"en": "Sahih al-Bukhari 402"
+}
+},
+{
+"id": "sa2-5",
+"l": 3,
+"q": {
+"ar": "في أي سنة هجرية تولى عمر الخلافة بعد وفاة أبي بكر؟",
+"en": "In which Hijri year did Umar become caliph, after Abu Bakr died?"
+},
+"o": [
+{
+"ar": "١٣ هـ",
+"en": "13 AH"
+},
+{
+"ar": "٢ هـ",
+"en": "2 AH"
+},
+{
+"ar": "٤٠ هـ",
+"en": "40 AH"
+},
+{
+"ar": "٦١ هـ",
+"en": "61 AH"
+}
+],
+"why": {
+"ar": "توفي أبو بكر في جمادى الآخرة سنة ثلاث عشرة وعمره ثلاث وستون.",
+"en": "Abu Bakr died in Jumada al-Akhirah of the year 13, aged sixty-three."
+},
+"ref": {
+"ar": "ابن الجوزي، تلقيح فهوم أهل الأثر، ص ٧٦",
+"en": "Ibn al-Jawzi, Talqih Fuhum Ahl al-Athar, p. 76"
+}
+}
+]
+},
+{
+"id": "sa3",
+"title": {
+"ar": "عثمان بن عفان",
+"en": "Uthman ibn Affan"
+},
+"story": {
+"ar": "كان شديد الحياء كريمًا. وهب بئر رومة للمسلمين، وجهّز جيش العسرة. وفي خلافته نُسخت المصاحف وأُرسلت إلى البلاد حتى لا يختلف الناس في القراءة. وقُتل مظلومًا شهيدًا.",
+"en": "He was very modest and generous. He gave the well of Rumah to the Muslims and equipped the army of hardship. In his time copies of the Quran were made and sent to the lands so that people would not differ in reciting. He was killed unjustly, a martyr."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٧٧٨، صحيح البخاري ٤٩٨٧، صحيح مسلم ٢٤٠١",
+"en": "Sahih al-Bukhari 2778, Sahih al-Bukhari 4987, Sahih Muslim 2401"
+},
+"qs": [
+{
+"id": "sa3-1",
+"l": 1,
+"q": {
+"ar": "أي بئر جعلها عثمان للمسلمين؟",
+"en": "Which well did Uthman give to the Muslims?"
+},
+"o": [
+{
+"ar": "بئر رومة",
+"en": "Rumah"
+},
+{
+"ar": "زمزم",
+"en": "Zamzam"
+},
+{
+"ar": "بئر بدر",
+"en": "Badr"
+},
+{
+"ar": "بئر أريس",
+"en": "Aris"
+}
+],
+"why": {
+"ar": "قال ﷺ: من حفر رومة فله الجنة. وهذا معنى الصدقة الجارية.",
+"en": "He ﷺ said: “Whoever digs Rumah will have Paradise.” This is what lasting charity means."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٧٧٨",
+"en": "Sahih al-Bukhari 2778"
+}
+},
+{
+"id": "sa3-2",
+"l": 2,
+"q": {
+"ar": "بأي خُلق اشتهر عثمان حتى إن الملائكة تستحي منه؟",
+"en": "For which quality was Uthman known, so that even the angels were shy of him?"
+},
+"o": [
+{
+"ar": "الحياء",
+"en": "Modesty"
+},
+{
+"ar": "الشجاعة",
+"en": "Courage"
+},
+{
+"ar": "الفصاحة",
+"en": "Eloquence"
+},
+{
+"ar": "السرعة",
+"en": "Speed"
+}
+],
+"why": {
+"ar": "لما دخل عثمان جلس النبي ﷺ وسوى ثيابه وقال: ألا أستحي من رجل تستحي منه الملائكة؟",
+"en": "When Uthman came in, the Prophet ﷺ sat up and straightened his clothes for him."
+},
+"ref": {
+"ar": "صحيح مسلم ٢٤٠١",
+"en": "Sahih Muslim 2401"
+}
+},
+{
+"id": "sa3-3",
+"l": 2,
+"q": {
+"ar": "ماذا فعل عثمان ليحفظ الناس من الاختلاف في القراءة؟",
+"en": "What did Uthman do so that people would not differ in reciting?"
+},
+"o": [
+{
+"ar": "نسخ المصاحف وأرسلها إلى البلاد",
+"en": "Had copies made and sent to the lands"
+},
+{
+"ar": "منع الناس من القراءة",
+"en": "Stopped people reciting"
+},
+{
+"ar": "جمع الناس في مكة",
+"en": "Gathered everyone in Makkah"
+},
+{
+"ar": "ترجم القرآن",
+"en": "Translated the Quran"
+}
+],
+"why": {
+"ar": "أخذ الصحف من حفصة، وأمر زيد بن ثابت ومعه ثلاثة من قريش فنسخوها.",
+"en": "He borrowed the pages from Hafsah and told Zayd ibn Thabit and three men of Quraysh to copy them."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٧",
+"en": "Sahih al-Bukhari 4987"
+}
+},
+{
+"id": "sa3-4",
+"l": 3,
+"q": {
+"ar": "ما الجيش الذي جهزه عثمان؟",
+"en": "Which army did Uthman equip?"
+},
+"o": [
+{
+"ar": "جيش العسرة",
+"en": "The army of hardship"
+},
+{
+"ar": "جيش بدر",
+"en": "The army of Badr"
+},
+{
+"ar": "جيش مؤتة",
+"en": "The army of Mu’tah"
+},
+{
+"ar": "جيش أسامة",
+"en": "The army of Usamah"
+}
+],
+"why": {
+"ar": "خرج إلى تبوك في حر شديد وسنة مجدبة، في السنة التاسعة.",
+"en": "It marched to Tabuk in a dry year, the ninth after the Hijrah."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٧٧٨، ابن كثير، الفصول في السيرة، ص ٢١٠",
+"en": "Sahih al-Bukhari 2778, Ibn Kathir, al-Fusul fi al-Sirah, p. 210"
+}
+}
+]
+},
+{
+"id": "sa4",
+"title": {
+"ar": "علي بن أبي طالب",
+"en": "Ali ibn Abi Talib"
+},
+"story": {
+"ar": "ابن عم النبي ﷺ وزوج ابنته فاطمة. قال له ﷺ: أنت مني بمنزلة هارون من موسى إلا أنه ليس نبي بعدي. وأعطاه الراية يوم خيبر ففتح الله على يديه. وكناه أبا تراب، وكانت أحب كناه إليه.",
+"en": "He was the Prophet’s ﷺ cousin and the husband of his daughter Fatimah. He ﷺ told him: “You are to me as Harun was to Musa, except that there is no prophet after me.” He gave him the banner at Khaybar and Allah granted victory through him. He nicknamed him Abu Turab, and it was the name he liked best."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٤١٦، صحيح البخاري ٣٧٠١، صحيح البخاري ٤٤١",
+"en": "Sahih al-Bukhari 4416, Sahih al-Bukhari 3701, Sahih al-Bukhari 441"
+},
+"qs": [
+{
+"id": "sa4-1",
+"l": 1,
+"q": {
+"ar": "من زوج فاطمة بنت النبي ﷺ؟",
+"en": "Who was the husband of Fatimah, the Prophet’s ﷺ daughter?"
+},
+"o": [
+{
+"ar": "علي",
+"en": "Ali"
+},
+{
+"ar": "عثمان",
+"en": "Uthman"
+},
+{
+"ar": "الزبير",
+"en": "al-Zubayr"
+},
+{
+"ar": "أسامة",
+"en": "Usamah"
+}
+],
+"why": {
+"ar": "سألها ﷺ: أين ابن عمك؟ فوجده نائمًا في المسجد وعليه التراب.",
+"en": "He ﷺ asked her where he was, and found him asleep in the mosque, covered in dust."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٤١",
+"en": "Sahih al-Bukhari 441"
+}
+},
+{
+"id": "sa4-2",
+"l": 2,
+"q": {
+"ar": "بماذا كنّى النبي ﷺ عليًا حين وجده نائمًا على التراب؟",
+"en": "What did the Prophet ﷺ nickname Ali when he found him asleep in the dust?"
+},
+"o": [
+{
+"ar": "أبا تراب",
+"en": "Abu Turab"
+},
+{
+"ar": "أبا هريرة",
+"en": "Abu Hurayrah"
+},
+{
+"ar": "أبا الدرداء",
+"en": "Abu al-Darda"
+},
+{
+"ar": "أبا ذر",
+"en": "Abu Dharr"
+}
+],
+"why": {
+"ar": "جعل ﷺ يمسح عنه التراب ويقول: قم أبا تراب.",
+"en": "He ﷺ wiped the dust off him, saying: “Get up, Abu Turab.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٤٤١",
+"en": "Sahih al-Bukhari 441"
+}
+},
+{
+"id": "sa4-3",
+"l": 2,
+"q": {
+"ar": "في أي غزوة أُعطي علي الراية وكان يشتكي عينيه؟",
+"en": "In which campaign was Ali given the banner while his eyes were sore?"
+},
+"o": [
+{
+"ar": "خيبر",
+"en": "Khaybar"
+},
+{
+"ar": "بدر",
+"en": "Badr"
+},
+{
+"ar": "أحد",
+"en": "Uhud"
+},
+{
+"ar": "تبوك",
+"en": "Tabuk"
+}
+],
+"why": {
+"ar": "بصق ﷺ في عينيه ودعا له فبرأ. وأوصاه: لأن يهدي الله بك رجلًا خير لك من حمر النعم.",
+"en": "He ﷺ prayed for him and his eyes healed. He told him that guiding one man is better than owning the finest camels."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٧٠١",
+"en": "Sahih al-Bukhari 3701"
+}
+},
+{
+"id": "sa4-4",
+"l": 3,
+"q": {
+"ar": "قال ﷺ لعلي: أنت مني بمنزلة ... من موسى",
+"en": "He ﷺ told Ali: “You are to me as ... was to Musa.”"
+},
+"o": [
+{
+"ar": "هارون",
+"en": "Harun"
+},
+{
+"ar": "يوشع",
+"en": "Yusha‘"
+},
+{
+"ar": "الخضر",
+"en": "al-Khadir"
+},
+{
+"ar": "شعيب",
+"en": "Shu‘ayb"
+}
+],
+"why": {
+"ar": "قالها حين تركه على المدينة في غزوة تبوك.",
+"en": "He said it when he left him in charge of Madinah and marched to Tabuk."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٤١٦",
+"en": "Sahih al-Bukhari 4416"
+}
+}
+]
+},
+{
+"id": "sa5",
+"title": {
+"ar": "خديجة وعائشة وأسماء",
+"en": "Khadijah, Aishah and Asma"
+},
+"story": {
+"ar": "خديجة أول من صدّق النبي ﷺ وواساه، وبشّرها جبريل ببيت في الجنة لا صخب فيه ولا نصب. وعائشة من أعلم الصحابة، أقرأها جبريل السلام. وأسماء ذات النطاقين حملت الزاد في الهجرة، وسألت عن أمها فقيل لها: صلي أمك.",
+"en": "Khadijah was the first to believe the Prophet ﷺ and comfort him. Jibril gave her good news of a house in Paradise with no noise and no tiredness. Aishah was among the most learned of the companions, and Jibril sent her his greeting. Asma carried the food for the Hijrah, and when she asked about her mother she was told: “Keep ties with your mother.”"
+},
+"ref": {
+"ar": "صحيح البخاري ١٧٩١، صحيح البخاري ٣٧٦٨، صحيح البخاري ٢٦٢٠",
+"en": "Sahih al-Bukhari 1791, Sahih al-Bukhari 3768, Sahih al-Bukhari 2620"
+},
+"qs": [
+{
+"id": "sa5-1",
+"l": 1,
+"q": {
+"ar": "من بشّرها جبريل ببيت في الجنة لا صخب فيه ولا نصب؟",
+"en": "Who was given news of a house in Paradise with no noise or tiredness?"
+},
+"o": [
+{
+"ar": "خديجة",
+"en": "Khadijah"
+},
+{
+"ar": "أسماء",
+"en": "Asma"
+},
+{
+"ar": "حفصة",
+"en": "Hafsah"
+},
+{
+"ar": "أم سلمة",
+"en": "Umm Salamah"
+}
+],
+"why": {
+"ar": "كانت تعمل لراحة النبي ﷺ وتهيئ له بيتًا هادئًا، فجاءت البشرى من جنس عملها.",
+"en": "She gave the Prophet ﷺ a calm home, and her good news matched her deeds."
+},
+"ref": {
+"ar": "صحيح البخاري ١٧٩١",
+"en": "Sahih al-Bukhari 1791"
+}
+},
+{
+"id": "sa5-2",
+"l": 2,
+"q": {
+"ar": "سُئل النبي ﷺ: أي الناس أحب إليك؟ فمن ذكر أولًا؟",
+"en": "The Prophet ﷺ was asked whom he loved most. Whom did he name first?"
+},
+"o": [
+{
+"ar": "عائشة",
+"en": "Aishah"
+},
+{
+"ar": "أبا بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "عليًا",
+"en": "Ali"
+},
+{
+"ar": "أسامة",
+"en": "Usamah"
+}
+],
+"why": {
+"ar": "ثم سُئل: من الرجال؟ فقال: أبوها. أي أبو بكر.",
+"en": "Then he was asked: “And among the men?” He said: “Her father”, meaning Abu Bakr."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٦٢",
+"en": "Sahih al-Bukhari 3662"
+}
+},
+{
+"id": "sa5-3",
+"l": 2,
+"q": {
+"ar": "جاءت أم أسماء تزورها وهي مشركة، فبماذا أمرها النبي ﷺ؟",
+"en": "Asma’s mother came to visit while still an idolater. What did the Prophet ﷺ tell Asma?"
+},
+"o": [
+{
+"ar": "أن تصل أمها",
+"en": "To keep ties with her mother"
+},
+{
+"ar": "ألا تستقبلها",
+"en": "Not to receive her"
+},
+{
+"ar": "أن تعطيها مالًا وترجعها",
+"en": "To pay her and send her back"
+},
+{
+"ar": "أن تسأل أبا بكر",
+"en": "To ask Abu Bakr"
+}
+],
+"why": {
+"ar": "بر الوالدين لا يسقط باختلاف الدين.",
+"en": "Kindness to parents does not end because of a different religion."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٦٢٠",
+"en": "Sahih al-Bukhari 2620"
+}
+},
+{
+"id": "sa5-4",
+"l": 3,
+"q": {
+"ar": "من خير نساء الأمم السابقة وهذه الأمة في حديث «خير نسائها»؟",
+"en": "In the hadith “the best of its women”, which two are named?"
+},
+"o": [
+{
+"ar": "مريم وخديجة",
+"en": "Maryam and Khadijah"
+},
+{
+"ar": "هاجر وسارة",
+"en": "Hajar and Sarah"
+},
+{
+"ar": "آسية وحواء",
+"en": "Asiyah and Hawwa"
+},
+{
+"ar": "فاطمة وزينب",
+"en": "Fatimah and Zaynab"
+}
+],
+"why": {
+"ar": "أي خير نساء زمانها. وفي أحاديث أخرى فضل فاطمة وعائشة وآسية.",
+"en": "That is, each was the best of her time. Other hadiths praise Fatimah, Aishah and Asiyah."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٤٣٢، صحيح البخاري ٣٤١١، صحيح البخاري ٣٦٢٣",
+"en": "Sahih al-Bukhari 3432, Sahih al-Bukhari 3411, Sahih al-Bukhari 3623"
+}
+}
+]
+},
+{
+"id": "sa6",
+"title": {
+"ar": "نجوم حول النبي ﷺ",
+"en": "Stars around the Prophet ﷺ"
+},
+"story": {
+"ar": "بلال مؤذن النبي ﷺ، سمع ﷺ صوت نعليه في الجنة. وأبو عبيدة أمين هذه الأمة. وخالد سيف من سيوف الله. وزيد بن ثابت كاتب الوحي. ومعاذ وأُبي من الأربعة الذين يؤخذ عنهم القرآن. لكل واحد باب من الخير.",
+"en": "Bilal called the adhan, and the Prophet ﷺ heard the sound of his sandals in Paradise. Abu Ubaydah was the trustworthy one of this nation. Khalid was a sword among the swords of Allah. Zayd ibn Thabit wrote down the revelation. Mu‘adh and Ubayy were among the four to learn the Quran from. Each had his own door to good."
+},
+"ref": {
+"ar": "صحيح البخاري ١١٤٩، صحيح البخاري ٤٣٨٢، صحيح البخاري ٤٢٦٢، صحيح البخاري ٤٩٨٦، صحيح البخاري ٣٨٠٨",
+"en": "Sahih al-Bukhari 1149, Sahih al-Bukhari 4382, Sahih al-Bukhari 4262, Sahih al-Bukhari 4986, Sahih al-Bukhari 3808"
+},
+"qs": [
+{
+"id": "sa6-1",
+"l": 1,
+"q": {
+"ar": "من سمع النبي ﷺ صوت نعليه في الجنة؟",
+"en": "Whose sandals did the Prophet ﷺ hear in Paradise?"
+},
+"o": [
+{
+"ar": "بلال",
+"en": "Bilal"
+},
+{
+"ar": "أنس",
+"en": "Anas"
+},
+{
+"ar": "صهيب",
+"en": "Suhayb"
+},
+{
+"ar": "عمار",
+"en": "Ammar"
+}
+],
+"why": {
+"ar": "سأله عن أرجى عمل، فقال: ما تطهرت إلا صليت بذلك الطهور. عمل صغير دائم.",
+"en": "Asked about his best deed, he said he prayed after every wudu. It was a small deed he kept up."
+},
+"ref": {
+"ar": "صحيح البخاري ١١٤٩",
+"en": "Sahih al-Bukhari 1149"
+}
+},
+{
+"id": "sa6-2",
+"l": 2,
+"q": {
+"ar": "من لقبه النبي ﷺ «أمين هذه الأمة»؟",
+"en": "Whom did the Prophet ﷺ call “the trustworthy one of this nation”?"
+},
+"o": [
+{
+"ar": "أبو عبيدة بن الجراح",
+"en": "Abu Ubaydah ibn al-Jarrah"
+},
+{
+"ar": "عبد الرحمن بن عوف",
+"en": "Abd al-Rahman ibn Awf"
+},
+{
+"ar": "سعد بن أبي وقاص",
+"en": "Sa‘d ibn Abi Waqqas"
+},
+{
+"ar": "طلحة",
+"en": "Talhah"
+}
+],
+"why": {
+"ar": "طلب أهل نجران رجلًا أمينًا، فاختاره ﷺ من بين أصحابه.",
+"en": "The people of Najran asked for a trustworthy man, and he ﷺ chose him."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٣٨٢، صحيح البخاري ٤٣٨٠",
+"en": "Sahih al-Bukhari 4382, Sahih al-Bukhari 4380"
+}
+},
+{
+"id": "sa6-3",
+"l": 2,
+"q": {
+"ar": "من وُصف بأنه «سيف من سيوف الله»؟",
+"en": "Who was described as “a sword among the swords of Allah”?"
+},
+"o": [
+{
+"ar": "خالد بن الوليد",
+"en": "Khalid ibn al-Walid"
+},
+{
+"ar": "الزبير بن العوام",
+"en": "al-Zubayr ibn al-Awwam"
+},
+{
+"ar": "حمزة",
+"en": "Hamzah"
+},
+{
+"ar": "المقداد",
+"en": "al-Miqdad"
+}
+],
+"why": {
+"ar": "أخذ الراية في مؤتة بعد استشهاد زيد وجعفر وابن رواحة، فأنقذ الجيش.",
+"en": "He took the banner at Mu’tah after Zayd, Ja‘far and Ibn Rawahah were martyred, and saved the army."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٢٦٢، صحيح البخاري ٤٢٦٥",
+"en": "Sahih al-Bukhari 4262, Sahih al-Bukhari 4265"
+}
+},
+{
+"id": "sa6-4",
+"l": 3,
+"q": {
+"ar": "أي صحابي ذُكر باسمه في القرآن؟",
+"en": "Which companion is mentioned by name in the Quran?"
+},
+"o": [
+{
+"ar": "زيد بن حارثة",
+"en": "Zayd ibn Harithah"
+},
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "بلال",
+"en": "Bilal"
+},
+{
+"ar": "عمر",
+"en": "Umar"
+}
+],
+"why": {
+"ar": "في سورة الأحزاب: فلما قضى زيد منها وطرًا. ولم يُذكر صحابي غيره باسمه.",
+"en": "He is named in al-Ahzab, and no other companion is mentioned by name."
+},
+"ref": {
+"ar": "سورة الأحزاب ٣٧",
+"en": "Al-Ahzāb 33:37"
+}
+},
+{
+"id": "sa6-5",
+"l": 3,
+"q": {
+"ar": "كم سنة خدم أنس النبي ﷺ ولم يقل له «أف» قط؟",
+"en": "How many years did Anas serve the Prophet ﷺ without once hearing “uff”?"
+},
+"o": [
+{
+"ar": "عشر سنين",
+"en": "Ten years"
+},
+{
+"ar": "سنة",
+"en": "One year"
+},
+{
+"ar": "ثلاث سنين",
+"en": "Three years"
+},
+{
+"ar": "أربعين سنة",
+"en": "Forty years"
+}
+],
+"why": {
+"ar": "ولم يقل له: لمَ صنعت؟ ولا: ألا صنعت؟ هكذا كانت أخلاقه ﷺ في بيته.",
+"en": "Nor did he ever say “why did you?” or “why didn’t you?” That was his ﷺ character at home."
+},
+"ref": {
+"ar": "صحيح البخاري ٦٠٣٨",
+"en": "Sahih al-Bukhari 6038"
+}
+}
+]
+}
+]
+},
+{
+"id": "history",
+"title": {
+"ar": "تاريخ المسلمين",
+"en": "Muslim history"
+},
+"sub": {
+"ar": "من جمع القرآن إلى فتح القسطنطينية",
+"en": "From gathering the Quran to Constantinople"
+},
+"stops": [
+{
+"id": "hi1",
+"title": {
+"ar": "جمع القرآن",
+"en": "Gathering the Quran"
+},
+"story": {
+"ar": "استُشهد كثير من القراء يوم اليمامة، فأشار عمر على أبي بكر أن يُجمع القرآن في صحف. فكُلف زيد بن ثابت، وكان شابًا يكتب الوحي، فتتبعه من العُسب واللخاف وصدور الرجال. وقال: لو كلفوني نقل جبل ما كان أثقل عليّ. ثم نُسخت المصاحف في زمن عثمان.",
+"en": "Many reciters were martyred at al-Yamamah, so Umar advised Abu Bakr to gather the Quran in writing. The task went to Zayd ibn Thabit, a young man who used to write down the revelation. He collected it from palm stalks, thin stones and the hearts of men. He said: “If they had told me to move a mountain it would not have been heavier.” Copies were later made in the time of Uthman."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٦، صحيح البخاري ٤٩٨٧",
+"en": "Sahih al-Bukhari 4986, Sahih al-Bukhari 4987"
+},
+"qs": [
+{
+"id": "hi1-1",
+"l": 1,
+"q": {
+"ar": "من جمع القرآن في صحف بأمر أبي بكر؟",
+"en": "Who gathered the Quran in writing by order of Abu Bakr?"
+},
+"o": [
+{
+"ar": "زيد بن ثابت",
+"en": "Zayd ibn Thabit"
+},
+{
+"ar": "أبو هريرة",
+"en": "Abu Hurayrah"
+},
+{
+"ar": "ابن عمر",
+"en": "Ibn Umar"
+},
+{
+"ar": "بلال",
+"en": "Bilal"
+}
+],
+"why": {
+"ar": "اختاره أبو بكر لأنه شاب عاقل أمين، وكان يكتب الوحي للنبي ﷺ.",
+"en": "Abu Bakr chose him because he was young, wise, trusted, and had written the revelation for the Prophet ﷺ."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٦",
+"en": "Sahih al-Bukhari 4986"
+}
+},
+{
+"id": "hi1-2",
+"l": 2,
+"q": {
+"ar": "بعد أي معركة بدأ جمع القرآن في الصحف؟",
+"en": "After which battle did the gathering of the Quran begin?"
+},
+"o": [
+{
+"ar": "اليمامة",
+"en": "al-Yamamah"
+},
+{
+"ar": "اليرموك",
+"en": "al-Yarmuk"
+},
+{
+"ar": "القادسية",
+"en": "al-Qadisiyyah"
+},
+{
+"ar": "حنين",
+"en": "Hunayn"
+}
+],
+"why": {
+"ar": "استُشهد فيها كثير من حفظة القرآن، فخاف عمر أن يضيع شيء منه.",
+"en": "Many who knew the Quran by heart were martyred there, and Umar feared some of it might be lost."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٦",
+"en": "Sahih al-Bukhari 4986"
+}
+},
+{
+"id": "hi1-3",
+"l": 3,
+"q": {
+"ar": "عند من حُفظت الصحف بعد وفاة عمر؟",
+"en": "Who kept the written pages after Umar died?"
+},
+"o": [
+{
+"ar": "حفصة",
+"en": "Hafsah"
+},
+{
+"ar": "عائشة",
+"en": "Aishah"
+},
+{
+"ar": "علي",
+"en": "Ali"
+},
+{
+"ar": "ابن مسعود",
+"en": "Ibn Mas‘ud"
+}
+],
+"why": {
+"ar": "هي ابنة عمر وزوج النبي ﷺ. ومنها أخذ عثمان الصحف لينسخها، ثم ردها إليها.",
+"en": "She was Umar’s daughter and the Prophet’s ﷺ wife. Uthman borrowed the pages from her to copy them, then returned them."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٦، صحيح البخاري ٤٩٨٧",
+"en": "Sahih al-Bukhari 4986, Sahih al-Bukhari 4987"
+}
+},
+{
+"id": "hi1-4",
+"l": 3,
+"q": {
+"ar": "من نبّه عثمان إلى اختلاف الناس في القراءة؟",
+"en": "Who warned Uthman that people were differing in reciting?"
+},
+"o": [
+{
+"ar": "حذيفة بن اليمان",
+"en": "Hudhayfah ibn al-Yaman"
+},
+{
+"ar": "خالد بن الوليد",
+"en": "Khalid ibn al-Walid"
+},
+{
+"ar": "أبو موسى الأشعري",
+"en": "Abu Musa al-Ash‘ari"
+},
+{
+"ar": "عمرو بن العاص",
+"en": "Amr ibn al-As"
+}
+],
+"why": {
+"ar": "رجع من أرمينية وأذربيجان وقال: أدرك هذه الأمة قبل أن يختلفوا.",
+"en": "He came back from Armenia and Azerbaijan and said: “Reach this nation before they differ.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٧",
+"en": "Sahih al-Bukhari 4987"
+}
+}
+]
+},
+{
+"id": "hi2",
+"title": {
+"ar": "القدس",
+"en": "Jerusalem"
+},
+"story": {
+"ar": "المسجد الأقصى ثاني مسجد وُضع في الأرض، وإليه أُسري بالنبي ﷺ. حاصر أبو عبيدة المدينة، فطلب أهلها أن يتسلمها عمر بنفسه، فسار إليها وصالحهم وصلى فيها. ثم احتلها الصليبيون، فاستعادها صلاح الدين بعد حطين سنة ٥٨٣ هـ، ودخلها في السابع والعشرين من رجب وعفا عن كثير من أهلها.",
+"en": "Al-Aqsa was the second mosque placed on earth, and the Prophet ﷺ was taken there by night. Abu Ubaydah besieged the city, and its people asked that Umar receive it himself. He went, made peace with them and prayed there. Later the Crusaders took it. Salah al-Din won it back after Hittin in 583 AH, entered on the 27th of Rajab and pardoned many of its people."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٣٦٦، ابن كثير، البداية والنهاية، ج ٧ ص ٦٥، ابن كثير، البداية والنهاية، ج ١٢ ص ٣٩٦",
+"en": "Sahih al-Bukhari 3366, Ibn Kathir, al-Bidayah wa-l-Nihayah, vol. 7, p. 65, Ibn Kathir, al-Bidayah wa-l-Nihayah, vol. 12, p. 396"
+},
+"qs": [
+{
+"id": "hi2-1",
+"l": 1,
+"q": {
+"ar": "من القائد الذي استعاد القدس من الصليبيين؟",
+"en": "Which leader won Jerusalem back from the Crusaders?"
+},
+"o": [
+{
+"ar": "صلاح الدين الأيوبي",
+"en": "Salah al-Din"
+},
+{
+"ar": "طارق بن زياد",
+"en": "Tariq ibn Ziyad"
+},
+{
+"ar": "هارون الرشيد",
+"en": "Harun al-Rashid"
+},
+{
+"ar": "المأمون",
+"en": "al-Ma’mun"
+}
+],
+"why": {
+"ar": "قال ابن كثير عنه: كان حليمًا كريمًا مقدامًا شجاعًا رحيمًا. ولم يأخذ من مال الفتح شيئًا لنفسه.",
+"en": "Ibn Kathir called him gentle, generous, brave and merciful. He kept none of the money for himself."
+},
+"ref": {
+"ar": "ابن كثير، البداية والنهاية، ج ١٢ ص ٣٩٦",
+"en": "Ibn Kathir, al-Bidayah wa-l-Nihayah, vol. 12, p. 396"
+}
+},
+{
+"id": "hi2-2",
+"l": 1,
+"q": {
+"ar": "من الخليفة الذي تسلم القدس صلحًا؟",
+"en": "Which caliph received Jerusalem in peace?"
+},
+"o": [
+{
+"ar": "عمر بن الخطاب",
+"en": "Umar ibn al-Khattab"
+},
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "عثمان",
+"en": "Uthman"
+},
+{
+"ar": "المنصور",
+"en": "al-Mansur"
+}
+],
+"why": {
+"ar": "طلب أهلها أن يأتي بنفسه، فسار إليهم من المدينة.",
+"en": "Its people asked for him in person, and he travelled to them from Madinah."
+},
+"ref": {
+"ar": "ابن كثير، البداية والنهاية، ج ٧ ص ٦٥",
+"en": "Ibn Kathir, al-Bidayah wa-l-Nihayah, vol. 7, p. 65"
+}
+},
+{
+"id": "hi2-3",
+"l": 2,
+"q": {
+"ar": "كم سنة بين وضع المسجد الحرام والمسجد الأقصى في الأرض؟",
+"en": "How many years passed between the placing of the Sacred Mosque and al-Aqsa on earth?"
+},
+"o": [
+{
+"ar": "أربعون سنة",
+"en": "Forty"
+},
+{
+"ar": "مئة سنة",
+"en": "A hundred"
+},
+{
+"ar": "ألف سنة",
+"en": "A thousand"
+},
+{
+"ar": "عشر سنين",
+"en": "Ten"
+}
+],
+"why": {
+"ar": "سأل أبو ذر النبي ﷺ عن أول مسجد وُضع في الأرض، فأجابه.",
+"en": "Abu Dharr asked the Prophet ﷺ which mosque was placed on earth first."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٣٦٦",
+"en": "Sahih al-Bukhari 3366"
+}
+},
+{
+"id": "hi2-4",
+"l": 2,
+"q": {
+"ar": "أي معركة فتحت الطريق إلى القدس لصلاح الدين؟",
+"en": "Which battle opened Salah al-Din’s way to Jerusalem?"
+},
+"o": [
+{
+"ar": "حطين",
+"en": "Hittin"
+},
+{
+"ar": "عين جالوت",
+"en": "Ayn Jalut"
+},
+{
+"ar": "الزلاقة",
+"en": "al-Zallaqah"
+},
+{
+"ar": "بدر",
+"en": "Badr"
+}
+],
+"why": {
+"ar": "وصفها أبو الفداء بأنها الوقعة العظيمة التي فتح الله بها الساحل وبيت المقدس.",
+"en": "Abu al-Fida called it the great battle by which Allah opened the coast and Jerusalem."
+},
+"ref": {
+"ar": "أبو الفداء، المختصر في أخبار البشر، ج ٣ ص ٧١",
+"en": "Abu al-Fida, al-Mukhtasar fi Akhbar al-Bashar, vol. 3, p. 71"
+}
+},
+{
+"id": "hi2-5",
+"l": 3,
+"q": {
+"ar": "من بدأ بناء قبة الصخرة؟",
+"en": "Who began building the Dome of the Rock?"
+},
+"o": [
+{
+"ar": "عبد الملك بن مروان",
+"en": "Abd al-Malik ibn Marwan"
+},
+{
+"ar": "عمر بن الخطاب",
+"en": "Umar ibn al-Khattab"
+},
+{
+"ar": "صلاح الدين",
+"en": "Salah al-Din"
+},
+{
+"ar": "سليمان القانوني",
+"en": "Sulayman the Magnificent"
+}
+],
+"why": {
+"ar": "قبة الصخرة ذات القبة الذهبية، وهي والجامع القبلي داخل ساحة المسجد الأقصى. واكتملت سنة ٧٣ هـ.",
+"en": "It is the building with the golden dome. It and the Qibli prayer hall both stand inside the al-Aqsa compound. It was finished in 73 AH."
+},
+"ref": {
+"ar": "ابن كثير، البداية والنهاية (ط السعادة)، ج ٨ ص ٢٨٠",
+"en": "Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Sa‘adah ed.), vol. 8, p. 280"
+}
+}
+]
+},
+{
+"id": "hi3",
+"title": {
+"ar": "الأندلس",
+"en": "al-Andalus"
+},
+"story": {
+"ar": "عبر طارق بن زياد البحر إلى الأندلس سنة ٩٢ هـ في اثني عشر ألفًا، وواليه موسى بن نصير، في خلافة الوليد بن عبد الملك. ثم جاءها عبد الرحمن الداخل فجعل قرطبة عاصمته، وأمر ببناء جامعها الكبير. وصارت الأندلس من أعظم بلاد العلم قرونًا.",
+"en": "Tariq ibn Ziyad crossed the sea to al-Andalus in 92 AH with twelve thousand men, sent by the governor Musa ibn Nusayr in the caliphate of al-Walid. Later Abd al-Rahman al-Dakhil made Cordoba his capital and ordered its great mosque to be built. For centuries al-Andalus was one of the great lands of learning."
+},
+"ref": {
+"ar": "تاريخ الطبري، ج ٦ ص ٤٦٨، تاريخ ابن الوردي، ج ١ ص ١٩٤",
+"en": "Tarikh al-Tabari, vol. 6, p. 468, Tarikh Ibn al-Wardi, vol. 1, p. 194"
+},
+"qs": [
+{
+"id": "hi3-1",
+"l": 1,
+"q": {
+"ar": "من القائد الذي عبر البحر وفتح الأندلس؟",
+"en": "Which commander crossed the sea and opened al-Andalus?"
+},
+"o": [
+{
+"ar": "طارق بن زياد",
+"en": "Tariq ibn Ziyad"
+},
+{
+"ar": "خالد بن الوليد",
+"en": "Khalid ibn al-Walid"
+},
+{
+"ar": "عمرو بن العاص",
+"en": "Amr ibn al-As"
+},
+{
+"ar": "قطز",
+"en": "Qutuz"
+}
+],
+"why": {
+"ar": "جبل طارق على باب البحر المتوسط ما زال يحمل اسمه إلى اليوم.",
+"en": "The Rock of Gibraltar still carries his name: Jabal Tariq, Tariq’s mountain."
+},
+"ref": {
+"ar": "تاريخ الطبري، ج ٦ ص ٤٦٨",
+"en": "Tarikh al-Tabari, vol. 6, p. 468"
+}
+},
+{
+"id": "hi3-2",
+"l": 2,
+"q": {
+"ar": "في أي سنة هجرية فُتحت الأندلس؟",
+"en": "In which Hijri year was al-Andalus opened?"
+},
+"o": [
+{
+"ar": "٩٢ هـ",
+"en": "92 AH"
+},
+{
+"ar": "١٣ هـ",
+"en": "13 AH"
+},
+{
+"ar": "٥٨٣ هـ",
+"en": "583 AH"
+},
+{
+"ar": "٨٥٧ هـ",
+"en": "857 AH"
+}
+],
+"why": {
+"ar": "أي بعد أقل من مئة سنة من الهجرة. وهي توافق ٧١١ ميلادية.",
+"en": "That is less than a hundred years after the Hijrah, in 711 CE."
+},
+"ref": {
+"ar": "ابن قتيبة، المعارف، ج ١ ص ٥٧٠",
+"en": "Ibn Qutaybah, al-Ma‘arif, vol. 1, p. 570"
+}
+},
+{
+"id": "hi3-3",
+"l": 2,
+"q": {
+"ar": "من أمر ببناء جامع قرطبة؟",
+"en": "Who ordered the great mosque of Cordoba to be built?"
+},
+"o": [
+{
+"ar": "عبد الرحمن الداخل",
+"en": "Abd al-Rahman al-Dakhil"
+},
+{
+"ar": "طارق بن زياد",
+"en": "Tariq ibn Ziyad"
+},
+{
+"ar": "المأمون",
+"en": "al-Ma’mun"
+},
+{
+"ar": "محمد الفاتح",
+"en": "Muhammad al-Fatih"
+}
+],
+"why": {
+"ar": "لُقب بالداخل لأنه دخل الأندلس قادمًا من الشام، وأقام فيها ملكًا ثلاثًا وثلاثين سنة.",
+"en": "He was called al-Dakhil, “the one who entered”, because he came from Syria. He ruled there for thirty-three years."
+},
+"ref": {
+"ar": "تاريخ ابن الوردي، ج ١ ص ١٩٤",
+"en": "Tarikh Ibn al-Wardi, vol. 1, p. 194"
+}
+},
+{
+"id": "hi3-4",
+"l": 3,
+"q": {
+"ar": "من الوالي الذي كان طارق بن زياد يعمل معه؟",
+"en": "Which governor did Tariq ibn Ziyad serve?"
+},
+"o": [
+{
+"ar": "موسى بن نصير",
+"en": "Musa ibn Nusayr"
+},
+{
+"ar": "الحجاج بن يوسف",
+"en": "al-Hajjaj ibn Yusuf"
+},
+{
+"ar": "قتيبة بن مسلم",
+"en": "Qutaybah ibn Muslim"
+},
+{
+"ar": "عمر بن عبد العزيز",
+"en": "Umar ibn Abd al-Aziz"
+}
+],
+"why": {
+"ar": "كان طارق مولى لموسى، ثم صار قائد جيشه.",
+"en": "Tariq had been freed by Musa, and went on to lead his army."
+},
+"ref": {
+"ar": "تاريخ الطبري، ج ٦ ص ٤٦٨",
+"en": "Tarikh al-Tabari, vol. 6, p. 468"
+}
+}
+]
+},
+{
+"id": "hi4",
+"title": {
+"ar": "بغداد وعلوم المسلمين",
+"en": "Baghdad and the sciences"
+},
+"story": {
+"ar": "بنى المنصور بغداد سنة ١٤٥ هـ وسماها مدينة السلام. وفي زمن المأمون كانت فيها خزانة الحكمة، وانقطع إليها الخوارزمي أول من كتب في الجبر. وبعده درس ابن الهيثم الضوء، وبيّن أن الرؤية ليست شعاعًا يخرج من العين، وكتب «المناظر».",
+"en": "Al-Mansur built Baghdad in 145 AH and named it the City of Peace. In al-Ma’mun’s time it had the House of Wisdom, where al-Khwarizmi worked, the first to write on algebra. Later Ibn al-Haytham studied light, showed that seeing is not a ray leaving the eye, and wrote the Book of Optics."
+},
+"ref": {
+"ar": "البلاذري، فتوح البلدان، ص ٢٨٩، ابن النديم، الفهرست، ص ٣٣٣، تاريخ ابن خلدون، ج ١ ص ٦٣٧، ول ديورانت، قصة الحضارة، ج ١٣ ص ٢٧٤",
+"en": "al-Baladhuri, Futuh al-Buldan, p. 289, Ibn al-Nadim, al-Fihrist, p. 333, Tarikh Ibn Khaldun, vol. 1, p. 637, Will Durant, The Story of Civilization, vol. 13, p. 274"
+},
+"qs": [
+{
+"id": "hi4-1",
+"l": 1,
+"q": {
+"ar": "من العالم الذي وضع كتابًا في الجبر، وجاءت من اسمه كلمة «خوارزمية»؟",
+"en": "Which scholar wrote on algebra and gave his name to the word “algorithm”?"
+},
+"o": [
+{
+"ar": "الخوارزمي",
+"en": "al-Khwarizmi"
+},
+{
+"ar": "ابن بطوطة",
+"en": "Ibn Battutah"
+},
+{
+"ar": "ابن سينا",
+"en": "Ibn Sina"
+},
+{
+"ar": "الإدريسي",
+"en": "al-Idrisi"
+}
+],
+"why": {
+"ar": "الهاتف في يدك يعمل بملايين الخوارزميات. وكلمة algebra من «الجبر».",
+"en": "The phone in your hand runs on millions of algorithms. The word “algebra” comes from al-jabr."
+},
+"ref": {
+"ar": "تاريخ ابن خلدون، ج ١ ص ٦٣٧",
+"en": "Tarikh Ibn Khaldun, vol. 1, p. 637"
+}
+},
+{
+"id": "hi4-2",
+"l": 2,
+"q": {
+"ar": "من الخليفة الذي بنى بغداد؟",
+"en": "Which caliph built Baghdad?"
+},
+"o": [
+{
+"ar": "أبو جعفر المنصور",
+"en": "Abu Ja‘far al-Mansur"
+},
+{
+"ar": "هارون الرشيد",
+"en": "Harun al-Rashid"
+},
+{
+"ar": "المأمون",
+"en": "al-Ma’mun"
+},
+{
+"ar": "المعتصم",
+"en": "al-Mu‘tasim"
+}
+],
+"why": {
+"ar": "سماها مدينة السلام، وصارت أكبر مدن العلم في زمانها.",
+"en": "He named it the City of Peace, and it became the great city of learning of its time."
+},
+"ref": {
+"ar": "البلاذري، فتوح البلدان، ص ٢٨٩",
+"en": "al-Baladhuri, Futuh al-Buldan, p. 289"
+}
+},
+{
+"id": "hi4-3",
+"l": 2,
+"q": {
+"ar": "من العالم الذي كتب «المناظر» في الضوء والرؤية؟",
+"en": "Who wrote the Book of Optics, on light and seeing?"
+},
+"o": [
+{
+"ar": "ابن الهيثم",
+"en": "Ibn al-Haytham"
+},
+{
+"ar": "جابر بن حيان",
+"en": "Jabir ibn Hayyan"
+},
+{
+"ar": "ابن خلدون",
+"en": "Ibn Khaldun"
+},
+{
+"ar": "الرازي",
+"en": "al-Razi"
+}
+],
+"why": {
+"ar": "أثبت أن الضوء يأتي من الجسم إلى العين، واعتمد أوربيون بعده بقرون على بحوثه.",
+"en": "He held that light comes from the object to the eye. Europeans relied on his work centuries later."
+},
+"ref": {
+"ar": "ول ديورانت، قصة الحضارة، ج ١٣ ص ٢٧٤",
+"en": "Will Durant, The Story of Civilization, vol. 13, p. 274"
+}
+},
+{
+"id": "hi4-4",
+"l": 3,
+"q": {
+"ar": "إلى أي مكان في بغداد انقطع الخوارزمي للعمل زمن المأمون؟",
+"en": "Where in Baghdad did al-Khwarizmi work in al-Ma’mun’s time?"
+},
+"o": [
+{
+"ar": "خزانة الحكمة",
+"en": "The House of Wisdom"
+},
+{
+"ar": "سوق الوراقين",
+"en": "The booksellers’ market"
+},
+{
+"ar": "المرصد الجديد",
+"en": "The new observatory"
+},
+{
+"ar": "قصر الذهب",
+"en": "The Golden Palace"
+}
+],
+"why": {
+"ar": "مكتبة كبيرة تُترجم فيها الكتب وتُؤلف.",
+"en": "It was a great library where books were translated and written."
+},
+"ref": {
+"ar": "ابن النديم، الفهرست، ص ٣٣٣",
+"en": "Ibn al-Nadim, al-Fihrist, p. 333"
+}
+}
+]
+},
+{
+"id": "hi5",
+"title": {
+"ar": "عين جالوت",
+"en": "Ayn Jalut"
+},
+"story": {
+"ar": "اجتاح التتار البلاد وأسقطوا بغداد ثم الشام، ووصلوا إلى غزة يريدون مصر. فخرج إليهم الملك المظفر قطز قبل أن يأتوه، واجتمعت الكلمة عليه، فالتقوا في عين جالوت في العشر الأواخر من رمضان سنة ٦٥٨ هـ، فنصر الله المسلمين.",
+"en": "The Mongols swept across the lands, took Baghdad and then Syria, and reached Gaza on their way to Egypt. King al-Muzaffar Qutuz marched out before they could come to him, with everyone united behind him. They met at Ayn Jalut in the last ten days of Ramadan 658 AH, and Allah gave the Muslims victory."
+},
+"ref": {
+"ar": "ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٣٩٩، ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٤٠٠، ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٤٠١",
+"en": "Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 399, Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 400, Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 401"
+},
+"qs": [
+{
+"id": "hi5-1",
+"l": 1,
+"q": {
+"ar": "من القائد الذي هزم التتار في عين جالوت؟",
+"en": "Which leader defeated the Mongols at Ayn Jalut?"
+},
+"o": [
+{
+"ar": "قطز",
+"en": "Qutuz"
+},
+{
+"ar": "صلاح الدين",
+"en": "Salah al-Din"
+},
+{
+"ar": "المعتصم",
+"en": "al-Mu‘tasim"
+},
+{
+"ar": "طارق بن زياد",
+"en": "Tariq ibn Ziyad"
+}
+],
+"why": {
+"ar": "كان معه القائد بيبرس. وقال ابن كثير عن قطز: كان شجاعًا بطلًا كثير الخير.",
+"en": "The commander Baybars was with him. Ibn Kathir described Qutuz as brave and full of good."
+},
+"ref": {
+"ar": "ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٣٩٩، ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٤١١",
+"en": "Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 399, Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 411"
+}
+},
+{
+"id": "hi5-2",
+"l": 2,
+"q": {
+"ar": "في أي شهر كانت معركة عين جالوت؟",
+"en": "In which month was the battle of Ayn Jalut?"
+},
+"o": [
+{
+"ar": "رمضان",
+"en": "Ramadan"
+},
+{
+"ar": "محرم",
+"en": "Muharram"
+},
+{
+"ar": "ذو الحجة",
+"en": "Dhu al-Hijjah"
+},
+{
+"ar": "صفر",
+"en": "Safar"
+}
+],
+"why": {
+"ar": "كانت بدر وفتح مكة في رمضان أيضًا.",
+"en": "Badr and the conquest of Makkah were in Ramadan too."
+},
+"ref": {
+"ar": "ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٣٩٩، ابن كثير، الفصول في السيرة، ص ١٢٨، صحيح البخاري ٤٢٧٦",
+"en": "Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 399, Ibn Kathir, al-Fusul fi al-Sirah, p. 128, Sahih al-Bukhari 4276"
+}
+},
+{
+"id": "hi5-3",
+"l": 2,
+"q": {
+"ar": "ماذا فعل قطز حين علم أن التتار يريدون مصر؟",
+"en": "What did Qutuz do when he learned the Mongols wanted Egypt?"
+},
+"o": [
+{
+"ar": "خرج إليهم قبل أن يأتوه",
+"en": "Went out to meet them first"
+},
+{
+"ar": "أغلق أبواب القاهرة",
+"en": "Closed the gates of Cairo"
+},
+{
+"ar": "سافر إلى المغرب",
+"en": "Travelled to Morocco"
+},
+{
+"ar": "دفع لهم مالًا",
+"en": "Paid them money"
+}
+],
+"why": {
+"ar": "بادرهم قبل أن يبادروه، وقد اتحد الناس معه بعد تفرق.",
+"en": "He moved before they did, and people united behind him after being divided."
+},
+"ref": {
+"ar": "ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٤٠١",
+"en": "Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 401"
+}
+}
+]
+},
+{
+"id": "hi6",
+"title": {
+"ar": "القسطنطينية",
+"en": "Constantinople"
+},
+"story": {
+"ar": "حاصرها المسلمون مرات منذ القرن الأول ولم تُفتح. ثم جاءها السلطان العثماني محمد بن مراد، وفتحها يوم الثلاثاء العشرين من جمادى الأولى سنة ٨٥٧ هـ، فسُمي محمدًا الفاتح. وفرح الناس حتى زُينت القاهرة أيامًا.",
+"en": "Muslims had besieged it several times since the first century and it had not opened. Then the Ottoman sultan Muhammad ibn Murad took it on Tuesday the 20th of Jumada al-Ula 857 AH, and became known as Muhammad al-Fatih, “the Conqueror”. People were so happy that Cairo was decorated for days."
+},
+"ref": {
+"ar": "ابن تغري بردي، النجوم الزاهرة، ج ١٦ ص ٧٠، ابن تغري بردي، النجوم الزاهرة، ج ١٦ ص ٧١",
+"en": "Ibn Taghribirdi, al-Nujum al-Zahirah, vol. 16, p. 70, Ibn Taghribirdi, al-Nujum al-Zahirah, vol. 16, p. 71"
+},
+"qs": [
+{
+"id": "hi6-1",
+"l": 1,
+"q": {
+"ar": "من السلطان الذي فتح القسطنطينية؟",
+"en": "Which sultan opened Constantinople?"
+},
+"o": [
+{
+"ar": "محمد الفاتح",
+"en": "Muhammad al-Fatih"
+},
+{
+"ar": "صلاح الدين",
+"en": "Salah al-Din"
+},
+{
+"ar": "هارون الرشيد",
+"en": "Harun al-Rashid"
+},
+{
+"ar": "عبد الرحمن الداخل",
+"en": "Abd al-Rahman al-Dakhil"
+}
+],
+"why": {
+"ar": "هي اليوم إسطنبول في تركيا. وكان عمره نحو إحدى وعشرين سنة.",
+"en": "Today it is Istanbul, in Turkey. He was about twenty-one."
+},
+"ref": {
+"ar": "ابن تغري بردي، النجوم الزاهرة، ج ١٦ ص ٧٠",
+"en": "Ibn Taghribirdi, al-Nujum al-Zahirah, vol. 16, p. 70"
+}
+},
+{
+"id": "hi6-2",
+"l": 2,
+"q": {
+"ar": "في أي سنة هجرية فُتحت القسطنطينية؟",
+"en": "In which Hijri year was Constantinople opened?"
+},
+"o": [
+{
+"ar": "٨٥٧ هـ",
+"en": "857 AH"
+},
+{
+"ar": "٩٢ هـ",
+"en": "92 AH"
+},
+{
+"ar": "٥٨٣ هـ",
+"en": "583 AH"
+},
+{
+"ar": "٦٥٨ هـ",
+"en": "658 AH"
+}
+],
+"why": {
+"ar": "وهي توافق ١٤٥٣ ميلادية.",
+"en": "That is 1453 CE."
+},
+"ref": {
+"ar": "ابن تغري بردي، النجوم الزاهرة، ج ١٦ ص ٧٠",
+"en": "Ibn Taghribirdi, al-Nujum al-Zahirah, vol. 16, p. 70"
+}
+},
+{
+"id": "hi6-3",
+"l": 3,
+"q": {
+"ar": "كيف استقبلت القاهرة خبر الفتح؟",
+"en": "How did Cairo receive the news?"
+},
+"o": [
+{
+"ar": "زُينت أيامًا ودُقت البشائر",
+"en": "It was decorated for days and the drums were beaten"
+},
+{
+"ar": "أُغلقت الأسواق",
+"en": "The markets closed"
+},
+{
+"ar": "لم يصلها الخبر",
+"en": "The news never came"
+},
+{
+"ar": "خرج الناس منها",
+"en": "People left the city"
+}
+],
+"why": {
+"ar": "فرح المسلمون بفرح بعضهم وإن اختلفت دولهم.",
+"en": "Muslims shared the joy, even living under different states."
+},
+"ref": {
+"ar": "ابن تغري بردي، النجوم الزاهرة، ج ١٦ ص ٧١",
+"en": "Ibn Taghribirdi, al-Nujum al-Zahirah, vol. 16, p. 71"
+}
+}
+]
+}
+]
+}
+],
+"topics": [
+{
+"id": "quran",
+"title": {
+"ar": "القرآن",
+"en": "The Quran"
+},
+"qs": [
+{
+"id": "quran-1",
+"l": 1,
+"q": {
+"ar": "كم سورة في القرآن؟",
+"en": "How many surahs are in the Quran?"
+},
+"o": [
+{
+"ar": "١١٤",
+"en": "114"
+},
+{
+"ar": "١٠٠",
+"en": "100"
+},
+{
+"ar": "١٢٠",
+"en": "120"
+},
+{
+"ar": "٣٠",
+"en": "30"
+}
+],
+"why": {
+"ar": "أولها في المصحف الفاتحة وآخرها الناس.",
+"en": "In the mushaf the first is al-Fatihah and the last is an-Nas."
+},
+"ref": {
+"ar": "سورة الفاتحة ٢، سورة الناس ١",
+"en": "Al-Fātihah 1:2, An-Nās 114:1"
+},
+"stop": "hi1"
+},
+{
+"id": "quran-2",
+"l": 1,
+"q": {
+"ar": "ما أطول سورة في القرآن؟",
+"en": "What is the longest surah?"
+},
+"o": [
+{
+"ar": "البقرة",
+"en": "al-Baqarah"
+},
+{
+"ar": "آل عمران",
+"en": "Al ‘Imran"
+},
+{
+"ar": "النساء",
+"en": "an-Nisa"
+},
+{
+"ar": "الأعراف",
+"en": "al-A‘raf"
+}
+],
+"why": {
+"ar": "آياتها ٢٨٦، وفيها آية الكرسي وأطول آية.",
+"en": "It has 286 ayat, and holds Ayat al-Kursi and the longest ayah."
+},
+"ref": {
+"ar": "سورة البقرة ٢٨٦، سورة البقرة ٢٥٥",
+"en": "Al-Baqarah 2:286, Al-Baqarah 2:255"
+},
+"stop": "hi1"
+},
+{
+"id": "quran-3",
+"l": 1,
+"q": {
+"ar": "ما أقصر سورة في عدد الكلمات؟",
+"en": "What is the shortest surah?"
+},
+"o": [
+{
+"ar": "الكوثر",
+"en": "al-Kawthar"
+},
+{
+"ar": "العصر",
+"en": "al-‘Asr"
+},
+{
+"ar": "الإخلاص",
+"en": "al-Ikhlas"
+},
+{
+"ar": "النصر",
+"en": "an-Nasr"
+}
+],
+"why": {
+"ar": "ثلاث آيات. والكوثر نهر في الجنة وعده الله نبيه ﷺ.",
+"en": "Three ayat. Al-Kawthar is a river in Paradise promised to the Prophet ﷺ."
+},
+"ref": {
+"ar": "سورة الكوثر ١-٣، صحيح البخاري ٤٩٦٤",
+"en": "Al-Kawthar 108:1-3, Sahih al-Bukhari 4964"
+},
+"lesson": "a5"
+},
+{
+"id": "quran-4",
+"l": 2,
+"q": {
+"ar": "ما أطول آية في القرآن؟",
+"en": "What is the longest ayah in the Quran about?"
+},
+"o": [
+{
+"ar": "آية الدَّين",
+"en": "Writing down debts"
+},
+{
+"ar": "آية الكرسي",
+"en": "The Throne"
+},
+{
+"ar": "آية النور",
+"en": "Light"
+},
+{
+"ar": "آية الصيام",
+"en": "Fasting"
+}
+],
+"why": {
+"ar": "هي الآية ٢٨٢ من البقرة، وفيها أمر بكتابة الديون حفظًا للحقوق.",
+"en": "Ayah 282 of al-Baqarah tells people to write debts down, to protect everyone’s rights."
+},
+"ref": {
+"ar": "سورة البقرة ٢٨٢",
+"en": "Al-Baqarah 2:282"
+},
+"lesson": "l9"
+},
+{
+"id": "quran-5",
+"l": 2,
+"q": {
+"ar": "أي سورة لا تبدأ بالبسملة؟",
+"en": "Which surah does not begin with the basmalah?"
+},
+"o": [
+{
+"ar": "التوبة",
+"en": "at-Tawbah"
+},
+{
+"ar": "الأنفال",
+"en": "al-Anfal"
+},
+{
+"ar": "يونس",
+"en": "Yunus"
+},
+{
+"ar": "الملك",
+"en": "al-Mulk"
+}
+],
+"why": {
+"ar": "عدد سور القرآن ١١٤ وعدد البسملات ١١٤ أيضًا، لأن في سورة النمل بسملتين.",
+"en": "There are still 114 basmalahs for 114 surahs, because an-Naml has two."
+},
+"ref": {
+"ar": "سورة التوبة ١، سورة النمل ٣٠",
+"en": "At-Tawbah 9:1, An-Naml 27:30"
+},
+"stop": "hi1"
+},
+{
+"id": "quran-6",
+"l": 2,
+"q": {
+"ar": "أي سورة فيها بسملتان؟",
+"en": "Which surah has two basmalahs?"
+},
+"o": [
+{
+"ar": "النمل",
+"en": "an-Naml"
+},
+{
+"ar": "الفاتحة",
+"en": "al-Fatihah"
+},
+{
+"ar": "هود",
+"en": "Hud"
+},
+{
+"ar": "الكهف",
+"en": "al-Kahf"
+}
+],
+"why": {
+"ar": "الثانية في كتاب سليمان إلى ملكة سبأ.",
+"en": "The second is in Sulayman’s letter to the queen of Sheba."
+},
+"ref": {
+"ar": "سورة النمل ٣٠",
+"en": "An-Naml 27:30"
+},
+"stop": "pr7"
+},
+{
+"id": "quran-7",
+"l": 1,
+"q": {
+"ar": "أي سورة تعدل ثلث القرآن؟",
+"en": "Which surah equals a third of the Quran?"
+},
+"o": [
+{
+"ar": "الإخلاص",
+"en": "al-Ikhlas"
+},
+{
+"ar": "الكافرون",
+"en": "al-Kafirun"
+},
+{
+"ar": "الفلق",
+"en": "al-Falaq"
+},
+{
+"ar": "القدر",
+"en": "al-Qadr"
+}
+],
+"why": {
+"ar": "لأنها خالصة في وصف الله وتوحيده. وتجدها في بستان الحفظ.",
+"en": "It is all about Allah and His oneness. You can plant it in your garden."
+},
+"ref": {
+"ar": "صحيح البخاري ٥٠١٣",
+"en": "Sahih al-Bukhari 5013"
+},
+"lesson": "a5"
+},
+{
+"id": "quran-8",
+"l": 1,
+"q": {
+"ar": "أي سورة سُميت باسم حشرة تصنع العسل؟",
+"en": "Which surah is named after an insect that makes honey?"
+},
+"o": [
+{
+"ar": "النحل",
+"en": "an-Nahl"
+},
+{
+"ar": "النمل",
+"en": "an-Naml"
+},
+{
+"ar": "العنكبوت",
+"en": "al-‘Ankabut"
+},
+{
+"ar": "الفيل",
+"en": "al-Fil"
+}
+],
+"why": {
+"ar": "ذكر الله أنه يخرج من بطونها شراب مختلف ألوانه فيه شفاء للناس.",
+"en": "Allah says a drink of different colours comes from them, with healing for people."
+},
+"ref": {
+"ar": "سورة النحل ٦٨-٦٩",
+"en": "An-Nahl 16:68-69"
+},
+"lesson": "l5"
+},
+{
+"id": "quran-9",
+"l": 2,
+"q": {
+"ar": "أي سورة سُميت باسم معدن؟",
+"en": "Which surah is named after a metal?"
+},
+"o": [
+{
+"ar": "الحديد",
+"en": "al-Hadid"
+},
+{
+"ar": "الزخرف",
+"en": "az-Zukhruf"
+},
+{
+"ar": "الطور",
+"en": "at-Tur"
+},
+{
+"ar": "الحجر",
+"en": "al-Hijr"
+}
+],
+"why": {
+"ar": "قال الله: وأنزلنا الحديد فيه بأس شديد ومنافع للناس.",
+"en": "Allah says He sent down iron, with great strength and uses for people."
+},
+"ref": {
+"ar": "سورة الحديد ٢٥",
+"en": "Al-Hadīd 57:25"
+},
+"stop": "pr7"
+},
+{
+"id": "quran-10",
+"l": 2,
+"q": {
+"ar": "أكثر الأنبياء ذكرًا باسمه في القرآن:",
+"en": "Which prophet is mentioned most by name in the Quran?"
+},
+"o": [
+{
+"ar": "موسى",
+"en": "Musa"
+},
+{
+"ar": "إبراهيم",
+"en": "Ibrahim"
+},
+{
+"ar": "نوح",
+"en": "Nuh"
+},
+{
+"ar": "عيسى",
+"en": "Isa"
+}
+],
+"why": {
+"ar": "ذُكر أكثر من ١٣٠ مرة، في سور كثيرة وبمشاهد مختلفة.",
+"en": "He is named more than 130 times, across many surahs and scenes."
+},
+"ref": {
+"ar": "سورة طه ٩",
+"en": "Tā-ha 20:9"
+},
+"stop": "pr5"
+},
+{
+"id": "quran-11",
+"l": 3,
+"q": {
+"ar": "كم مرة ذُكر اسم «محمد» في القرآن؟",
+"en": "How many times does the name “Muhammad” appear in the Quran?"
+},
+"o": [
+{
+"ar": "أربع مرات",
+"en": "Four"
+},
+{
+"ar": "مرة",
+"en": "Once"
+},
+{
+"ar": "مئة مرة",
+"en": "A hundred"
+},
+{
+"ar": "لم يُذكر",
+"en": "Never"
+}
+],
+"why": {
+"ar": "في آل عمران والأحزاب ومحمد والفتح. وذُكر «أحمد» مرة في الصف.",
+"en": "In Al ‘Imran, al-Ahzab, Muhammad and al-Fath. “Ahmad” appears once, in as-Saff."
+},
+"ref": {
+"ar": "سورة آل عمران ١٤٤، سورة الأحزاب ٤٠، سورة محمد ٢، سورة الفتح ٢٩، سورة الصف ٦",
+"en": "Āl-‘Imrān 3:144, Al-Ahzāb 33:40, Muhammad 47:2, Al-Fat'h 48:29, As-Saff 61:6"
+},
+"stop": "se9"
+},
+{
+"id": "quran-12",
+"l": 2,
+"q": {
+"ar": "من خير الناس كما في حديث عثمان؟",
+"en": "Who are the best of people in Uthman’s hadith?"
+},
+"o": [
+{
+"ar": "من تعلم القرآن وعلمه",
+"en": "Those who learn the Quran and teach it"
+},
+{
+"ar": "أكثرهم مالًا",
+"en": "The richest"
+},
+{
+"ar": "أسرعهم حفظًا",
+"en": "The fastest to memorize"
+},
+{
+"ar": "أطولهم عمرًا",
+"en": "The oldest"
+}
+],
+"why": {
+"ar": "علّم أخاك الصغير آية، فتدخل في الحديث.",
+"en": "Teach a younger brother or sister one ayah, and the hadith includes you."
+},
+"ref": {
+"ar": "صحيح البخاري ٥٠٢٧",
+"en": "Sahih al-Bukhari 5027"
+},
+"lesson": "n23"
+},
+{
+"id": "quran-13",
+"l": 3,
+"q": {
+"ar": "من يتتعتع في القرآن وهو عليه شاق، ماذا له؟",
+"en": "What does someone get who struggles to recite and finds it hard?"
+},
+"o": [
+{
+"ar": "أجران",
+"en": "Two rewards"
+},
+{
+"ar": "نصف أجر",
+"en": "Half a reward"
+},
+{
+"ar": "لا شيء",
+"en": "Nothing"
+},
+{
+"ar": "أجر واحد",
+"en": "One reward"
+}
+],
+"why": {
+"ar": "أجر القراءة وأجر المشقة. فلا تترك القرآن لأنك تخطئ.",
+"en": "One for reciting and one for the effort. Do not leave the Quran because you make mistakes."
+},
+"ref": {
+"ar": "صحيح مسلم ٧٩٨",
+"en": "Sahih Muslim 798"
+},
+"lesson": "n36"
+},
+{
+"id": "quran-14",
+"l": 1,
+"q": {
+"ar": "كم جزءًا في القرآن؟",
+"en": "How many juz are in the Quran?"
+},
+"o": [
+{
+"ar": "٣٠",
+"en": "30"
+},
+{
+"ar": "٢٠",
+"en": "20"
+},
+{
+"ar": "٦٠",
+"en": "60"
+},
+{
+"ar": "١١٤",
+"en": "114"
+}
+],
+"why": {
+"ar": "من قرأ جزءًا كل يوم ختم في شهر. وفي البستان لكل جزء بستان نخل.",
+"en": "A juz a day finishes it in a month. In the garden, each juz has its own palms."
+},
+"ref": {
+"ar": "سورة النبإ ١",
+"en": "An-Naba’ 78:1"
+},
+"stop": "hi1"
+}
+]
+},
+{
+"id": "worship",
+"title": {
+"ar": "العبادة والأذكار",
+"en": "Worship and adhkar"
+},
+"qs": [
+{
+"id": "worship-1",
+"l": 1,
+"q": {
+"ar": "ما أحب الأعمال إلى الله في حديث عائشة؟",
+"en": "Which deeds are dearest to Allah in Aishah’s hadith?"
+},
+"o": [
+{
+"ar": "أدومها وإن قل",
+"en": "The most constant, even if small"
+},
+{
+"ar": "أكثرها",
+"en": "The largest"
+},
+{
+"ar": "أصعبها",
+"en": "The hardest"
+},
+{
+"ar": "أشهرها",
+"en": "The best known"
+}
+],
+"why": {
+"ar": "خمس دقائق كل يوم خير من يوم كامل ثم انقطاع.",
+"en": "Five minutes every day is better than one long day and then nothing."
+},
+"ref": {
+"ar": "صحيح البخاري ٦٤٦٤",
+"en": "Sahih al-Bukhari 6464"
+},
+"lesson": "n21"
+},
+{
+"id": "worship-2",
+"l": 2,
+"q": {
+"ar": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان. ما هما؟",
+"en": "Two phrases light on the tongue and heavy on the scale. What are they?"
+},
+"o": [
+{
+"ar": "سبحان الله وبحمده، سبحان الله العظيم",
+"en": "Glory and praise be to Allah, glory be to Allah the Great"
+},
+{
+"ar": "الحمد لله، الله أكبر",
+"en": "Praise be to Allah, Allah is the Greatest"
+},
+{
+"ar": "أستغفر الله، أتوب إليه",
+"en": "I ask Allah’s forgiveness, I turn to Him"
+},
+{
+"ar": "بسم الله، توكلت على الله",
+"en": "In Allah’s name, I trust in Allah"
+}
+],
+"why": {
+"ar": "آخر حديث في صحيح البخاري. تقولهما في ثلاث ثوانٍ.",
+"en": "It is the last hadith in Sahih al-Bukhari. It takes three seconds to say."
+},
+"ref": {
+"ar": "صحيح البخاري ٧٥٦٣",
+"en": "Sahih al-Bukhari 7563"
+},
+"lesson": "n23"
+},
+{
+"id": "worship-3",
+"l": 2,
+"q": {
+"ar": "من السبعة الذين يظلهم الله في ظله:",
+"en": "Among the seven whom Allah shades is:"
+},
+"o": [
+{
+"ar": "شاب نشأ في عبادة ربه",
+"en": "A young person raised in worship"
+},
+{
+"ar": "أغنى أهل المدينة",
+"en": "The richest in the city"
+},
+{
+"ar": "أسرع عدّاء",
+"en": "The fastest runner"
+},
+{
+"ar": "من لم يخطئ أبدًا",
+"en": "Someone who never made a mistake"
+}
+],
+"why": {
+"ar": "ومنهم رجل قلبه معلق بالمساجد، ورجلان تحابا في الله. وأنت الآن في سن هذا الحديث.",
+"en": "Also a man whose heart is attached to the mosques, and two who love each other for Allah. You are the age of this hadith right now."
+},
+"ref": {
+"ar": "صحيح البخاري ٦٦٠",
+"en": "Sahih al-Bukhari 660"
+},
+"lesson": "n18"
+},
+{
+"id": "worship-4",
+"l": 3,
+"q": {
+"ar": "ما الكلمة التي هي كنز من كنوز الجنة في حديث أبي موسى؟",
+"en": "Which phrase is a treasure of Paradise in Abu Musa’s hadith?"
+},
+"o": [
+{
+"ar": "لا حول ولا قوة إلا بالله",
+"en": "There is no power and no strength except through Allah"
+},
+{
+"ar": "السلام عليكم",
+"en": "Peace be upon you"
+},
+{
+"ar": "آمين",
+"en": "Amin"
+},
+{
+"ar": "يرحمك الله",
+"en": "May Allah have mercy on you"
+}
+],
+"why": {
+"ar": "قلها حين يصعب عليك شيء: لا أقدر إلا بعون الله.",
+"en": "Say it when something is hard: I can only do it with Allah’s help."
+},
+"ref": {
+"ar": "صحيح البخاري ٦٣٨٤",
+"en": "Sahih al-Bukhari 6384"
+},
+"lesson": "n38"
+},
+{
+"id": "worship-5",
+"l": 1,
+"q": {
+"ar": "ماذا يقول المسلم إذا بدأ طعامه؟",
+"en": "What does a Muslim say when starting to eat?"
+},
+"o": [
+{
+"ar": "بسم الله",
+"en": "Bismillah"
+},
+{
+"ar": "الحمد لله",
+"en": "Alhamdulillah"
+},
+{
+"ar": "سبحان الله",
+"en": "Subhan Allah"
+},
+{
+"ar": "إن شاء الله",
+"en": "In sha Allah"
+}
+],
+"why": {
+"ar": "قالها النبي ﷺ لغلام اسمه عمر بن أبي سلمة، فقال: فما زالت تلك طعمتي بعد.",
+"en": "He ﷺ taught it to a boy named Umar ibn Abi Salamah, who said he always ate that way afterwards."
+},
+"ref": {
+"ar": "صحيح البخاري ٥٣٧٦",
+"en": "Sahih al-Bukhari 5376"
+},
+"lesson": "a3"
+},
+{
+"id": "worship-6",
+"l": 3,
+"q": {
+"ar": "ركعتان خير من الدنيا وما فيها. ما هما؟",
+"en": "Two rak‘ahs better than the world and all in it. Which are they?"
+},
+"o": [
+{
+"ar": "سنة الفجر",
+"en": "The sunnah of Fajr"
+},
+{
+"ar": "سنة العشاء",
+"en": "The sunnah of Isha"
+},
+{
+"ar": "ركعتا الضحى",
+"en": "The Duha prayer"
+},
+{
+"ar": "تحية المسجد",
+"en": "Greeting the mosque"
+}
+],
+"why": {
+"ar": "الكلام عن السنة قبل الفريضة. فكيف بالفريضة نفسها؟",
+"en": "That is the sunnah before the prayer. So what about the obligatory prayer itself?"
+},
+"ref": {
+"ar": "صحيح مسلم ٧٢٥",
+"en": "Sahih Muslim 725"
+},
+"lesson": "p10"
+},
+{
+"id": "worship-7",
+"l": 2,
+"q": {
+"ar": "أقرب ما يكون العبد من ربه وهو:",
+"en": "A servant is closest to his Lord when he is:"
+},
+"o": [
+{
+"ar": "ساجد",
+"en": "Prostrating"
+},
+{
+"ar": "نائم",
+"en": "Asleep"
+},
+{
+"ar": "مسافر",
+"en": "Travelling"
+},
+{
+"ar": "راكع",
+"en": "Bowing"
+}
+],
+"why": {
+"ar": "فأكثروا الدعاء فيه. اطلب ما تشاء في سجودك.",
+"en": "So make much du‘a in it. Ask for whatever you need in your sujud."
+},
+"ref": {
+"ar": "صحيح مسلم ٤٨٢",
+"en": "Sahih Muslim 482"
+},
+"lesson": "p7"
+}
+]
+}
+],
+"orders": [
+{
+"id": "o-wudu",
+"l": 1,
+"title": {
+"ar": "خطوات الوضوء",
+"en": "The steps of wudu"
+},
+"items": [
+{
+"ar": "غسل الكفين",
+"en": "Wash the hands"
+},
+{
+"ar": "المضمضة والاستنشاق",
+"en": "Rinse the mouth and nose"
+},
+{
+"ar": "غسل الوجه",
+"en": "Wash the face"
+},
+{
+"ar": "غسل اليدين إلى المرفقين",
+"en": "Wash the arms to the elbows"
+},
+{
+"ar": "مسح الرأس",
+"en": "Wipe the head"
+},
+{
+"ar": "غسل الرجلين",
+"en": "Wash the feet"
+}
+],
+"why": {
+"ar": "الترتيب من فروض الوضوء، كما جاء في آية المائدة.",
+"en": "Order is required in wudu, as it comes in the ayah of al-Ma’idah."
+},
+"ref": {
+"ar": "سورة المائدة ٦",
+"en": "Al-Mā’idah 5:6"
+},
+"lesson": "p2"
+},
+{
+"id": "o-rakah",
+"l": 1,
+"title": {
+"ar": "ركعة كاملة",
+"en": "One full rak‘ah"
+},
+"items": [
+{
+"ar": "تكبيرة الإحرام",
+"en": "Opening takbir"
+},
+{
+"ar": "الفاتحة",
+"en": "Al-Fatihah"
+},
+{
+"ar": "الركوع",
+"en": "Bowing"
+},
+{
+"ar": "الرفع من الركوع",
+"en": "Standing up from it"
+},
+{
+"ar": "السجدة الأولى",
+"en": "First prostration"
+},
+{
+"ar": "الجلوس بين السجدتين",
+"en": "Sitting between the two"
+},
+{
+"ar": "السجدة الثانية",
+"en": "Second prostration"
+}
+],
+"why": {
+"ar": "هكذا علّم النبي ﷺ الرجل الذي لم يحسن صلاته، وقال: حتى تطمئن.",
+"en": "This is how the Prophet ﷺ taught the man who prayed badly, telling him to be calm in each part."
+},
+"ref": {
+"ar": "صحيح البخاري ٧٥٧",
+"en": "Sahih al-Bukhari 757"
+},
+"lesson": "p7"
+},
+{
+"id": "o-umrah",
+"l": 2,
+"title": {
+"ar": "خطوات العمرة",
+"en": "The steps of umrah"
+},
+"items": [
+{
+"ar": "الإحرام من الميقات",
+"en": "Ihram from the miqat"
+},
+{
+"ar": "الطواف سبعًا",
+"en": "Tawaf, seven rounds"
+},
+{
+"ar": "ركعتان خلف المقام",
+"en": "Two rak‘ahs behind the Station"
+},
+{
+"ar": "السعي من الصفا إلى المروة",
+"en": "Sa‘y from Safa to Marwah"
+},
+{
+"ar": "الحلق أو التقصير",
+"en": "Shaving or cutting the hair"
+}
+],
+"why": {
+"ar": "طاف ﷺ سبعًا، وصلى خلف المقام ركعتين، ثم خرج إلى الصفا.",
+"en": "He ﷺ made seven rounds, prayed two rak‘ahs behind the Station, then went out to Safa."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٥",
+"en": "Sahih al-Bukhari 395"
+},
+"lesson": "h4"
+},
+{
+"id": "o-hajj",
+"l": 3,
+"title": {
+"ar": "أيام الحج",
+"en": "The days of hajj"
+},
+"items": [
+{
+"ar": "منى يوم التروية",
+"en": "Mina on the 8th"
+},
+{
+"ar": "الوقوف بعرفة",
+"en": "Standing at Arafah"
+},
+{
+"ar": "المبيت بمزدلفة",
+"en": "The night at Muzdalifah"
+},
+{
+"ar": "رمي جمرة العقبة",
+"en": "Stoning Jamrat al-Aqabah"
+},
+{
+"ar": "طواف الإفاضة",
+"en": "Tawaf al-Ifadah"
+},
+{
+"ar": "أيام التشريق بمنى",
+"en": "The days of Tashriq in Mina"
+},
+{
+"ar": "طواف الوداع",
+"en": "The farewell tawaf"
+}
+],
+"why": {
+"ar": "وصف جابر حجة النبي ﷺ هكذا يومًا بيوم.",
+"en": "Jabir described the Prophet’s ﷺ hajj like this, day by day."
+},
+"ref": {
+"ar": "صحيح مسلم ١٢١٨",
+"en": "Sahih Muslim 1218"
+},
+"lesson": "h5"
+},
+{
+"id": "o-janazah",
+"l": 2,
+"title": {
+"ar": "صلاة الجنازة",
+"en": "The funeral prayer"
+},
+"items": [
+{
+"ar": "التكبيرة الأولى والفاتحة",
+"en": "First takbir and al-Fatihah"
+},
+{
+"ar": "الثانية والصلاة على النبي ﷺ",
+"en": "Second, and prayers on the Prophet ﷺ"
+},
+{
+"ar": "الثالثة والدعاء للميت",
+"en": "Third, and du‘a for the deceased"
+},
+{
+"ar": "الرابعة",
+"en": "Fourth takbir"
+},
+{
+"ar": "السلام",
+"en": "The salam"
+}
+],
+"why": {
+"ar": "لا ركوع فيها ولا سجود.",
+"en": "It has no bowing and no prostration."
+},
+"ref": {
+"ar": "ابن قدامة، عمدة الفقه، ص ٣٣",
+"en": "Ibn Qudamah, ‘Umdat al-Fiqh, p. 33"
+},
+"lesson": "l13"
+},
+{
+"id": "o-sneeze",
+"l": 1,
+"title": {
+"ar": "آداب العطاس",
+"en": "When someone sneezes"
+},
+"items": [
+{
+"ar": "يغطي وجهه",
+"en": "He covers his face"
+},
+{
+"ar": "يقول: الحمد لله",
+"en": "He says “alhamdulillah”"
+},
+{
+"ar": "يقول السامع: يرحمك الله",
+"en": "The hearer says “yarhamuk Allah”"
+},
+{
+"ar": "يرد: يهديكم الله ويصلح بالكم",
+"en": "He replies “yahdikum Allah wa yuslihu balakum”"
+}
+],
+"why": {
+"ar": "ثلاث جمل قصيرة، كلها دعاء.",
+"en": "Three short phrases, and all of them are prayers."
+},
+"ref": {
+"ar": "صحيح البخاري ٦٢٢٤",
+"en": "Sahih al-Bukhari 6224"
+},
+"lesson": "a6"
+},
+{
+"id": "o-caliphs",
+"l": 1,
+"title": {
+"ar": "الخلفاء الراشدون",
+"en": "The rightly guided caliphs"
+},
+"items": [
+{
+"ar": "أبو بكر",
+"en": "Abu Bakr"
+},
+{
+"ar": "عمر",
+"en": "Umar"
+},
+{
+"ar": "عثمان",
+"en": "Uthman"
+},
+{
+"ar": "علي",
+"en": "Ali"
+}
+],
+"why": {
+"ar": "خلافة أبي بكر سنتان وأشهر، وعمر عشر سنين وأشهر، وعثمان اثنتا عشرة سنة، ثم علي.",
+"en": "Abu Bakr ruled two years and some months, Umar ten years and some months, Uthman twelve years, then Ali."
+},
+"ref": {
+"ar": "سبط ابن الجوزي، مرآة الزمان، ج ٧ ص ١٢",
+"en": "Sibt ibn al-Jawzi, Mir’at al-Zaman, vol. 7, p. 12"
+},
+"stop": "sa1"
+},
+{
+"id": "o-battles",
+"l": 2,
+"title": {
+"ar": "من أحداث السيرة",
+"en": "Events after the Hijrah"
+},
+"items": [
+{
+"ar": "بدر",
+"en": "Badr"
+},
+{
+"ar": "أحد",
+"en": "Uhud"
+},
+{
+"ar": "الخندق",
+"en": "The Trench"
+},
+{
+"ar": "الحديبية",
+"en": "al-Hudaybiyah"
+},
+{
+"ar": "فتح مكة",
+"en": "The conquest of Makkah"
+},
+{
+"ar": "تبوك",
+"en": "Tabuk"
+}
+],
+"why": {
+"ar": "بدر سنة ٢، وأحد ٣، والخندق ٥، والحديبية ٦، والفتح ٨، وتبوك ٩ من الهجرة.",
+"en": "Badr was in year 2, Uhud 3, the Trench 5, al-Hudaybiyah 6, Makkah 8 and Tabuk 9 after the Hijrah."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ١٢٨، ابن كثير، الفصول في السيرة، ص ١٤٤، ابن كثير، الفصول في السيرة، ص ١٦٤، ابن كثير، الفصول في السيرة، ص ١٨٤، ابن كثير، الفصول في السيرة، ص ٢١٠",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 128, Ibn Kathir, al-Fusul fi al-Sirah, p. 144, Ibn Kathir, al-Fusul fi al-Sirah, p. 164, Ibn Kathir, al-Fusul fi al-Sirah, p. 184, Ibn Kathir, al-Fusul fi al-Sirah, p. 210"
+},
+"stop": "se4"
+},
+{
+"id": "o-hijrah",
+"l": 1,
+"title": {
+"ar": "طريق الهجرة",
+"en": "The road of the Hijrah"
+},
+"items": [
+{
+"ar": "غار ثور",
+"en": "The cave of Thawr"
+},
+{
+"ar": "طريق الساحل",
+"en": "The coast road"
+},
+{
+"ar": "لحاق سراقة",
+"en": "Suraqah catches up"
+},
+{
+"ar": "قباء",
+"en": "Quba"
+},
+{
+"ar": "المسجد النبوي",
+"en": "The Prophet’s Mosque"
+}
+],
+"why": {
+"ar": "جاءت القصة كاملة في صحيح البخاري من حديث عائشة وسراقة.",
+"en": "The whole story is in Sahih al-Bukhari, told by Aishah and Suraqah."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٠٥، صحيح البخاري ٣٩٠٦",
+"en": "Sahih al-Bukhari 3905, Sahih al-Bukhari 3906"
+},
+"stop": "hj1"
+},
+{
+"id": "o-life",
+"l": 2,
+"title": {
+"ar": "حياة النبي ﷺ",
+"en": "The Prophet’s ﷺ life"
+},
+"items": [
+{
+"ar": "عام الفيل",
+"en": "The Year of the Elephant"
+},
+{
+"ar": "الزواج من خديجة",
+"en": "Marriage to Khadijah"
+},
+{
+"ar": "وضع الحجر الأسود",
+"en": "Setting the Black Stone"
+},
+{
+"ar": "أول الوحي",
+"en": "The first revelation"
+},
+{
+"ar": "الهجرة",
+"en": "The Hijrah"
+},
+{
+"ar": "حجة الوداع",
+"en": "The farewell hajj"
+}
+],
+"why": {
+"ar": "تزوج وعمره ٢٥، ووضع الحجر وعمره ٣٥، وجاءه الوحي وعمره ٤٠.",
+"en": "He ﷺ married at 25, set the stone at 35, and received revelation at 40."
+},
+"ref": {
+"ar": "ابن كثير، الفصول في السيرة، ص ٩٥، صحيح البخاري ٣٩٠٢",
+"en": "Ibn Kathir, al-Fusul fi al-Sirah, p. 95, Sahih al-Bukhari 3902"
+},
+"stop": "se1"
+},
+{
+"id": "o-history",
+"l": 3,
+"title": {
+"ar": "من تاريخ المسلمين",
+"en": "From Muslim history"
+},
+"items": [
+{
+"ar": "صلح القدس مع عمر",
+"en": "Umar receives Jerusalem"
+},
+{
+"ar": "فتح الأندلس",
+"en": "al-Andalus is opened"
+},
+{
+"ar": "بناء بغداد",
+"en": "Baghdad is built"
+},
+{
+"ar": "معركة حطين",
+"en": "The battle of Hittin"
+},
+{
+"ar": "عين جالوت",
+"en": "Ayn Jalut"
+},
+{
+"ar": "فتح القسطنطينية",
+"en": "Constantinople is opened"
+}
+],
+"why": {
+"ar": "سنة ١٥، ثم ٩٢، ثم ١٤٥، ثم ٥٨٣، ثم ٦٥٨، ثم ٨٥٧ من الهجرة.",
+"en": "In the years 15, 92, 145, 583, 658 and 857 after the Hijrah."
+},
+"ref": {
+"ar": "ابن قتيبة، المعارف، ج ١ ص ٥٧٠، البلاذري، فتوح البلدان، ص ٢٨٩، ابن تغري بردي، النجوم الزاهرة، ج ١٦ ص ٧٠",
+"en": "Ibn Qutaybah, al-Ma‘arif, vol. 1, p. 570, al-Baladhuri, Futuh al-Buldan, p. 289, Ibn Taghribirdi, al-Nujum al-Zahirah, vol. 16, p. 70"
+},
+"stop": "hi2"
+},
+{
+"id": "o-prophets",
+"l": 1,
+"title": {
+"ar": "من الأنبياء",
+"en": "Some of the prophets"
+},
+"items": [
+{
+"ar": "آدم",
+"en": "Adam"
+},
+{
+"ar": "نوح",
+"en": "Nuh"
+},
+{
+"ar": "إبراهيم",
+"en": "Ibrahim"
+},
+{
+"ar": "يوسف",
+"en": "Yusuf"
+},
+{
+"ar": "موسى",
+"en": "Musa"
+},
+{
+"ar": "عيسى",
+"en": "Isa"
+},
+{
+"ar": "محمد ﷺ",
+"en": "Muhammad ﷺ"
+}
+],
+"why": {
+"ar": "يوسف من ذرية إبراهيم: ابن يعقوب بن إسحاق بن إبراهيم.",
+"en": "Yusuf is from the family of Ibrahim: the son of Ya‘qub, son of Ishaq, son of Ibrahim."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٣٩٠",
+"en": "Sahih al-Bukhari 3390"
+},
+"stop": "pr1"
+},
+{
+"id": "o-yusuf",
+"l": 2,
+"title": {
+"ar": "قصة يوسف",
+"en": "The story of Yusuf"
+},
+"items": [
+{
+"ar": "رؤيا الكواكب",
+"en": "The dream of the stars"
+},
+{
+"ar": "إلقاؤه في البئر",
+"en": "Thrown into the well"
+},
+{
+"ar": "بيعه في مصر",
+"en": "Sold in Egypt"
+},
+{
+"ar": "السجن",
+"en": "Prison"
+},
+{
+"ar": "تفسير رؤيا الملك",
+"en": "Explaining the king’s dream"
+},
+{
+"ar": "لقاء أبيه وإخوته",
+"en": "Meeting his father and brothers"
+}
+],
+"why": {
+"ar": "سماها الله أحسن القصص، وجاءت كاملة في سورة واحدة.",
+"en": "Allah called it the best of stories, and it comes whole in one surah."
+},
+"ref": {
+"ar": "سورة يوسف ٣",
+"en": "Yūsuf 12:3"
+},
+"stop": "pr4"
+},
+{
+"id": "o-musa",
+"l": 2,
+"title": {
+"ar": "قصة موسى",
+"en": "The story of Musa"
+},
+"items": [
+{
+"ar": "إلقاؤه في اليم",
+"en": "Put in the river"
+},
+{
+"ar": "نشأته في بيت فرعون",
+"en": "Raised in Pharaoh’s house"
+},
+{
+"ar": "خروجه إلى مدين",
+"en": "Leaving for Madyan"
+},
+{
+"ar": "كلام الله له عند الطور",
+"en": "Allah speaks to him at the mountain"
+},
+{
+"ar": "مواجهة السحرة",
+"en": "Facing the magicians"
+},
+{
+"ar": "انفلاق البحر",
+"en": "The sea splits"
+}
+],
+"why": {
+"ar": "جاء أول القصة مفصلًا في سورة القصص.",
+"en": "The first part is told in detail in Surah al-Qasas."
+},
+"ref": {
+"ar": "سورة القصص ٧-٣٠",
+"en": "Al-Qasas 28:7-30"
+},
+"stop": "pr5"
+},
+{
+"id": "o-mushaf",
+"l": 1,
+"title": {
+"ar": "جمع القرآن",
+"en": "How the Quran reached us"
+},
+"items": [
+{
+"ar": "ينزل الوحي على النبي ﷺ",
+"en": "Revelation comes to the Prophet ﷺ"
+},
+{
+"ar": "جمع الصحف في عهد أبي بكر",
+"en": "Gathered under Abu Bakr"
+},
+{
+"ar": "حفظها عند عمر",
+"en": "Kept by Umar"
+},
+{
+"ar": "حفظها عند حفصة",
+"en": "Kept by Hafsah"
+},
+{
+"ar": "نسخ المصاحف في عهد عثمان",
+"en": "Copied under Uthman"
+}
+],
+"why": {
+"ar": "بقيت الصحف محفوظة من يد إلى يد حتى نُسخت.",
+"en": "The pages passed safely from hand to hand until they were copied."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٦، صحيح البخاري ٤٩٨٧",
+"en": "Sahih al-Bukhari 4986, Sahih al-Bukhari 4987"
+},
+"stop": "hi1"
+},
+{
+"id": "o-months1",
+"l": 2,
+"title": {
+"ar": "الأشهر الهجرية: النصف الأول",
+"en": "Hijri months: first half"
+},
+"items": [
+{
+"ar": "محرم",
+"en": "Muharram"
+},
+{
+"ar": "صفر",
+"en": "Safar"
+},
+{
+"ar": "ربيع الأول",
+"en": "Rabi‘ al-Awwal"
+},
+{
+"ar": "ربيع الآخر",
+"en": "Rabi‘ al-Akhir"
+},
+{
+"ar": "جمادى الأولى",
+"en": "Jumada al-Ula"
+},
+{
+"ar": "جمادى الآخرة",
+"en": "Jumada al-Akhirah"
+}
+],
+"why": {
+"ar": "عدة الشهور عند الله اثنا عشر شهرًا، منها أربعة حرم.",
+"en": "There are twelve months with Allah, and four of them are sacred."
+},
+"ref": {
+"ar": "سورة التوبة ٣٦",
+"en": "At-Tawbah 9:36"
+},
+"lesson": "f1"
+},
+{
+"id": "o-months2",
+"l": 2,
+"title": {
+"ar": "الأشهر الهجرية: النصف الثاني",
+"en": "Hijri months: second half"
+},
+"items": [
+{
+"ar": "رجب",
+"en": "Rajab"
+},
+{
+"ar": "شعبان",
+"en": "Sha‘ban"
+},
+{
+"ar": "رمضان",
+"en": "Ramadan"
+},
+{
+"ar": "شوال",
+"en": "Shawwal"
+},
+{
+"ar": "ذو القعدة",
+"en": "Dhu al-Qa‘dah"
+},
+{
+"ar": "ذو الحجة",
+"en": "Dhu al-Hijjah"
+}
+],
+"why": {
+"ar": "الأشهر الحرم: ذو القعدة وذو الحجة والمحرم ورجب.",
+"en": "The sacred months are Dhu al-Qa‘dah, Dhu al-Hijjah, Muharram and Rajab."
+},
+"ref": {
+"ar": "صحيح البخاري ٣١٩٧",
+"en": "Sahih al-Bukhari 3197"
+},
+"lesson": "f1"
+},
+{
+"id": "o-last",
+"l": 1,
+"title": {
+"ar": "آخر سور المصحف",
+"en": "The last surahs"
+},
+"items": [
+{
+"ar": "الكافرون",
+"en": "Al-Kāfirūn"
+},
+{
+"ar": "النصر",
+"en": "An-Nasr"
+},
+{
+"ar": "المسد",
+"en": "Al-Masad"
+},
+{
+"ar": "الإخلاص",
+"en": "Al-Ikhlās"
+},
+{
+"ar": "الفلق",
+"en": "Al-Falaq"
+},
+{
+"ar": "الناس",
+"en": "An-Nās"
+}
+],
+"why": {
+"ar": "الإخلاص والفلق والناس من أذكار الصباح والمساء والنوم.",
+"en": "Al-Ikhlas, al-Falaq and an-Nas are part of the morning, evening and sleep adhkar."
+},
+"ref": {
+"ar": "صحيح البخاري ٥٠١٧",
+"en": "Sahih al-Bukhari 5017"
+},
+"lesson": "a5"
+},
+{
+"id": "o-first",
+"l": 2,
+"title": {
+"ar": "أول سور المصحف",
+"en": "The first surahs"
+},
+"items": [
+{
+"ar": "الفاتحة",
+"en": "Al-Fātihah"
+},
+{
+"ar": "البقرة",
+"en": "Al-Baqarah"
+},
+{
+"ar": "آل عمران",
+"en": "Āl-‘Imrān"
+},
+{
+"ar": "النساء",
+"en": "An-Nisā’"
+},
+{
+"ar": "المائدة",
+"en": "Al-Mā’idah"
+},
+{
+"ar": "الأنعام",
+"en": "Al-An‘ām"
+}
+],
+"why": {
+"ar": "البقرة وآل عمران سماهما النبي ﷺ الزهراوين.",
+"en": "The Prophet ﷺ called al-Baqarah and Al ‘Imran the two bright ones."
+},
+"ref": {
+"ar": "صحيح مسلم ٨٠٤",
+"en": "Sahih Muslim 804"
+},
+"lesson": "n23"
+},
+{
+"id": "o-mid",
+"l": 3,
+"title": {
+"ar": "سور من وسط المصحف",
+"en": "Surahs in the middle"
+},
+"items": [
+{
+"ar": "الإسراء",
+"en": "Al-Isrā’"
+},
+{
+"ar": "الكهف",
+"en": "Al-Kahf"
+},
+{
+"ar": "مريم",
+"en": "Maryam"
+},
+{
+"ar": "طه",
+"en": "Tā-ha"
+},
+{
+"ar": "الأنبياء",
+"en": "Al-Anbiyā’"
+},
+{
+"ar": "الحج",
+"en": "Al-Hajj"
+}
+],
+"why": {
+"ar": "في هذه السور قصص كثيرة: أصحاب الكهف، ومريم، وموسى.",
+"en": "These surahs hold many stories: the people of the cave, Maryam and Musa."
+},
+"ref": {
+"ar": "سورة الكهف ٩، سورة مريم ١٦، سورة طه ٩",
+"en": "Al-Kahf 18:9, Maryam 19:16, Tā-ha 20:9"
+},
+"stop": "pr5"
+}
+],
+"catch": [
+{
+"id": "c-n1-0",
+"l": 1,
+"words": [
+"إِنَّمَا",
+"الْأَعْمَالُ",
+"بِالنِّيَّاتِ",
+"وَإِنَّمَا",
+"لِكُلِّ",
+"امْرِئٍ",
+"مَا",
+"نَوَى"
+],
+"en": "Actions are only by intentions, and each person will have only what he intended",
+"ref": {
+"ar": "صحيح البخاري ١، صحيح مسلم ١٩٠٧",
+"en": "Sahih al-Bukhari 1, Sahih Muslim 1907"
+},
+"lesson": "n1"
+},
+{
+"id": "c-n5-0",
+"l": 2,
+"words": [
+"مَنْ",
+"أَحْدَثَ",
+"فِي",
+"أَمْرِنَا",
+"هَذَا",
+"مَا",
+"لَيْسَ",
+"مِنْهُ",
+"فَهُوَ",
+"رَدٌّ"
+],
+"en": "Whoever brings into this matter of ours something that is not from it, it is rejected",
+"ref": {
+"ar": "صحيح البخاري ٢٦٩٧، صحيح مسلم ١٧١٨",
+"en": "Sahih al-Bukhari 2697, Sahih Muslim 1718"
+},
+"lesson": "n5"
+},
+{
+"id": "c-n11-0",
+"l": 1,
+"words": [
+"دَعْ",
+"مَا",
+"يَرِيبُكَ",
+"إِلَى",
+"مَا",
+"لاَ",
+"يَرِيبُكَ"
+],
+"en": "Leave what makes you doubt for what does not make you doubt",
+"ref": {
+"ar": "جامع الترمذي ٢٥١٨، سنن النسائي ٥٧١١",
+"en": "Jami‘ al-Tirmidhi 2518, Sunan al-Nasa’i 5711"
+},
+"lesson": "n11"
+},
+{
+"id": "c-n12-0",
+"l": 1,
+"words": [
+"مِنْ",
+"حُسْنِ",
+"إِسْلاَمِ",
+"الْمَرْءِ",
+"تَرْكُهُ",
+"مَا",
+"لاَ",
+"يَعْنِيهِ"
+],
+"en": "Part of the excellence of a person’s Islam is that he leaves what does not concern him",
+"ref": {
+"ar": "جامع الترمذي ٢٣١٧",
+"en": "Jami‘ al-Tirmidhi 2317"
+},
+"lesson": "n12"
+},
+{
+"id": "c-n13-0",
+"l": 1,
+"words": [
+"لا",
+"يُؤْمِنُ",
+"أَحَدُكُمْ",
+"حَتَّى",
+"يُحِبَّ",
+"لأَخِيهِ",
+"مَا",
+"يُحِبُّ",
+"لِنَفْسِهِ"
+],
+"en": "None of you truly believes until he loves for his brother what he loves for himself",
+"ref": {
+"ar": "صحيح البخاري ١٣، صحيح مسلم ٤٥",
+"en": "Sahih al-Bukhari 13, Sahih Muslim 45"
+},
+"lesson": "n13"
+},
+{
+"id": "c-n15-0",
+"l": 2,
+"words": [
+"مَنْ",
+"كَانَ",
+"يُؤْمِنُ",
+"بِاللَّهِ",
+"وَالْيَوْمِ",
+"الآخِرِ",
+"فَلْيَقُلْ",
+"خَيْرًا",
+"أَوْ",
+"لِيَصْمُتْ"
+],
+"en": "Whoever believes in Allah and the Last Day, let him say what is good or stay silent",
+"ref": {
+"ar": "صحيح البخاري ٦٠١٨، صحيح مسلم ٤٧",
+"en": "Sahih al-Bukhari 6018, Sahih Muslim 47"
+},
+"lesson": "n15"
+},
+{
+"id": "c-n18-0",
+"l": 2,
+"words": [
+"اتَّقِ",
+"اللَّهَ",
+"حَيْثُمَا",
+"كُنْتَ",
+"وَأَتْبِعِ",
+"السَّيِّئَةَ",
+"الْحَسَنَةَ",
+"تَمْحُهَا",
+"وَخَالِقِ",
+"النَّاسَ",
+"بِخُلُقٍ",
+"حَسَنٍ"
+],
+"en": "Be mindful of Allah wherever you are, follow a bad deed with a good one and it will wipe it out, and treat people with good character",
+"ref": {
+"ar": "جامع الترمذي ١٩٨٧",
+"en": "Jami‘ al-Tirmidhi 1987"
+},
+"lesson": "n18"
+},
+{
+"id": "c-n19-0",
+"l": 2,
+"words": [
+"احْفَظِ",
+"اللَّهَ",
+"يَحْفَظْكَ",
+"احْفَظِ",
+"اللَّهَ",
+"تَجِدْهُ",
+"تُجَاهَكَ",
+"إِذَا",
+"سَأَلْتَ",
+"فَاسْأَلِ",
+"اللَّهَ",
+"وَإِذَا",
+"اسْتَعَنْتَ",
+"فَاسْتَعِنْ",
+"بِاللَّهِ"
+],
+"en": "Keep Allah in mind and He will protect you. If you ask, ask Allah. If you seek help, seek help from Allah",
+"ref": {
+"ar": "جامع الترمذي ٢٥١٦",
+"en": "Jami‘ al-Tirmidhi 2516"
+},
+"lesson": "n19"
+},
+{
+"id": "c-n20-0",
+"l": 2,
+"words": [
+"إِنَّ",
+"مِمَّا",
+"أَدْرَكَ",
+"النَّاسُ",
+"مِنْ",
+"كَلاَمِ",
+"النُّبُوَّةِ",
+"الأُولَى",
+"إِذَا",
+"لَمْ",
+"تَسْتَحِ",
+"فَاصْنَعْ",
+"مَا",
+"شِئْتَ"
+],
+"en": "Among the words of early prophethood that have reached people is: If you feel no shame, do whatever you like",
+"ref": {
+"ar": "صحيح البخاري ٣٤٨٣",
+"en": "Sahih al-Bukhari 3483"
+},
+"lesson": "n20"
+},
+{
+"id": "c-n23-0",
+"l": 3,
+"words": [
+"الطُّهُورُ",
+"شَطْرُ",
+"الإِيمَانِ",
+"وَالْحَمْدُ",
+"لِلَّهِ",
+"تَمْلأُ",
+"الْمِيزَانَ"
+],
+"en": "Purification is half of faith, and “praise be to Allah” fills the scale",
+"ref": {
+"ar": "صحيح مسلم ٢٢٣",
+"en": "Sahih Muslim 223"
+},
+"lesson": "n23"
+},
+{
+"id": "c-n27-0",
+"l": 2,
+"words": [
+"الْبِرُّ",
+"حُسْنُ",
+"الْخُلُقِ",
+"وَالإِثْمُ",
+"مَا",
+"حَاكَ",
+"فِي",
+"نَفْسِكَ",
+"وَكَرِهْتَ",
+"أَنْ",
+"يَطَّلِعَ",
+"عَلَيْهِ",
+"النَّاسُ"
+],
+"en": "Goodness is good character, and sin is what stirs uneasily in yourself and you would hate people to find out about it",
+"ref": {
+"ar": "صحيح مسلم ٢٥٥٣",
+"en": "Sahih Muslim 2553"
+},
+"lesson": "n27"
+},
+{
+"id": "c-n31-0",
+"l": 2,
+"words": [
+"ازْهَدْ",
+"فِي",
+"الدُّنْيَا",
+"يُحِبَّكَ",
+"اللَّهُ",
+"وَازْهَدْ",
+"فِيمَا",
+"عِنْدَ",
+"النَّاسِ",
+"يُحِبَّكَ",
+"النَّاسُ"
+],
+"en": "Do not cling to the world and Allah will love you. Do not long for what people have and people will love you",
+"ref": {
+"ar": "سنن ابن ماجه ٤١٠٢",
+"en": "Sunan Ibn Majah 4102"
+},
+"lesson": "n31"
+},
+{
+"id": "c-n34-0",
+"l": 3,
+"words": [
+"مَنْ",
+"رَأَى",
+"مِنْكُمْ",
+"مُنْكَرًا",
+"فَلْيُغَيِّرْهُ",
+"بِيَدِهِ",
+"فَإِنْ",
+"لَمْ",
+"يَسْتَطِعْ",
+"فَبِلِسَانِهِ",
+"فَإِنْ",
+"لَمْ",
+"يَسْتَطِعْ",
+"فَبِقَلْبِهِ",
+"وَذَلِكَ",
+"أَضْعَفُ",
+"الإِيمَانِ"
+],
+"en": "Whoever of you sees a wrong, let him change it with his hand, then with his tongue, then with his heart, and that is the weakest of faith",
+"ref": {
+"ar": "صحيح مسلم ٤٩",
+"en": "Sahih Muslim 49"
+},
+"lesson": "n34"
+},
+{
+"id": "c-n35-0",
+"l": 3,
+"words": [
+"الْمُسْلِمُ",
+"أَخُو",
+"الْمُسْلِمِ",
+"لاَ",
+"يَظْلِمُهُ",
+"وَلاَ",
+"يَخْذُلُهُ",
+"وَلاَ",
+"يَكْذِبُهُ",
+"وَلَا",
+"يَحْقِرُهُ"
+],
+"en": "A Muslim is the brother of a Muslim. He does not wrong him, let him down, lie to him or look down on him",
+"ref": {
+"ar": "صحيح مسلم ٢٥٦٤",
+"en": "Sahih Muslim 2564"
+},
+"lesson": "n35"
+},
+{
+"id": "c-n36-0",
+"l": 3,
+"words": [
+"مَنْ",
+"نَفَّسَ",
+"عَنْ",
+"مُؤْمِنٍ",
+"كُرْبَةً",
+"مِنْ",
+"كُرَبِ",
+"الدُّنْيَا",
+"نَفَّسَ",
+"اللَّهُ",
+"عَنْهُ",
+"كُرْبَةً",
+"مِنْ",
+"كُرَبِ",
+"يَوْمِ",
+"الْقِيَامَةِ"
+],
+"en": "Whoever relieves a believer of a hardship of this world, Allah will relieve him of a hardship of the Day of Resurrection",
+"ref": {
+"ar": "صحيح مسلم ٢٦٩٩",
+"en": "Sahih Muslim 2699"
+},
+"lesson": "n36"
+},
+{
+"id": "c-n36-1",
+"l": 2,
+"words": [
+"وَمَنْ",
+"سَلَكَ",
+"طَرِيقًا",
+"يَلْتَمِسُ",
+"فِيهِ",
+"عِلْمًا",
+"سَهَّلَ",
+"اللَّهُ",
+"لَهُ",
+"بِهِ",
+"طَرِيقًا",
+"إِلَى",
+"الْجَنَّةِ"
+],
+"en": "Whoever takes a path seeking knowledge, Allah will make easy for him a path to Paradise",
+"ref": {
+"ar": "صحيح مسلم ٢٦٩٩",
+"en": "Sahih Muslim 2699"
+},
+"lesson": "n36"
+},
+{
+"id": "c-n40-0",
+"l": 1,
+"words": [
+"كُنْ",
+"فِي",
+"الدُّنْيَا",
+"كَأَنَّكَ",
+"غَرِيبٌ",
+"أَوْ",
+"عَابِرُ",
+"سَبِيلٍ"
+],
+"en": "Be in this world as if you were a stranger or a traveller passing through",
+"ref": {
+"ar": "صحيح البخاري ٦٤١٦",
+"en": "Sahih al-Bukhari 6416"
+},
+"lesson": "n40"
+},
+{
+"id": "c-a10-0",
+"l": 1,
+"words": [
+"إِذَا",
+"دَخَلَ",
+"أَحَدُكُمُ",
+"الْمَسْجِدَ",
+"فَلْيَرْكَعْ",
+"رَكْعَتَيْنِ",
+"قَبْلَ",
+"أَنْ",
+"يَجْلِسَ"
+],
+"en": "When one of you enters the mosque, let him pray two rak‘ahs before he sits down",
+"ref": {
+"ar": "صحيح البخاري ٤٤٤",
+"en": "Sahih al-Bukhari 444"
+},
+"lesson": "a10"
+},
+{
+"id": "c-a13-0",
+"l": 1,
+"words": [
+"كَفَى",
+"بِالْمَرْءِ",
+"إِثْمًا",
+"أَنْ",
+"يُحَدِّثَ",
+"بِكُلِّ",
+"مَا",
+"سَمِعَ"
+],
+"en": "It is enough of a sin for a person to pass on everything he hears",
+"ref": {
+"ar": "سنن أبي داود ٤٩٩٢",
+"en": "Sunan Abi Dawud 4992"
+},
+"lesson": "a13"
+},
+{
+"id": "c-a13-1",
+"l": 2,
+"words": [
+"نِعْمَتَانِ",
+"مَغْبُونٌ",
+"فِيهِمَا",
+"كَثِيرٌ",
+"مِنَ",
+"النَّاسِ",
+"الصِّحَّةُ",
+"وَالْفَرَاغُ"
+],
+"en": "There are two blessings that many people lose out on: health and free time",
+"ref": {
+"ar": "صحيح البخاري ٦٤١٢",
+"en": "Sahih al-Bukhari 6412"
+},
+"lesson": "a13"
+},
+{
+"id": "c-a12-0",
+"l": 2,
+"words": [
+"الرَّجُلُ",
+"عَلَى",
+"دِينِ",
+"خَلِيلِهِ",
+"فَلْيَنْظُرْ",
+"أَحَدُكُمْ",
+"مَنْ",
+"يُخَالِلُ"
+],
+"en": "A man follows the way of his close friend, so let each of you look at whom he takes as a close friend",
+"ref": {
+"ar": "سنن أبي داود ٤٨٣٣",
+"en": "Sunan Abi Dawud 4833"
+},
+"lesson": "a12"
+},
+{
+"id": "c-a2-0",
+"l": 1,
+"words": [
+"إِذَا",
+"اسْتَأْذَنَ",
+"أَحَدُكُمْ",
+"ثَلاَثًا",
+"فَلَمْ",
+"يُؤْذَنْ",
+"لَهُ",
+"فَلْيَرْجِعْ"
+],
+"en": "If one of you asks permission three times and is not given it, let him go back",
+"ref": {
+"ar": "صحيح البخاري ٦٢٤٥",
+"en": "Sahih al-Bukhari 6245"
+},
+"lesson": "a2"
+}
+]
+}

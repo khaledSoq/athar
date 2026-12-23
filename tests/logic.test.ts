@@ -1,3 +1,4 @@
+import { rng } from '../src/lib/content'
 import { describe, expect, it } from 'vitest'
 import { CITIES, cityById, cityOf, kmBetween, methodFor, placeAt } from '../src/lib/cities'
 import { declination, kmToKaaba, pointOf, qiblaFrom, trueHeading, turnTo } from '../src/lib/qibla'
@@ -11,6 +12,8 @@ import { tr } from '../src/lib/i18n'
 import { upgrade } from '../src/lib/store'
 import { byDay, digits, lockWith, seal, unlock } from '../src/lib/vault'
 import { AFTER_ISHA, channelsFor, DAYS, NONE, planReminders, remindOf, SOUNDS } from '../src/lib/reminders'
+import { bank, claims, dailyOf, fall, fallTime, freshPlay, holy, isOpen, learnFrom, LESSON_QS, loadPlay, markOf, mixed, needsBreak, pick, playTime, starsFor, stopById, stopSet } from '../src/lib/play'
+import { DRAWN } from '../src/ui/Marks'
 import { ayahById, choices, findLessons, LESSONS, LIFE, PILLARS } from '../src/lib/lessons'
 import { amount, pure, zakat, type Wealth } from '../src/lib/zakat'
 import { dhikrById } from '../src/lib/content'
@@ -386,4 +389,53 @@ describe('private deeds', () => {
   })
   it('are listed by date, newest first', () => expect(byDay(deeds).map(([d, xs]) => [d, xs.map((x) => x.id)])).toEqual([['2026-12-23', [3, 2]], ['2026-12-20', [1]]]))
   it('take a PIN from an Arabic keyboard', () => expect(digits('٤٨a21٩')).toBe('4821'))
+})
+
+describe('games', async () => {
+  const c = await loadPlay(), rand = () => rng(5), all = [...bank('mix'), ...LESSON_QS], p = freshPlay()
+  const both = (x?: { ar: string; en: string }) => !!x && !!x.ar && !!x.en && !/[\u0600-\u06FF]/.test(x.en.replace(/ﷺ/g, ''))
+  it('every question has one right answer, context, a source and somewhere to read more', () => {
+    const qs = bank('mix'); expect(qs.length).toBeGreaterThan(160); expect(new Set(all.map((q) => q.id)).size).toBe(all.length)
+    for (const q of qs) {
+      expect(both(q.q) && both(q.why) && both(q.ref) && q.o.every(both), q.id).toBe(true); expect(q.o, q.id).toHaveLength(4); expect(new Set(q.o.map((o) => o.ar)).size, q.id).toBe(4); expect([1, 2, 3], q.id).toContain(q.l)
+      expect(q.stop ? stopById(q.stop) : LESSONS.find((l) => l.id === q.lesson), q.id).toBeTruthy()
+    }
+    expect(JSON.stringify(c)).not.toMatch(/\u2014/)
+  })
+  it('stops have a story, a source and a drawing', () => {
+    for (const j of c.journeys) for (const s of j.stops) { expect(both(s.title) && both(s.story) && both(s.ref) && s.qs.length >= 3, s.id).toBe(true); expect(DRAWN.has(s.id), s.id).toBe(true) }
+  })
+  it('ordering puzzles never start solved and lead somewhere', () => {
+    for (const o of c.orders) { expect(o.items.length, o.id).toBeGreaterThan(3); expect(new Set(o.items.map((x) => x.ar)).size, o.id).toBe(o.items.length); expect(o.stop ? stopById(o.stop) : LESSONS.find((l) => l.id === o.lesson), o.id).toBeTruthy(); expect(both(o.why), o.id).toBe(true); expect(mixed(o.items, rand())).not.toEqual(o.items) }
+  })
+  it('falling words hold the right one once, and never the name of Allah', () => {
+    expect(['اللَّهَ', 'لِلَّهِ', 'بِاللَّهِ', 'وَاللَّهِ', 'فَلِلَّهِ', 'اللَّهُمَّ', 'ﷺ'].every(holy)).toBe(true); expect(['لَهُ', 'اللَّيْلِ', 'إِلَيْهِ'].some(holy)).toBe(false)
+    for (const x of c.catch) for (let i = 1; i < x.words.length; i++) { if (holy(x.words[i])) continue; const f = fall(x, i, rng(i)); expect(f, x.id).toHaveLength(3); expect(f.filter((w) => w === x.words[i]), x.id).toHaveLength(1); expect(f.some(holy), x.id).toBe(false) }
+  })
+  it('the challenge of the day is the same for everyone and changes each day', () => {
+    const a = dailyOf('2026-12-24').map((q) => q.id); expect(a).toHaveLength(10); expect(new Set(a).size).toBe(10); expect(dailyOf('2026-12-24').map((q) => q.id)).toEqual(a); expect(dailyOf('2026-12-25').map((q) => q.id)).not.toEqual(a)
+  })
+  it('missed questions come back first, and leave once they are answered', () => {
+    const q = bank('hijrah')[3], one = learnFrom(p, [markOf(q, false)]); expect(one.miss).toEqual([q.id]); expect(one.skill).toBe(1)
+    expect(pick(bank('hijrah'), 10, one, rand()).map((x) => x.id)).toContain(q.id); expect(learnFrom(one, [markOf(q, true)]).miss).toEqual([])
+  })
+  it('gets harder with right answers and easier with mistakes', () => {
+    const good = learnFrom({ ...p, skill: 1.5 }, bank('history').slice(0, 10).map((q) => markOf(q, true))), poor = learnFrom({ ...p, skill: 1.5 }, bank('history').slice(0, 10).map((q) => markOf(q, false)))
+    expect(good.skill).toBeGreaterThan(1.5); expect(poor.skill).toBeLessThan(1.5); expect(fallTime(3, 5)).toBeLessThan(fallTime(1, 0)); expect(fallTime(3, 50)).toBe(2400)
+    const mean = (skill: number) => pick(bank('mix'), 20, { ...p, skill }, rand()).reduce((a, q) => a + q.l, 0) / 20; expect(mean(3)).toBeGreaterThan(mean(1) + 0.8)
+  })
+  it('does not repeat what was met lately', () => {
+    const first = pick(bank('mix'), 10, p, rand()), next = learnFrom(p, first.map((q) => markOf(q, true))); expect(pick(bank('mix'), 10, next, rng(9)).some((q) => first.includes(q))).toBe(false)
+  })
+  it('race answers are right about half of the time and never the same four times', () => {
+    const xs = claims(all, rand()), yes = xs.filter((x) => x.truth).length / xs.length; expect(yes).toBeGreaterThan(0.38); expect(yes).toBeLessThan(0.62)
+    for (const x of xs) expect(x.truth).toBe(x.said === x.q.o[0]); expect(xs.map((x) => +x.truth).join('')).not.toMatch(/0{5}|1{5}/)
+  })
+  it('stops open one after another and stars need six right of ten', () => {
+    const j = c.journeys[0]; expect(j.stops.map((_, i) => isOpen(j, i, {}))).toEqual([true, false, false, false, false, false]); expect(isOpen(j, 1, { hj1: 1 })).toBe(true); expect([5, 6, 8, 10].map((n) => starsFor(n, 10))).toEqual([0, 1, 2, 3])
+    for (const s of j.stops) { const set = stopSet(s.id, p, rand()); expect(new Set(set.map((q) => q.id)).size).toBe(set.length); expect(s.qs.every((q) => set.includes(q))).toBe(true) }
+  })
+  it('counts the minutes of one day and asks for a break once', () => {
+    let x = playTime(p, 'a', 1100); expect(needsBreak(x, 'a')).toBe(false); x = playTime(x, 'a', 200); expect(needsBreak(x, 'a')).toBe(true); expect(needsBreak(x, 'b')).toBe(false); expect(needsBreak({ ...x, time: { ...x.time!, told: true } }, 'a')).toBe(false); expect(playTime(x, 'b', 5).time).toEqual({ day: 'b', sec: 5 })
+  })
 })

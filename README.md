@@ -12,6 +12,8 @@ A phone app for Muslim teens (13 to 18) that ties short Quran memorization and d
 - **Duas**: 48 from the Quran and 43 from the hadith in ten sections by need, with search, a private "My duas" list and a page on the manners and times of dua. No counter: these are for asking. Duas already in Adhkar are linked, not copied.
 - **Short or full**: the morning, evening, sleep and after-prayer sets open as a short set, with the full set one tap away.
 - **Learn**: 111 short lessons with recall questions that are never scored. *Foundations*: *Thalathat al-Usul* by Muhammad ibn Abd al-Wahhab in his own words, and islam, iman and ihsan with the hadith of Jibril. *The five pillars*: the shahadah, prayer (purification, times, conditions, how to pray, slips, travel), zakah, fasting, and hajj and umrah step by step. *Hadith, daily fiqh and manners*: al-Nawawi's Forty, one hadith in each lesson, 14 lessons on daily rulings and 13 on manners. Rulings are Hanbali, with the page under each one.
+- **Play**: four short games and five journeys. *Minute race*: right or wrong, for one minute. *Trivia*: ten questions from a chosen topic, with three helps. *Put in order*: tap what comes first, then the next. *Catch the hadith*: words fall, and you tap the next word of a hadith. Learning the Quran by heart stays apart, with no timer and no points, and the name of Allah never falls as a word. The journeys are the Hijrah, the prophets, the Prophet's ﷺ life, the companions and caliphs, and Muslim history: 34 stops, each with a short story, a few questions and up to three stars. After every round each question opens to its answer, its story and its source, with a way to read more.
+- **What the games will not do**: points are for knowledge and speed only. Prayer, dhikr and good deeds never earn any. There are no loot boxes, paid chances, public rankings or losses for a missed day. The game pauses when a prayer time comes in, and suggests a rest after twenty minutes in a day. Taps make a knock, not music.
 - **Zakat calculator**: money, trade goods, money owed to you, gold by karat and silver. It shows each step. Worn gold and debts can be counted either way, because scholars differ. Nothing typed is saved or sent. Shares, crops and livestock are not covered.
 - **Garden** (inside Learn): the whole Quran as thirty groves, one for each juz. A short surah is one palm, and a long one has a palm for each page of the Madinah mushaf. Inside, the text is cut into short passages of about 20 words. A palm grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
 - **Recording**: while reciting from memory you can record yourself and hear it once the words are shown. It stays in memory and is erased when you leave the page.
@@ -73,6 +75,9 @@ The *Android test build* workflow builds the test APK on GitHub, installs it on 
 | Daily fiqh, other sources | Signs of puberty: Ibn Uthaymin, *Fiqh al-'Ibadat*, p. 129. Quran on a phone: *Fatawa al-Shabakah al-Islamiyyah* 2/493. Touching the mushaf and janabah: *Zad al-Mustaqni'*, p. 32 |
 | Conditions of the shahadah | Hafiz al-Hakami, *Ma'arij al-Qabul* 2/419-424 |
 | Rawatib | Ibn Qudamah, *'Umdat al-Fiqh*, p. 27 (Hanbali) |
+| Games: questions, stories and order puzzles | `src/content/play.json`, 172 questions plus the recall questions of the lessons. Most rest on a numbered hadith of al-Bukhari or Muslim, or an ayah, and the words that prove each answer were checked in the source. A few come from al-Tirmidhi, Abu Dawud and Ibn Majah, with al-Albani's grading |
+| Games: the Prophet's ﷺ life | Ibn Kathir, *al-Fusul fi al-Sirah*, where the hadith books are silent, and Ibn al-Jawzi, *Talqih Fuhum Ahl al-Athar* |
+| Games: history | Al-Tabari, al-Baladhuri's *Futuh al-Buldan*, Ibn Kathir's *al-Bidayah wa al-Nihayah*, al-Suyuti's *Tarikh al-Khulafa'*, Ibn Taghribirdi's *al-Nujum al-Zahirah*, Sibt ibn al-Jawzi's *Mir'at al-Zaman*, Abu al-Fida, Ibn al-Wardi, Ibn Khaldun, Ibn Qutaybah's *al-Ma'arif*, Ibn al-Nadim's *al-Fihrist*, and Will Durant's *The Story of Civilization* for one question. Volume and page are shown under each answer. The telling is in our own words |
 | Recitation | Mahmoud Khalil al-Husary, streamed from islamic.network |
 | Prayer times | [adhan](https://github.com/batoulapps/adhan-js), Umm al-Qura method for Saudi cities |
 
@@ -98,6 +103,8 @@ The *Android test build* workflow builds the test APK on GitHub, installs it on 
 - **Hadiths 8 and 14 of the Forty** (fighting, and the three cases): each carries a note in our words that these belong to the ruler and the courts, never to individuals.
 - **Hadiths 30 and 41 of the Forty**: shown with a note that Ibn Rajab disputes their chains.
 - Daily fiqh, statements in our own words without a page: loot boxes as a form of gambling, asking parents before a large sale, meat sold by Muslims, handing lost things to an office, women visiting graves, and reciting during menstruation.
+- **The games as a whole**: whether points and a timer suit hadith and the stories of the prophets, and whether words of a hadith may fall as in *Catch the hadith*. The wrong choices in the questions are ours.
+- **The history journey**: these are reports of historians, not graded hadiths. Our own wording without a page: the years in the common calendar, that Constantinople was besieged before it was opened, that the word *algorithm* comes from al-Khwarizmi's name, and the age of Muhammad al-Fatih.
 - "Du'a is the core of worship" is kept because it is in the text, with a note that al-Tirmidhi 3371 is graded weak.
 - Places where the lessons show two views: bismillah in wudu, the number of pillars of prayer, where the hands rest, tarawih, worn gold, debts and zakah, cupping, forgetting in ihram, the mahram, and the pillars of hajj and umrah.
 - Statements in our own words without a page: banknotes standing in the place of gold and silver, eighty kilometres for sixteen farsakhs, making the intention on a plane, and pointing to the Black Stone when it is crowded.
@@ -117,7 +124,7 @@ See [NOTICE.md](NOTICE.md) for licences.
 
 ## Open before a public release
 
-1. Review by a qualified scholar, including the next-word game.
+1. Review by a qualified scholar, including the games.
 2. A licence for the recitation if the app ever charges money.
 3. The edition number for al-Tafsir al-Muyassar, which QuranEnc's list leaves blank.
 4. Reminders at prayer time. These need the store version of the app.

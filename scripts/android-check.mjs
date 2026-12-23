@@ -1,7 +1,7 @@
 // Walks the installed test build on an emulator: first run, reminders, a tapped reminder, the back button, a restart
 // of the phone, and use without internet. Needs one running emulator and athar-test.apk. Run by the Android workflow.
 import { execFileSync } from 'node:child_process'
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { _android } from 'playwright-core'
 
 const PKG = 'io.github.khaledsoq.athar.test'
@@ -35,7 +35,7 @@ check('start button clear of the bottom edge', box[0] > 8 && box[1] <= 0, box.jo
 await page.locator('.foot .go').click(); await page.locator('.foot .go').click(); await page.locator('nav').waitFor(); await wait(800); shot('02-today')
 
 // reminders: off at first, asked for only on the first choice
-await tab(4); check('nothing planned at first', (await pending()).length === 0)
+await tab(5); check('nothing planned at first', (await pending()).length === 0)
 await page.locator('.remind').scrollIntoViewIfNeeded(); await page.locator('.remind .chips button').nth(2).click(); await wait(2500); shot('03-permission')
 check('asks for permission on the first choice', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
 check('allow tapped', await tapId('permission_allow_button'))
@@ -70,7 +70,7 @@ const tapAt = (text) => { sh('uiautomator dump /sdcard/u.xml'); const m = sh('ca
 check('the reminder can be tapped', tapAt('أذكار المساء')); await wait(3000); await connect(); await page.locator('h1').first().waitFor(); check('tapping it opens the evening adhkar', (await page.locator('.flow').count()) === 1, await h1()); shot('08-opened'); if (await page.locator('.flow').count()) { await back(); check('back closes the adhkar', (await page.locator('nav').count()) === 1) }
 
 // place and qibla
-await tab(4); await page.locator('.place-pick > .line').click(); await wait(2500); shot('12-place-ask')
+await tab(5); await page.locator('.place-pick > .line').click(); await wait(2500); shot('12-place-ask')
 check('asks for approximate place only', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')) && !/ACCESS_FINE_LOCATION|ACCESS_BACKGROUND/.test(sh(`dumpsys package ${PKG}`)))
 check('no tapped', await tapId('permission_deny_button')); console.log('     after saying no:', await page.locator('.place-pick [role=status]').innerText().catch(() => 'nothing shown'))
 sh(`pm grant ${PKG} android.permission.ACCESS_COARSE_LOCATION`); sh('cmd location set-location-enabled true'); await wait(1000)
@@ -125,7 +125,16 @@ const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(ne
 
 // no internet
 // The emulator's own System UI is slow after a restart and its "isn't responding" box would take the back key.
-sh('settings put global hide_error_dialogs 1'); sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(4)
+sh('settings put global hide_error_dialogs 1'); sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(5)
 check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
-await back(); await tab(4); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
+await back()
+
+// the games, still without internet: the race runs, and a stop of the journey is played to its end
+const { journeys } = JSON.parse(readFileSync('src/content/play.json')), answers = new Map(journeys[0].stops[0].qs.map((q) => [q.q.ar, q.o[0].ar]))
+await tab(4); await page.locator('.tiles').waitFor(); await wait(500); shot('26-games'); await page.locator('.tile').first().click(); await page.locator('.foot .go').click(); await wait(1200); shot('27-race'); await page.locator('.say.yes').click()
+const t1 = await page.locator('.secs').innerText(); await wait(2500); check('the race counts down', t1 !== (await page.locator('.secs').innerText())); await back(); check('back leaves the game', (await page.locator('.tiles').count()) === 1)
+await page.locator('.jrow').first().click(); await wait(600); shot('28-map'); await page.locator('.stop').first().click(); await wait(600); shot('29-stop'); await page.locator('.rise > .go').click(); await wait(500)
+for (let i = 0; i < 9 && (await page.locator('.play .ask').count()); i++) { const want = answers.get(await page.locator('.play .ask').innerText()); await page.locator('.opts .pickone', { hasText: want }).first().click(); await page.locator('.play > .go').click(); await wait(400) }
+await page.locator('.after').waitFor(); await wait(500); shot('30-after'); const won = await page.evaluate(() => JSON.parse(localStorage['athar.v1']).play.stars.hj1); check('a stop is won and kept without internet', won === 3, String(won)); check('every question has its story', (await page.locator('.review details').count()) === answers.size)
+await page.locator('.foot .quiet').click(); await wait(400); await back(); await tab(5); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
 console.log(fails.length ? `FAILED: ${fails.join(', ')}` : 'All checks passed'); await device.close(); process.exit(fails.length ? 1 : 0)

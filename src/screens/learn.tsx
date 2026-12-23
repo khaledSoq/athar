@@ -24,7 +24,7 @@ function Ayah({ id }: { id: string }) {
   )
 }
 const Say = ({ x }: { x: Item }) => (x.say ? <List of={x.say.map(dhikrById)} /> : null)
-function Part({ b }: { b: Block }) {
+export function Part({ b }: { b: Block }) {
   const { t, lang } = useApp()
   const Ref = () => (b.ref ? <p class="src">{b.ref[lang]}{b.grade && `. ${b.grade[lang]}`}</p> : null)
   switch (b.k) {
