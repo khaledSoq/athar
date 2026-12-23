@@ -178,7 +178,7 @@ export function Me({ preview, setPreview }: { preview: Window | null; setPreview
 export function Welcome() {
   const { t, lang, now } = useApp()
   const [step, setStep] = useState(0), [known, setKnown] = useState<string[]>([])
-  const start = () => update((s) => ({ ...s, ready: true, trees: Object.fromEntries(known.map((id) => [id, claim(now.day)])) }))
+  const start = () => { update((s) => ({ ...s, ready: true, trees: Object.fromEntries(known.map((id) => [id, claim(now.day)])) })); scrollTo(0, 0) }
   return (
     <div class="welcome">
       <Sky />

@@ -9,7 +9,7 @@ const D = {
   // onboarding
   hi: ['دقائق قليلة مع كل صلاة', 'A few minutes with each prayer'],
   hi2: ['حفظ، ثم مراجعة، ثم عودة إلى يومك.', 'Memorize, review, then get back to your day.'],
-  yourCity: ['المدينة', 'City'], cityWhy: ['لحساب أوقات الصلاة على الجهاز. لا نستخدم موقعك.', 'Prayer times are calculated on your phone. Your location is never used.'],
+  yourCity: ['المدينة', 'City'], cityWhy: ['لحساب أوقات الصلاة على الجهاز. ولا يُستخدم موقعك إلا إن اخترت ذلك.', 'Prayer times are worked out on your phone. Your location is used only if you choose it.'],
   known: ['ما الذي تحفظه من هذه السور؟', 'Which of these do you already know by heart?'],
   knownWhy: ['سنراجعها معًا أولًا، ثم تُزرع في بستانك.', 'You will recite these first, then they grow in your garden.'],
   next: ['التالي', 'Next'], start: ['لنبدأ', 'Start'], back: ['رجوع', 'Back'],
