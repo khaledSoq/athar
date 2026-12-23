@@ -3,6 +3,8 @@ import { cityById } from '../src/lib/cities'
 import { choicesFor, DHIKR, findDhikr, fullAfterPrayer, fullSet, GROUPS, inSet, stepsOf, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
 import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, type State } from '../src/lib/model'
 import { opening } from '../src/lib/content'
+import { DUAS, duasIn, findDuas, HADITH_DUAS, isQuran, linked, MANNERS, QURAN_DUAS, SECTIONS, titleOf } from '../src/lib/duas'
+import { tr } from '../src/lib/i18n'
 import { addDays, isRamadan, timesFor, whereAreWe } from '../src/lib/time'
 
 const S = (x: Partial<State> = {}): State => ({ v: 1, lang: 'ar', city: 'riyadh', ready: true, trees: {}, days: {}, deeds: [], ...x })
@@ -123,5 +125,35 @@ describe('adhkar titles', () => {
       expect(u.ar.startsWith(t), d.id).toBe(true)
       expect(t === u.ar || u.ar[t.length] === '،', d.id).toBe(true)
     }
+  })
+})
+
+describe('duas', () => {
+  it('have unique ids, a source, a grade outside Bukhari and Muslim, and both languages', () => {
+    const ids = [...DUAS, ...MANNERS].map((d) => d.id); expect(new Set(ids).size).toBe(ids.length)
+    for (const d of [...HADITH_DUAS, ...MANNERS]) {
+      for (const x of [d.ref, ...(d.grade ? [d.grade] : []), ...('cue' in d && d.cue ? [d.cue] : []), ...('reward' in d && d.reward ? [d.reward] : [])]) expect(x.ar && x.en, d.id).toBeTruthy()
+      expect(d.ar && d.en, d.id).toBeTruthy(); expect(d.src, d.id).toHaveLength(2)
+      if (![1681, 735, 711].includes(d.src[0])) expect(d.grade?.ar, d.id).toBeTruthy()
+      expect(d.ar, d.id).not.toMatch(/[()\[\]⦗⦘¬_*«»!?\u2014]/)
+    }
+  })
+  it('Quranic duas name their surah, speaker and tafsir, and every section has content', () => {
+    for (const d of QURAN_DUAS) { expect(d.ayat.map((a) => a.n)).toEqual(Array.from({ length: d.to - d.from + 1 }, (_, i) => d.from + i)); expect(d.who.ar && d.who.en && d.en && d.tafsir.length, d.id).toBeTruthy(); expect(d.en).not.toMatch(/\[\d+\]/) }
+    for (const s of SECTIONS) expect(duasIn(s).length, s).toBeGreaterThan(0)
+    expect(DUAS.every((d) => (SECTIONS as string[]).includes(d.sec))).toBe(true)
+  })
+  it('never repeat a dhikr: those are linked', () => {
+    const said = new Set(DHIKR.flatMap((d) => d.units.map((u) => u.ar && letters(u.ar))))
+    for (const d of HADITH_DUAS) expect(said.has(letters(d.ar)), d.id).toBe(false)
+    for (const s of SECTIONS) for (const d of linked(s)) expect(d, s).toBeTruthy()
+  })
+  it('titles are a true beginning of the text', () => {
+    for (const d of DUAS) { const t = titleOf(d).replace(/ …$/, ''); expect((isQuran(d) ? d.ayat[0].text : d.ar).startsWith(t), d.id).toBe(true) }
+  })
+  it('leaves out the duas whose notes dispute them', () => expect(JSON.stringify(HADITH_DUAS)).not.toMatch(/نَاصِيَتِي|حِسَابًا يَسِيرًا|ارْزُقْنِي حُبَّكَ/))
+  it('search finds duas by need, word and speaker', () => {
+    const f = (q: string) => findDuas(q, (s) => [tr('ar')(`d_${s}` as never), tr('en')(`d_${s}` as never)]).map((d) => d.id)
+    expect(f('parents')).toContain('q-rabbayani'); expect(f('علما')).toContain('q-ilma'); expect(f('musa')).toContain('q-sadri'); expect(f('الرزق')).toContain('wassi'); expect(f('والدي')).not.toContain('ghalaba'); expect(f('')).toEqual([]); expect(f('zzzz')).toEqual([])
   })
 })

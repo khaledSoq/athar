@@ -2,6 +2,7 @@
 // against two independent services. Run: npm run content
 // Nothing here is typed by hand: a mismatch stops the script.
 import { writeFile } from 'node:fs/promises'
+import { DUAS } from './quran-duas.mjs'
 
 const QE = 'https://quranenc.com/api/v1'
 const EDITIONS = { ar: 'arabic_moyassar', en: 'english_saheeh' }
@@ -13,7 +14,7 @@ const PASSAGES = [
 ]
 // Ayat used in the adhkar and on the return screen, not for memorizing.
 const EXTRA = [['kursi', 2, 255, 255], ['baqarah-end', 2, 285, 286], ['return', 39, 53, 53]]
-const USED = [...PASSAGES, ...EXTRA]
+const USED = [...PASSAGES, ...EXTRA, ...DUAS.map(([id, , s, a, b]) => [id, s, a, b])]
 const used = (s, n) => USED.some(([, x, a, b]) => x === s && n >= a && n <= b)
 
 const get = async (url) => {
@@ -60,6 +61,7 @@ const edition = (key) => {
 }
 
 const names = { ar: await get(`${QE}/translations/sowar_names?iso_code=ar`), en: await get(`${QE}/translations/sowar_names?iso_code=en`) }
+names.ar[14] = 'إبراهيم' // the service prints it without the hamza
 const surahs = [...new Set(USED.map((p) => p[1]))]
 const data = {}
 for (const s of surahs) {
@@ -88,11 +90,30 @@ for (const s of surahs) {
 }
 const basmala = (await get(`${QE}/translation/aya/${EDITIONS.en}/1/1`)).result.arabic_text
 const build = ([id, s, a, b]) => ({ id, surah: s, from: a, to: b, name: { ar: names.ar[s], en: names.en[s] }, ayat: data[s].slice(a - 1, b) })
+
+/** Cuts a dua out of its ayat, on whole words. The words themselves are never changed. */
+function cut([id, sec, s, a, b, [from, to], [enFrom, enTo], whoAr, whoEn]) {
+  const ayat = data[s].slice(a - 1, b), key = (x) => skeleton(x), at = (ws, q, end) => {
+    const need = q.split(' ').map(key)
+    for (let i = 0; i <= ws.length - need.length; i++) if (need.every((w, j) => key(ws[i + j]) === w)) return end ? i + need.length : i
+    throw new Error(`${id}: "${q}" not found in ${ws.map(key).join(' ')}`)
+  }
+  const parts = ayat.map((x, i) => {
+    const ws = x.text.replace(/^\u06de\s*/, '').split(' ')
+    const i0 = i === 0 && from ? at(ws, from) : 0, rest = ws.slice(i0), i1 = i === ayat.length - 1 && to ? at(rest, to, true) : rest.length
+    return { n: x.n, text: rest.slice(0, i1).join(' '), whole: i1 === rest.length }
+  })
+  let en = ayat.map((x) => x.en.text).join(' ').replace(/\[\d+\]/g, '')
+  if (enFrom) { const i = en.indexOf(enFrom); if (i < 0) throw new Error(`${id}: ${enFrom}`); en = en.slice(i) }
+  if (enTo) { const i = en.indexOf(enTo); if (i < 0) throw new Error(`${id}: ${enTo}`); en = en.slice(0, i + enTo.length) }
+  return { id, sec, surah: s, from: a, to: b, name: { ar: names.ar[s], en: names.en[s] }, ayat: parts, en: en.replace(/["\u201c\u201d]/g, '').trim(), tafsir: [...new Set(ayat.map((x) => x.ar.text))], who: { ar: whoAr, en: whoEn } }
+}
 const out = {
   basmala,
   editions: { ar: edition(EDITIONS.ar), en: edition(EDITIONS.en) },
   passages: PASSAGES.map(build),
   extra: EXTRA.map(build),
+  duas: DUAS.map(cut),
 }
 await writeFile(new URL('../src/content/quran.json', import.meta.url), JSON.stringify(out, null, 1) + '\n')
 console.log(JSON.stringify(out.editions))

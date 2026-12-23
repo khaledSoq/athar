@@ -72,7 +72,7 @@ function Door({ title, text, reward, src, did, go }: { title: string; text?: str
   const { t } = useApp()
   return <button class={`row door${did ? ' did' : ''}`} onClick={go}><span><b>{title}</b>{text && <i lang="ar" dir="rtl">{text}</i>}{reward && <q>{reward}</q>}<small>{src}</small></span>{did ? <em>{t('saidIt')}</em> : <Chevron />}</button>
 }
-const Chevron = () => <svg viewBox="0 0 24 24" class="chev" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+export const Chevron = () => <svg viewBox="0 0 24 24" class="chev" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
 
 export function Garden() {
   const { s, t, lang, now, open } = useApp()
@@ -115,7 +115,7 @@ function Entry({ d }: { d: Dhikr }) {
   )
 }
 const label = (d: Dhikr) => { const u = d.units[0]; return !u ? null : u.quran ? (d.units.length > 1 ? 'الإخلاص والفلق والناس' : u.quran === 'kursi' ? 'آية الكرسي' : u.quran === 'baqarah-end' ? 'آخر آيتين من سورة البقرة' : 'سورة الإخلاص') : opening(u.ar!) }
-const List = ({ of }: { of: Dhikr[] }) => {
+export const List = ({ of }: { of: Dhikr[] }) => {
   const { lang } = useApp()
   return <>{of.map((d) => <details key={d.id} class="dh"><summary><span>{label(d) && <b lang="ar" dir="rtl">{label(d)}</b>}<small class={label(d) ? '' : 'big'}>{d.cue[lang]}</small></span><Chevron /></summary><Entry d={d} /></details>)}</>
 }

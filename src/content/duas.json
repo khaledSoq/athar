@@ -1,0 +1,1059 @@
+{
+ "duas": [
+  {
+   "id": "khatiati",
+   "sec": "forgive",
+   "ar": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي. اللَّهُمَّ اغْفِرْ لِي هَزْلِي وَجِدِّي وَخَطَايَايَ وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي",
+   "en": "O Allah, forgive me my mistake, my ignorance, my going too far in my affairs, and what You know better than I do. O Allah, forgive what I did in joking and in earnest, by mistake and on purpose, for all of that is in me",
+   "ref": {
+    "ar": "صحيح البخاري ٦٣٩٩",
+    "en": "Sahih al-Bukhari 6399"
+   },
+   "src": [
+    735,
+    9685
+   ]
+  },
+  {
+   "id": "tub",
+   "sec": "forgive",
+   "ar": "رَبِّ اغْفِرْ لِي، وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
+   "en": "My Lord, forgive me and accept my repentance. You are the Accepter of repentance, the Merciful",
+   "ref": {
+    "ar": "سنن أبي داود ١٥١٦",
+    "en": "Sunan Abi Dawud 1516"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "reward": {
+    "ar": "إِنْ كُنَّا لَنَعُدُّ لِرَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْمَجْلِسِ الْوَاحِدِ مِائَةَ مَرَّةٍ",
+    "en": "Ibn Umar said: we used to count the Messenger of Allah ﷺ saying it a hundred times in one sitting"
+   },
+   "src": [
+    1726,
+    2034
+   ]
+  },
+  {
+   "id": "tahhirni",
+   "sec": "forgive",
+   "ar": "اللَّهُمَّ طَهِّرْنِي بِالثَّلْجِ وَالْبَرَدِ وَالْمَاءِ الْبَارِدِ، اللَّهُمَّ طَهِّرْنِي مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الْوَسَخِ",
+   "en": "O Allah, purify me with snow, hail and cold water. O Allah, purify me from sins and mistakes, as a white garment is cleansed of dirt",
+   "ref": {
+    "ar": "صحيح مسلم ٤٧٦",
+    "en": "Sahih Muslim 476"
+   },
+   "src": [
+    711,
+    1273
+   ]
+  },
+  {
+   "id": "ahad",
+   "sec": "forgive",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ يَا اَللَّهُ الْأَحَدُ الصَّمَدُ، الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ، أَنْ تَغْفِرَ لِي ذُنُوبِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+   "en": "O Allah, I ask You, O Allah, the One, the Eternal Refuge, who has no child and was not born, and to whom no one is equal, to forgive me my sins. You are the Forgiving, the Merciful",
+   "ref": {
+    "ar": "سنن أبي داود ٩٨٥",
+    "en": "Sunan Abi Dawud 985"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "reward": {
+    "ar": "قَدْ غُفِرَ لَهُ",
+    "en": "The Prophet ﷺ heard a man say it in prayer and said: he has been forgiven"
+   },
+   "src": [
+    1726,
+    1320
+   ]
+  },
+  {
+   "id": "saddidni",
+   "sec": "guide",
+   "ar": "اللَّهُمَّ اهْدِنِي، وَسَدِّدْنِي",
+   "en": "O Allah, guide me and keep me on target",
+   "ref": {
+    "ar": "صحيح مسلم ٢٧٢٥",
+    "en": "Sahih Muslim 2725"
+   },
+   "src": [
+    711,
+    8272
+   ]
+  },
+  {
+   "id": "musarrif",
+   "sec": "guide",
+   "ar": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ",
+   "en": "O Allah, Turner of hearts, turn our hearts to obeying You",
+   "ref": {
+    "ar": "صحيح مسلم ٢٦٥٤",
+    "en": "Sahih Muslim 2654"
+   },
+   "src": [
+    711,
+    8076
+   ]
+  },
+  {
+   "id": "ikhtulif",
+   "sec": "guide",
+   "ar": "اللَّهُمَّ رَبَّ جَبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ. اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
+   "en": "O Allah, Lord of Jibril, Mikail and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants in what they differed about. Guide me, by Your permission, to the truth in what people differ about. You guide whom You will to a straight path",
+   "ref": {
+    "ar": "صحيح مسلم ٧٧٠",
+    "en": "Sahih Muslim 770"
+   },
+   "cue": {
+    "ar": "كان النبي ﷺ يفتتح به صلاة الليل",
+    "en": "The Prophet ﷺ opened his night prayer with it"
+   },
+   "src": [
+    711,
+    2119
+   ]
+  },
+  {
+   "id": "aslamtu-laka",
+   "sec": "guide",
+   "ar": "اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ اللَّهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ لَا إِلَهَ إِلَّا أَنْتَ أَنْ تُضِلَّنِي، أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ، وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ",
+   "en": "O Allah, to You I submit, in You I believe, on You I rely, to You I turn and by You I argue. O Allah, I seek refuge in Your might, there is no god but You, from being left to go astray. You are the Living who does not die, while jinn and people die",
+   "ref": {
+    "ar": "صحيح مسلم ٢٧١٧",
+    "en": "Sahih Muslim 2717"
+   },
+   "src": [
+    711,
+    8260
+   ]
+  },
+  {
+   "id": "sharr-nafsi",
+   "sec": "guide",
+   "ar": "اللهُمَّ قِنِي شَرَّ نَفْسِي، وَاعْزِمْ لِي عَلَى أَرْشَدِ أَمْرِي",
+   "en": "O Allah, protect me from the evil of my own self and make me firm on the wisest course in my affairs",
+   "ref": {
+    "ar": "مسند أحمد ١٩٩٩٢",
+    "en": "Musnad Ahmad 19992"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    25794,
+    16501
+   ]
+  },
+  {
+   "id": "shirk",
+   "sec": "guide",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ وَأَسْتَغْفِرُكَ لما لا أعلم",
+   "en": "O Allah, I seek refuge in You from associating anything with You knowingly, and I ask Your forgiveness for what I do not know",
+   "ref": {
+    "ar": "الأدب المفرد للبخاري ٧١٦",
+    "en": "Al-Adab al-Mufrad (al-Bukhari) 716"
+   },
+   "grade": {
+    "ar": "صحيح، بحكم الألباني في الطبعة",
+    "en": "Sahih, graded by al-Albani in this edition"
+   },
+   "src": [
+    9647,
+    371
+   ]
+  },
+  {
+   "id": "habbib",
+   "sec": "guide",
+   "ar": "اللهُمَّ حَبب إِلينَا الإيمَانَ وزَينْهُ فِي قُلوبِنا، وكَرِّه إِلينا الكُفرَ والفُسوقَ والعِصيان، واجعَلنَا مِن الرَّاشِدين، اللهُمَّ تَوفَنَا مُسلِمينَ وأَحيِنَا مُسلِمينَ وأَلحِقنَا بِالصَالِحينَ غَير خَزايا وَلَا مَفتُونِين",
+   "en": "O Allah, make faith dear to us and beautiful in our hearts, and make disbelief, wrongdoing and disobedience hateful to us, and make us of those who are rightly guided. O Allah, let us die as Muslims, live as Muslims, and join the righteous, not disgraced and not led astray",
+   "ref": {
+    "ar": "الأدب المفرد للبخاري ٦٩٩",
+    "en": "Al-Adab al-Mufrad (al-Bukhari) 699"
+   },
+   "grade": {
+    "ar": "صحيح، بحكم الألباني في الطبعة",
+    "en": "Sahih, graded by al-Albani in this edition"
+   },
+   "src": [
+    9647,
+    361
+   ]
+  },
+  {
+   "id": "infani",
+   "sec": "study",
+   "ar": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي، وَعَلِّمْنِي مَا يَنْفَعُنِي، وَزِدْنِي عِلْمًا",
+   "en": "O Allah, let me benefit from what You taught me, teach me what will benefit me, and increase me in knowledge",
+   "ref": {
+    "ar": "سنن الترمذي ٣٥٩٩",
+    "en": "Sunan al-Tirmidhi 3599"
+   },
+   "grade": {
+    "ar": "صحيح دون زيادة الحمد في آخره، بحسب حاشية الطبعة",
+    "en": "Sahih without the added praise at its end, by the edition's note"
+   },
+   "src": [
+    1435,
+    5940
+   ]
+  },
+  {
+   "id": "arba",
+   "sec": "study",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْأَرْبَعِ، مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دُعَاءٍ لَا يُسْمَعُ",
+   "en": "O Allah, I seek refuge in You from four things: knowledge that does not benefit, a heart that is not humble, a self that is never satisfied and a du‘a that is not heard",
+   "ref": {
+    "ar": "سنن أبي داود ١٥٤٨",
+    "en": "Sunan Abi Dawud 1548"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    2072
+   ]
+  },
+  {
+   "id": "faqqih",
+   "sec": "study",
+   "ar": "اللَّهُمَّ فَقِّهْهُ فِي الدِّينِ",
+   "en": "O Allah, give him understanding of the religion",
+   "ref": {
+    "ar": "صحيح البخاري ١٤٣",
+    "en": "Sahih al-Bukhari 143"
+   },
+   "cue": {
+    "ar": "تدعو به لغيرك. دعا به النبي ﷺ لابن عباس",
+    "en": "For someone else. The Prophet ﷺ said it for Ibn Abbas"
+   },
+   "src": [
+    735,
+    264
+   ]
+  },
+  {
+   "id": "akthir",
+   "sec": "family",
+   "ar": "اللَّهُمَّ أَكْثِرْ مَالَهُ، وَوَلَدَهُ، وَبَارِكْ لَهُ فِيمَا أَعْطَيْتَهُ",
+   "en": "O Allah, give him much wealth and many children, and bless what You have given him",
+   "ref": {
+    "ar": "صحيح البخاري ٦٣٣٤",
+    "en": "Sahih al-Bukhari 6334"
+   },
+   "cue": {
+    "ar": "تدعو به لغيرك. دعا به النبي ﷺ لأنس",
+    "en": "For someone else. The Prophet ﷺ said it for Anas"
+   },
+   "src": [
+    735,
+    9582
+   ]
+  },
+  {
+   "id": "thabbithu",
+   "sec": "family",
+   "ar": "اللَّهُمَّ ثَبِّتْهُ، وَاجْعَلْهُ هَادِيًا مَهْدِيًّا",
+   "en": "O Allah, make him firm, and make him a guide who is rightly guided",
+   "ref": {
+    "ar": "صحيح البخاري ٣٠٢٠",
+    "en": "Sahih al-Bukhari 3020"
+   },
+   "cue": {
+    "ar": "تدعو به لغيرك. دعا به النبي ﷺ لجرير",
+    "en": "For someone else. The Prophet ﷺ said it for Jarir"
+   },
+   "src": [
+    735,
+    4850
+   ]
+  },
+  {
+   "id": "allif",
+   "sec": "family",
+   "ar": "اللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا، وَأَصْلِحْ ذَاتَ بَيْنِنَا، وَاهْدِنَا سُبُلَ السَّلَامِ، وَنَجِّنَا مِنَ الظُّلُمَاتِ إِلَى النُّورِ، وَجَنِّبْنَا الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ، وَبَارِكْ لَنَا فِي أَسْمَاعِنَا وَأَبْصَارِنَا وَقُلُوبِنَا وَأَزْوَاجِنَا وَذُرِّيَّاتِنَا، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ، وَاجْعَلْنَا شَاكِرِينَ لِنِعْمَتِكَ، مُثْنِينَ بِهَا، قَابِلِيهَا وَأَتِمَّهَا عَلَيْنَا",
+   "en": "O Allah, bring our hearts together, mend what is between us, guide us to the paths of peace, bring us out of darkness into light and keep us from shameful acts, open and hidden. Bless us in our hearing, our sight, our hearts, our spouses and our children, and accept our repentance. You are the Accepter of repentance, the Merciful. Make us thankful for Your blessing, praising You for it and accepting it, and complete it for us",
+   "ref": {
+    "ar": "سنن أبي داود ٩٦٩",
+    "en": "Sunan Abi Dawud 969"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    1302
+   ]
+  },
+  {
+   "id": "mayyit",
+   "sec": "family",
+   "ar": "اللَّهُمَّ اغْفِرْ لَهُ، وَارْحَمْهُ، وَعَافِهِ، وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ",
+   "en": "O Allah, forgive him, have mercy on him, give him wellbeing and pardon him. Honour his arrival, make his entrance wide, wash him with water, snow and hail, and cleanse him of sins as You cleanse a white garment of dirt. Give him a home better than his home, a family better than his family and a spouse better than his spouse. Let him enter Paradise and protect him from the punishment of the grave",
+   "ref": {
+    "ar": "صحيح مسلم ٩٦٣",
+    "en": "Sahih Muslim 963"
+   },
+   "cue": {
+    "ar": "للميت. دعا به النبي ﷺ في صلاة الجنازة",
+    "en": "For someone who has died. The Prophet ﷺ said it in the funeral prayer"
+   },
+   "src": [
+    711,
+    2634
+   ]
+  },
+  {
+   "id": "zawal",
+   "sec": "protect",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+   "en": "O Allah, I seek refuge in You from losing Your blessing, from the wellbeing You gave me changing, from Your sudden punishment and from all Your anger",
+   "ref": {
+    "ar": "صحيح مسلم ٢٧٣٩",
+    "en": "Sahih Muslim 2739"
+   },
+   "src": [
+    711,
+    8313
+   ]
+  },
+  {
+   "id": "jahd",
+   "sec": "protect",
+   "ar": "أَعُوذُ بِاللَّهِ مِنْ جَهْدِ الْبَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ",
+   "en": "I seek refuge in Allah from exhausting trials, from falling into misery, from a bad decree and from the gloating of enemies",
+   "ref": {
+    "ar": "صحيح البخاري ٦٦١٦",
+    "en": "Sahih al-Bukhari 6616"
+   },
+   "cue": {
+    "ar": "قال النبي ﷺ: تعوذوا بالله من هذه الأربع",
+    "en": "The Prophet ﷺ said: seek refuge in Allah from these four"
+   },
+   "src": [
+    735,
+    9968
+   ]
+  },
+  {
+   "id": "asqam",
+   "sec": "protect",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ البَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ",
+   "en": "O Allah, I seek refuge in You from vitiligo, insanity, leprosy and bad diseases",
+   "ref": {
+    "ar": "سنن أبي داود ١٥٥٤",
+    "en": "Sunan Abi Dawud 1554"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    2078
+   ]
+  },
+  {
+   "id": "amiltu",
+   "sec": "protect",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ، وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
+   "en": "O Allah, I seek refuge in You from the evil of what I have done and from the evil of what I have not done",
+   "ref": {
+    "ar": "صحيح مسلم ٢٧١٦",
+    "en": "Sahih Muslim 2716"
+   },
+   "src": [
+    711,
+    8256
+   ]
+  },
+  {
+   "id": "hadm",
+   "sec": "protect",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الهَدْمِ، وَأَعُوذُ بِكَ مِنَ التَّرَدِّي، وَأَعُوذُ بِكَ مِنَ الْغَرَقِ، وَالْحَرَقِ، وَالْهَرَمِ، وَأَعُوذُ بِكَ أَنْ يَتَخَبَّطَنِي الشَّيْطَانُ عِنْدَ الْمَوْتِ، وَأَعُوذُ بِكَ أَنْ أَمُوتَ فِي سَبِيلِكَ مُدْبِرًا، وَأَعُوذُ بِكَ أَنْ أَمُوتَ لَدِيغًا",
+   "en": "O Allah, I seek refuge in You from being crushed and from falling, from drowning, burning and decrepit old age. I seek refuge in You from Shaytan confusing me at death, from dying while fleeing in Your cause, and from dying of a poisonous sting",
+   "ref": {
+    "ar": "سنن أبي داود ١٥٥٢",
+    "en": "Sunan Abi Dawud 1552"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    2076
+   ]
+  },
+  {
+   "id": "ajz",
+   "sec": "protect",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْهَرَمِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ",
+   "en": "O Allah, I seek refuge in You from weakness and laziness, from cowardice and decrepit old age. I seek refuge in You from the trials of life and death, and I seek refuge in You from the punishment of the grave",
+   "ref": {
+    "ar": "صحيح البخاري ٢٨٢٣",
+    "en": "Sahih al-Bukhari 2823"
+   },
+   "src": [
+    735,
+    4535
+   ]
+  },
+  {
+   "id": "fitan",
+   "sec": "protect",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ، وَفِتْنَةِ الْقَبْرِ وَعَذَابِ الْقَبْرِ، وَشَرِّ فِتْنَةِ الْغِنَى وَشَرِّ فِتْنَةِ الْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، اللَّهُمَّ اغْسِلْ قَلْبِي بِمَاءِ الثَّلْجِ وَالْبَرَدِ، وَنَقِّ قَلْبِي مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَبَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ، كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكَسَلِ، وَالْمَأْثَمِ وَالْمَغْرَمِ",
+   "en": "O Allah, I seek refuge in You from the trial and punishment of the Fire, from the trial and punishment of the grave, and from the evil of the trial of wealth and of poverty. O Allah, I seek refuge in You from the evil of the trial of the False Messiah. O Allah, wash my heart with snow and hail water, cleanse my heart of sins as You cleanse a white garment of dirt, and put distance between me and my sins as You put distance between east and west. O Allah, I seek refuge in You from laziness, sin and debt",
+   "ref": {
+    "ar": "صحيح البخاري ٦٣٧٧",
+    "en": "Sahih al-Bukhari 6377"
+   },
+   "src": [
+    735,
+    9650
+   ]
+  },
+  {
+   "id": "ghalaba",
+   "sec": "provision",
+   "ar": "اللَّهُمَّ إنِّي أَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ، وَغَلَبَةِ العَدُوِّ، وشَمَاتَةِ الأَعْدَاء",
+   "en": "O Allah, I seek refuge in You from being overcome by debt, from being overcome by an enemy and from the gloating of enemies",
+   "ref": {
+    "ar": "سنن النسائي ٥٤٧٥",
+    "en": "Sunan al-Nasa’i 5475"
+   },
+   "grade": {
+    "ar": "صحيح، بحكم الألباني في صحيح سنن النسائي",
+    "en": "Sahih, graded by al-Albani in Sahih Sunan al-Nasa’i"
+   },
+   "src": [
+    1147,
+    1121
+   ]
+  },
+  {
+   "id": "munkarat",
+   "sec": "character",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الأَخْلَاقِ، وَالأَعْمَالِ وَالأَهْوَاءِ",
+   "en": "O Allah, I seek refuge in You from bad character, bad deeds and bad desires",
+   "ref": {
+    "ar": "سنن الترمذي ٣٥٩١",
+    "en": "Sunan al-Tirmidhi 3591"
+   },
+   "grade": {
+    "ar": "قال الترمذي: حسن غريب",
+    "en": "Al-Tirmidhi: hasan gharib"
+   },
+   "src": [
+    1435,
+    5929
+   ]
+  },
+  {
+   "id": "khuluqi",
+   "sec": "character",
+   "ar": "اللهُمَّ أَحْسَنْتَ خَلْقِي، فَأَحْسِنْ خُلُقِي",
+   "en": "O Allah, You made my form beautiful, so make my character beautiful",
+   "ref": {
+    "ar": "مسند أحمد ٣٨٢٣",
+    "en": "Musnad Ahmad 3823"
+   },
+   "grade": {
+    "ar": "إسناده حسن، بحسب حاشية الطبعة",
+    "en": "Its chain is hasan, by the edition's note"
+   },
+   "src": [
+    25794,
+    2858
+   ]
+  },
+  {
+   "id": "sami",
+   "sec": "character",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ سَمْعِي، وَمِنْ شَرِّ بَصَرِي، وَمِنْ شَرِّ لِسَانِي، وَمِنْ شَرِّ قَلْبِي، وَمِنْ شَرِّ مَنِيِّي",
+   "en": "O Allah, I seek refuge in You from the evil of my hearing, my sight, my tongue, my heart and my desire",
+   "ref": {
+    "ar": "سنن أبي داود ١٥٥١",
+    "en": "Sunan Abi Dawud 1551"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    2075
+   ]
+  },
+  {
+   "id": "ju",
+   "sec": "provision",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْجُوعِ، فَإِنَّهُ بِئْسَ الضَّجِيعُ، وَأَعُوذُ بِكَ مِنَ الْخِيَانَةِ، فَإِنَّهَا بِئْسَتِ الْبِطَانَةُ",
+   "en": "O Allah, I seek refuge in You from hunger, for it is a terrible companion in bed, and I seek refuge in You from betrayal, for it is a terrible thing to hide inside",
+   "ref": {
+    "ar": "سنن أبي داود ١٥٤٧",
+    "en": "Sunan Abi Dawud 1547"
+   },
+   "grade": {
+    "ar": "حسن، بحسب حاشية الطبعة",
+    "en": "Hasan, by the edition's note"
+   },
+   "src": [
+    1726,
+    2071
+   ]
+  },
+  {
+   "id": "faqr",
+   "sec": "provision",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ، وَالْقِلَّةِ، وَالذِّلَّةِ، وَأَعُوذُ بِكَ مِنْ أَنْ أَظْلِمَ، أَوْ أُظْلَمَ",
+   "en": "O Allah, I seek refuge in You from poverty, scarcity and humiliation, and I seek refuge in You from wronging or being wronged",
+   "ref": {
+    "ar": "سنن أبي داود ١٥٤٤",
+    "en": "Sunan Abi Dawud 1544"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    2068
+   ]
+  },
+  {
+   "id": "wassi",
+   "sec": "provision",
+   "ar": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي، وَوَسِّعْ لِي فِي دَارِي، وَبَارِكْ لِي فِيمَا رَزَقْتَنِي",
+   "en": "O Allah, forgive me my sin, make my home spacious for me and bless what You have provided for me",
+   "ref": {
+    "ar": "سنن الترمذي ٣٥٠٠",
+    "en": "Sunan al-Tirmidhi 3500"
+   },
+   "grade": {
+    "ar": "الدعاء حسن وإن ضعف سياق الحديث، بحسب حاشية الطبعة",
+    "en": "The du‘a is hasan although the full report is weak, by the edition's note"
+   },
+   "src": [
+    1435,
+    5772
+   ]
+  },
+  {
+   "id": "jannah",
+   "sec": "hereafter",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ، وَأَعُوذُ بِكَ مِنَ النَّارِ",
+   "en": "O Allah, I ask You for Paradise and seek refuge in You from the Fire",
+   "ref": {
+    "ar": "سنن أبي داود ٧٩٢",
+    "en": "Sunan Abi Dawud 792"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    1068
+   ]
+  },
+  {
+   "id": "harr",
+   "sec": "hereafter",
+   "ar": "اللَّهُمَّ رَبَّ جبْرَائيلَ وَميكَائيلَ، وَرَبَّ إسْرافيلَ، أعُوذُ بكَ مِنْ حَرِّ النَّارِ، وَمِنْ عَذَابِ القَبْرِ",
+   "en": "O Allah, Lord of Jibril and Mikail, and Lord of Israfil, I seek refuge in You from the heat of the Fire and from the punishment of the grave",
+   "ref": {
+    "ar": "سنن النسائي ٥٥١٩",
+    "en": "Sunan al-Nasa’i 5519"
+   },
+   "grade": {
+    "ar": "صحيح، بحكم الألباني في صحيح سنن النسائي",
+    "en": "Sahih, graded by al-Albani in Sahih Sunan al-Nasa’i"
+   },
+   "src": [
+    1147,
+    1129
+   ]
+  },
+  {
+   "id": "khayr-kullih",
+   "sec": "all",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ عَبْدُكَ وَنَبِيُّكَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا",
+   "en": "O Allah, I ask You for all good, soon and later, what I know of it and what I do not. I seek refuge in You from all evil, soon and later, what I know of it and what I do not. O Allah, I ask You for the good that Your servant and Prophet asked You for, and I seek refuge in You from the evil that Your servant and Prophet sought refuge from. O Allah, I ask You for Paradise and the words and deeds that bring one near it, and I seek refuge in You from the Fire and the words and deeds that bring one near it. I ask You to make every decree You decree for me good",
+   "ref": {
+    "ar": "سنن ابن ماجه ٣٨٤٦",
+    "en": "Sunan Ibn Majah 3846"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "cue": {
+    "ar": "علّمه النبي ﷺ عائشة",
+    "en": "The Prophet ﷺ taught it to Aishah"
+   },
+   "src": [
+    1194,
+    802
+   ]
+  },
+  {
+   "id": "ismah",
+   "sec": "all",
+   "ar": "اللَّهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+   "en": "O Allah, set right my religion, which protects all my affairs. Set right my worldly life, in which I live. Set right my Hereafter, to which I return. Make life an increase for me in every good, and make death a rest for me from every evil",
+   "ref": {
+    "ar": "صحيح مسلم ٢٧٢٠",
+    "en": "Sahih Muslim 2720"
+   },
+   "src": [
+    711,
+    8264
+   ]
+  },
+  {
+   "id": "iqsim",
+   "sec": "all",
+   "ar": "اللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا يَحُولُ بَيْنَنَا وَبَيْنَ مَعَاصِيكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ اليَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مُصِيبَاتِ الدُّنْيَا، وَمَتِّعْنَا بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّتِنَا مَا أَحْيَيْتَنَا، وَاجْعَلْهُ الوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَلَا تَجْعَلْ مُصِيبَتَنَا فِي دِينِنَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا وَلَا مَبْلَغَ عِلْمِنَا، وَلَا تُسَلِّطْ عَلَيْنَا مَنْ لَا يَرْحَمُنَا",
+   "en": "O Allah, give us enough fear of You to stand between us and disobeying You, enough obedience to bring us to Your Paradise, and enough certainty to make the troubles of this world light for us. Let us enjoy our hearing, our sight and our strength as long as You keep us alive, and let them stay with us to the end. Let our claim be against those who wronged us, and help us against those who are hostile to us. Do not let our trouble be in our religion, do not make this world our greatest concern or the limit of our knowledge, and do not give power over us to those who will not have mercy on us",
+   "ref": {
+    "ar": "سنن الترمذي ٣٥٠٢",
+    "en": "Sunan al-Tirmidhi 3502"
+   },
+   "grade": {
+    "ar": "قال الترمذي: حسن غريب",
+    "en": "Al-Tirmidhi: hasan gharib"
+   },
+   "cue": {
+    "ar": "قلّما قام النبي ﷺ من مجلس حتى يدعو به لأصحابه",
+    "en": "The Prophet ﷺ rarely left a gathering without saying it for his Companions"
+   },
+   "src": [
+    1435,
+    5776
+   ]
+  },
+  {
+   "id": "ainni-wala",
+   "sec": "all",
+   "ar": "رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلَا تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلَا تَمْكُرْ عَلَيَّ، وَاهْدِنِي وَيَسِّرِ الهُدَى لِي، وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ، رَبِّ اجْعَلْنِي لَكَ شَكَّارًا، لَكَ ذَكَّارًا، لَكَ رَهَّابًا، لَكَ مِطْوَاعًا، لَكَ مُخْبِتًا، إِلَيْكَ أَوَّاهًا مُنِيبًا، رَبِّ تَقَبَّلْ تَوْبَتِي، وَاغْسِلْ حَوْبَتِي، وَأَجِبْ دَعْوَتِي، وَثَبِّتْ حُجَّتِي، وَسَدِّدْ لِسَانِي، وَاهْدِ قَلْبِي، وَاسْلُلْ سَخِيمَةَ صَدْرِي",
+   "en": "My Lord, help me and do not help others against me. Support me and do not support others against me. Plan for me and do not plan against me. Guide me and make guidance easy for me, and support me against those who wrong me. My Lord, make me full of thanks to You, full of remembrance of You, full of awe of You, obedient to You, humble before You, tender-hearted and always turning back to You. My Lord, accept my repentance, wash away my sin, answer my call, make my proof firm, make my tongue right, guide my heart and take the bitterness out of my chest",
+   "ref": {
+    "ar": "سنن الترمذي ٣٥٥١",
+    "en": "Sunan al-Tirmidhi 3551"
+   },
+   "grade": {
+    "ar": "قال الترمذي: حسن صحيح",
+    "en": "Al-Tirmidhi: hasan sahih"
+   },
+   "src": [
+    1435,
+    5863
+   ]
+  },
+  {
+   "id": "ghayb",
+   "sec": "all",
+   "ar": "اللَّهُمَّ بِعِلْمِكَ الْغَيْبَ، وَقُدْرَتِكَ عَلَى الْخَلْقِ أَحْيِنِي مَا عَلِمْتَ الْحَيَاةَ خَيْرًا لِي، وَتَوَفَّنِي إِذَا عَلِمْتَ الْوَفَاةَ خَيْرًا لِي، اللَّهُمَّ وَأَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ، وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ، وَأَسْأَلُكَ الْقَصْدَ فِي الْفَقْرِ وَالْغِنَى، وَأَسْأَلُكَ نَعِيمًا لَا يَنْفَدُ، وَأَسْأَلُكَ قُرَّةَ عَيْنٍ لَا تَنْقَطِعُ، وَأَسْأَلُكَ الرِّضَاءَ بَعْدَ الْقَضَاءِ، وَأَسْأَلُكَ بَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ، وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ، وَالشَّوْقَ إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ، وَلَا فِتْنَةٍ مُضِلَّةٍ، اللَّهُمَّ زَيِّنَّا بِزِينَةِ الْإِيمَانِ، وَاجْعَلْنَا هُدَاةً مُهْتَدِينَ",
+   "en": "O Allah, by Your knowledge of the unseen and Your power over creation, keep me alive as long as You know life is good for me, and take me when You know death is good for me. O Allah, I ask You for fear of You in private and in public. I ask You for the word of truth in contentment and in anger. I ask You for balance in poverty and in wealth. I ask You for delight that does not end and joy that is not cut off. I ask You for contentment after the decree, for a cool life after death, and for the joy of looking at Your Face and longing to meet You, without harm that hurts or trial that leads astray. O Allah, adorn us with the beauty of faith and make us guides who are rightly guided",
+   "ref": {
+    "ar": "سنن النسائي ١٣٠٥",
+    "en": "Sunan al-Nasa’i 1305"
+   },
+   "grade": {
+    "ar": "صحيح، بحكم الألباني في صحيح سنن النسائي",
+    "en": "Sahih, graded by al-Albani in Sahih Sunan al-Nasa’i"
+   },
+   "src": [
+    829,
+    2101
+   ]
+  },
+  {
+   "id": "khayrat",
+   "sec": "all",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الخَيْرَاتِ، وَتَرْكَ المُنْكَرَاتِ، وَحُبَّ المَسَاكِينِ، وَأَنْ تَغْفِرَ لِي وَتَرْحَمَنِي، وَإِذَا أَرَدْتَ فِتْنَةً فِي قَوْمٍ فَتَوَفَّنِي غَيْرَ مَفْتُونٍ، وَأَسْأَلُكَ حُبَّكَ وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ يُقَرِّبُ إِلَى حُبِّكَ",
+   "en": "O Allah, I ask You for the doing of good deeds, the leaving of bad ones and love of the poor, and that You forgive me and have mercy on me. If You will a trial for a people, take me without being led astray. I ask You for Your love, the love of those who love You, and the love of deeds that bring me near Your love",
+   "ref": {
+    "ar": "سنن الترمذي ٣٢٣٥",
+    "en": "Sunan al-Tirmidhi 3235"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1435,
+    5364
+   ]
+  },
+  {
+   "id": "mannan",
+   "sec": "all",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدُ، لَا إِلَهَ إِلَّا أَنْتَ الْمَنَّانُ، بَدِيعُ السَّمَوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ",
+   "en": "O Allah, I ask You, since all praise is Yours. There is no god but You, the Giver, Originator of the heavens and the earth, O Owner of majesty and honour, O Ever-Living, O Sustainer",
+   "ref": {
+    "ar": "سنن أبي داود ١٤٩٥",
+    "en": "Sunan Abi Dawud 1495"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "reward": {
+    "ar": "لَقَدْ دَعَا اللَّهَ بِاسْمِهِ الْعَظِيمِ، الَّذِي إِذَا دُعِيَ بِهِ أَجَابَ، وَإِذَا سُئِلَ بِهِ أَعْطَى",
+    "en": "He called on Allah by His greatest name. When He is called by it He answers, and when He is asked by it He gives"
+   },
+   "cue": {
+    "ar": "ابدأ به ثم اسأل حاجتك",
+    "en": "Begin with it, then ask for what you need"
+   },
+   "src": [
+    1726,
+    2010
+   ]
+  },
+  {
+   "id": "ashhadu",
+   "sec": "all",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ أَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ، لَا إِلَهَ إِلَّا أَنْتَ، الْأَحَدُ الصَّمَدُ الَّذِي لَمْ يَلِدْ، وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+   "en": "O Allah, I ask You, for I bear witness that You are Allah. There is no god but You, the One, the Eternal Refuge, who has no child and was not born, and to whom no one is equal",
+   "ref": {
+    "ar": "سنن أبي داود ١٤٩٣",
+    "en": "Sunan Abi Dawud 1493"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "reward": {
+    "ar": "لَقَدْ سَأَلْتَ اللَّهَ بِالِاسْمِ الَّذِي إِذَا سُئِلَ بِهِ أَعْطَى، وَإِذَا دُعِيَ بِهِ أَجَابَ",
+    "en": "You have asked Allah by the name by which, when He is asked, He gives, and when He is called, He answers"
+   },
+   "cue": {
+    "ar": "ابدأ به ثم اسأل حاجتك",
+    "en": "Begin with it, then ask for what you need"
+   },
+   "src": [
+    1726,
+    2008
+   ]
+  },
+  {
+   "id": "mattini",
+   "sec": "all",
+   "ar": "اللَّهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي وَاجْعَلْهُمَا الوَارِثَ مِنِّي، وَانْصُرْنِي عَلَى مَنْ يَظْلِمُنِي، وَخُذْ مِنْهُ بِثَأْرِي",
+   "en": "O Allah, let me enjoy my hearing and my sight and let them stay with me to the end. Support me against those who wrong me, and take back my right from them",
+   "ref": {
+    "ar": "سنن الترمذي، أبواب الدعوات، ٥/٥٨٣",
+    "en": "Sunan al-Tirmidhi, Book of Du‘as, 5/583"
+   },
+   "grade": {
+    "ar": "قال الترمذي: حسن غريب",
+    "en": "Al-Tirmidhi: hasan gharib"
+   },
+   "src": [
+    1435,
+    5959
+   ]
+  }
+ ],
+ "links": {
+  "forgive": [
+   "sayyid",
+   "istighfar-qayyum",
+   "zalamtu",
+   "dhanbi",
+   "qaddamtu",
+   "baid",
+   "qadr"
+  ],
+  "guide": [
+   "muqallib",
+   "huda",
+   "istikhara"
+  ],
+  "study": [
+   "nafi"
+  ],
+  "family": [
+   "children",
+   "jazak",
+   "marriage"
+  ],
+  "worry": [
+   "yunus",
+   "karb",
+   "hamm",
+   "rahmataka",
+   "hayy",
+   "hasbuna",
+   "allah-rabbi",
+   "sahla"
+  ],
+  "protect": [
+   "afiya",
+   "badani",
+   "yadurr",
+   "bukhl",
+   "albas"
+  ],
+  "character": [
+   "taqwaha"
+  ],
+  "provision": [
+   "ighfirli",
+   "makfi"
+  ],
+  "hereafter": [
+   "four-refuge"
+  ],
+  "all": [
+   "atina",
+   "arabi"
+  ]
+ },
+ "adab": [
+  {
+   "id": "ibadah",
+   "part": "how",
+   "title": {
+    "ar": "الدعاء عبادة",
+    "en": "Du‘a is worship"
+   },
+   "ar": "الدُّعَاءُ هُوَ الْعِبَادَةُ",
+   "en": "Du‘a is worship itself",
+   "ref": {
+    "ar": "سنن أبي داود ١٤٧٩",
+    "en": "Sunan Abi Dawud 1479"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    1994
+   ]
+  },
+  {
+   "id": "praise",
+   "part": "how",
+   "title": {
+    "ar": "ابدأ بالثناء على الله والصلاة على النبي ﷺ",
+    "en": "Begin with praise of Allah and prayers on the Prophet ﷺ"
+   },
+   "ar": "إِذَا صَلَّى أَحَدُكُمْ، فَلْيَبْدَأْ بِتَمْجِيدِ رَبِّهِ جَلَّ وَعَزَّ، وَالثَّنَاءِ عَلَيْهِ، ثُمَّ يُصَلِّي عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ يَدْعُو بَعْدُ بِمَا شَاءَ",
+   "en": "When one of you prays, let him begin with glorifying and praising his Lord, then send prayers on the Prophet, then ask for what he wants",
+   "ref": {
+    "ar": "سنن أبي داود ١٤٨١",
+    "en": "Sunan Abi Dawud 1481"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    1996
+   ]
+  },
+  {
+   "id": "hands",
+   "part": "how",
+   "title": {
+    "ar": "ارفع يديك",
+    "en": "Raise your hands"
+   },
+   "ar": "إِنَّ رَبَّكُمْ تَبَارَكَ وَتَعَالَى حَيِيٌّ كَرِيمٌ، يَسْتَحْيِي مِنْ عَبْدِهِ إِذَا رَفَعَ يَدَيْهِ إِلَيْهِ، أَنْ يَرُدَّهُمَا صِفْرًا",
+   "en": "Your Lord is Modest and Generous. When His servant raises his hands to Him, He is too generous to return them empty",
+   "ref": {
+    "ar": "سنن أبي داود ١٤٨٨",
+    "en": "Sunan Abi Dawud 1488"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    2003
+   ]
+  },
+  {
+   "id": "azm",
+   "part": "how",
+   "title": {
+    "ar": "اطلب بعزم، ولا تقل: إن شئت",
+    "en": "Ask with resolve, and do not say “if You will”"
+   },
+   "ar": "ليعزم المسألة، فإنه لا مكره له",
+   "en": "Let him ask with resolve, for no one can force Allah",
+   "ref": {
+    "ar": "صحيح البخاري ٦٣٣٩",
+    "en": "Sahih al-Bukhari 6339"
+   },
+   "src": [
+    735,
+    9589
+   ]
+  },
+  {
+   "id": "ajal",
+   "part": "how",
+   "title": {
+    "ar": "لا تستعجل",
+    "en": "Do not lose patience"
+   },
+   "ar": "يُسْتَجَابُ لِأَحَدِكُمْ مَا لَمْ يَعْجَلْ، يَقُولُ: دَعَوْتُ فَلَمْ يُسْتَجَبْ لِي",
+   "en": "Each of you is answered as long as he is not hasty and says: I made du‘a and was not answered",
+   "ref": {
+    "ar": "صحيح البخاري ٦٣٤٠",
+    "en": "Sahih al-Bukhari 6340"
+   },
+   "src": [
+    735,
+    9591
+   ]
+  },
+  {
+   "id": "ithm",
+   "part": "how",
+   "title": {
+    "ar": "لا تدع بإثم ولا بقطيعة رحم",
+    "en": "Never ask for something sinful or for breaking family ties"
+   },
+   "ar": "لَا يَزَالُ يُسْتَجَابُ لِلْعَبْدِ مَا لَمْ يَدْعُ بِإِثْمٍ، أَوْ قَطِيعَةِ رَحِمٍ",
+   "en": "A servant keeps being answered as long as he does not ask for a sin or for cutting family ties",
+   "ref": {
+    "ar": "صحيح مسلم ٢٧٣٥",
+    "en": "Sahih Muslim 2735"
+   },
+   "src": [
+    711,
+    8304
+   ]
+  },
+  {
+   "id": "halal",
+   "part": "how",
+   "title": {
+    "ar": "كل من الحلال",
+    "en": "Eat from what is halal"
+   },
+   "ar": "وَمَطْعَمُهُ حَرَامٌ، وَمَشْرَبُهُ حَرَامٌ، وَمَلْبَسُهُ حَرَامٌ، وَغُذِيَ بِالْحَرَامِ، فَأَنَّى يُسْتَجَابُ لِذَلِكَ",
+   "en": "The Prophet ﷺ described a man calling on Allah while his food, drink and clothes were from haram, and said: how could he be answered?",
+   "ref": {
+    "ar": "صحيح مسلم ١٠١٥",
+    "en": "Sahih Muslim 1015"
+   },
+   "src": [
+    711,
+    2781
+   ]
+  },
+  {
+   "id": "thuluth",
+   "part": "when",
+   "title": {
+    "ar": "الثلث الأخير من الليل",
+    "en": "The last third of the night"
+   },
+   "ar": "مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ، مَنْ يَسْأَلُنِي فَأُعْطِيَهُ، مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ",
+   "en": "Our Lord says in the last third of every night: who calls on Me, so I answer him? Who asks Me, so I give him? Who asks My forgiveness, so I forgive him?",
+   "ref": {
+    "ar": "صحيح البخاري ٦٣٢١",
+    "en": "Sahih al-Bukhari 6321"
+   },
+   "src": [
+    735,
+    9564
+   ]
+  },
+  {
+   "id": "sajdah",
+   "part": "when",
+   "title": {
+    "ar": "في السجود",
+    "en": "In sujud"
+   },
+   "ar": "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكْثِرُوا الدُّعَاءَ",
+   "en": "A servant is closest to his Lord while in sujud, so make much du‘a",
+   "ref": {
+    "ar": "صحيح مسلم ٤٨٢",
+    "en": "Sahih Muslim 482"
+   },
+   "src": [
+    711,
+    1289
+   ]
+  },
+  {
+   "id": "iqamah",
+   "part": "when",
+   "title": {
+    "ar": "بين الأذان والإقامة",
+    "en": "Between the adhan and the iqamah"
+   },
+   "ar": "لَا يُرَدُّ الدُّعَاءُ بَيْنَ الْأَذَانِ وَالْإِقَامَةِ",
+   "en": "Du‘a between the adhan and the iqamah is not turned away",
+   "ref": {
+    "ar": "سنن أبي داود ٥٢١",
+    "en": "Sunan Abi Dawud 521"
+   },
+   "grade": {
+    "ar": "صحيح، بحسب حاشية الطبعة",
+    "en": "Sahih, by the edition's note"
+   },
+   "src": [
+    1726,
+    702
+   ]
+  },
+  {
+   "id": "jumuah",
+   "part": "when",
+   "title": {
+    "ar": "ساعة يوم الجمعة",
+    "en": "An hour on Friday"
+   },
+   "ar": "فِيهِ سَاعَةٌ، لَا يُوَافِقُهَا عَبْدٌ مُسْلِمٌ، وَهُوَ قَائِمٌ يُصَلِّي، يَسْأَلُ اللَّهَ تَعَالَى شَيْئًا، إِلَّا أَعْطَاهُ إِيَّاهُ",
+   "en": "In it there is an hour when no Muslim servant stands in prayer asking Allah for something without Him giving it",
+   "ref": {
+    "ar": "صحيح البخاري ٩٣٥",
+    "en": "Sahih al-Bukhari 935"
+   },
+   "src": [
+    735,
+    1515
+   ]
+  },
+  {
+   "id": "layl",
+   "part": "when",
+   "title": {
+    "ar": "ساعة في كل ليلة",
+    "en": "An hour in every night"
+   },
+   "ar": "إِنَّ فِي اللَّيْلِ لَسَاعَةً لَا يُوَافِقُهَا رَجُلٌ مُسْلِمٌ يَسْأَلُ اللهَ خَيْرًا مِنْ أَمْرِ الدُّنْيَا وَالْآخِرَةِ إِلَّا أَعْطَاهُ إِيَّاهُ، وَذَلِكَ كُلَّ لَيْلَةٍ",
+   "en": "In the night there is an hour when no Muslim asks Allah for good in this world and the next without Him giving it, and that is every night",
+   "ref": {
+    "ar": "صحيح مسلم ٧٥٧",
+    "en": "Sahih Muslim 757"
+   },
+   "src": [
+    711,
+    2075
+   ]
+  }
+ ]
+}

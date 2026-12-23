@@ -12,7 +12,7 @@ export interface Day { learned?: string[]; practised?: string[]; recalled?: stri
 export interface Plan { after: Prayer; act: PlanAct; for: string }
 export type PlanAct = 'adhkar' | 'review' | 'parents' | 'read' | 'early'
 export interface Deed { id: number; day: string; text: string }
-export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; plan?: Plan; deeds: Deed[] }
+export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; plan?: Plan; deeds: Deed[]; saved?: string[] }
 
 export const plant = (today: string): Tree => ({ stage: 0, due: addDays(today, 1), health: null, last: null })
 /** Passages the teen says they already know are checked first, not taken on trust. */

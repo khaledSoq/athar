@@ -1,7 +1,7 @@
 export type Lang = 'ar' | 'en'
 const D = {
   app: ['أثر', 'Athar'],
-  today: ['اليوم', 'Today'], garden: ['البستان', 'Garden'], dhikr: ['الأذكار', 'Adhkar'], me: ['ملفي', 'Me'],
+  today: ['اليوم', 'Today'], garden: ['البستان', 'Garden'], dhikr: ['الأذكار', 'Adhkar'], duas: ['الأدعية', 'Duas'], me: ['ملفي', 'Me'],
   fajr: ['الفجر', 'Fajr'], dhuhr: ['الظهر', 'Dhuhr'], asr: ['العصر', 'Asr'], maghrib: ['المغرب', 'Maghrib'], isha: ['العشاء', 'Isha'],
   jumuah: ['الجمعة', 'Jumuah'],
   w_fajr: ['وقت الفجر', 'Fajr time'], w_morning: ['بعد الشروق', 'After sunrise'], w_dhuhr: ['وقت الظهر', 'Dhuhr time'], w_asr: ['وقت العصر', 'Asr time'], w_maghrib: ['وقت المغرب', 'Maghrib time'], w_isha: ['وقت العشاء', 'Isha time'],
@@ -57,6 +57,14 @@ const D = {
   ofN: ['{n} من {m}', '{n} of {m}'], short: ['مختصرة، {n}', 'Short, {n}'], full: ['كاملة، {n}', 'Full, {n}'], occasions: ['كل المناسبات', 'All occasions'],
   find: ['ابحث: مطر، سفر، خوف', 'Search: rain, travel, fear'], found: ['النتائج: {n}', 'Results: {n}'], noHit: ['لا نتائج. جرّب كلمة أخرى.', 'No results. Try another word.'],
   salahNote: ['ثبتت لكل موضع صيغ متعددة، ولا يلزم جمعها. والواجب عند الحنابلة التسبيح مرة في الركوع ومرة في السجود، و«رب اغفر لي» بين السجدتين. ابن قدامة، عمدة الفقه ص ٢٦.', 'Several wordings are authentic for each place, and you need not join them. In the Hanbali school the tasbih once in ruku‘ and once in sujud, and “my Lord, forgive me” between the two sujuds, are obligatory. Ibn Qudamah, ‘Umdat al-Fiqh, p. 26.'],
+  // duas
+  duasIntro: ['{q} دعاء من القرآن و{h} من السنة، حسب حاجتك. ولك أن تدعو بكلماتك أيضًا.', '{q} from the Quran and {h} from the Sunnah, by what you need. You can always ask in your own words too.'],
+  findDua: ['ابحث: والدي، علم، خوف', 'Search: parents, knowledge, fear'], allDuas: ['كل الأدعية', 'All duas'], byNeed: ['حسب حاجتك', 'By what you need'],
+  fromQuran: ['من القرآن', 'From the Quran'], fromSunnah: ['من السنة', 'From the Sunnah'], fromAdhkar: ['من تبويب الأذكار', 'Also in Adhkar'],
+  myDuas: ['أدعيتي', 'My duas'], myDuasB: ['محفوظة على هذا الجهاز فقط.', 'Saved on this phone only.'], myDuasEmpty: ['لم تحفظ دعاء بعد. افتح أي دعاء واضغط «احفظه في أدعيتي».', 'Nothing saved yet. Open any dua and tap “Save to my duas”.'],
+  saveDua: ['احفظه في أدعيتي', 'Save to my duas'], unsaveDua: ['محفوظ، اضغط لإزالته', 'Saved. Tap to remove'], tafsirOf: ['التفسير الميسر', 'Tafsir'], saidOfIt: ['ما ورد فيه', 'What the hadith says'],
+  manners: ['آداب الدعاء وأوقاته', 'Manners and times of dua'], mannersHow: ['كيف تدعو', 'How to ask'], mannersWhen: ['متى تدعو', 'When to ask'],
+  d_forgive: ['المغفرة والتوبة', 'Forgiveness and repentance'], d_guide: ['الهداية والثبات', 'Guidance and a firm heart'], d_study: ['العلم والدراسة', 'Knowledge and study'], d_family: ['الوالدان والأهل والناس', 'Parents, family and others'], d_worry: ['الهم والفرج والصبر', 'Worry, relief and patience'], d_protect: ['العافية والحماية', 'Health and protection'], d_character: ['الخلق والقبول', 'Good character and acceptance'], d_provision: ['الرزق والدَّين', 'Provision and debt'], d_hereafter: ['الجنة والآخرة', 'Paradise and the Hereafter'], d_all: ['أدعية جامعة', 'Comprehensive duas'],
   timing: ['الصباح من الفجر إلى طلوع الشمس، والمساء من العصر إلى الغروب. ابن القيم، الوابل الصيب ص ٢٣٩.', 'Morning is Fajr to sunrise and evening is Asr to sunset. Ibn al-Qayyim, al-Wabil al-Sayyib, p. 239.'],
   gradeNote: ['درجات الأحاديث خارج الصحيحين منقولة من الطبعات، ويراجعها العالم.', 'Grades outside Bukhari and Muslim are quoted from the printed editions, for the scholar to confirm.'],
   returnT: ['أهلًا بعودتك', 'Good to see you'], returnB: ['لم يضع شيء هنا، ولعلك كنت في خير بدون التطبيق. ابدأ بشيء صغير.', 'Nothing here was lost, and you may have been doing good without the app. Start with one small thing.'],
