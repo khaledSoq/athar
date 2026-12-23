@@ -8,6 +8,7 @@ const PKG = 'io.github.khaledsoq.athar.test'
 mkdirSync('screens', { recursive: true })
 const adb = (...a) => execFileSync('adb', a, { maxBuffer: 1e8 }), sh = (c) => adb('shell', c).toString().trim()
 const wait = (ms) => new Promise((r) => setTimeout(r, ms)), shot = (n) => writeFileSync(`screens/${n}.png`, adb('exec-out', 'screencap', '-p'))
+process.on('uncaughtException', (e) => { console.log('STOPPED', e.message); try { shot('99-stopped') } catch {} process.exit(1) })
 const fails = [], check = (name, ok, more = '') => { console.log(ok ? 'ok  ' : 'FAIL', name, more); if (!ok) fails.push(name) }
 const until = async (f, ms = 30000) => { const end = Date.now() + ms; for (;;) { const x = await f().catch(() => null); if (x) return x; if (Date.now() > end) return null; await wait(700) } }
 
@@ -20,6 +21,8 @@ const connect = async () => {
 const start = () => sh(`monkey -p ${PKG} -c android.intent.category.LAUNCHER 1`)
 const h1 = () => page.locator('h1').first().innerText(), tab = (i) => page.locator('nav button').nth(i).click(), back = () => { sh('input keyevent 4'); return wait(900) }
 const pending = () => page.evaluate(async () => (await window.Capacitor.Plugins.LocalNotifications.getPending()).notifications.map((n) => ({ id: n.id, title: n.title, at: n.schedule?.at })))
+/** Taps a system button by its id, as a person would. */
+const tapId = async (id) => { const m = await until(async () => { sh('uiautomator dump /sdcard/u.xml'); return sh('cat /sdcard/u.xml').match(new RegExp(`resource-id="[^"]*${id}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`)) }, 15000); if (m) sh(`input tap ${(+m[1] + +m[3]) / 2} ${(+m[2] + +m[4]) / 2}`); await wait(1500); return !!m }
 const shade = () => sh('dumpsys notification --noredact')
 
 adb('root'); await wait(3000); adb('wait-for-device')
@@ -35,7 +38,7 @@ await page.locator('.foot .go').click(); await page.locator('.foot .go').click()
 await tab(4); check('nothing planned at first', (await pending()).length === 0)
 await page.locator('.remind').scrollIntoViewIfNeeded(); await page.locator('.remind .chips button').nth(2).click(); await wait(2500); shot('03-permission')
 check('asks for permission on the first choice', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
-sh(`pm grant ${PKG} android.permission.POST_NOTIFICATIONS`); await back()
+check('allow tapped', await tapId('permission_allow_button'))
 for (const i of [3]) await page.locator('.remind .chips button').nth(i).click()
 for (const i of [0, 1, 2]) await page.locator('.remind input[type=checkbox]').nth(i).click()
 const n = await until(async () => { const p = await pending(); return p.length > 140 ? p.length : null }); check('a month planned', !!n, `${n} reminders`)
@@ -56,7 +59,7 @@ check('the reminder can be tapped', tapAt('أذكار المساء')); await wai
 // place and qibla
 await tab(4); await page.locator('.place-pick > .line').click(); await wait(2500); shot('12-place-ask')
 check('asks for approximate place only', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')) && !/ACCESS_FINE_LOCATION|ACCESS_BACKGROUND/.test(sh(`dumpsys package ${PKG}`)))
-await back(); await wait(800); console.log('     after closing the question:', await page.locator('.place-pick [role=status]').innerText().catch(() => 'nothing shown'))
+check('no tapped', await tapId('permission_deny_button')); console.log('     after saying no:', await page.locator('.place-pick [role=status]').innerText().catch(() => 'nothing shown'))
 sh(`pm grant ${PKG} android.permission.ACCESS_COARSE_LOCATION`); sh('cmd location set-location-enabled true'); await wait(1000)
 for (let i = 0; i < 5; i++) { adb('emu', 'geo', 'fix', '50.2081', '26.2874'); await wait(300) }
 await page.locator('.place-pick > .line').click()
