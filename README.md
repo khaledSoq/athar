@@ -1,24 +1,24 @@
 # أثر (Athar)
 
-A phone app for Muslim teens (13 to 18) that ties short Quran memorization and daily adhkar to the five prayers. Arabic and English. Athar is a working name.
+A phone app for Muslim teens (13 to 18) that ties short Quran memorization and daily adhkar to the five prayers. Arabic and English.
 
 > **Test draft.** No scholar has reviewed the religious content yet. Do not share it as a finished product.
 
 ## What works now (Stage 1)
 
-- **Today**: one task for the current prayer time. Learn at Fajr, next-word practice at Dhuhr and Asr, recital from memory at Maghrib, close the day at Isha. Sunnah rawatib beside it.
+- **Today**: one task for the current prayer time. Learn at Fajr, next-word practice at Dhuhr and Asr, recital from memory at Maghrib, close the day at Isha with a plan for tomorrow, which shows the next day as a list to tick. Sunnah rawatib beside it.
 - **Open now**: the adhkar whose time is now, each with the reward reported for it and its source. Morning adhkar open at Fajr, evening adhkar at Asr, sleep adhkar at Isha. A closed set disappears without a "you missed it" message.
-- **Adhkar**: 159 entries in 11 occasions, with search and a tap counter. 55 have a reward reported in the hadith, and it is shown only on those. Always open.
+- **Adhkar**: 159 entries in 11 occasions, with search. Each has its counter under it, on the same page. 55 have a reward reported in the hadith, and it is shown only on those. Always open.
 - **Duas**: 48 from the Quran and 43 from the hadith in ten sections by need, with search, a private "My duas" list and a page on the manners and times of dua. No counter: these are for asking. Duas already in Adhkar are linked, not copied.
 - **Short or full**: the morning, evening, sleep and after-prayer sets open as a short set, with the full set one tap away.
 - **Learn**: 42 short lessons with recall questions that are never scored. *Foundations*: *Thalathat al-Usul* by Muhammad ibn Abd al-Wahhab in his own words, and islam, iman and ihsan with the hadith of Jibril. *The five pillars*: the shahadah, prayer (purification, times, conditions, how to pray, slips, travel), zakah, fasting, and hajj and umrah step by step. Rulings are Hanbali, with the page under each one.
 - **Zakat calculator**: money, trade goods, money owed to you, gold by karat and silver. It shows each step. Worn gold and debts can be counted either way, because scholars differ. Nothing typed is saved or sent. Shares, crops and livestock are not covered.
 - **Garden** (inside Learn): every passage you learn is a palm. It grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
-- **Reminders** (Android app): prayer times, morning, evening and sleep adhkar. All off until chosen, planned on the phone for 30 days ahead, and never worded as blame.
+- **Reminders** (Android app): prayer times, morning, evening and sleep adhkar, and closing the day after Isha. The sound is the phone's own tone, the takbir of al-Masjid al-Haram or al-Masjid al-Nabawi, vibration, or none. All off until chosen, planned on the phone for 30 days ahead, and never worded as blame.
 - **Place**: a city from the list, or the phone's approximate place, asked for only on a tap. It is kept on the phone and updated when the app opens. Precise and background location are never requested.
 - **Qibla**: a compass corrected to true north with the World Magnetic Model, without internet. It asks for calibration when the reading is poor, and tells people near the Ka'bah to follow the mosque instead.
 - **Feedback**: testers write a note and send it themselves through the phone's share sheet.
-- **Me**: active days out of the last 30, a private list of good deeds, language, city, sources, erase everything.
+- **Me**: the last 30 days, each opening to what was done, planned and written that day, a private list of good deeds encrypted with a PIN, language, city, sources, erase everything.
 - Works offline after the first visit, except recitation audio.
 
 Passages: al-Ikhlas, al-Falaq, an-Nas, al-Asr, al-Kawthar, an-Nasr, al-Masad, and ad-Duha in two parts.

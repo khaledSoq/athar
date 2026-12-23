@@ -1,6 +1,9 @@
 package io.github.khaledsoq.athar;
 
 import android.Manifest;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.content.ContentResolver;
 import android.content.Context;
 import android.hardware.Sensor;
 import android.hardware.SensorEvent;
@@ -8,12 +11,16 @@ import android.hardware.SensorEventListener;
 import android.hardware.SensorManager;
 import android.location.Location;
 import android.location.LocationManager;
+import android.media.AudioAttributes;
+import android.media.RingtoneManager;
+import android.net.Uri;
 import android.os.Build;
 import android.os.CancellationSignal;
 import android.os.Handler;
 import android.os.Looper;
 import androidx.core.content.ContextCompat;
 import androidx.core.location.LocationManagerCompat;
+import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.PermissionState;
 import com.getcapacitor.Plugin;
@@ -23,10 +30,15 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 import com.getcapacitor.annotation.Permission;
 import com.getcapacitor.annotation.PermissionCallback;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
+import org.json.JSONException;
+import org.json.JSONObject;
 
 /**
- * The approximate place, once, when the page asks for it, and the compass heading while the qibla screen is open.
+ * The approximate place, once, when the page asks for it, the compass heading while the qibla screen is open, and the
+ * notification channels, whose sound the Capacitor plugin cannot turn off.
  * Uses Android itself, not Google services. Never runs in the background.
  */
 @CapacitorPlugin(name = "AtharDevice", permissions = { @Permission(alias = "place", strings = { Manifest.permission.ACCESS_COARSE_LOCATION }) })
@@ -35,6 +47,31 @@ public class DevicePlugin extends Plugin implements SensorEventListener {
     private SensorManager sensors;
     private int accuracy = -1;
     private long last = 0;
+
+    /** Makes the given channels and removes the ones this app no longer uses. See channelsFor in src/lib/reminders.ts. */
+    @PluginMethod
+    public void channels(PluginCall call) {
+        NotificationManager nm = getContext().getSystemService(NotificationManager.class);
+        JSArray list = call.getArray("list");
+        Set<String> keep = new HashSet<>();
+        AudioAttributes how = new AudioAttributes.Builder().setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).setUsage(AudioAttributes.USAGE_NOTIFICATION).build();
+        try {
+            for (int i = 0; i < list.length(); i++) {
+                JSONObject x = list.getJSONObject(i);
+                NotificationChannel c = new NotificationChannel(x.getString("id"), x.getString("name"), x.getBoolean("high") ? NotificationManager.IMPORTANCE_HIGH : NotificationManager.IMPORTANCE_DEFAULT);
+                String sound = x.getString("sound");
+                if (sound.equals("none")) c.setSound(null, null);
+                else if (sound.equals("file")) c.setSound(Uri.parse(ContentResolver.SCHEME_ANDROID_RESOURCE + "://" + getContext().getPackageName() + "/raw/" + x.getString("file")), how);
+                else c.setSound(RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION), how);
+                c.enableVibration(x.getBoolean("vibrate"));
+                nm.createNotificationChannel(c);
+                keep.add(c.getId());
+            }
+        } catch (JSONException e) { call.reject("bad list", e); return; }
+        for (NotificationChannel c : nm.getNotificationChannels())
+            if ((c.getId().startsWith("prayer") || c.getId().startsWith("adhkar")) && !keep.contains(c.getId())) nm.deleteNotificationChannel(c.getId());
+        call.resolve();
+    }
 
     /** ask: false never shows the permission question. */
     @PluginMethod

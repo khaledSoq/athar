@@ -40,7 +40,7 @@ h1:focus { outline: none }
 /* today */
 main { padding-bottom: 6.5rem } .garden, .me { padding: calc(1.5rem + env(safe-area-inset-top)) 1.25rem 6.5rem }
 .task { padding: 1.9rem 1.25rem 2rem } .task .when { color: var(--soft) } .task h1 { font-size: 2.35rem; line-height: 1.25 }
-.task .what { font-size: 1.2rem; margin-top: .15rem } .task .go { margin-top: 1.25rem } .planline { margin-top: 1.1rem; color: var(--soft) }
+.task .what { font-size: 1.2rem; margin-top: .15rem } .task .go { margin-top: 1.25rem }
 .go { display: block; width: 100%; min-height: 3.4rem; border-radius: 1rem; background: var(--palm); color: var(--on-palm); font-weight: 600; font-size: 1.1rem; padding: .6rem 1rem }
 .go:active { transform: translateY(1px) }
 .quiet { min-height: 3rem; padding: 0 1rem; color: var(--soft); font-weight: 600 } .quiet:disabled { opacity: .4 }
@@ -96,7 +96,7 @@ dl { display: grid; grid-template-columns: auto 1fr; gap: .2rem 1rem; margin: .6
 .plan { margin-top: 1.25rem; font-size: 1.1rem; font-weight: 600 }
 
 /* me, welcome */
-.me section { margin-top: 2.25rem } .meter { display: grid; grid-template-columns: repeat(10, 1fr); gap: .45rem; margin: 1rem 0 .75rem } .meter i { aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--line) } .meter .on { background: var(--palm); border-color: var(--palm) }
+.me section { margin-top: 2.25rem } .meter { display: grid; grid-template-columns: repeat(10, 1fr); margin: .85rem -.22rem .6rem } .meter button { padding: .22rem; display: block } .meter i { display: block; aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--line) } .meter .on i { background: var(--palm); border-color: var(--palm) } .meter button:active i { transform: scale(.88) }
 .add { display: flex; gap: .5rem; align-items: end } .add .line { flex: none } .deeds li { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); gap: .5rem } .deeds span { padding: .5rem 0; overflow-wrap: anywhere } .danger { border: 1.5px solid var(--date); border-radius: 1rem; padding: 1rem }
 .welcome { min-height: 100dvh; display: flex; flex-direction: column } .lead { font-size: 1.15rem; margin-bottom: .75rem } .welcome .body { padding-top: 1.5rem } .known { margin-top: .75rem }
 @media (max-width: 350px) { .task h1 { font-size: 2rem } .quran { font-size: 1.55rem } }
@@ -139,3 +139,26 @@ table { width: 100%; border-collapse: collapse; line-height: 1.6 } th, td { text
 .qibla { display: grid; justify-items: center; text-align: center; gap: .5rem } .qibla h2 { font-size: 1.6rem; min-height: 2.7rem; margin-top: .5rem } .qibla p { max-width: 24rem }
 .dial { width: min(78vw, 19rem); display: block; margin-top: .5rem } .dial .ring { fill: var(--lift); stroke: var(--line); stroke-width: 3 } .dial .tick { stroke: var(--soft); stroke-width: 2 } .dial text { font: 600 17px var(--text); fill: var(--soft); text-anchor: middle; dominant-baseline: central } .dial .north { fill: var(--date) }
 .dial .line-to { stroke: var(--palm); stroke-width: 5; stroke-linecap: round } .dial .kaaba { fill: #101512; stroke: var(--soft); stroke-width: 1.5 } .dial .band { fill: var(--dry) } .dial .top { fill: var(--soft) } .dial.on .ring { stroke: var(--palm); stroke-width: 9 } .dial.on .top { fill: var(--palm) } .dial.lost .turning { opacity: .35 }
+
+/* a card over the page, the question before leaving, the strip behind the clock */
+.strip { position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top); background: var(--bg); opacity: 0; z-index: 5; pointer-events: none } .scrolled .strip { opacity: 1 }
+.held { overflow: hidden } .scrim { position: fixed; inset: 0; z-index: 10; background: #06120fa6; display: flex; align-items: flex-end; justify-content: center } .scrim.mid { align-items: center; padding: 1.25rem }
+.rise { width: 100%; max-width: 30rem; max-height: 85dvh; overflow-y: auto; background: var(--lift); border-radius: 1.5rem 1.5rem 0 0; padding: .75rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom)); animation: rise .2s ease-out } .rise:focus { outline: none } .rise-top { display: flex; align-items: center; justify-content: space-between } .rise-top .x { margin-inline-end: -.75rem } .rise h2 { font-size: 1.4rem }
+@keyframes rise { from { transform: translateY(40%) } } @media (prefers-reduced-motion: reduce) { .rise { animation: none } }
+.wide { width: 100%; margin-top: .75rem } .askbox { width: 100%; max-width: 22rem; background: var(--lift); border-radius: 1.25rem; padding: 1.5rem 1.25rem 1.25rem; text-align: center } .askbox .two { margin-top: 1.25rem } .askbox .go, .askbox .line { min-height: 3.2rem; font-size: 1rem }
+.bubble { position: fixed; z-index: 8; transform: translateX(-50%); padding: .1rem 1.1rem .35rem; border-radius: 1rem; background: var(--date); color: var(--bg); font-size: 2rem; line-height: 1.9; white-space: nowrap; pointer-events: none }
+
+/* counting on the page */
+.dhikr-card { padding: 1.5rem 0; border-top: 1px solid var(--line) } .cards .dhikr-card:first-of-type, .body .dhikr-card:first-of-type, .dh .dhikr-card { border-top: 0; padding-top: .5rem } .dhikr-card h3 { margin: 0; color: var(--soft); font-size: .95rem; font-family: var(--text); font-weight: 400 } .dh .dhikr-card h3 { display: none }
+.dhikr-card .unit + .unit { margin-top: 1.5rem } .dhikr-card .dhikr-ar { font-size: 1.4rem; margin: .4rem 0 } .dhikr-card .passage { margin: .25rem 0 } .dhikr-card .quran { font-size: 1.55rem } .dhikr-card > .read { margin-top: .9rem; font-size: 1rem }
+.tap-row { display: flex; align-items: center; gap: .25rem; margin-top: .6rem } .tap-row .quiet { flex: none; padding: 0 .75rem }
+.tap { flex: 1; min-height: 3.6rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .4rem 1.1rem; border: 1.5px solid var(--palm); border-radius: 1rem; font-weight: 600; user-select: none; -webkit-user-select: none; background: linear-gradient(to left, color-mix(in oklab, var(--palm) 26%, var(--lift)) calc(var(--p) * 100%), var(--lift) 0) } [dir=ltr] .tap { background: linear-gradient(to right, color-mix(in oklab, var(--palm) 26%, var(--lift)) calc(var(--p) * 100%), var(--lift) 0) }
+.tap b { font: 500 1.35rem/1.2 var(--kufi); font-variant-numeric: tabular-nums } .tap:active { transform: translateY(1px) } .tap.full, [dir=ltr] .tap.full { background: var(--palm); color: var(--on-palm); cursor: default; transform: none }
+.count .skip { justify-self: end; color: var(--palm) }
+
+/* plan, daily log, private deeds */
+.planned { margin-bottom: 2.25rem } .planned .line { width: 100%; margin-top: 1rem } .planlist h3 { margin-top: .9rem; color: var(--soft); font-size: .95rem } .planlist .row { min-height: 3rem } .planlist .row:last-of-type { border-bottom: 0 }
+.block-end { padding-bottom: 1.25rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--line) } .gap-top { margin-top: 1.75rem } .flow .remind { margin-top: 1.5rem } .chips .has:not([aria-pressed=true]) { border-color: var(--palm); color: var(--palm) } .chips i { font-style: normal; margin-inline-start: .4rem; opacity: .85 } .flow .remind .rows { margin-top: 0 }
+.day .two { margin-top: 1.25rem } .log { display: block; margin: 1.75rem 0 0 } .log > div { padding: .8rem 0; border-top: 1px solid var(--line) } .log dt { font-size: .92rem } .log dd { font-weight: 600 } .empty { margin-top: 1.75rem } .day .read { overflow-wrap: anywhere }
+.deeds > .line { margin-top: 1rem } .deeds h3 { margin-top: 1.25rem; color: var(--soft); font-size: .95rem } .pin input { display: block; width: 9rem; margin-top: .6rem; padding: .5rem .75rem; border: 1.5px solid var(--palm); border-radius: .9rem; background: var(--lift); min-height: 3.4rem; font-size: 1.6rem; letter-spacing: .5rem; text-align: center; -webkit-text-security: disc } .pin small { display: block; color: var(--soft); font-size: .92rem } .pin .bad { color: var(--date); min-height: 1.6em; margin-top: .3rem }
+.tries { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1rem } .tries .quiet { padding: 0 .6rem } .remind .sound { margin-top: 1.25rem }

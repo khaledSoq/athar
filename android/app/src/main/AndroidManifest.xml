@@ -40,6 +40,8 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- The short buzz of the dhikr counter. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
     <!-- Approximate only, asked for when the person taps "use my location". -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-feature android:name="android.hardware.location" android:required="false" />

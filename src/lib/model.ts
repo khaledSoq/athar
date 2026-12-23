@@ -1,8 +1,9 @@
-import { addDays, type Prayer, type Window } from './time'
+import { addDays, PRAYERS, type Prayer, type Window } from './time'
 import { inSet, PASSAGES, type Dhikr, type SetId } from './content'
 import type { Place } from './cities'
 import type { Lang } from './i18n'
 import type { Remind } from './reminders'
+import type { Vault } from './vault'
 
 /** Days until the next review after each successful recall. A starting point to test, not a proven schedule. */
 export const INTERVALS = [1, 3, 7, 14, 21, 30]
@@ -10,11 +11,13 @@ export const REVIEWS_PER_DAY = 3
 
 export interface Tree { stage: number; due: string; health: number | null; last: string | null }
 export type Rawatib = 'fajr-before' | 'dhuhr-before' | 'dhuhr-after' | 'maghrib-after' | 'isha-after'
-export interface Day { learned?: string[]; practised?: string[]; recalled?: string[]; adhkar?: Prayer[]; rawatib?: Rawatib[]; sets?: SetId[]; said?: string[]; closed?: boolean; note?: string }
-export interface Plan { after: Prayer; act: PlanAct; for: string }
+export interface Day { learned?: string[]; practised?: string[]; recalled?: string[]; adhkar?: Prayer[]; rawatib?: Rawatib[]; sets?: SetId[]; said?: string[]; read?: string[]; closed?: boolean; note?: string; plan?: PlanItem[] }
+/** One thing planned the evening before, for after one prayer of this day. */
+export interface PlanItem { after: Prayer; act: PlanAct; done?: boolean }
 export type PlanAct = 'adhkar' | 'review' | 'parents' | 'read' | 'early'
+export const ACTS: PlanAct[] = ['adhkar', 'review', 'parents', 'read', 'early']
 export interface Deed { id: number; day: string; text: string }
-export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; plan?: Plan; deeds: Deed[]; saved?: string[]; lessons?: string[]; remind?: Remind; place?: Place }
+export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; deeds: Deed[]; vault?: Vault; saved?: string[]; lessons?: string[]; remind?: Remind; place?: Place }
 
 export const plant = (today: string): Tree => ({ stage: 0, due: addDays(today, 1), health: null, last: null })
 /** Passages the teen says they already know are checked first, not taken on trust. */
@@ -53,9 +56,16 @@ export function pickTask(s: State, w: Window, today: string): Task {
   return !planted.length && fresh ? { kind: 'learn', id: fresh } : { kind: 'close' }
 }
 
-export const isActive = (d?: Day) => !!d && !!(d.learned?.length || d.practised?.length || d.recalled?.length || d.adhkar?.length || d.rawatib?.length || d.sets?.length || d.said?.length || d.closed)
+export const isActive = (d?: Day) => !!d && !!(d.learned?.length || d.practised?.length || d.recalled?.length || d.adhkar?.length || d.rawatib?.length || d.sets?.length || d.said?.length || d.read?.length || d.closed || d.plan?.some((x) => x.done))
 /** The last 30 days, oldest first. A missed day is one empty mark and resets nothing. */
 export const last30 = (s: State, today: string) => Array.from({ length: 30 }, (_, i) => isActive(s.days[addDays(today, i - 29)]))
+
+/** Adds the choice, or takes it away if it is there. Kept in the order of the day. */
+export function togglePlan(plan: PlanItem[], after: Prayer, act: PlanAct): PlanItem[] {
+  const rest = plan.filter((x) => x.after !== after || x.act !== act)
+  if (rest.length < plan.length) return rest
+  return [...rest, { after, act }].sort((a, b) => PRAYERS.indexOf(a.after) - PRAYERS.indexOf(b.after) || ACTS.indexOf(a.act) - ACTS.indexOf(b.act))
+}
 
 /** Ten rak'ahs: Ibn Umar's hadith in 'Umdat al-Fiqh, p. 27. */
 export const RAWATIB: { id: Rawatib; prayer: Prayer; when: 'before' | 'after' }[] = [

@@ -9,13 +9,16 @@ const mark = (n: number) => <span class="ayah-n" aria-hidden="true">{num(n, 'ar'
 
 function Hidden({ w, onPeek }: { w: Word; onPeek: (k: string) => void }) {
   const { t } = useApp()
-  const [open, setOpen] = useState(false)
-  const show = () => { setOpen(true); onPeek(w.key) }, hide = () => setOpen(false)
-  return (
+  const [open, setOpen] = useState<{ x: number; y: number } | null>(null)
+  // The finger covers the word itself, so it is also shown in a bubble well above the finger.
+  const show = (e: { currentTarget: HTMLElement }) => { const b = e.currentTarget.getBoundingClientRect(); setOpen({ x: Math.max(84, Math.min(innerWidth - 84, b.left + b.width / 2)), y: Math.max(12, b.top - 104) }); onPeek(w.key) }
+  const hide = () => setOpen(null)
+  return (<>
+    {open && <span class="bubble" aria-hidden="true" style={{ left: `${open.x}px`, top: `${open.y}px` }}>{w.text}</span>}
     <button type="button" class={`w gap${open ? ' open' : ''}`} aria-label={open ? w.text : t('hidden')}
       onPointerDown={show} onPointerUp={hide} onPointerLeave={hide} onPointerCancel={hide} onContextMenu={(e) => e.preventDefault()}
-      onKeyDown={(e) => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); show() } }} onKeyUp={hide} onBlur={hide}>{w.text}</button>
-  )
+      onKeyDown={(e) => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); show(e) } }} onKeyUp={hide} onBlur={hide}>{w.text}</button>
+  </>)
 }
 /** Words always stay in their place and order. */
 export function Passage_({ p, hidden, onPeek, marked, onMark, upTo }: { p: Passage; hidden?: Set<string>; onPeek?: (k: string) => void; marked?: Set<string>; onMark?: (k: string) => void; upTo?: number }) {

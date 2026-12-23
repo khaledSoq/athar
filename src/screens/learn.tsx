@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks'
 import { dhikrById } from '../lib/content'
 import { num, type Key } from '../lib/i18n'
 import { ayahById, choices, courseOf, COURSES, findLessons, FOUNDATIONS, LESSONS, PILLARS, type Block, type Course, type Item, type Lesson } from '../lib/lessons'
-import { once, update } from '../lib/store'
+import { once, update, updateDay } from '../lib/store'
 import { amount, KARATS, money, SAA_KG, zakat, type Grams, type Karat } from '../lib/zakat'
 import { useApp } from '../ui/ctx'
 import { usePage } from '../ui/page'
@@ -51,7 +51,7 @@ function Check({ l }: { l: Lesson }) {
 
 type Page = { course: string } | { lesson: string } | 'garden' | 'zakat'
 export function LearnTab() {
-  const { s, t, lang } = useApp()
+  const { s, t, lang, now } = useApp()
   const [page, go, up] = usePage<Page>('learn'), [q, setQ] = useState('')
   const read = s.lessons ?? []
   const Back = ({ to }: { to: string }) => <button class="line back" onClick={up}>{to}</button>
@@ -72,8 +72,8 @@ export function LearnTab() {
       {l.blocks.map((b, i) => <Part key={i} b={b} />)}
       {l.go && <button class="go" onClick={() => go('zakat')}>{t('zakatOpen')}</button>}
       {l.quiz.length > 0 && <Check l={l} />}
-      <div class="ends"><button class={`line save${on ? ' on' : ''}`} aria-pressed={on} onClick={() => update((x) => ({ ...x, lessons: on ? read.filter((y) => y !== l.id) : once(x.lessons, l.id) }))}>{t(on ? 'unread' : 'markRead')}</button>
-        {next && <button class="go" onClick={() => go({ lesson: next.id }, true)}>{t('nextLesson')}: {next.title[lang]}</button>}</div>
+      <div class="ends"><button class={`line save${on ? ' on' : ''}`} aria-pressed={on} onClick={() => { update((x) => ({ ...x, lessons: on ? read.filter((y) => y !== l.id) : once(x.lessons, l.id) })); updateDay(now.day, (d) => ({ ...d, read: on ? d.read?.filter((y) => y !== l.id) : once(d.read, l.id) })) }}>{t(on ? 'unread' : 'markRead')}</button>
+        {next && <button class="go" onClick={() => go({ lesson: next.id }, 'replace')}>{t('nextLesson')}: {next.title[lang]}</button>}</div>
     </main>
   }
   const hits = findLessons(q), planted = Object.keys(s.trees).length

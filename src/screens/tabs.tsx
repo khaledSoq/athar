@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks'
-import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, findDhikr, GROUPS, inSet, opening, passageById, PASSAGES, quranById, type Dhikr, type Group, type Unit } from '../lib/content'
+import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, findDhikr, GROUPS, inSet, opening, passageById, PASSAGES, quranById, type Dhikr, type Group } from '../lib/content'
 import { clock as fmt, num, type Key, type Lang } from '../lib/i18n'
 import { claim, dhikrOfDay, dueTrees, isReturn, last30, nextSet, openSet, pickTask, RAWATIB } from '../lib/model'
 import { eraseAll, once, saveFailed, update, updateDay } from '../lib/store'
@@ -7,17 +7,19 @@ import { prayerOf, timesFor, addDays, type Window } from '../lib/time'
 import { useApp } from '../ui/ctx'
 import { Palm } from '../ui/Palm'
 import { Sky } from '../ui/Sky'
-import { Draft } from '../ui/Shell'
+import { Draft, Sheet } from '../ui/Shell'
+import { DhikrCard } from '../ui/Tap'
 import { Passage_ } from '../ui/Quran'
 import { usePage } from '../ui/page'
 import { dayName, nameOf, rangeOf } from './flows'
+import { DayPage, Deeds, fullDate, PlanList } from './log'
 import { Feedback, PlacePick, Reminders } from './settings'
 
 export function Today() {
   const { s, t, lang, now, city, open } = useApp()
   const task = pickTask(s, now.window, now.day), d = s.days[now.day] ?? {}, prayer = prayerOf(now.window)
   const at = fmt(now.next.at, city.tz, lang)
-  const plan = s.plan?.for === now.day ? s.plan : undefined
+  const plan = d.plan, ahead = s.days[addDays(now.day, 1)]?.plan
   const p = 'id' in task ? passageById(task.id) : undefined
   const hasRawatib = RAWATIB.filter((r) => r.prayer === prayer), doneRak = (d.rawatib?.length ?? 0) * 2
   const set = openSet(now.window), one = dhikrOfDay(now.day), soon = nextSet(now.window)
@@ -44,8 +46,9 @@ export function Today() {
           {p && <p class="what">{nameOf(p, lang)} {rangeOf(p, t)}</p>}
           <button class="go" onClick={() => open(task.kind === 'close' ? { kind: 'close' } : { kind: task.kind, id: (task as { id: string }).id })}>{t(`${task.kind}Btn` as Key)}</button>
         </>}
-        {plan && <p class="planline">{t('planLine', { p: t(plan.after), a: t(`a_${plan.act}` as Key) })}</p>}
       </section>
+      {!d.closed && !!plan?.length && <section class="with planned"><h2>{t('planToday')}</h2><p class="hint">{t('planTodayB')}</p><PlanList day={now.day} plan={plan} /></section>}
+      {d.closed && <section class="with planned">{!!ahead?.length && <><h2>{t('planTomorrow')}</h2><PlanList day={addDays(now.day, 1)} plan={ahead} fixed /></>}<button class="line" onClick={() => open({ kind: 'close' })}>{t(ahead?.length ? 'planEdit' : 'planAdd')}</button></section>}
       <section class="with">
         <h2>{t('openNow')}</h2>
         <Door title={t('afterPrayer', { p: t(prayer) })} reward={AFTER_PRAYER_REWARD[lang]} src={AFTER_PRAYER_REWARD.ref[lang]} did={!!d.adhkar?.includes(prayer)} go={() => open({ kind: 'adhkar', prayer })} />
@@ -77,7 +80,7 @@ export const Chevron = () => <svg viewBox="0 0 24 24" class="chev" aria-hidden="
 
 export function Garden({ back }: { back?: preact.ComponentChildren }) {
   const { s, t, lang, now, open } = useApp()
-  const [sel, setSel] = useState<string | null>(null)
+  const [sel, setSel, up] = usePage<string>('palm')
   const due = new Set(dueTrees(s, now.day)), planted = PASSAGES.filter((p) => s.trees[p.id]), rest = PASSAGES.filter((p) => !s.trees[p.id])
   const room = Math.max(0, ...planted.map((p) => s.trees[p.id].stage))
   const cur = sel ? passageById(sel) : null, tree = sel ? s.trees[sel] : null
@@ -87,38 +90,28 @@ export function Garden({ back }: { back?: preact.ComponentChildren }) {
       {planted.length === 0 ? <div class="end"><Palm stage={0} health={1} /><h2>{t('gardenEmpty')}</h2><p>{t('gardenEmptyB')}</p></div> : <>
         <p class="hint">{t('gardenHow')} {t('palmNote')}</p>
         <ul class="grove">{planted.map((p) => (
-          <li key={p.id}><button aria-expanded={sel === p.id} class={sel === p.id ? 'sel' : ''} onClick={() => setSel(sel === p.id ? null : p.id)}>
+          <li key={p.id}><button aria-haspopup="dialog" class={sel === p.id ? 'sel' : ''} onClick={() => setSel(p.id, 'still')}>
             <Palm stage={s.trees[p.id].stage} health={s.trees[p.id].health} seed={p.surah + p.from} room={room} />
             <span>{nameOf(p, lang)}</span>{rangeOf(p, t) && <small>{num(`${p.from}–${p.to}`, lang)}</small>}{due.has(p.id) && <em>{t('dueNow')}</em>}
           </button></li>))}</ul></>}
-      {cur && tree && <section class="sheet" aria-live="polite">
-        <h2>{nameOf(cur, lang)} {rangeOf(cur, t)}</h2>
+      {cur && tree && <Sheet title={`${nameOf(cur, lang)} ${rangeOf(cur, t)}`.trim()} onClose={up}>
         <dl><dt>{t('lastRecall')}</dt><dd>{tree.health === null ? t('notYet') : num(Math.round(tree.health * 100), lang) + (lang === 'ar' ? '٪' : '%')}</dd><dt>{t('nextReview')}</dt><dd>{dayName(tree.due, now.day, t, lang)}</dd></dl>
         <button class="go" onClick={() => open({ kind: 'recall', id: cur.id })}>{t('reciteNow')}</button>
-        <div class="two"><button class="line" onClick={() => open({ kind: 'practice', id: cur.id })}>{t('practiseIt')}</button><button class="line" onClick={() => open({ kind: 'learn', id: cur.id })}>{t('readIt2')}</button></div>
-      </section>}
+        <div class="two"><button class="line" onClick={() => open({ kind: 'practice', id: cur.id })}>{t('practiseIt')}</button><button class="line" onClick={() => open({ kind: 'tafsir', id: cur.id })}>{t('tafsirBtn')}</button></div>
+        <button class="line wide" onClick={() => open({ kind: 'learn', id: cur.id })}>{t('readIt2')}</button>
+      </Sheet>}
       {rest.length > 0 && <section class="with"><h2>{t('notPlanted')}</h2>{rest.map((p) => <button key={p.id} class="row" onClick={() => open({ kind: 'learn', id: p.id })}><span>{nameOf(p, lang)} {rangeOf(p, t)}</span><Chevron /></button>)}</section>}
       <Draft />
     </main>
   )
 }
 
-function times(u: Unit, t: ReturnType<typeof useApp>['t']) { return u.count === 1 ? '' : t(u.count <= 10 ? 'times' : 'timesMany', { n: u.count }) }
-function Entry({ d }: { d: Dhikr }) {
-  const { t, lang, open } = useApp()
-  return (
-    <div class="entry">
-      {d.units.map((u, i) => { const q = u.quran ? quranById(u.quran) : null; return <div key={i}>{q ? <Passage_ p={q} /> : <p class="dhikr-ar" lang="ar" dir="rtl">{u.ar}</p>}{lang === 'en' && !q && <p class="read">{u.en}</p>}{times(u, t) && <p class="times-n">{times(u, t)}</p>}</div> })}
-      {d.reward && <><h3>{t('reward')}</h3><p class="read">{d.reward[lang]}</p></>}
-      <p class="src">{d.ref[lang]}{d.grade && `. ${d.grade[lang]}`}{d.textRef && `. ${d.textRef[lang]}`}{lang === 'en' && `. ${t('ourWords')}.`}</p>
-      {d.units.length > 0 && <button class="line" onClick={() => open({ kind: 'say', id: d.id })}>{t('countIt')}</button>}
-    </div>
-  )
-}
-const label = (d: Dhikr) => { const u = d.units[0]; return !u ? null : u.quran ? (d.units.length > 1 ? 'الإخلاص والفلق والناس' : u.quran === 'kursi' ? 'آية الكرسي' : u.quran === 'baqarah-end' ? 'آخر آيتين من سورة البقرة' : 'سورة الإخلاص') : opening(u.ar!) }
+/** What a dhikr is called in a list: its opening words. */
+export const label = (d: Dhikr) => { const u = d.units[0]; return !u ? null : u.quran ? (d.units.length > 1 ? 'الإخلاص والفلق والناس' : u.quran === 'kursi' ? 'آية الكرسي' : u.quran === 'baqarah-end' ? 'آخر آيتين من سورة البقرة' : 'سورة الإخلاص') : opening(u.ar!) }
+/** Folded, for a dhikr that belongs to a lesson or sits among the duas. It opens and counts in place. */
 export const List = ({ of }: { of: Dhikr[] }) => {
   const { lang } = useApp()
-  return <>{of.map((d) => <details key={d.id} class="dh"><summary><span>{label(d) && <b lang="ar" dir="rtl">{label(d)}</b>}<small class={label(d) ? '' : 'big'}>{d.cue[lang]}</small></span><Chevron /></summary><Entry d={d} /></details>)}</>
+  return <>{of.map((d) => <details key={d.id} class="dh"><summary><span>{label(d) && <b lang="ar" dir="rtl">{label(d)}</b>}<small class={label(d) ? '' : 'big'}>{d.cue[lang]}</small></span><Chevron /></summary><DhikrCard d={d} /></details>)}</>
 }
 /** Every dhikr in the app, by occasion or by search. Always open, whatever the time. */
 export function Library() {
@@ -131,7 +124,7 @@ export function Library() {
       <h1>{t(`g_${group}` as Key)}</h1>
       {group === 'daily' && <p class="src">{t('timing')}</p>}
       {group === 'salah' && <p class="hint">{t('salahNote')}</p>}
-      <section class="with"><List of={DHIKR.filter((d) => d.group === group)} /></section>
+      <section class="with cards">{DHIKR.filter((d) => d.group === group).map((d) => <DhikrCard key={d.id} d={d} />)}</section>
       <p class="src">{t('gradeNote')}</p>
       <Draft />
     </main>
@@ -140,7 +133,7 @@ export function Library() {
     <main class="garden">
       <h1>{t('dhikr')}</h1><p class="hint">{t('dhikrIntro')}</p>
       <input class="find" type="search" value={q} dir="auto" placeholder={t('find')} aria-label={t('find')} onInput={(e) => setQ(e.currentTarget.value)} />
-      {q.trim() ? <section class="with"><p class="hint" role="status">{hits.length ? t('found', { n: hits.length }) : t('noHit')}</p><List of={hits} /></section>
+      {q.trim() ? <section class="with cards"><p class="hint" role="status">{hits.length ? t('found', { n: hits.length }) : t('noHit')}</p>{hits.map((d) => <DhikrCard key={d.id} d={d} />)}</section>
         : <section class="with">{GROUPS.map((g) => <button key={g} class="row" onClick={() => pick(g)}><span>{t(`g_${g}` as Key)}</span><span class="tail">{num(DHIKR.filter((d) => d.group === g).length, lang)}<Chevron /></span></button>)}</section>}
       <p class="src">{t('gradeNote')}</p>
       <Draft />
@@ -151,18 +144,16 @@ export function Library() {
 const LangPick = () => { const { lang } = useApp(); return <div class="chips">{(['ar', 'en'] as Lang[]).map((l) => <button key={l} lang={l} aria-pressed={lang === l} onClick={() => update((s) => ({ ...s, lang: l }))}>{l === 'ar' ? 'العربية' : 'English'}</button>)}</div> }
 
 export function Me({ preview, setPreview }: { preview: Window | null; setPreview: (w: Window | null) => void }) {
-  const { s, t, now } = useApp()
-  const [text, setText] = useState(''), [ask, setAsk] = useState(false)
-  const m = last30(s, now.day)
-  const add = (e: Event) => { e.preventDefault(); const v = text.trim(); if (!v) return; update((x) => ({ ...x, deeds: [{ id: Date.now(), day: now.day, text: v }, ...x.deeds] })); setText('') }
+  const { s, t, lang, now } = useApp()
+  const [ask, setAsk] = useState(false), [day, goDay, up] = usePage<string>('day')
+  if (day) return <DayPage day={day} go={(x) => goDay(x, 'replace')} up={up} />
+  const m = last30(s, now.day), date = (i: number) => addDays(now.day, i - 29)
   return (
     <main class="me">
       <h1>{t('meter', { n: m.filter(Boolean).length })}</h1>
-      <div class="meter" role="img" aria-label={t('meter', { n: m.filter(Boolean).length })}>{m.map((on, i) => <i key={i} class={on ? 'on' : ''} />)}</div>
-      <p class="hint">{t('meterB')}</p>
-      <section><h2>{t('deeds')}</h2><p class="hint">{t('deedsB')}</p>
-        <form class="add" onSubmit={add}><input value={text} maxLength={120} dir="auto" placeholder={t('deedPh')} aria-label={t('deedPh')} onInput={(e) => setText(e.currentTarget.value)} /><button class="line">{t('add')}</button></form>
-        <ul class="deeds">{s.deeds.map((d) => <li key={d.id}><span dir="auto">{d.text}</span><button class="quiet" aria-label={`${t('remove')}: ${d.text}`} onClick={() => update((x) => ({ ...x, deeds: x.deeds.filter((y) => y.id !== d.id) }))}>{t('remove')}</button></li>)}</ul></section>
+      <div class="meter">{m.map((on, i) => <button key={i} class={on ? 'on' : ''} aria-label={fullDate(date(i), lang)} onClick={() => goDay(date(i))}><i /></button>)}</div>
+      <p class="hint">{t('meterTap')} {t('meterB')}</p>
+      <Deeds />
       <section><h2>{t('settings')}</h2><LangPick /><PlacePick /><p class="hint">{t('timesNote')}</p>
         <label class="field"><span>{t('preview')}</span><select value={preview ?? ''} onChange={(e) => setPreview((e.currentTarget.value || null) as Window | null)}><option value="">{t('realTime')}</option>{(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as Window[]).map((w) => <option key={w} value={w}>{t(`w_${w}` as Key)}</option>)}</select></label></section>
       <Reminders />

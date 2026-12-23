@@ -2,25 +2,38 @@ import { useEffect, useState } from 'preact/hooks'
 import { CITIES } from '../lib/cities'
 import { num, type Key } from '../lib/i18n'
 import { allowed, askExact, askToNotify, isApp, isExact, onReturn, shareText, syncReminders, tryReminder, savePlace, type Allowed, type NoPlace } from '../lib/native'
-import { anyOn, NONE, type Remind } from '../lib/reminders'
+import { anyOn, prayerSound, remindOf, SOUNDS, type Remind, type Sound } from '../lib/reminders'
 import { once, update } from '../lib/store'
 import { PRAYERS } from '../lib/time'
 import { useApp } from '../ui/ctx'
 
-/** Reminders are planned on the phone, so they work without internet. Everything starts off. */
-export function Reminders() {
-  const { s, t, lang, city } = useApp(), r = s.remind ?? NONE
-  const [ok, setOk] = useState<Allowed>('ask'), [exact, setExact] = useState(true), [tried, setTried] = useState(false)
+/** The saved choices, whether the phone allows them, and a way to change them. Permission is asked for on the first choice only. */
+function useRemind() {
+  const { s } = useApp(), r = remindOf(s)
+  const [ok, setOk] = useState<Allowed>('ask'), [exact, setExact] = useState(true)
   const look = () => { allowed().then(setOk); isExact().then(setExact) }
   useEffect(() => { if (!isApp) return; look(); return onReturn(look) }, [])
-  if (!isApp) return <section><h2>{t('remindT')}</h2><p class="hint">{t('remindWeb')}</p></section>
   const set = async (x: Partial<Remind>) => {
     const next = { ...r, ...x }
     update((y) => ({ ...y, remind: next }))
     if (anyOn(next) && ok !== 'yes') setOk(await askToNotify())
     syncReminders()
   }
-  const flag = (label: string, note: string, on: boolean, f: () => void) => <label class="row two-line"><span><b>{label}</b><small>{note}</small></span><input type="checkbox" checked={on} onChange={f} /></label>
+  return { r, ok, exact, set }
+}
+const flag = (label: string, note: string, on: boolean, f: () => void) => <label class="row two-line"><span><b>{label}</b><small>{note}</small></span><input type="checkbox" checked={on} onChange={f} /></label>
+/** The same choice as in the settings, offered where the day is closed. */
+export function CloseReminder() {
+  const { t } = useApp(), { r, ok, set } = useRemind()
+  if (!isApp) return null
+  return <div class="remind"><div class="rows">{flag(t('remindClose'), t('rCloseB'), r.close, () => set({ close: !r.close }))}</div>{r.close && ok === 'no' && <p class="aside" role="status">{t('rBlocked')}</p>}</div>
+}
+
+/** Reminders are planned on the phone, so they work without internet. Everything starts off. */
+export function Reminders() {
+  const { t, lang, city } = useApp(), { r, ok, exact, set } = useRemind()
+  const [tried, setTried] = useState(false), adhan = r.sound === 'makkah' || r.sound === 'madinah'
+  if (!isApp) return <section><h2>{t('remindT')}</h2><p class="hint">{t('remindWeb')}</p></section>
   return (
     <section class="remind"><h2>{t('remindT')}</h2><p class="hint">{t('remindB')}</p>
       <h3>{t('rPrayers')}</h3>
@@ -30,13 +43,16 @@ export function Reminders() {
         {flag(t('s_morning'), t('rMorningB'), r.morning, () => set({ morning: !r.morning }))}
         {flag(t('s_evening'), t('rEveningB'), r.evening, () => set({ evening: !r.evening }))}
         {flag(t('s_sleep'), t('rSleepB'), r.sleep !== null, () => set({ sleep: r.sleep === null ? '22:00' : null }))}
+        {flag(t('closeTask'), t('rCloseB'), r.close, () => set({ close: !r.close }))}
       </div>
       {r.sleep !== null && <label class="field"><span>{t('rSleepAt')}</span><input type="time" value={r.sleep} onChange={(e) => e.currentTarget.value && set({ sleep: e.currentTarget.value })} /></label>}
+      {anyOn(r) && <label class="field sound"><span>{t('rSound')}</span><select value={r.sound} onChange={(e) => { setTried(false); set({ sound: e.currentTarget.value as Sound }) }}>{SOUNDS.map((x) => <option key={x} value={x}>{t(`snd_${x}` as Key)}</option>)}</select></label>}
+      {anyOn(r) && adhan && <p class="hint">{t(prayerSound(r) === r.sound ? 'rAdhanB' : 'rAdhanLate')}</p>}
       {anyOn(r) && ok === 'no' && <p class="aside" role="status">{t('rBlocked')}</p>}
       {anyOn(r) && ok === 'yes' && <>
         <p class="hint">{t('rFrom', { c: city.name[lang] })}</p>
         {!exact && <div class="aside"><p>{t('rLate')}</p><button class="line" onClick={() => askExact()}>{t('rExact')}</button></div>}
-        <button class="line" onClick={() => { tryReminder(t('rTryT'), t('rTryB')); setTried(true) }}>{t('rTry')}</button>{tried && <p class="hint" role="status">{t('rTried')}</p>}
+        <div class="tries"><button class="line" onClick={() => { tryReminder(); setTried(true) }}>{t('rTry')}</button>{adhan && !r.before && <button class="line" onClick={() => { tryReminder(true); setTried(true) }}>{t('rTryFajrBtn')}</button>}</div>{tried && <p class="hint" role="status">{t('rTried')}</p>}
       </>}
     </section>
   )

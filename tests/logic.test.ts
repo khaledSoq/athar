@@ -2,11 +2,13 @@ import { describe, expect, it } from 'vitest'
 import { CITIES, cityById, cityOf, kmBetween, methodFor, placeAt } from '../src/lib/cities'
 import { declination, kmToKaaba, pointOf, qiblaFrom, trueHeading, turnTo } from '../src/lib/qibla'
 import { choicesFor, DHIKR, findDhikr, fullAfterPrayer, fullSet, GROUPS, inSet, stepsOf, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
-import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, type State } from '../src/lib/model'
+import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, togglePlan, type State } from '../src/lib/model'
 import { opening } from '../src/lib/content'
 import { DUAS, duasIn, findDuas, HADITH_DUAS, isQuran, linked, MANNERS, QURAN_DUAS, SECTIONS, titleOf } from '../src/lib/duas'
 import { tr } from '../src/lib/i18n'
-import { DAYS, NONE, planReminders } from '../src/lib/reminders'
+import { upgrade } from '../src/lib/store'
+import { byDay, digits, lockWith, seal, unlock } from '../src/lib/vault'
+import { AFTER_ISHA, channelsFor, DAYS, NONE, planReminders, remindOf, SOUNDS } from '../src/lib/reminders'
 import { ayahById, choices, findLessons, LESSONS, PILLARS } from '../src/lib/lessons'
 import { amount, pure, zakat, type Wealth } from '../src/lib/zakat'
 import { dhikrById } from '../src/lib/content'
@@ -228,13 +230,13 @@ describe('zakat', () => {
 
 describe('reminders', () => {
   const riyadh = cityById('riyadh'), now = new Date('2026-12-23T09:00:00Z'), day = '2026-12-23'
-  const all = { prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const, before: 0 as const, morning: true, evening: true, sleep: '22:00' }
+  const all = { prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const, before: 0 as const, morning: true, evening: true, sleep: '22:00', close: true }
   const plan = (r: object, at = now, l: 'ar' | 'en' = 'en') => planReminders({ ...NONE, ...r }, riyadh, l, at)
   it('plans nothing until something is chosen', () => expect(plan({})).toEqual([]))
   it('plans only what is ahead, in order, with one id each, and stays under the phone limit', () => {
     const xs = plan(all)
     expect(xs.every((x) => x.at > now)).toBe(true); expect(xs.map((x) => +x.at)).toEqual([...xs.map((x) => +x.at)].sort((a, b) => a - b))
-    expect(new Set(xs.map((x) => x.id)).size).toBe(xs.length); expect(xs.length).toBeLessThanOrEqual(DAYS * 8); expect(xs.length).toBeLessThan(500); expect(xs.every((x) => x.id < 2 ** 31)).toBe(true)
+    expect(new Set(xs.map((x) => x.id)).size).toBe(xs.length); expect(xs.length).toBeLessThanOrEqual(DAYS * 9); expect(xs.length).toBeLessThan(500); expect(xs.every((x) => x.id < 2 ** 31)).toBe(true)
   })
   it('follows the prayer times of the city', () => {
     const t = timesFor(day, riyadh)
@@ -249,6 +251,25 @@ describe('reminders', () => {
       expect(xs[1].set, `${c.id} ${d}`).toBe('evening'); expect(xs[1].at < t.maghrib, `${c.id} ${d}`).toBe(true)
     }
   })
+  it('reminds to close the day after Isha, on days not closed yet', () => {
+    const t = timesFor(day, riyadh), xs = plan({ close: true })
+    expect(xs[0]).toMatchObject({ set: 'close', at: new Date(+t.isha + AFTER_ISHA * 6e4) }); expect(xs).toHaveLength(DAYS)
+    expect(planReminders({ ...NONE, close: true }, riyadh, 'ar', now, (d) => d === day)[0].at.toISOString().slice(0, 10)).toBe('2026-12-24')
+  })
+  it('gives every reminder a channel that exists, and every sound a file', () => {
+    const files = Object.keys(import.meta.glob('/android/app/src/main/res/raw/*.ogg'))
+    for (const sound of SOUNDS) for (const before of [0, 10] as const) {
+      const r = { ...NONE, ...all, prayers: [...all.prayers], sound, before }, list = channelsFor(r, 'ar'), ids = new Set(list.map((x) => x.id))
+      for (const x of planReminders(r, riyadh, 'ar', now)) expect(ids.has(x.channel), x.channel).toBe(true)
+      for (const c of list) { expect(c.sound === 'file').toBe(!!c.file); if (c.file) expect(files, c.file).toContain(`/android/app/src/main/res/raw/${c.file}.ogg`) }
+    }
+  })
+  it('sounds the takbir only when the time begins, with its own words for Fajr', () => {
+    const at = (r: object) => new Set(plan({ prayers: ['fajr', 'dhuhr'], sound: 'makkah', ...r }).map((x) => x.channel))
+    expect(at({})).toEqual(new Set(['prayer-makkah', 'prayer-makkah-fajr'])); expect(at({ before: 10 })).toEqual(new Set(['prayer-tone']))
+    expect(plan({ morning: true, sound: 'madinah' })[0].channel).toBe('adhkar-tone'); expect(plan({ morning: true, sound: 'vibrate' })[0].channel).toBe('adhkar-vibrate')
+  })
+  it('fills in choices that an older version did not have', () => expect(remindOf({ remind: { prayers: ['asr'], before: 10 } })).toMatchObject({ prayers: ['asr'], close: false, sound: 'tone' }))
   it('never blames or counts', () => { for (const l of ['ar', 'en'] as const) for (const x of plan(all, now, l)) expect(x.title + x.body).not.toMatch(/miss|late|streak|فات|تأخر|نسيت/i) })
 })
 
@@ -293,4 +314,26 @@ describe('qibla', () => {
     expect(trueHeading(359, cityById('riyadh'), new Date('2026-12-23'))).toBeCloseTo(359 + d - 360, 5)
   })
   it('turns the shorter way', () => { expect(turnTo(350, 10)).toBe(20); expect(turnTo(10, 350)).toBe(-20); expect(turnTo(0, 244)).toBe(-116); expect(turnTo(730, 10)).toBe(0) })
+})
+
+describe('the plan for tomorrow', () => {
+  it('takes several choices for several prayers, in the order of the day', () => {
+    const p = togglePlan(togglePlan(togglePlan([], 'isha', 'read'), 'fajr', 'review'), 'fajr', 'adhkar')
+    expect(p.map((x) => `${x.after} ${x.act}`)).toEqual(['fajr adhkar', 'fajr review', 'isha read'])
+    expect(togglePlan(p, 'fajr', 'review').map((x) => x.act)).toEqual(['adhkar', 'read'])
+  })
+  it('keeps the plan written with version 0.2', () => {
+    const old = { v: 1, lang: 'ar', city: 'riyadh', ready: true, trees: {}, deeds: [], days: { '2026-12-23': { closed: true } }, plan: { after: 'fajr', act: 'read', for: '2026-12-24' } } as unknown as Parameters<typeof upgrade>[0]
+    const s = upgrade(old); expect(s.days['2026-12-24']?.plan).toEqual([{ after: 'fajr', act: 'read' }]); expect(s).not.toHaveProperty('plan'); expect(upgrade(s)).toEqual(s)
+  })
+})
+
+describe('private deeds', () => {
+  const deeds = [{ id: 1, day: '2026-12-20', text: 'سقيت قطة' }, { id: 3, day: '2026-12-23', text: 'b' }, { id: 2, day: '2026-12-23', text: 'a' }]
+  it('open with the right PIN only, and nothing readable is stored', async () => {
+    const v = await seal(await lockWith('4821', deeds))
+    expect((await unlock(v, '4821'))?.deeds).toEqual(deeds); expect(await unlock(v, '4822')).toBeNull(); expect(JSON.stringify(v)).not.toMatch(/قطة|4821/)
+  })
+  it('are listed by date, newest first', () => expect(byDay(deeds).map(([d, xs]) => [d, xs.map((x) => x.id)])).toEqual([['2026-12-23', [3, 2]], ['2026-12-20', [1]]]))
+  it('take a PIN from an Arabic keyboard', () => expect(digits('٤٨a21٩')).toBe('4821'))
 })

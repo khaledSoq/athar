@@ -1,10 +1,16 @@
 import { useEffect, useState } from 'preact/hooks'
-import type { Day, State } from './model'
+import type { Day, PlanItem, State } from './model'
 
 const KEY = 'athar.v1'
 const fresh = (): State => ({ v: 1, lang: (typeof navigator !== 'undefined' && navigator.language.startsWith('en')) ? 'en' : 'ar', city: 'riyadh', ready: false, trees: {}, days: {}, deeds: [] })
+/** Version 0.2 kept one plan with one choice, beside the days. */
+export function upgrade(s: State & { plan?: PlanItem & { for: string } }): State {
+  const { plan, ...rest } = s
+  if (!plan || rest.days[plan.for]?.plan) return rest
+  return { ...rest, days: { ...rest.days, [plan.for]: { ...rest.days[plan.for], plan: [{ after: plan.after, act: plan.act }] } } }
+}
 function load(): State {
-  try { const s = JSON.parse(localStorage.getItem(KEY) ?? 'null'); return s?.v === 1 ? { ...fresh(), ...s } : fresh() } catch { return fresh() }
+  try { const s = JSON.parse(localStorage.getItem(KEY) ?? 'null'); return s?.v === 1 ? upgrade({ ...fresh(), ...s }) : fresh() } catch { return fresh() }
 }
 let state = load()
 export let saveFailed = false

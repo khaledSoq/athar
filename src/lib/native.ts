@@ -3,10 +3,10 @@ import { Capacitor, registerPlugin, SystemBars, SystemBarsStyle, type PluginList
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { Share } from '@capacitor/share'
 import { cityOf, kmBetween, placeAt } from './cities'
-import type { SetId } from './content'
 import { tr } from './i18n'
-import { anyOn, NONE, planReminders } from './reminders'
+import { anyOn, channelsFor, planReminders, remindOf, type Channel, type Opens } from './reminders'
 import { getState, update } from './store'
+import { spot } from '../ui/page'
 
 /** True in the installed Android app, false on the web. Everything here is a no-op or a web fallback there. */
 export const isApp = Capacitor.isNativePlatform()
@@ -25,6 +25,8 @@ const Device = registerPlugin<{
   locate(o: { ask: boolean }): Promise<{ lat: number; lng: number }>
   startHeading(): Promise<{ available: boolean }>
   stopHeading(): Promise<void>
+  /** Makes these notification channels and removes our other ones. */
+  channels(o: { list: Channel[] }): Promise<void>
   addListener(e: 'heading', f: (h: Heading) => void): Promise<PluginListenerHandle>
 }>('AtharDevice')
 
@@ -70,22 +72,22 @@ let queue: Promise<unknown> = Promise.resolve()
 export function syncReminders() {
   if (!isApp) return
   queue = queue.then(async () => {
-    const s = getState(), r = s.remind ?? NONE, t = tr(s.lang)
+    const s = getState(), r = remindOf(s)
     await LocalNotifications.cancelAll()
     if (!anyOn(r) || (await allowed()) !== 'yes') return
-    await LocalNotifications.createChannel({ id: 'prayer', name: t('rPrayers'), importance: 4 })
-    await LocalNotifications.createChannel({ id: 'adhkar', name: t('dhikr'), importance: 3 })
+    await Device.channels({ list: channelsFor(r, s.lang) })
     const exact = await isExact()
-    await LocalNotifications.schedule({ notifications: planReminders(r, cityOf(s), s.lang, new Date()).map((x) => note(exact, x.id, x.title, x.body, x.at, x.channel, x.set)) })
+    await LocalNotifications.schedule({ notifications: planReminders(r, cityOf(s), s.lang, new Date(), (d) => !!s.days[d]?.closed).map((x) => note(exact, x.id, x.title, x.body, x.at, x.channel, x.set)) })
   }).catch((e) => console.warn('reminders', e))
   return queue
 }
 // Asking for an exact alarm that is not allowed would open a settings page by itself. We ask on a tap instead.
-const note = (exact: boolean, id: number, title: string, body: string, at: Date, channelId: string, set?: SetId) => ({ id, title, body, channelId, group: channelId, isExactNotification: exact, schedule: { at, allowWhileIdle: true }, extra: { set: set ?? null } })
-/** One reminder now, so the person can see what it looks like. */
-export async function tryReminder(title: string, body: string) {
-  await LocalNotifications.createChannel({ id: 'prayer', name: tr(getState().lang)('rPrayers'), importance: 4 })
-  await LocalNotifications.schedule({ notifications: [{ id: 1, title, body, channelId: 'prayer', extra: { set: null }, isExactNotification: false }] })
+const note = (exact: boolean, id: number, title: string, body: string, at: Date, channelId: string, set?: Opens) => ({ id, title, body, channelId, group: channelId.split('-')[0], isExactNotification: exact, schedule: { at, allowWhileIdle: true }, extra: { set: set ?? null } })
+/** One reminder now, so the person can see and hear what it is like. */
+export async function tryReminder(fajr = false) {
+  const s = getState(), t = tr(s.lang), list = channelsFor(remindOf(s), s.lang)
+  await queue; await Device.channels({ list })
+  await LocalNotifications.schedule({ notifications: [{ id: fajr ? 2 : 1, title: t(fajr ? 'rTryFajr' : 'rTryT'), body: t('rTryB'), channelId: list[fajr ? 1 : 0].id, extra: { set: null }, isExactNotification: false }] })
 }
 
 /** Hands text to the phone's share sheet. Returns how it went, for the message on screen. */
@@ -106,12 +108,13 @@ export function onReturn(f: () => void): () => void {
   return () => { h.then((x) => x.remove()) }
 }
 
-/** Back button, coming back to the app, and tapping a reminder. */
-export function startApp(openSet: (id: SetId) => void) {
+export const leaveApp = () => App.exitApp()
+/** Back button, coming back to the app, and tapping a reminder. `ask` runs when there is no page to go back to. */
+export function startApp(openIt: (id: Opens) => void, ask: () => void) {
   refreshPlace()
   if (!isApp) return
-  App.addListener('backButton', () => { const s = history.state; if (s && Object.values(s).some(Boolean)) history.back(); else App.minimizeApp() })
+  App.addListener('backButton', () => { if (spot().depth) history.back(); else ask() })
   App.addListener('resume', () => { refreshPlace(); syncReminders() })
-  LocalNotifications.addListener('localNotificationActionPerformed', (a) => { const id = a.notification.extra?.set as SetId | null; if (id) openSet(id) })
+  LocalNotifications.addListener('localNotificationActionPerformed', (a) => { const id = a.notification.extra?.set as Opens | null; if (id) openIt(id) })
   syncReminders()
 }

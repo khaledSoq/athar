@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'preact/hooks'
 import { AFTER_PRAYER, AFTER_PRAYER_REWARD, choicesFor, dhikrById, EDITIONS, fullAfterPrayer, fullSet, hiddenIn, inSet, letters, OCCASIONS, passageById, quranById, stepsOf, wordsOf, type Passage, type SetId, type Step } from '../lib/content'
 import { num, type Key, type T, type Lang } from '../lib/i18n'
-import { plant, review, type PlanAct } from '../lib/model'
+import { ACTS, plant, review, togglePlan, type PlanItem } from '../lib/model'
+import { syncReminders } from '../lib/native'
 import { once, update, updateDay } from '../lib/store'
 import { addDays, PRAYERS, type Prayer } from '../lib/time'
 import { useRecitation } from '../ui/audio'
@@ -9,6 +10,9 @@ import { useApp } from '../ui/ctx'
 import { Palm } from '../ui/Palm'
 import { Basmala, Passage_ } from '../ui/Quran'
 import { Draft, Shell } from '../ui/Shell'
+import { DhikrCard, fullOf } from '../ui/Tap'
+import { PlanList } from './log'
+import { CloseReminder } from './settings'
 
 export const nameOf = (p: Passage, l: Lang) => p.name[l]
 export const rangeOf = (p: Passage, t: T) => (p.id !== String(p.surah) ? t('ayat', { a: p.from, b: p.to }) : '')
@@ -64,12 +68,12 @@ export function Learn({ id }: { id: string }) {
 function noted(text: string, order: string[]) {
   return text.split(/(\[\d+\])/).map((x, i) => (i % 2 ? <sup key={i}>{order.indexOf(x) + 1}</sup> : x))
 }
-function Meaning({ p }: { p: Passage }) {
+function Meaning({ p, title }: { p: Passage; title?: string }) {
   const { t, lang } = useApp()
   const order = p.ayat.flatMap((a) => a[lang].text.match(/\[\d+\]/g) ?? [])
   const notes = p.ayat.map((a) => a[lang].notes).filter(Boolean)
   return <>
-    <h2>{t('meaning')}</h2>
+    <h2>{title ?? t('meaning')}</h2>
     {p.ayat.map((a, i) => {
       // Al-Muyassar explains some ayat as a group and repeats the text for each: show it once, after the group.
       const same = p.ayat[i + 1]?.[lang].text === a[lang].text
@@ -145,6 +149,8 @@ function Counter({ title, steps: short, full, reward, onDone }: { title: string;
     if (i === steps.length - 1) onDone()
     setI(i + 1); setN(0)
   }
+  /** On to the next one, finished or not. */
+  const skip = () => { if (i === steps.length - 1) onDone(); setI(i + 1); setN(0) }
   const undo = () => { if (n > 0) setN(n - 1); else if (i > 0) { setI(i - 1); setN(steps[i - 1].count - 1) } }
   if (!d) return <Shell title={title} foot={<button class="go" onClick={close}>{t('done')}</button>}><div class="end"><h2>{t('adhkarEnd')}</h2>{reward && <><p class="reward">{reward.text[lang]}</p><p class="src">{reward.ref[lang]}</p></>}</div><Draft /></Shell>
   const R = 92, C = 2 * Math.PI * R, q = d.quran ? quranById(d.quran) : null
@@ -154,7 +160,7 @@ function Counter({ title, steps: short, full, reward, onDone }: { title: string;
       <button class="ring" onClick={tap} aria-label={`${t('tapCount')} ${n}/${d.count}`}>
         <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r={R} /><circle cx="100" cy="100" r={R} class="fill" style={{ strokeDasharray: C, strokeDashoffset: C * (1 - n / d.count) }} /></svg>
         <b>{num(d.count - n, lang)}</b>
-      </button><span /></div>}>
+      </button><button class="quiet skip" onClick={skip}>{t(i === steps.length - 1 ? 'finish' : 'next')}</button></div>}>
       {full && i + n === 0 && <div class="chips pick">{[false, true].map((x) => <button key={String(x)} aria-pressed={long === x} onClick={() => setLong(x)}>{t(x ? 'full' : 'short', { n: (x ? full : short).length })}</button>)}</div>}
       <div class="dhikr" key={i}>
         {d.cue && <p class="hint">{d.cue[lang]}</p>}
@@ -170,9 +176,18 @@ export function AfterPrayer({ prayer }: { prayer: Prayer }) {
   const { t, now } = useApp()
   return <Counter title={t('afterPrayer', { p: t(prayer) })} steps={AFTER_PRAYER} full={fullAfterPrayer(prayer === 'fajr')} reward={{ text: AFTER_PRAYER_REWARD, ref: AFTER_PRAYER_REWARD.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, adhkar: once(x.adhkar, prayer) }))} />
 }
+/** Morning, evening or bedtime: the whole set on one page, counted while scrolling down. */
 export function DhikrSet({ id }: { id: SetId }) {
-  const { t, now } = useApp()
-  return <Counter title={t(`s_${id}` as Key)} steps={inSet(id).flatMap(stepsOf)} full={fullSet(id).flatMap(stepsOf)} onDone={() => updateDay(now.day, (x) => ({ ...x, sets: once(x.sets, id) }))} />
+  const { t, now, close } = useApp(), [long, setLong] = useState(false), [, bump] = useState(0)
+  const short = inSet(id), full = fullSet(id), list = long ? full : short, left = list.filter((d) => !fullOf(now.day, id, d)).length
+  const finish = () => { updateDay(now.day, (x) => ({ ...x, sets: once(x.sets, id) })); close() }
+  return (
+    <Shell title={t(`s_${id}` as Key)} still step={list.length - left - 1} steps={list.length} foot={<button class="go" onClick={finish}>{t('setDone')}</button>}>
+      {full.length > short.length && <div class="chips pick">{[false, true].map((x) => <button key={String(x)} aria-pressed={long === x} onClick={() => setLong(x)}>{t(x ? 'full' : 'short', { n: (x ? full : short).length })}</button>)}</div>}
+      {list.map((d) => <DhikrCard key={d.id} d={d} scope={id} onCount={() => bump((n) => n + 1)} />)}
+      <Draft />
+    </Shell>
+  )
 }
 export function Say({ id }: { id: string }) {
   const { t, now } = useApp()
@@ -180,22 +195,30 @@ export function Say({ id }: { id: string }) {
   return <Counter title={t(`g_${d.group}` as Key)} steps={stepsOf(d)} reward={d.reward && { text: d.reward, ref: d.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, said: once(x.said, id) }))} />
 }
 
-const ACTS: PlanAct[] = ['adhkar', 'review', 'parents', 'read', 'early']
+/** The evening: today's plan to tick, a line about the day, and a plan for tomorrow. */
 export function Close() {
-  const { t, now, close, s, lang } = useApp()
-  const [note, setNote] = useState(s.days[now.day]?.note ?? ''), [after, setAfter] = useState<Prayer>('fajr'), [act, setAct] = useState<PlanAct>('adhkar')
+  const { t, now, close, s, lang } = useApp(), next = addDays(now.day, 1), today = s.days[now.day]?.plan
+  const [note, setNote] = useState(s.days[now.day]?.note ?? ''), [after, setAfter] = useState<Prayer>('fajr'), [plan, setPlan] = useState<PlanItem[]>(s.days[next]?.plan ?? [])
   const save = () => {
     updateDay(now.day, (d) => ({ ...d, closed: true, note: note.trim() || undefined }))
-    update((x) => ({ ...x, plan: { after, act, for: addDays(now.day, 1) } }))
-    close()
+    updateDay(next, (d) => ({ ...d, plan: plan.length ? plan : undefined }))
+    syncReminders(); close()
   }
   return (
     <Shell title={t('closeTask')} foot={<button class="go" onClick={save}>{t('closeBtn')}</button>}>
+      {!!today?.length && <section class="block-end"><h2>{t('planToday')}</h2><p class="hint">{t('planTodayB')}</p><PlanList day={now.day} plan={today} /></section>}
       <label class="field"><h2>{t('closeQ')}</h2><textarea rows={3} maxLength={300} value={note} dir="auto" placeholder={t('optional')} onInput={(e) => setNote(e.currentTarget.value)} /></label>
-      <h2>{t('planQ')}</h2>
-      <fieldset class="chips"><legend>{t('ifI')}</legend>{PRAYERS.map((p) => <button type="button" key={p} aria-pressed={after === p} onClick={() => setAfter(p)}>{t(p)}</button>)}</fieldset>
-      <fieldset class="chips"><legend>{t('thenI')}</legend>{ACTS.map((a) => <button type="button" key={a} aria-pressed={act === a} onClick={() => setAct(a)}>{t(`a_${a}` as Key)}</button>)}</fieldset>
-      <p class="plan">{t('ifI')} {t(after)}{lang === 'ar' ? '، ' : ', '}{t('thenI')} {t(`a_${act}` as Key)}.</p>
+      <h2>{t('planQ')}</h2><p class="hint">{t('planHow')}</p>
+      <fieldset class="chips"><legend>{t('ifI')}</legend>{PRAYERS.map((p) => { const n = plan.filter((x) => x.after === p).length; return <button type="button" key={p} aria-pressed={after === p} class={n ? 'has' : ''} onClick={() => setAfter(p)}>{t(p)}{n > 0 && <i>{num(n, lang)}</i>}</button> })}</fieldset>
+      <fieldset class="chips"><legend>{t('thenI')}</legend>{ACTS.map((a) => <button type="button" key={a} aria-pressed={plan.some((x) => x.after === after && x.act === a)} onClick={() => setPlan(togglePlan(plan, after, a))}>{t(`a_${a}` as Key)}</button>)}</fieldset>
+      <h2 class="gap-top">{t('planTomorrow')}</h2>
+      {plan.length ? <PlanList day={next} plan={plan} fixed /> : <p class="hint">{t('planNone')}</p>}
+      <CloseReminder />
     </Shell>
   )
+}
+/** The tafsir of one passage, or its translation in English. */
+export function Tafsir({ id }: { id: string }) {
+  const { t, lang } = useApp(), p = passageById(id)
+  return <Shell title={label(p, lang, t)}><Meaning p={p} title={t(lang === 'ar' ? 'tafsirOf' : 'meaning')} /><Draft /></Shell>
 }

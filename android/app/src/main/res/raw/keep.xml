@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Used by name from DevicePlugin, so the build must not drop them. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@raw/takbir_*,@raw/fajr_*" />

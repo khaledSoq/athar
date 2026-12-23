@@ -7,11 +7,12 @@ import '@fontsource/ibm-plex-sans-arabic/latin-ext-400.css'
 import './style.css'
 import { cityOf } from './lib/cities'
 import { tr, type Key } from './lib/i18n'
-import { barsFor, startApp, syncReminders } from './lib/native'
+import { barsFor, leaveApp, startApp, syncReminders } from './lib/native'
 import { useStore } from './lib/store'
 import { addDays, timesFor, whereAreWe, type Window } from './lib/time'
 import { AppCtx, type Flow } from './ui/ctx'
-import { AfterPrayer, Close, DhikrSet, Learn, Practice, Recall, Say } from './screens/flows'
+import { pushTab, push, spot } from './ui/page'
+import { AfterPrayer, Close, DhikrSet, Learn, Practice, Recall, Say, Tafsir } from './screens/flows'
 import { Duas } from './screens/duas'
 import { Qibla } from './screens/qibla'
 import { LearnTab } from './screens/learn'
@@ -22,15 +23,15 @@ const ICONS: Record<Tab, string> = { today: 'M4 17h16M7 17a5 5 0 0 1 10 0M12 5v3
 
 function App() {
   const s = useStore(), city = useMemo(() => cityOf(s), [s.city, s.place]), t = useMemo(() => tr(s.lang), [s.lang])
-  const [tab, setTab] = useState<Tab>('today'), [flow, setFlow] = useState<Flow | null>(null)
+  const [tab, setTab] = useState<Tab>((spot().tab as Tab) ?? 'today'), [leaving, setLeaving] = useState(false), [flow, setFlow] = useState<Flow | null>(null)
   const [real, setReal] = useState(() => new Date()), [preview, setPreview] = useState<Window | null>(null)
   useEffect(() => {
     const tick = () => setReal(new Date()), id = setInterval(tick, 20000)
     document.addEventListener('visibilitychange', tick)
     return () => { clearInterval(id); document.removeEventListener('visibilitychange', tick) }
   }, [])
-  // The phone's back button closes an open activity instead of leaving the app.
-  useEffect(() => { const f = () => setFlow(null); addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
+  // Back closes an open activity, then goes up a page, then to the tab before, and finds each page where it was left.
+  useEffect(() => { history.scrollRestoration = 'manual'; const f = () => { setFlow(null); setTab((spot().tab as Tab) ?? 'today'); requestAnimationFrame(() => scrollTo(0, spot().y ?? 0)) }; addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
   useEffect(() => { document.documentElement.lang = s.lang; document.documentElement.dir = s.lang === 'ar' ? 'rtl' : 'ltr'; document.title = t('app') }, [s.lang])
   const clock = useMemo(() => {
     if (!preview) return real
@@ -39,20 +40,24 @@ function App() {
     const [a, b] = span[preview]; return new Date(+a + (+b - +a) * 0.35)
   }, [real, preview, city])
   const now = useMemo(() => whereAreWe(clock, city), [clock, city])
-  const open = (f: Flow) => { history.pushState({ flow: 1 }, ''); setFlow(f); scrollTo(0, 0) }
-  const close = () => { if (history.state?.flow) history.back(); else setFlow(null) }
+  const open = (f: Flow) => { push({ flow: 1 }); setFlow(f); scrollTo(0, 0) }
+  const close = () => { if (spot().flow) history.back(); else setFlow(null) }
   // Reminders follow the chosen city and language, and stop when the data is erased.
-  useEffect(() => { startApp((id) => open({ kind: 'set', id })) }, [])
+  useEffect(() => { startApp((id) => open(id === 'close' ? { kind: 'close' } : { kind: 'set', id }), () => setLeaving((x) => !x)) }, [])
   useEffect(() => { syncReminders() }, [city, s.lang, !s.remind])
+  // A strip behind the clock and battery once the page moves under them.
+  useEffect(() => { const f = () => document.documentElement.classList.toggle('scrolled', scrollY > 4); addEventListener('scroll', f, { passive: true }); return () => removeEventListener('scroll', f) }, [])
   const dark = now.window === 'isha' || now.window === 'fajr'
   useEffect(() => { barsFor(dark); document.documentElement.dataset.sky = dark ? 'night' : 'day'; document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0F1B2B' : '#EDF2EC') }, [dark])
-  const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall id={flow.id} /> : flow.kind === 'adhkar' ? <AfterPrayer prayer={flow.prayer} /> : flow.kind === 'set' ? <DhikrSet id={flow.id} /> : flow.kind === 'say' ? <Say id={flow.id} /> : flow.kind === 'qibla' ? <Qibla /> : <Close />)
+  const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall id={flow.id} /> : flow.kind === 'tafsir' ? <Tafsir id={flow.id} /> : flow.kind === 'adhkar' ? <AfterPrayer prayer={flow.prayer} /> : flow.kind === 'set' ? <DhikrSet id={flow.id} /> : flow.kind === 'say' ? <Say id={flow.id} /> : flow.kind === 'qibla' ? <Qibla /> : <Close />)
   return (
     <AppCtx.Provider value={{ s, t, lang: s.lang, city, now, clock, open, close }}>
       {!s.ready ? <Welcome /> : F || <>
         {tab === 'today' ? <Today /> : tab === 'dhikr' ? <Library /> : tab === 'duas' ? <Duas /> : tab === 'learnT' ? <LearnTab /> : <Me preview={preview} setPreview={setPreview} />}
-        <nav>{(['today', 'dhikr', 'duas', 'learnT', 'me'] as Tab[]).map((x) => <button key={x} aria-current={tab === x ? 'page' : undefined} onClick={() => { history.replaceState(null, ''); dispatchEvent(new PopStateEvent('popstate')); setTab(x); scrollTo(0, 0) }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[x]} /></svg>{t(x as Key)}</button>)}</nav>
+        <nav>{(['today', 'dhikr', 'duas', 'learnT', 'me'] as Tab[]).map((x) => <button key={x} aria-current={tab === x ? 'page' : undefined} onClick={() => { if (pushTab(x)) { setTab(x); scrollTo(0, 0) } }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[x]} /></svg>{t(x as Key)}</button>)}</nav>
       </>}
+      <div class="strip" aria-hidden="true" />
+      {leaving && <div class="scrim mid" onClick={(e) => e.target === e.currentTarget && setLeaving(false)}><div class="askbox" role="alertdialog" aria-modal="true" aria-label={t('leaveQ')}><h2>{t('leaveQ')}</h2><div class="two"><button class="line" onClick={() => setLeaving(false)}>{t('leaveNo')}</button><button class="go" onClick={() => { setLeaving(false); leaveApp() }}>{t('leaveYes')}</button></div></div></div>}
     </AppCtx.Provider>
   )
 }

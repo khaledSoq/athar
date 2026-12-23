@@ -40,11 +40,22 @@ await page.locator('.remind').scrollIntoViewIfNeeded(); await page.locator('.rem
 check('asks for permission on the first choice', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
 check('allow tapped', await tapId('permission_allow_button'))
 for (const i of [3]) await page.locator('.remind .chips button').nth(i).click()
-for (const i of [0, 1, 2]) await page.locator('.remind input[type=checkbox]').nth(i).click()
-const n = await until(async () => { const p = await pending(); return p.length > 140 ? p.length : null }); check('a month planned', !!n, `${n} reminders`)
+for (const i of [0, 1, 2, 3]) await page.locator('.remind input[type=checkbox]').nth(i).click()
+const n = await until(async () => { const p = await pending(); return p.length > 170 ? p.length : null }); check('a month planned', !!n, `${n} reminders`)
 await page.locator('.remind h2').scrollIntoViewIfNeeded(); await wait(500); shot('04-reminders')
-await page.locator('.remind > .line').click(); await page.locator('.remind > .line').scrollIntoViewIfNeeded(); await wait(500); shot('05-reminders-end')
+check('closing the day is planned after Isha', (await pending()).some((x) => /ختام اليوم/.test(x.title)))
+await page.locator('.remind .tries .line').click(); await page.locator('.remind .tries .line').scrollIntoViewIfNeeded(); await wait(500); shot('05-reminders-end')
 check('the sample arrives', !!(await until(async () => /من تطبيق أثر/.test(shade()), 40000))); sh('cmd statusbar expand-notifications'); await wait(1500); shot('06-sample'); sh('cmd statusbar collapse')
+
+// sounds: each choice has its own channel, and the phone plays the file
+const channels = () => shade().match(/NotificationChannel\{[^}]*mId='(?:prayer|adhkar)[^}]*\}/g)?.filter((x) => !/mDeleted=true/.test(x)) ?? []
+for (const [v, want] of [['vibrate', 'prayer-vibrate'], ['madinah', 'prayer-madinah-fajr'], ['makkah', 'prayer-makkah-fajr']]) {
+  await page.locator('.remind .sound select').selectOption(v); await wait(2500); const xs = channels(), x = xs.find((y) => y.includes(`'${want}'`)) ?? ''
+  check(`${v}: its own channel`, v === 'vibrate' ? /mSound=null/.test(x) && /mVibrationEnabled=true/.test(x) : /raw\/fajr_/.test(x), x.slice(0, 260)); check(`${v}: only its own`, new Set(xs.map((y) => y.match(/mId='([^']+)/)[1])).size === (v === 'vibrate' ? 2 : 3))
+}
+await page.locator('.remind .sound').scrollIntoViewIfNeeded(); await wait(400); shot('05b-sound')
+sh('logcat -c'); await page.locator('.remind .tries .line').nth(1).click(); check('the Fajr sample arrives', !!(await until(async () => /تذكير الفجر/.test(shade()), 20000)))
+const played = await until(async () => { const x = sh('dumpsys audio').split('\n').filter((l) => /USAGE_NOTIFICATION/.test(l) && /state:started|event:started/.test(l)); return x.length ? x[0].trim() : null }, 9000); console.log('     sound:', played, '|', sh('logcat -d -s NotificationPlayer RingtonePlayer MediaPlayer Ringtone').split('\n').slice(-4).join(' / ')); sh('cmd statusbar expand-notifications'); await wait(1200); shot('06b-fajr'); sh('cmd statusbar collapse'); await wait(600)
 
 // exact time, with the app closed and the screen off
 sh('input keyevent 3'); await wait(800); sh(`appops set ${PKG} SCHEDULE_EXACT_ALARM allow`); await wait(1500); start(); await wait(2000); await connect(); await page.locator('nav').waitFor(); await wait(2500)
@@ -89,8 +100,12 @@ await back(); check('back closes the qibla', (await page.locator('nav').count())
 start(); await wait(800); check('app still open', (await page.locator('nav').count()) === 1)
 await tab(3); const home = await h1(); await page.locator('.row').nth(3).click(); const course = await h1(); await page.locator('.row').first().click(); const lesson = await h1(); await wait(500); shot('09-lesson')
 await back(); const b1 = await h1(); await back(); const b2 = await h1(); check('back goes up one page at a time', b1 === course && b2 === home && lesson !== course, `${lesson} > ${b1} > ${b2}`)
-await tab(1); await page.locator('.row').first().click(); await back(); check('back works in the adhkar tab', (await page.locator('.find').count()) === 1)
-await back(); check('back at the top leaves the app', !sh('dumpsys window | grep mCurrentFocus').includes(PKG))
+await tab(1); await page.locator('.row').first().click(); await page.evaluate(() => scrollTo(0, 700)); await wait(500); shot('16-adhkar-page'); await page.locator('.tap').nth(2).click(); await back(); check('back works in the adhkar tab', (await page.locator('.find').count()) === 1)
+await back(); check('back goes to the tab before', (await h1()) === home, await h1())
+await tab(0); await wait(600); await page.evaluate(() => scrollTo(0, 260)); await wait(500); shot('17-strip'); check('the strip covers the page behind the clock', await page.evaluate(() => { const r = document.querySelector('.strip'); return r.offsetHeight > 10 && getComputedStyle(r).opacity === '1' }))
+await back(); await wait(400); shot('18-leave'); check('back on Today asks first', (await page.locator('.askbox').count()) === 1 && sh('dumpsys window | grep mCurrentFocus').includes(PKG))
+await back(); check('back again stays in the app', (await page.locator('.askbox').count()) === 0 && (await page.locator('.sky').count()) === 1)
+await back(); await page.locator('.askbox .go').click({ noWaitAfter: true }).catch(() => {}); await wait(1500); check('yes closes the app', !sh('dumpsys window | grep mCurrentFocus').includes(PKG))
 
 // restart of the phone
 adb('reboot'); await wait(15000); adb('wait-for-device'); await until(async () => sh('getprop sys.boot_completed') === '1', 240000); await wait(20000); adb('root'); await wait(3000); adb('wait-for-device')
