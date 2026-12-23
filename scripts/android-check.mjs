@@ -59,8 +59,9 @@ const played = await until(async () => { const x = sh('dumpsys audio').split('\n
 
 // exact time, with the app closed and the screen off
 sh('input keyevent 3'); await wait(800); sh(`appops set ${PKG} SCHEDULE_EXACT_ALARM allow`); await wait(1500); start(); await wait(2000); await connect(); await page.locator('nav').waitFor(); await wait(2500)
-check('the late warning goes once exact time is allowed', (await page.locator('.remind .aside').count()) === 0)
-const at = await page.evaluate(async () => { const p = (await window.Capacitor.Plugins.LocalNotifications.getPending()).notifications; const x = p.filter((n) => n.title.includes('أذكار المساء')).sort((a, b) => new Date(a.schedule.at) - new Date(b.schedule.at))[0]; return +new Date(x.schedule.at) })
+check('the late warning goes once exact time is allowed', !!(await until(async () => (await page.locator('.remind .aside').count()) === 0)))
+// The reminders are being set again at this moment, which takes a few seconds on a slow test phone.
+const at = await until(() => page.evaluate(async () => { const p = (await window.Capacitor.Plugins.LocalNotifications.getPending()).notifications; const x = p.filter((n) => n.title.includes('أذكار المساء')).sort((a, b) => new Date(a.schedule.at) - new Date(b.schedule.at))[0]; return +new Date(x.schedule.at) }))
 const stamp = new Date(at - 25000); sh('input keyevent 3'); sh('input keyevent 223')
 sh(`date -u ${String(stamp.getUTCMonth() + 1).padStart(2, '0')}${String(stamp.getUTCDate()).padStart(2, '0')}${String(stamp.getUTCHours()).padStart(2, '0')}${String(stamp.getUTCMinutes()).padStart(2, '0')}${stamp.getUTCFullYear()}.${String(stamp.getUTCSeconds()).padStart(2, '0')}`)
 const came = await until(async () => /أذكار المساء/.test(shade()) && Number(sh('date +%s')) * 1000, 90000); check('evening adhkar arrives on time with the screen off', !!came && came - at < 15000, `${(came - at) / 1000}s after`)
