@@ -117,17 +117,6 @@ await tapId('permission_allow_foreground_only_button'); const on = await until(a
 await page.locator('.flow .foot .go').click(); await wait(1200); check('the recording can be heard', (await page.locator('.record .tap').count()) === 1); await page.locator('.record .tap').click().catch(() => {}); await wait(1200); check('it plays', Number(await page.locator('.record .tap').evaluate((x) => x.style.getPropertyValue('--p')).catch(() => 0)) > 0); shot('24-mark')
 await back(); check('the microphone is free again', !/Session.*active:\s*true/i.test(sh('dumpsys audio | grep -A3 -i "RecordActivityMonitor"')))
 await back(); await back(); await back(); await page.locator('.row', { hasText: 'الأربعون النووية' }).click(); check('the Forty are listed', (await page.locator('main section .row').count()) === 42); await page.locator('main section .row').nth(18).click(); await wait(500); shot('25-forty'); check('a hadith lesson opens without internet', /احفظ الله/.test(await h1()))
-sh('svc wifi enable; svc data enable')
-
-// restart of the phone
-adb('reboot'); await wait(15000); adb('wait-for-device'); await until(async () => sh('getprop sys.boot_completed') === '1', 240000); await wait(20000); adb('root'); await wait(3000); adb('wait-for-device')
-const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(new RegExp(`${PKG}`, 'g')) ?? []).length; return x > 100 ? x : null }, 60000); check('reminders survive a restart', !!alarms, `${alarms} mentions`)
-
-// no internet
-// The emulator's own System UI is slow after a restart and its "isn't responding" box would take the back key.
-sh('settings put global hide_error_dialogs 1'); sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(5)
-check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
-await back()
 
 // the games, still without internet: the race runs, and a stop of the journey is played to its end
 const { journeys } = JSON.parse(readFileSync('src/content/play.json')), answers = new Map(journeys[0].stops[0].qs.map((q) => [q.q.ar, q.o[0].ar]))
@@ -136,5 +125,17 @@ const t1 = await page.locator('.secs').innerText(); await wait(2500); check('the
 await page.locator('.jrow').first().click(); await wait(600); shot('28-map'); await page.locator('.stop').first().click(); await wait(600); shot('29-stop'); await page.locator('.rise > .go').click(); await wait(500)
 for (let i = 0; i < 9 && (await page.locator('.play .ask').count()); i++) { const want = answers.get(await page.locator('.play .ask').innerText()); await page.locator('.opts .pickone', { hasText: want }).first().click(); await page.locator('.play > .go').click(); await wait(400) }
 await page.locator('.after').waitFor(); await wait(500); shot('30-after'); const won = await page.evaluate(() => JSON.parse(localStorage['athar.v1']).play.stars.hj1); check('a stop is won and kept without internet', won === 3, String(won)); check('every question has its story', (await page.locator('.review details').count()) === answers.size)
-await page.locator('.foot .quiet').click(); await wait(400); await back(); await tab(5); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
+await page.locator('.foot .quiet').click(); await wait(400); await back()
+sh('svc wifi enable; svc data enable')
+
+// restart of the phone
+sh('settings put global hide_error_dialogs 1')
+adb('reboot'); await wait(15000); adb('wait-for-device'); await until(async () => sh('getprop sys.boot_completed') === '1', 240000); await wait(20000); adb('root'); await wait(3000); adb('wait-for-device')
+const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(new RegExp(`${PKG}`, 'g')) ?? []).length; return x > 100 ? x : null }, 60000); check('reminders survive a restart', !!alarms, `${alarms} mentions`)
+
+// no internet
+// The emulator's own System UI is slow after a restart and its "isn't responding" box would take the back key.
+sh('settings put global hide_error_dialogs 1'); sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(5)
+check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
+await back(); await tab(5); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
 console.log(fails.length ? `FAILED: ${fails.join(', ')}` : 'All checks passed'); await device.close(); process.exit(fails.length ? 1 : 0)
