@@ -69,7 +69,12 @@ const here = await until(async () => { const x = await page.evaluate(() => JSON.
 check('finds the place', !!here && Math.abs(here.lat - 26.29) < 0.1 && Math.abs(here.lng - 50.21) < 0.1 && here.method === 'UmmAlQura', JSON.stringify(here)); if (!here) console.log('     says:', await page.locator('.place-pick').innerText())
 await page.locator('.place-pick').scrollIntoViewIfNeeded(); await wait(400); shot('13-place')
 await tab(0); await page.locator('.to-qibla').click(); await wait(3500); shot('14-qibla'); const q1 = await page.locator('.dial .turning').getAttribute('transform'); console.log('     qibla:', q1, '|', (await page.locator('.qibla').innerText()).replace(/\n+/g, ' | ').slice(0, 220))
-adb('emu', 'sensor', 'set', 'magnetic-field', '22:5:-43'); await wait(4000); const q2 = await page.locator('.dial .turning').getAttribute('transform'); console.log('     turned:', q2); check('the dial follows the phone', q1 !== q2 && /rotate\(-?\d/.test(q2)); shot('15-qibla-turned')
+// Lay the phone flat and point its top at a known heading, by giving it the magnetic field it would feel there.
+const point = async (magnetic) => { const r = (magnetic * Math.PI) / 180; adb('emu', 'sensor', 'set', 'acceleration', '0:0:9.81'); adb('emu', 'sensor', 'set', 'magnetic-field', `${(-25 * Math.sin(r)).toFixed(2)}:${(25 * Math.cos(r)).toFixed(2)}:-35`); await wait(12000); return (await page.locator('.qibla [role=status]').innerText()) + ' ' + (await page.locator('.dial .turning').getAttribute('transform')) }
+const target = Number((await page.locator('.dial').getAttribute('aria-label')).match(/[٠-٩]+/)[0].replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))), east = 3.6 // declination in the Riyadh and Khobar area
+const right = await point(target - east - 60); check('says turn right when the qibla is to the right', /اليمين/.test(right), right)
+const facing = await point(target - east); check('says facing when the phone points to the qibla', /أنت باتجاه القبلة/.test(facing), `${target}: ${facing}`); shot('15-qibla-facing')
+const left = await point(target - east + 60); check('says turn left when it is to the left', /اليسار/.test(left), left)
 await back(); check('back closes the qibla', (await page.locator('nav').count()) === 1); const sensors = sh('dumpsys sensorservice'); check('the compass stops when closed', !new RegExp(`${PKG}[^\\n]*\\n?`).test(sensors.split('Previous Registrations')[0].split('active connections')[1] ?? ''))
 
 // back button
