@@ -1,0 +1,71 @@
+// Walks the installed test build on an emulator: first run, reminders, a tapped reminder, the back button, a restart
+// of the phone, and use without internet. Needs one running emulator and athar-test.apk. Run by the Android workflow.
+import { execFileSync } from 'node:child_process'
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { _android } from 'playwright-core'
+
+const PKG = 'io.github.khaledsoq.athar.test'
+mkdirSync('screens', { recursive: true })
+const adb = (...a) => execFileSync('adb', a, { maxBuffer: 1e8 }), sh = (c) => adb('shell', c).toString().trim()
+const wait = (ms) => new Promise((r) => setTimeout(r, ms)), shot = (n) => writeFileSync(`screens/${n}.png`, adb('exec-out', 'screencap', '-p'))
+const fails = [], check = (name, ok, more = '') => { console.log(ok ? 'ok  ' : 'FAIL', name, more); if (!ok) fails.push(name) }
+const until = async (f, ms = 30000) => { const end = Date.now() + ms; for (;;) { const x = await f().catch(() => null); if (x) return x; if (Date.now() > end) return null; await wait(700) } }
+
+let device, page
+const connect = async () => {
+  device = (await _android.devices())[0]
+  page = await (await device.webView({ pkg: PKG }, { timeout: 60000 })).page()
+  page.on('pageerror', (e) => check('no page error', false, e.message)); page.on('console', (m) => m.type() === 'error' && check('no console error', false, m.text()))
+}
+const start = () => sh(`monkey -p ${PKG} -c android.intent.category.LAUNCHER 1`)
+const h1 = () => page.locator('h1').first().innerText(), tab = (i) => page.locator('nav button').nth(i).click(), back = () => { sh('input keyevent 4'); return wait(900) }
+const pending = () => page.evaluate(async () => (await window.Capacitor.Plugins.LocalNotifications.getPending()).notifications.map((n) => ({ id: n.id, title: n.title, at: n.schedule?.at })))
+const shade = () => sh('dumpsys notification --noredact')
+
+adb('root'); await wait(3000); adb('wait-for-device')
+sh('settings put global auto_time 0; settings put global window_animation_scale 0; setprop persist.sys.timezone Asia/Riyadh; cmd alarm set-timezone Asia/Riyadh')
+adb('install', '-r', 'athar-test.apk')
+sh(`cmd locale set-app-locales ${PKG} --locales ar`)
+start(); await wait(1200); shot('00-splash'); await connect(); await page.locator('h1').first().waitFor(); await wait(1500); shot('01-welcome')
+const box = await page.evaluate(() => { const r = document.querySelector('.foot .go').getBoundingClientRect(); return [innerHeight - r.bottom, document.documentElement.scrollWidth - innerWidth, navigator.userAgent] })
+check('start button clear of the bottom edge', box[0] > 8 && box[1] <= 0, box.join(' '))
+await page.locator('.foot .go').click(); await page.locator('.foot .go').click(); await page.locator('nav').waitFor(); await wait(800); shot('02-today')
+
+// reminders: off at first, asked for only on the first choice
+await tab(4); check('nothing planned at first', (await pending()).length === 0)
+await page.locator('.remind').scrollIntoViewIfNeeded(); await page.locator('.remind .chips button').nth(2).click(); await wait(2500); shot('03-permission')
+check('asks for permission on the first choice', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
+sh(`pm grant ${PKG} android.permission.POST_NOTIFICATIONS`); await back()
+for (const i of [3]) await page.locator('.remind .chips button').nth(i).click()
+for (const i of [0, 1, 2]) await page.locator('.remind input[type=checkbox]').nth(i).click()
+const n = await until(async () => { const p = await pending(); return p.length > 140 ? p.length : null }); check('a month planned', !!n, `${n} reminders`)
+await page.locator('.remind h2').scrollIntoViewIfNeeded(); await wait(500); shot('04-reminders')
+await page.locator('.remind > .line').click(); await page.locator('.remind > .line').scrollIntoViewIfNeeded(); await wait(500); shot('05-reminders-end')
+check('the sample arrives', !!(await until(async () => /هكذا يبدو التذكير/.test(shade()), 40000))); sh('cmd statusbar expand-notifications'); await wait(1500); shot('06-sample'); sh('cmd statusbar collapse')
+
+// exact time, with the app closed and the screen off
+sh(`appops set ${PKG} SCHEDULE_EXACT_ALARM allow`); await wait(1500); start(); await connect(); await page.locator('nav').waitFor(); await wait(2500)
+const at = await page.evaluate(async () => { const p = (await window.Capacitor.Plugins.LocalNotifications.getPending()).notifications; const x = p.filter((n) => n.title.includes('أذكار المساء')).sort((a, b) => new Date(a.schedule.at) - new Date(b.schedule.at))[0]; return +new Date(x.schedule.at) })
+const stamp = new Date(at - 25000); sh('input keyevent 3'); sh('input keyevent 223')
+sh(`date -u ${String(stamp.getUTCMonth() + 1).padStart(2, '0')}${String(stamp.getUTCDate()).padStart(2, '0')}${String(stamp.getUTCHours()).padStart(2, '0')}${String(stamp.getUTCMinutes()).padStart(2, '0')}${stamp.getUTCFullYear()}.${String(stamp.getUTCSeconds()).padStart(2, '0')}`)
+const came = await until(async () => /أذكار المساء/.test(shade()) && Number(sh('date +%s')) * 1000, 90000); check('evening adhkar arrives on time with the screen off', !!came && came - at < 15000, `${(came - at) / 1000}s after`)
+sh('input keyevent 224; wm dismiss-keyguard'); await wait(800); sh('cmd statusbar expand-notifications'); await wait(1800); shot('07-evening')
+const tapAt = (text) => { sh('uiautomator dump /sdcard/u.xml'); const m = sh('cat /sdcard/u.xml').match(new RegExp(`text="${text}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`)); if (!m) return false; sh(`input tap ${(+m[1] + +m[3]) / 2} ${(+m[2] + +m[4]) / 2}`); return true }
+check('the reminder can be tapped', tapAt('أذكار المساء')); await wait(3000); await connect(); await page.locator('h1').first().waitFor(); check('tapping it opens the evening adhkar', (await page.locator('.flow').count()) === 1, await h1()); shot('08-opened')
+
+// back button
+await back(); check('back closes the adhkar', (await page.locator('nav').count()) === 1)
+await tab(3); const home = await h1(); await page.locator('.row').nth(3).click(); const course = await h1(); await page.locator('.row').first().click(); const lesson = await h1(); await wait(500); shot('09-lesson')
+await back(); const b1 = await h1(); await back(); const b2 = await h1(); check('back goes up one page at a time', b1 === course && b2 === home && lesson !== course, `${lesson} > ${b1} > ${b2}`)
+await tab(1); await page.locator('.row').first().click(); await back(); check('back works in the adhkar tab', (await page.locator('.find').count()) === 1)
+await back(); check('back at the top leaves the app', !sh('dumpsys window | grep mCurrentFocus').includes(PKG))
+
+// restart of the phone
+adb('reboot'); await wait(15000); adb('wait-for-device'); await until(async () => sh('getprop sys.boot_completed') === '1', 240000); await wait(20000); adb('root'); await wait(3000); adb('wait-for-device')
+const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(new RegExp(`${PKG}`, 'g')) ?? []).length; return x > 100 ? x : null }, 60000); check('reminders survive a restart', !!alarms, `${alarms} mentions`)
+
+// no internet
+sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(4)
+check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row').last().click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
+await back(); await tab(4); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', (await page.locator('nav').count()) === 1)
+console.log(fails.length ? `FAILED: ${fails.join(', ')}` : 'All checks passed'); await device.close(); process.exit(fails.length ? 1 : 0)

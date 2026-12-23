@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.khaledsoq.athar",
+  "appName": "أثر",
+  "webDir": "dist-android",
+  "backgroundColor": "#EDF2EC",
+  "plugins": {
+    "SystemBars": { "insetsHandling": "native", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_athar", "iconColor": "#17644A", "presentationOptions": ["sound", "banner", "list"] }
+  }
+}

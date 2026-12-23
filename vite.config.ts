@@ -1,12 +1,16 @@
 import { defineConfig } from 'vite'
 import preact from '@preact/preset-vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { version } from './package.json'
 
-export default defineConfig({
+// `--mode android` builds the files that go inside the installed app. They are already on the phone, so no service worker.
+export default defineConfig(({ mode }) => ({
   base: './',
+  define: { __VERSION__: JSON.stringify(version) },
+  build: { outDir: mode === 'android' ? 'dist-android' : 'dist' },
   plugins: [
     preact(),
-    VitePWA({
+    mode !== 'android' && VitePWA({
       registerType: 'autoUpdate',
       manifest: {
         name: 'أثر Athar', short_name: 'أثر', description: 'Learn Quran and daily adhkar around the five prayers',
@@ -23,4 +27,4 @@ export default defineConfig({
       },
     }),
   ],
-})
+}))

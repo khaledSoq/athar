@@ -1,0 +1,38 @@
+name: Android test build
+on:
+  push: { branches: [main, android], paths-ignore: ['**.md'] }
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: 'android-${{ github.ref }}', cancel-in-progress: true }
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21, cache: gradle }
+      - run: npm ci
+      - run: npm test
+      - run: npm run android
+      - run: ./gradlew assembleDebug --no-daemon
+        working-directory: android
+      - run: cp android/app/build/outputs/apk/debug/app-debug.apk athar-test.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: athar-test-apk, path: athar-test.apk }
+      - name: Start a phone
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools
+          sdkmanager --install emulator platform-tools 'system-images;android-36;google_apis;x86_64' < /dev/null | tail -3
+          echo no | avdmanager create avd -n phone -k 'system-images;android-36;google_apis;x86_64' -d pixel_7
+          nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 > emulator.log 2>&1 &
+          adb wait-for-device; timeout 420 sh -c 'until [ "$(adb shell getprop sys.boot_completed | tr -d "\r")" = 1 ]; do sleep 3; done'
+      - name: Walk through the app
+        run: PATH=$PATH:$ANDROID_HOME/platform-tools node scripts/android-check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: screens, path: 'screens/', if-no-files-found: ignore }

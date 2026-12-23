@@ -1,10 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { cityById } from '../src/lib/cities'
+import { CITIES, cityById } from '../src/lib/cities'
 import { choicesFor, DHIKR, findDhikr, fullAfterPrayer, fullSet, GROUPS, inSet, stepsOf, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
 import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, type State } from '../src/lib/model'
 import { opening } from '../src/lib/content'
 import { DUAS, duasIn, findDuas, HADITH_DUAS, isQuran, linked, MANNERS, QURAN_DUAS, SECTIONS, titleOf } from '../src/lib/duas'
 import { tr } from '../src/lib/i18n'
+import { DAYS, NONE, planReminders } from '../src/lib/reminders'
 import { ayahById, choices, findLessons, LESSONS, PILLARS } from '../src/lib/lessons'
 import { amount, pure, zakat, type Wealth } from '../src/lib/zakat'
 import { dhikrById } from '../src/lib/content'
@@ -222,4 +223,30 @@ describe('zakat', () => {
   it('reads Arabic and Latin digits and refuses words', () => {
     expect(amount('١٢٬٥٠٠٫٧٥')).toBe(12500.75); expect(amount('12,500.75')).toBe(12500.75); expect(amount('')).toBe(0); expect(amount('abc')).toBeNull(); expect(amount('-5')).toBeNull(); expect(amount('1.2.3')).toBeNull()
   })
+})
+
+describe('reminders', () => {
+  const riyadh = cityById('riyadh'), now = new Date('2026-12-23T09:00:00Z'), day = '2026-12-23'
+  const all = { prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const, before: 0 as const, morning: true, evening: true, sleep: '22:00' }
+  const plan = (r: object, at = now, l: 'ar' | 'en' = 'en') => planReminders({ ...NONE, ...r }, riyadh, l, at)
+  it('plans nothing until something is chosen', () => expect(plan({})).toEqual([]))
+  it('plans only what is ahead, in order, with one id each, and stays under the phone limit', () => {
+    const xs = plan(all)
+    expect(xs.every((x) => x.at > now)).toBe(true); expect(xs.map((x) => +x.at)).toEqual([...xs.map((x) => +x.at)].sort((a, b) => a - b))
+    expect(new Set(xs.map((x) => x.id)).size).toBe(xs.length); expect(xs.length).toBeLessThanOrEqual(DAYS * 8); expect(xs.length).toBeLessThan(500); expect(xs.every((x) => x.id < 2 ** 31)).toBe(true)
+  })
+  it('follows the prayer times of the city', () => {
+    const t = timesFor(day, riyadh)
+    expect(plan({ prayers: ['maghrib'] })[0]).toMatchObject({ at: t.maghrib, title: 'It is time for Maghrib', body: 'Riyadh time' })
+    expect(+plan({ prayers: ['maghrib'], before: 20 })[0].at).toBe(+t.maghrib - 20 * 6e4)
+    expect(plan({ prayers: ['maghrib'], before: 20 }, now, 'ar')[0].title).toBe('بقي ٢٠ دقيقة على المغرب')
+  })
+  it('opens the adhkar inside their own time, all year and in every city', () => {
+    for (const c of CITIES) for (const d of ['2026-06-21', '2026-12-21', '2027-02-20']) {
+      const t = timesFor(d, c), xs = planReminders({ ...NONE, morning: true, evening: true }, c, 'en', new Date(+t.fajr - 6e4))
+      expect(xs[0].set, `${c.id} ${d}`).toBe('morning'); expect(xs[0].at < t.sunrise, `${c.id} ${d}`).toBe(true)
+      expect(xs[1].set, `${c.id} ${d}`).toBe('evening'); expect(xs[1].at < t.maghrib, `${c.id} ${d}`).toBe(true)
+    }
+  })
+  it('never blames or counts', () => { for (const l of ['ar', 'en'] as const) for (const x of plan(all, now, l)) expect(x.title + x.body).not.toMatch(/miss|late|streak|فات|تأخر|نسيت/i) })
 })

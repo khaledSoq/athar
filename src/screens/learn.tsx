@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'preact/hooks'
+import { useState } from 'preact/hooks'
 import { dhikrById } from '../lib/content'
 import { num, type Key } from '../lib/i18n'
 import { ayahById, choices, courseOf, COURSES, findLessons, FOUNDATIONS, LESSONS, PILLARS, type Block, type Course, type Item, type Lesson } from '../lib/lessons'
 import { once, update } from '../lib/store'
 import { amount, KARATS, money, SAA_KG, zakat, type Grams, type Karat } from '../lib/zakat'
 import { useApp } from '../ui/ctx'
+import { usePage } from '../ui/page'
 import { Draft } from '../ui/Shell'
 import { Chevron, Garden, List } from './tabs'
 
@@ -48,15 +49,12 @@ function Check({ l }: { l: Lesson }) {
   </section>
 }
 
-type Page = { course: string } | { lesson: string } | 'garden' | 'zakat' | null
+type Page = { course: string } | { lesson: string } | 'garden' | 'zakat'
 export function LearnTab() {
   const { s, t, lang } = useApp()
-  const [page, setPage] = useState<Page>(() => history.state?.learn ?? null), [q, setQ] = useState('')
+  const [page, go, up] = usePage<Page>('learn'), [q, setQ] = useState('')
   const read = s.lessons ?? []
-  // The phone's back button goes up one page inside this tab.
-  useEffect(() => { const f = () => { setPage(history.state?.learn ?? null); scrollTo(0, 0) }; addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
-  const go = (p: Page, replace = false) => { history[replace ? 'replaceState' : 'pushState']({ learn: p }, ''); setPage(p); scrollTo(0, 0) }
-  const Back = ({ to }: { to: string }) => <button class="line back" onClick={() => history.back()}>{to}</button>
+  const Back = ({ to }: { to: string }) => <button class="line back" onClick={up}>{to}</button>
   const LessonRow = ({ l, sub }: { l: Lesson; sub?: string }) => <button class="row" onClick={() => go({ lesson: l.id })}><span>{l.title[lang]}{sub && <small>{sub}</small>}</span><span class="tail">{read.includes(l.id) && t('lessonRead')}<Chevron /></span></button>
   const CourseRow = ({ c }: { c: Course }) => <button class="row two-line" onClick={() => go({ course: c.id })}><span><b>{c.title[lang]}</b><small>{c.sub[lang]}</small></span><span class="tail">{num(c.lessons.length, lang)}<Chevron /></span></button>
   if (page === 'garden') return <Garden back={<Back to={t('back')} />} />

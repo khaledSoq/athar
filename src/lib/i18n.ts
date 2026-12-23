@@ -103,6 +103,18 @@ const D = {
   zOut: ['هذه الحاسبة لا تشمل الأسهم ولا الزروع ولا المواشي. وهي للتعلم والتقدير، فراجع عالمًا أو الجهة الرسمية قبل الإخراج في الحالات المركبة.', 'This calculator does not cover shares, crops or livestock. It is for learning and estimating. For complex cases ask a scholar or the official body before you pay.'],
   zOfficial: ['منصة زكاتي الرسمية في السعودية، وتشمل الأسهم', 'Zakaty, the official platform in Saudi Arabia, which covers shares too'],
   zSrc: ['النصاب والنسبة: عمدة الفقه ص ٣٧-٣٨. الأوزان بالجرامات والصاع: ابن عثيمين، زكاة الحلي ص ٢٦، وفتاوى أركان الإسلام ص ٤٢٩. الدين على المزكي: فتاوى أركان الإسلام ص ٤٢٦. ضم الذهب إلى الفضة: الروض المربع ص ٢٠٨.', 'Nisab and rate: ‘Umdat al-Fiqh pp. 37-38. Gram weights and the sa‘: Ibn Uthaymin, Zakat al-Huli p. 26 and Fatawa Arkan al-Islam p. 429. Debts of the payer: Fatawa Arkan al-Islam p. 426. Joining gold and silver: al-Rawd al-Murbi‘ p. 208.'],
+  // reminders, feedback, privacy
+  remindT: ['التذكيرات', 'Reminders'], remindB: ['كلها مغلقة حتى تختار. تُحسب على جوالك وتعمل بلا إنترنت.', 'All off until you choose. Worked out on your phone, so they need no internet.'], remindWeb: ['التذكيرات متاحة في نسخة أندرويد.', 'Reminders are available in the Android app.'],
+  rPrayers: ['أوقات الصلاة', 'Prayer times'], rWhen: ['متى أذكّرك؟', 'When?'], rAt: ['عند دخول الوقت', 'When the time begins'], rBefore: ['قبله بـ {n} دقيقة', '{n} minutes before'],
+  rMorningB: ['بعد الفجر بنصف ساعة', 'Half an hour after Fajr'], rEveningB: ['بعد العصر بنصف ساعة', 'Half an hour after Asr'], rSleepB: ['في وقت تختاره', 'At a time you choose'], rSleepAt: ['وقت أذكار النوم', 'Time for the sleep adhkar'],
+  rNow: ['دخل وقت {p}', 'It is time for {p}'], rSoon: ['بقي {n} دقيقة على {p}', '{n} minutes to {p}'], rCity: ['حسب توقيت {c}', '{c} time'],
+  rMorning: ['وقتها إلى طلوع الشمس', 'Open until sunrise'], rEvening: ['وقتها إلى الغروب', 'Open until sunset'], rSleep: ['اختم يومك بذكر الله', 'End your day remembering Allah'],
+  rFrom: ['الأوقات حسب {c}. إذا سافرت فغيّر المدينة. افتح التطبيق مرة في الشهر على الأقل لتستمر التذكيرات.', 'Times are for {c}. If you travel, change the city. Open the app at least once a month to keep reminders going.'],
+  rBlocked: ['الإشعارات مغلقة لهذا التطبيق. افتحها من إعدادات الجوال ثم ارجع هنا.', 'Notifications are off for this app. Turn them on in your phone’s settings, then come back.'],
+  rLate: ['قد يتأخر التذكير بضع دقائق حتى تسمح للتطبيق بالمنبهات الدقيقة.', 'A reminder may come a few minutes late until you allow exact alarms for the app.'], rExact: ['اسمح بالوقت الدقيق', 'Allow exact time'],
+  rTry: ['جرّب تذكيرًا', 'Try a reminder'], rTried: ['سيصلك بعد نحو ١٠ ثوانٍ.', 'It will arrive in about 10 seconds.'], rTryT: ['هكذا يبدو التذكير', 'This is what a reminder looks like'], rTryB: ['من تطبيق أثر', 'From Athar'],
+  fbT: ['ملاحظاتك', 'Your feedback'], fbB: ['ما الذي أعجبك؟ وما الذي أربكك؟ اكتب ثم أرسلها إلى من أعطاك التطبيق.', 'What did you like? What confused you? Write it, then send it to whoever gave you the app.'], fbPh: ['اكتب هنا', 'Write here'], fbSend: ['أرسل', 'Send'], fbHead: ['ملاحظة على تطبيق أثر', 'Feedback on Athar'],
+  fbCopied: ['نُسخت. الصقها في رسالة.', 'Copied. Paste it into a message.'], fbFailed: ['لم تُرسل. ملاحظتك ما زالت هنا، فجرّب مرة أخرى.', 'Not sent. Your note is still here, so try again.'], privacyMore: ['سياسة الخصوصية', 'Privacy policy'],
   // garden
   gardenEmpty: ['بستانك ينتظر أول نخلة', 'Your garden is waiting for its first palm'], gardenEmptyB: ['كل مقطع تحفظه يصبح نخلة.', 'Each passage you memorize becomes a palm.'],
   dueNow: ['للمراجعة', 'To review'], notPlanted: ['لم تُزرع بعد', 'Not planted yet'],

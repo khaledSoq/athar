@@ -10,6 +10,7 @@ import '@fontsource/ibm-plex-sans-arabic/latin-ext-400.css'
 import './style.css'
 import { cityById } from './lib/cities'
 import { tr, type Key } from './lib/i18n'
+import { barsFor, startApp, syncReminders } from './lib/native'
 import { useStore } from './lib/store'
 import { addDays, timesFor, whereAreWe, type Window } from './lib/time'
 import { AppCtx, type Flow } from './ui/ctx'
@@ -42,8 +43,11 @@ function App() {
   const now = useMemo(() => whereAreWe(clock, city), [clock, s.city])
   const open = (f: Flow) => { history.pushState({ flow: 1 }, ''); setFlow(f); scrollTo(0, 0) }
   const close = () => { if (history.state?.flow) history.back(); else setFlow(null) }
+  // Reminders follow the chosen city and language, and stop when the data is erased.
+  useEffect(() => { startApp((id) => open({ kind: 'set', id })) }, [])
+  useEffect(() => { syncReminders() }, [s.city, s.lang, !s.remind])
   const dark = now.window === 'isha' || now.window === 'fajr'
-  useEffect(() => { document.documentElement.dataset.sky = dark ? 'night' : 'day'; document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0F1B2B' : '#EDF2EC') }, [dark])
+  useEffect(() => { barsFor(dark); document.documentElement.dataset.sky = dark ? 'night' : 'day'; document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0F1B2B' : '#EDF2EC') }, [dark])
   const F = flow && (flow.kind === 'learn' ? <Learn id={flow.id} /> : flow.kind === 'practice' ? <Practice id={flow.id} /> : flow.kind === 'recall' ? <Recall id={flow.id} /> : flow.kind === 'adhkar' ? <AfterPrayer prayer={flow.prayer} /> : flow.kind === 'set' ? <DhikrSet id={flow.id} /> : flow.kind === 'say' ? <Say id={flow.id} /> : <Close />)
   return (
     <AppCtx.Provider value={{ s, t, lang: s.lang, city, now, clock, open, close }}>

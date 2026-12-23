@@ -1,6 +1,7 @@
 import { addDays, type Prayer, type Window } from './time'
 import { inSet, PASSAGES, type Dhikr, type SetId } from './content'
 import type { Lang } from './i18n'
+import type { Remind } from './reminders'
 
 /** Days until the next review after each successful recall. A starting point to test, not a proven schedule. */
 export const INTERVALS = [1, 3, 7, 14, 21, 30]
@@ -12,7 +13,7 @@ export interface Day { learned?: string[]; practised?: string[]; recalled?: stri
 export interface Plan { after: Prayer; act: PlanAct; for: string }
 export type PlanAct = 'adhkar' | 'review' | 'parents' | 'read' | 'early'
 export interface Deed { id: number; day: string; text: string }
-export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; plan?: Plan; deeds: Deed[]; saved?: string[]; lessons?: string[] }
+export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; plan?: Plan; deeds: Deed[]; saved?: string[]; lessons?: string[]; remind?: Remind }
 
 export const plant = (today: string): Tree => ({ stage: 0, due: addDays(today, 1), health: null, last: null })
 /** Passages the teen says they already know are checked first, not taken on trust. */

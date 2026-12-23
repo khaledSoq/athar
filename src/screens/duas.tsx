@@ -3,6 +3,7 @@ import { DUAS, duasIn, findDuas, HADITH_DUAS, isQuran, linked, MANNERS, QURAN_DU
 import { num, tr, type Key } from '../lib/i18n'
 import { once, update } from '../lib/store'
 import { useApp } from '../ui/ctx'
+import { usePage } from '../ui/page'
 import { Draft } from '../ui/Shell'
 import { Chevron, List } from './tabs'
 
@@ -28,13 +29,12 @@ const Duas_ = ({ of }: { of: Dua[] }) => {
   return <>{of.map((d) => <details key={d.id} class="dh"><summary><span><b lang="ar" dir="rtl" class={isQuran(d) ? 'quran' : ''}>{titleOf(d)}</b><small>{refOf(d)[lang]}</small></span><Chevron /></summary><Body d={d} /></details>)}</>
 }
 
-type Page = Section | 'mine' | 'manners' | null
+type Page = Section | 'mine' | 'manners'
 /** Duas by need, from the Quran and the authentic Sunnah. For asking, so there is no counter. */
 export function Duas() {
   const { t, lang, s } = useApp()
-  const [page, setPage] = useState<Page>(null), [q, setQ] = useState('')
-  const go = (p: Page) => { setPage(p); scrollTo(0, 0) }
-  const Back = () => <button class="line back" onClick={() => go(null)}>{t('allDuas')}</button>
+  const [page, go, up] = usePage<Page>('duas'), [q, setQ] = useState('')
+  const Back = () => <button class="line back" onClick={up}>{t('allDuas')}</button>
   if (page === 'manners') return (
     <main class="garden"><Back />
       <h1>{t('manners')}</h1>

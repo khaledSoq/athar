@@ -10,7 +10,9 @@ import { Palm } from '../ui/Palm'
 import { Sky } from '../ui/Sky'
 import { Draft } from '../ui/Shell'
 import { Passage_ } from '../ui/Quran'
+import { usePage } from '../ui/page'
 import { dayName, nameOf, rangeOf } from './flows'
+import { Feedback, Reminders } from './settings'
 
 export function Today() {
   const { s, t, lang, now, city, open } = useApp()
@@ -122,11 +124,11 @@ export const List = ({ of }: { of: Dhikr[] }) => {
 /** Every dhikr in the app, by occasion or by search. Always open, whatever the time. */
 export function Library() {
   const { t, lang } = useApp()
-  const [group, setGroup] = useState<Group | null>(null), [q, setQ] = useState('')
-  const hits = findDhikr(q), pick = (g: Group | null) => { setGroup(g); scrollTo(0, 0) }
+  const [group, pick, up] = usePage<Group>('group'), [q, setQ] = useState('')
+  const hits = findDhikr(q)
   if (group) return (
     <main class="garden">
-      <button class="line back" onClick={() => pick(null)}>{t('occasions')}</button>
+      <button class="line back" onClick={up}>{t('occasions')}</button>
       <h1>{t(`g_${group}` as Key)}</h1>
       {group === 'daily' && <p class="src">{t('timing')}</p>}
       {group === 'salah' && <p class="hint">{t('salahNote')}</p>}
@@ -165,8 +167,10 @@ export function Me({ preview, setPreview }: { preview: Window | null; setPreview
         <ul class="deeds">{s.deeds.map((d) => <li key={d.id}><span dir="auto">{d.text}</span><button class="quiet" aria-label={`${t('remove')}: ${d.text}`} onClick={() => update((x) => ({ ...x, deeds: x.deeds.filter((y) => y.id !== d.id) }))}>{t('remove')}</button></li>)}</ul></section>
       <section><h2>{t('settings')}</h2><LangPick /><CityPick /><p class="hint">{t('timesNote')}</p>
         <label class="field"><span>{t('preview')}</span><select value={preview ?? ''} onChange={(e) => setPreview((e.currentTarget.value || null) as Window | null)}><option value="">{t('realTime')}</option>{(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as Window[]).map((w) => <option key={w} value={w}>{t(`w_${w}` as Key)}</option>)}</select></label></section>
+      <Reminders />
+      <Feedback />
       <section><h2>{t('sources')}</h2>{(['srcText', 'srcAr', 'srcEn', 'srcAudio', 'srcLessons'] as Key[]).map((k) => <p key={k} class="note">{t(k, { v: EDITIONS.en.version ?? '' })}</p>)}</section>
-      <section><p class="hint">{t('privacy')}</p>
+      <section><p class="hint">{t('privacy')} <a class="link" href="./privacy.html">{t('privacyMore')}</a></p>
         {ask ? <div class="danger"><p>{t('eraseQ')}</p><div class="two"><button class="line" onClick={() => setAsk(false)}>{t('cancel')}</button><button class="line red" onClick={eraseAll}>{t('eraseYes')}</button></div></div> : <button class="line red" onClick={() => setAsk(true)}>{t('erase')}</button>}</section>
       <Draft />
     </main>

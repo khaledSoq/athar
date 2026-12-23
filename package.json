@@ -1,22 +1,29 @@
 {
   "name": "athar",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "android": "tsc --noEmit && vite build --mode android && cap sync android",
     "preview": "vite preview",
     "test": "vitest run",
     "content": "node scripts/fetch-content.mjs"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@capacitor/share": "^9.0.3",
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
     "@fontsource/reem-kufi": "^5.3.1",
     "adhan": "^4.4.6",
     "preact": "^11.3.0"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^22.20.8",
     "playwright-core": "^1.66.1",
