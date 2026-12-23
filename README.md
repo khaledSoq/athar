@@ -60,14 +60,14 @@ npm run content  # fetch the Quran text again and compare the sources
 - The market du'a, "Allahumma inni asbahtu ushhiduka", "Allahumma ma asbaha bi" and "hasbiya Allah" seven times: disputed, or not raised to the Prophet ﷺ.
 
 - Duas: "inni 'abduka ibnu 'abdika" (Ahmad 3712): the edition of the *Musnad* calls its chain weak, following al-Daraqutni, while Ibn Hajar and al-Albani accepted it. "Allahumma hasibni hisaban yasira" (Ahmad 24215): the note says the wording is isolated. "Allahumma urzuqni hubbaka" (al-Tirmidhi 3491): the note says weak. Al-Qahtani's nos. 74, 81, 87, 88, 90, 97, 116 to 118, 121, 126, 129 and 132 rest on sources that were not read here or have a disputed grade.
+- Al-Qahtani's nos. 50, 51 and 53, which he worded from ayat, nos. 72, 95 and 124, which were not checked to the same level, and no. 112, whose sounder wording from the *Musnad* is used instead.
 - Quranic duas that ask for a child (3:38, 21:89, 37:100) and the one for Makkah (14:35), as not fitting this age or place.
 
 ### For the scholar to look at first
 
 - "I seek refuge in Allah from exhausting trials" (al-Bukhari 6616) is said in the first person here; the hadith gives it as a command.
 - Al-Tirmidhi 3500: the note says the report is weak but the dua itself is hasan. Al-Tirmidhi 3235 is from the long hadith of the vision, whose chains scholars discussed.
-- Nasa'i's grades are al-Albani's, from *Sahih Sunan al-Nasa'i*.
-
+- The grades for al-Nasa'i are al-Albani's, from *Sahih Sunan al-Nasa'i*.
 - The grades outside Bukhari and Muslim, which are quoted, not judged by us. For the du'a of Arafah and the one after food and milk, the note says the chain is weak and the text is hasan through other reports.
 - The morning form of Muslim 2723. The report gives the evening wording and says he said the same in the morning, so the morning form is built from it.
 - Al-Bukhari 1162 (istikhara) and 6365: a narrator's "or he said" and a narrator's aside are left out of the text.
