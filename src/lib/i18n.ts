@@ -121,7 +121,7 @@ const D = {
   rMorningB: ['بعد الفجر بنصف ساعة', 'Half an hour after Fajr'], rEveningB: ['بعد العصر بنصف ساعة', 'Half an hour after Asr'], rSleepB: ['في وقت تختاره', 'At a time you choose'], rSleepAt: ['وقت أذكار النوم', 'Time for the sleep adhkar'],
   rNow: ['دخل وقت {p}', 'It is time for {p}'], rSoon: ['بقي {n} دقيقة على {p}', '{n} minutes to {p}'], rCity: ['حسب توقيت {c}', '{c} time'],
   rMorning: ['وقتها إلى طلوع الشمس', 'Open until sunrise'], rEvening: ['وقتها إلى الغروب', 'Open until sunset'], rSleep: ['اختم يومك بذكر الله', 'End your day remembering Allah'],
-  rFrom: ['الأوقات حسب {c}. إذا سافرت فغيّر المدينة. افتح التطبيق مرة في الشهر على الأقل لتستمر التذكيرات.', 'Times are for {c}. If you travel, change the city. Open the app at least once a month to keep reminders going.'],
+  rFrom: ['الأوقات حسب {c}. إذا سافرت فافتح التطبيق وحدّث مكانك. وافتحه مرة في الشهر على الأقل لتستمر التذكيرات.', 'Times are for {c}. If you travel, open the app and update your place. Open it at least once a month to keep reminders going.'],
   rBlocked: ['الإشعارات مغلقة لهذا التطبيق. افتحها من إعدادات الجوال ثم ارجع هنا.', 'Notifications are off for this app. Turn them on in your phone’s settings, then come back.'],
   rLate: ['قد يتأخر التذكير بضع دقائق حتى تسمح للتطبيق بالمنبهات الدقيقة.', 'A reminder may come a few minutes late until you allow exact alarms for the app.'], rExact: ['اسمح بالوقت الدقيق', 'Allow exact time'],
   rTry: ['جرّب تذكيرًا', 'Try a reminder'], rTried: ['وصل. اسحب من أعلى الشاشة لتراه.', 'Sent. Pull down from the top of the screen to see it.'], rTryT: ['هكذا يبدو التذكير', 'This is what a reminder looks like'], rTryB: ['من تطبيق أثر', 'From Athar'],
