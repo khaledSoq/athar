@@ -785,7 +785,7 @@
  },
  {
   "id": "opening",
-  "group": "prayer",
+  "group": "salah",
   "doors": [],
   "cue": {
    "ar": "في أول الصلاة",
@@ -813,7 +813,7 @@
  },
  {
   "id": "amin",
-  "group": "prayer",
+  "group": "salah",
   "doors": [],
   "cue": {
    "ar": "حين يؤمّن الإمام",
@@ -841,7 +841,7 @@
  },
  {
   "id": "rabbana",
-  "group": "prayer",
+  "group": "salah",
   "doors": [],
   "cue": {
    "ar": "إذا قال الإمام: سمع الله لمن حمده",
@@ -1231,7 +1231,7 @@
  },
  {
   "id": "calamity",
-  "group": "people",
+  "group": "hardship",
   "doors": [],
   "cue": {
    "ar": "عند المصيبة",
@@ -1259,7 +1259,7 @@
  },
  {
   "id": "yunus",
-  "group": "people",
+  "group": "hardship",
   "doors": [],
   "cue": {
    "ar": "عند الكرب، وفي كل دعاء",
@@ -1323,7 +1323,7 @@
  },
  {
   "id": "stopping",
-  "group": "people",
+  "group": "travel",
   "doors": [],
   "cue": {
    "ar": "عند النزول في مكان، في السفر وغيره",
@@ -1347,6 +1347,3077 @@
   "src": [
    711,
    8237
+  ]
+ },
+ {
+  "id": "asbahna",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "صباحًا",
+   "en": "In the morning"
+  },
+  "units": [
+   {
+    "ar": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلهِ وَالْحَمْدُ لِلهِ لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+    "en": "We have reached the morning and at this time all dominion belongs to Allah. Praise be to Allah. There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this day and the good that follows it, and I seek refuge in You from the evil of this day and the evil that follows it. My Lord, I seek refuge in You from laziness and a bad old age, and from punishment in the Fire and in the grave",
+    "count": 1
+   }
+  ],
+  "more": [
+   "morning"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٧٢٣",
+   "en": "Sahih Muslim 2723"
+  },
+  "src": [
+   711,
+   8269
+  ]
+ },
+ {
+  "id": "amsayna",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "مساءً",
+   "en": "In the evening"
+  },
+  "units": [
+   {
+    "ar": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلهِ وَالْحَمْدُ لِلهِ لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+    "en": "We have reached the evening and at this time all dominion belongs to Allah. Praise be to Allah. There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this night and the good that follows it, and I seek refuge in You from the evil of this night and the evil that follows it. My Lord, I seek refuge in You from laziness and a bad old age, and from punishment in the Fire and in the grave",
+    "count": 1
+   }
+  ],
+  "more": [
+   "evening"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٧٢٣",
+   "en": "Sahih Muslim 2723"
+  },
+  "src": [
+   711,
+   8269
+  ]
+ },
+ {
+  "id": "bika-m",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "صباحًا",
+   "en": "In the morning"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+    "en": "O Allah, by You we reach the morning and by You we reach the evening, by You we live and by You we die, and to You is the resurrection",
+    "count": 1
+   }
+  ],
+  "more": [
+   "morning"
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥٠٦٨",
+   "en": "Sunan Abi Dawud 5068"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   6929
+  ]
+ },
+ {
+  "id": "bika-e",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "مساءً",
+   "en": "In the evening"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+    "en": "O Allah, by You we reach the evening, by You we live and by You we die, and to You is the resurrection",
+    "count": 1
+   }
+  ],
+  "more": [
+   "evening"
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥٠٦٨",
+   "en": "Sunan Abi Dawud 5068"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   6929
+  ]
+ },
+ {
+  "id": "alim",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "صباحًا ومساءً وعند النوم",
+   "en": "Morning, evening and at bedtime"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ عَالِمَ الغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَوَاتِ وَالأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ",
+    "en": "O Allah, Knower of the unseen and the seen, Originator of the heavens and the earth, Lord and Owner of everything, I bear witness that there is no god but You. I seek refuge in You from the evil of my own self and from the evil of Shaytan and his call to shirk",
+    "count": 1
+   }
+  ],
+  "more": [
+   "morning",
+   "evening",
+   "sleep"
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٣٣٩٢",
+   "en": "Sunan al-Tirmidhi 3392"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن صحيح",
+   "en": "Al-Tirmidhi: hasan sahih"
+  },
+  "src": [
+   1435,
+   5596
+  ]
+ },
+ {
+  "id": "afiya",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "صباحًا ومساءً",
+   "en": "Morning and evening"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+    "en": "O Allah, I ask You for wellbeing in this world and the next. O Allah, I ask You for pardon and wellbeing in my religion, my worldly life, my family and my wealth. O Allah, cover my faults and calm my fears. O Allah, protect me from in front and behind, from my right and my left and from above, and I seek refuge in Your greatness from being swallowed from beneath me",
+    "count": 1
+   }
+  ],
+  "more": [
+   "morning",
+   "evening"
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥٠٧٤",
+   "en": "Sunan Abi Dawud 5074"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   6935
+  ]
+ },
+ {
+  "id": "badani",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "صباحًا ومساءً",
+   "en": "Morning and evening"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ",
+    "en": "O Allah, give me health in my body. O Allah, give me health in my hearing. O Allah, give me health in my sight. There is no god but You",
+    "count": 3
+   },
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
+    "en": "O Allah, I seek refuge in You from disbelief and poverty. O Allah, I seek refuge in You from the punishment of the grave. There is no god but You",
+    "count": 3
+   }
+  ],
+  "more": [
+   "morning",
+   "evening"
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥٠٩٠",
+   "en": "Sunan Abi Dawud 5090"
+  },
+  "grade": {
+   "ar": "حسن الإسناد، بحسب حاشية الطبعة",
+   "en": "Its chain is hasan, by the edition's note"
+  },
+  "src": [
+   1726,
+   6951
+  ]
+ },
+ {
+  "id": "hayy",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "صباحًا ومساءً",
+   "en": "Morning and evening"
+  },
+  "units": [
+   {
+    "ar": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغيثُ أَصْلِحْ لِي شَأْنِيَ كُلَّهُ وَلاَ تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+    "en": "O Ever-Living, O Sustainer, by Your mercy I seek help. Set right all my affairs, and do not leave me to myself even for the blink of an eye",
+    "count": 1
+   }
+  ],
+  "more": [
+   "morning",
+   "evening"
+  ],
+  "ref": {
+   "ar": "مستدرك الحاكم ١/٥٤٥",
+   "en": "Al-Hakim, al-Mustadrak 1/545"
+  },
+  "grade": {
+   "ar": "صححه الحاكم ووافقه الذهبي، كما في حصن المسلم رقم ٨٨",
+   "en": "Authenticated by al-Hakim, and al-Dhahabi agreed, as quoted in Hisn al-Muslim no. 88"
+  },
+  "src": [
+   31307,
+   63
+  ]
+ },
+ {
+  "id": "fitra",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "صباحًا",
+   "en": "In the morning"
+  },
+  "units": [
+   {
+    "ar": "أَصْبَحْنا عَلَى فِطْرَةِ الْإِسْلاَمِ، وَعَلَى كَلِمَةِ الْإِخْلاَصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفاً مُسْلِماً وَمَا كَانَ مِنَ الْمُشرِكِينَ",
+    "en": "We have reached the morning on the natural way of Islam, on the word of sincerity, on the religion of our Prophet Muhammad ﷺ and on the way of our father Ibrahim, who turned to Allah alone as a Muslim and was not one of those who associate partners with Him",
+    "count": 1
+   }
+  ],
+  "more": [
+   "morning"
+  ],
+  "ref": {
+   "ar": "مسند أحمد ١٥٣٦٠",
+   "en": "Musnad Ahmad 15360"
+  },
+  "grade": {
+   "ar": "صححه الألباني، كما أحال إليه حصن المسلم رقم ٩٠",
+   "en": "Authenticated by al-Albani, as Hisn al-Muslim no. 90 refers"
+  },
+  "src": [
+   31307,
+   64
+  ]
+ },
+ {
+  "id": "fitra-e",
+  "group": "daily",
+  "doors": [],
+  "cue": {
+   "ar": "مساءً",
+   "en": "In the evening"
+  },
+  "units": [
+   {
+    "ar": "أَمْسَيْنا عَلَى فِطْرَةِ الْإِسْلاَمِ، وَعَلَى كَلِمَةِ الْإِخْلاَصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفاً مُسْلِماً وَمَا كَانَ مِنَ الْمُشرِكِينَ",
+    "en": "We have reached the evening on the natural way of Islam, on the word of sincerity, on the religion of our Prophet Muhammad ﷺ and on the way of our father Ibrahim, who turned to Allah alone as a Muslim and was not one of those who associate partners with Him",
+    "count": 1
+   }
+  ],
+  "more": [
+   "evening"
+  ],
+  "ref": {
+   "ar": "مسند أحمد ١٥٣٦٠",
+   "en": "Musnad Ahmad 15360"
+  },
+  "grade": {
+   "ar": "صححه الألباني، كما أحال إليه حصن المسلم رقم ٩٠",
+   "en": "Authenticated by al-Albani, as Hisn al-Muslim no. 90 refers"
+  },
+  "src": [
+   31307,
+   64
+  ]
+ },
+ {
+  "id": "istighfar-100",
+  "group": "any",
+  "doors": [],
+  "cue": {
+   "ar": "في اليوم",
+   "en": "During the day"
+  },
+  "units": [
+   {
+    "ar": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+    "en": "I ask Allah for forgiveness and turn to Him in repentance",
+    "count": 100
+   }
+  ],
+  "reward": {
+   "ar": "يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللهِ فَإِنِّي أَتُوبُ فِي الْيَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ",
+   "en": "The Prophet ﷺ said: people, turn to Allah in repentance, for I turn to Him a hundred times a day"
+  },
+  "ref": {
+   "ar": "صحيح مسلم ٢٧٠٢",
+   "en": "Sahih Muslim 2702"
+  },
+  "src": [
+   711,
+   8214
+  ]
+ },
+ {
+  "id": "mani",
+  "group": "after",
+  "doors": [],
+  "cue": {
+   "ar": "بعد كل صلاة",
+   "en": "After every prayer"
+  },
+  "units": [
+   {
+    "ar": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+    "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things. O Allah, no one can withhold what You give and no one can give what You withhold, and no one’s fortune can help them against You",
+    "count": 1
+   }
+  ],
+  "more": [
+   "after"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٥٩٣",
+   "en": "Sahih Muslim 593"
+  },
+  "src": [
+   711,
+   1587
+  ]
+ },
+ {
+  "id": "naabud",
+  "group": "after",
+  "doors": [],
+  "cue": {
+   "ar": "بعد كل صلاة",
+   "en": "After every prayer"
+  },
+  "units": [
+   {
+    "ar": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ، لَا إِلَهَ إِلَّا اللهُ وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ. لَا إِلَهَ إِلَّا اللهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ",
+    "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things. There is no power and no strength except through Allah. There is no god but Allah, and we worship none but Him. His is the blessing, the favour and the beautiful praise. There is no god but Allah. We are sincere to Him in religion, even if the disbelievers dislike it",
+    "count": 1
+   }
+  ],
+  "more": [
+   "after"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٥٩٤",
+   "en": "Sahih Muslim 594"
+  },
+  "src": [
+   711,
+   1588
+  ]
+ },
+ {
+  "id": "ainni",
+  "group": "after",
+  "doors": [],
+  "cue": {
+   "ar": "في دبر كل صلاة",
+   "en": "At the end of every prayer"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ",
+    "en": "O Allah, help me to remember You, to thank You and to worship You well",
+    "count": 1
+   }
+  ],
+  "more": [
+   "after"
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ١٥٢٢",
+   "en": "Sunan Abi Dawud 1522"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   2040
+  ]
+ },
+ {
+  "id": "quls-prayer",
+  "group": "after",
+  "doors": [],
+  "cue": {
+   "ar": "دبر كل صلاة",
+   "en": "After every prayer"
+  },
+  "units": [
+   {
+    "quran": "112",
+    "en": "Al-Ikhlas",
+    "count": 1
+   },
+   {
+    "quran": "113",
+    "en": "Al-Falaq",
+    "count": 1
+   },
+   {
+    "quran": "114",
+    "en": "An-Nas",
+    "count": 1
+   }
+  ],
+  "more": [
+   "after"
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ١٥٢٣",
+   "en": "Sunan Abi Dawud 1523"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   2041
+  ]
+ },
+ {
+  "id": "rabbi-qini",
+  "group": "after",
+  "doors": [],
+  "cue": {
+   "ar": "بعد الصلاة",
+   "en": "After the prayer"
+  },
+  "units": [
+   {
+    "ar": "رَبِّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+    "en": "My Lord, protect me from Your punishment on the day You raise Your servants",
+    "count": 1
+   }
+  ],
+  "more": [
+   "after"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧٠٩",
+   "en": "Sahih Muslim 709"
+  },
+  "src": [
+   711,
+   1928
+  ]
+ },
+ {
+  "id": "nafi",
+  "group": "after",
+  "doors": [],
+  "cue": {
+   "ar": "بعد السلام من صلاة الفجر",
+   "en": "After the salam of Fajr"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+    "en": "O Allah, I ask You for knowledge that benefits, provision that is good and deeds that are accepted",
+    "count": 1
+   }
+  ],
+  "more": [
+   "after-fajr"
+  ],
+  "ref": {
+   "ar": "سنن ابن ماجه ٩٢٥",
+   "en": "Sunan Ibn Majah 925"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1194,
+   221
+  ]
+ },
+ {
+  "id": "nur",
+  "group": "prayer",
+  "doors": [],
+  "cue": {
+   "ar": "في الطريق إلى المسجد",
+   "en": "On the way to the mosque"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَاجْعَلْ فِي سَمْعِي نُورًا، وَاجْعَلْ فِي بَصَرِي نُورًا، وَاجْعَلْ مِنْ خَلْفِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَاجْعَلْ مِنْ فَوْقِي نُورًا وَمِنْ تَحْتِي نُورًا. اللَّهُمَّ أَعْطِنِي نُورًا",
+    "en": "O Allah, put light in my heart and light on my tongue, light in my hearing and light in my sight, light behind me and light before me, light above me and light beneath me. O Allah, give me light",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧٦٣",
+   "en": "Sahih Muslim 763"
+  },
+  "src": [
+   711,
+   2107
+  ]
+ },
+ {
+  "id": "mosque-in",
+  "group": "prayer",
+  "doors": [],
+  "cue": {
+   "ar": "عند دخول المسجد",
+   "en": "When entering the mosque"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "en": "O Allah, open for me the doors of Your mercy",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧١٣",
+   "en": "Sahih Muslim 713"
+  },
+  "src": [
+   711,
+   1940
+  ]
+ },
+ {
+  "id": "mosque-out",
+  "group": "prayer",
+  "doors": [],
+  "cue": {
+   "ar": "عند الخروج من المسجد",
+   "en": "When leaving the mosque"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "en": "O Allah, I ask You for Your bounty",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧١٣",
+   "en": "Sahih Muslim 713"
+  },
+  "src": [
+   711,
+   1940
+  ]
+ },
+ {
+  "id": "khubuth",
+  "group": "prayer",
+  "doors": [],
+  "cue": {
+   "ar": "عند دخول الخلاء",
+   "en": "Before entering the toilet"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "en": "O Allah, I seek refuge in You from the male and female devils",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ١٤٢",
+   "en": "Sahih al-Bukhari 142"
+  },
+  "src": [
+   735,
+   262
+  ]
+ },
+ {
+  "id": "ghufranak",
+  "group": "prayer",
+  "doors": [],
+  "cue": {
+   "ar": "عند الخروج من الخلاء",
+   "en": "After leaving the toilet"
+  },
+  "units": [
+   {
+    "ar": "غُفرانك",
+    "en": "I ask Your forgiveness",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٧",
+   "en": "Sunan al-Tirmidhi 7"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن غريب",
+   "en": "Al-Tirmidhi: hasan gharib"
+  },
+  "src": [
+   1363,
+   87
+  ]
+ },
+ {
+  "id": "subhanaka",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "دعاء الاستفتاح، بعد تكبيرة الإحرام",
+   "en": "Opening du‘a, after the first takbir"
+  },
+  "units": [
+   {
+    "ar": "سُبْحَانَكَ اللَّهُمَّ وبِحَمدِكَ، وتباركَ اسمُكَ، وتَعَالَى جَدُّكَ، ولا إله غَيْرُكَ",
+    "en": "Glory and praise be to You, O Allah. Blessed is Your name and exalted is Your majesty, and there is no god but You",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٢٤٢",
+   "en": "Sunan al-Tirmidhi 242"
+  },
+  "grade": {
+   "ar": "صحيح لغيره، بحسب حاشية الطبعة",
+   "en": "Sahih through its supporting reports, by the edition's note"
+  },
+  "src": [
+   1363,
+   493
+  ]
+ },
+ {
+  "id": "baid",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "دعاء الاستفتاح",
+   "en": "Opening du‘a"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ، كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
+    "en": "O Allah, put as much distance between me and my sins as You put between east and west. O Allah, cleanse me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٧٤٤",
+   "en": "Sahih al-Bukhari 744"
+  },
+  "src": [
+   735,
+   1222
+  ]
+ },
+ {
+  "id": "wajjahtu",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "دعاء الاستفتاح",
+   "en": "Opening du‘a"
+  },
+  "units": [
+   {
+    "ar": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ. إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلهِ رَبِّ الْعَالَمِينَ لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ. اللَّهُمَّ أَنْتَ الْمَلِكُ، لَا إِلَهَ إِلَّا أَنْتَ أَنْتَ رَبِّي وَأَنَا عَبْدُكَ، ظَلَمْتُ نَفْسِي وَاعْتَرَفْتُ بِذَنْبِي فَاغْفِرْ لِي ذُنُوبِي جَمِيعًا إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ. وَاهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ. لَبَّيْكَ وَسَعْدَيْكَ وَالْخَيْرُ كُلُّهُ فِي يَدَيْكَ، وَالشَّرُّ لَيْسَ إِلَيْكَ. أَنَا بِكَ وَإِلَيْكَ. تَبَارَكْتَ وَتَعَالَيْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+    "en": "I have turned my face to the One who originated the heavens and the earth, turning to Him alone, and I am not one of those who associate partners with Him. My prayer, my sacrifice, my life and my death are for Allah, Lord of the worlds, who has no partner. This is what I was commanded, and I am one of the Muslims. O Allah, You are the King. There is no god but You. You are my Lord and I am Your servant. I have wronged myself and I admit my sin, so forgive me all my sins, for no one forgives sins but You. Guide me to the best character, for no one guides to the best of it but You, and turn bad character away from me, for no one turns it away but You. Here I am, at Your service. All good is in Your hands and evil is not attributed to You. I exist by You and return to You. Blessed and exalted are You. I ask Your forgiveness and turn to You in repentance",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧٧١",
+   "en": "Sahih Muslim 771"
+  },
+  "src": [
+   711,
+   2120
+  ]
+ },
+ {
+  "id": "ruku",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في الركوع",
+   "en": "In ruku‘"
+  },
+  "units": [
+   {
+    "ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+    "en": "Glory be to my Lord, the Almighty",
+    "count": 3
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧٧٢",
+   "en": "Sahih Muslim 772"
+  },
+  "src": [
+   711,
+   2123
+  ]
+ },
+ {
+  "id": "sujud",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في السجود",
+   "en": "In sujud"
+  },
+  "units": [
+   {
+    "ar": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+    "en": "Glory be to my Lord, the Most High",
+    "count": 3
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧٧٢",
+   "en": "Sahih Muslim 772"
+  },
+  "src": [
+   711,
+   2123
+  ]
+ },
+ {
+  "id": "ruku-sujud",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في الركوع والسجود",
+   "en": "In ruku‘ and sujud"
+  },
+  "units": [
+   {
+    "ar": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+    "en": "Glory and praise be to You, O Allah our Lord. O Allah, forgive me",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٧٩٤",
+   "en": "Sahih al-Bukhari 794"
+  },
+  "src": [
+   735,
+   1304
+  ]
+ },
+ {
+  "id": "subbuh",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في الركوع والسجود",
+   "en": "In ruku‘ and sujud"
+  },
+  "units": [
+   {
+    "ar": "سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ",
+    "en": "Most Glorious, Most Holy, Lord of the angels and the Spirit",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٤٨٧",
+   "en": "Sahih Muslim 487"
+  },
+  "src": [
+   711,
+   1297
+  ]
+ },
+ {
+  "id": "jabarut",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في الركوع والسجود، في صلاة الليل",
+   "en": "In ruku‘ and sujud, in night prayer"
+  },
+  "units": [
+   {
+    "ar": "سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ",
+    "en": "Glory be to the Owner of might, dominion, majesty and greatness",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٨٧٣",
+   "en": "Sunan Abi Dawud 873"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   1174
+  ]
+ },
+ {
+  "id": "hamdan",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد الرفع من الركوع",
+   "en": "After rising from ruku‘"
+  },
+  "units": [
+   {
+    "ar": "رَبَّنَا وَلَكَ الْحَمْدُ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+    "en": "Our Lord, to You belongs all praise, abundant, good and blessed praise",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "رَأَيْتُ بِضْعَةً وَثَلَاثِينَ مَلَكًا يَبْتَدِرُونَهَا أَيُّهُمْ يَكْتُبُهَا أوَّلُ",
+   "en": "The Prophet ﷺ saw more than thirty angels racing to be the first to write it"
+  },
+  "ref": {
+   "ar": "صحيح البخاري ٧٩٩",
+   "en": "Sahih al-Bukhari 799"
+  },
+  "src": [
+   1284,
+   654
+  ]
+ },
+ {
+  "id": "mil",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد الرفع من الركوع",
+   "en": "After rising from ruku‘"
+  },
+  "units": [
+   {
+    "ar": "رَبَّنَا لَكَ الْحَمْدُ مِلْءَ السَّمَاوَاتِ وَالْأَرْضِ وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ وَكُلُّنَا لَكَ عَبْدٌ. اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+    "en": "Our Lord, to You belongs praise that fills the heavens and the earth and fills whatever else You will. You are worthy of praise and glory. This is the truest thing a servant can say, and we are all Your servants. O Allah, no one can withhold what You give and no one can give what You withhold, and no one’s fortune can help them against You",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٤٧٧",
+   "en": "Sahih Muslim 477"
+  },
+  "src": [
+   711,
+   1275
+  ]
+ },
+ {
+  "id": "dhanbi",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في السجود",
+   "en": "In sujud"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ: دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+    "en": "O Allah, forgive me all my sins, small and great, first and last, open and secret",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٤٨٣",
+   "en": "Sahih Muslim 483"
+  },
+  "src": [
+   711,
+   1290
+  ]
+ },
+ {
+  "id": "ridaka",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في السجود",
+   "en": "In sujud"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ. وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+    "en": "O Allah, I seek refuge in Your pleasure from Your anger, in Your pardon from Your punishment, and in You from You. I cannot count Your praise. You are as You have praised Yourself",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٤٨٦",
+   "en": "Sahih Muslim 486"
+  },
+  "src": [
+   711,
+   1296
+  ]
+ },
+ {
+  "id": "rabbighfir",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بين السجدتين",
+   "en": "Between the two sujuds"
+  },
+  "units": [
+   {
+    "ar": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+    "en": "My Lord, forgive me. My Lord, forgive me",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٨٧٤",
+   "en": "Sunan Abi Dawud 874"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   1175
+  ]
+ },
+ {
+  "id": "ujburni",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بين السجدتين",
+   "en": "Between the two sujuds"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ اغْفِرْ لي وارحمنِي واجبُرْنِي واهْدِنِي وارزقْنِي",
+    "en": "O Allah, forgive me, have mercy on me, restore me, guide me and provide for me",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٢٨٤",
+   "en": "Sunan al-Tirmidhi 284"
+  },
+  "grade": {
+   "ar": "حسن، بحسب حاشية الطبعة",
+   "en": "Hasan, by the edition's note"
+  },
+  "src": [
+   1363,
+   532
+  ]
+ },
+ {
+  "id": "tilawa",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في سجود التلاوة",
+   "en": "In the sujud of recitation"
+  },
+  "units": [
+   {
+    "ar": "سَجَدَ وجْهيَ لِلَّذِي خَلَقهُ، وشَقَّ سَمْعَهُ وبَصَرَهُ بِحَولِهِ وقُوَّتِهِ",
+    "en": "My face has bowed to the One who created it and opened its hearing and sight by His might and power",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٥٨٠",
+   "en": "Sunan al-Tirmidhi 580"
+  },
+  "grade": {
+   "ar": "قال الترمذي: صحيح",
+   "en": "Al-Tirmidhi: sahih"
+  },
+  "src": [
+   1363,
+   804
+  ]
+ },
+ {
+  "id": "tashahhud",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في الجلوس للتشهد",
+   "en": "When sitting for the tashahhud"
+  },
+  "units": [
+   {
+    "ar": "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+    "en": "All greetings, prayers and good things are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and Messenger",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٨٣١",
+   "en": "Sahih al-Bukhari 831"
+  },
+  "src": [
+   735,
+   1364
+  ]
+ },
+ {
+  "id": "four-refuge",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد التشهد الأخير، قبل السلام",
+   "en": "After the last tashahhud, before the salam"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+    "en": "O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٥٨٨",
+   "en": "Sahih Muslim 588"
+  },
+  "src": [
+   711,
+   1568
+  ]
+ },
+ {
+  "id": "zalamtu",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد التشهد الأخير، قبل السلام",
+   "en": "After the last tashahhud, before the salam"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّك أَنْتَ الْغَفُورُ الرَّحِيمُ",
+    "en": "O Allah, I have wronged myself greatly, and no one forgives sins but You. Grant me forgiveness from Yourself and have mercy on me. You are the Forgiving, the Merciful",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٨٣٤",
+   "en": "Sahih al-Bukhari 834"
+  },
+  "src": [
+   735,
+   1367
+  ]
+ },
+ {
+  "id": "qaddamtu",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد التشهد الأخير، قبل السلام",
+   "en": "After the last tashahhud, before the salam"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَسْرَفْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي. أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لَا إِلَهَ إِلَّا أَنْتَ",
+    "en": "O Allah, forgive me what I did before and what I will do, what I hid and what I showed, what I did to excess and what You know better than I do. You bring forward and You put back. There is no god but You",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٧٧١",
+   "en": "Sahih Muslim 771"
+  },
+  "src": [
+   711,
+   2120
+  ]
+ },
+ {
+  "id": "ibrahimiyya",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد التشهد الأخير",
+   "en": "After the last tashahhud"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+    "en": "O Allah, send prayers upon Muhammad and the family of Muhammad, as You sent prayers upon Ibrahim and the family of Ibrahim. You are worthy of praise and glory. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim. You are worthy of praise and glory",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٣٣٧٠",
+   "en": "Sahih al-Bukhari 3370"
+  },
+  "src": [
+   1681,
+   5232
+  ]
+ },
+ {
+  "id": "bukhl",
+  "group": "any",
+  "doors": [],
+  "cue": {
+   "ar": "كان النبي ﷺ يأمر بهن",
+   "en": "The Prophet ﷺ told people to say these"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ، وَأَعُوذُ بِكَ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ",
+    "en": "O Allah, I seek refuge in You from stinginess, from cowardice, from being returned to the weakest age, from the trial of this world and from the punishment of the grave",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٣٦٥",
+   "en": "Sahih al-Bukhari 6365"
+  },
+  "src": [
+   735,
+   9629
+  ]
+ },
+ {
+  "id": "istikhara",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد ركعتين من غير الفريضة، عند الحيرة في أمر، وتسمّي حاجتك",
+   "en": "After two voluntary rak‘ahs, when you face a decision. Name what you need"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ. اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي، فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي، ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي، فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِي الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أرضني به",
+    "en": "O Allah, I ask You to choose for me by Your knowledge and to enable me by Your power, and I ask You for Your great bounty. You are able and I am not, You know and I do not, and You are the Knower of the unseen. O Allah, if You know this matter is good for me in my religion, my life and how my affairs end, then decree it for me, make it easy for me and bless me in it. And if You know this matter is bad for me in my religion, my life and how my affairs end, then turn it away from me and turn me away from it, decree for me what is good wherever it may be, and make me pleased with it",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ١١٦٢",
+   "en": "Sahih al-Bukhari 1162"
+  },
+  "src": [
+   735,
+   1894
+  ]
+ },
+ {
+  "id": "qunut",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "في الوتر",
+   "en": "In the witr prayer"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُم اهْدِنِي فيمَنْ هدَيْت، وعافِني فيمن عَافَيْتَ، وتَوَلَّنِي فيمن تَولَّيْتَ، وبَارِكْ لي فيما أعْطَيْتَ، وقِنِي شَرَّ ما قضيتَ، فإنَّك تقضِي ولا يُقْضَى عليكَ، وإنَّهُ لا يذِلُّ مَن والَيْتَ، تباركتَ رَبَّنا وتَعَالَيْتَ",
+    "en": "O Allah, guide me among those You have guided, give me wellbeing among those You have given it, take care of me among those You have taken care of, bless me in what You have given and protect me from the evil of what You have decreed. You decree and no one decrees over You. No one You support is humiliated. Blessed and exalted are You, our Lord",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٤٦٤",
+   "en": "Sunan al-Tirmidhi 464"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن",
+   "en": "Al-Tirmidhi: hasan"
+  },
+  "src": [
+   1363,
+   700
+  ]
+ },
+ {
+  "id": "quddus",
+  "group": "salah",
+  "doors": [],
+  "cue": {
+   "ar": "بعد السلام من الوتر",
+   "en": "After the salam of witr"
+  },
+  "units": [
+   {
+    "ar": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ",
+    "en": "Glory be to the King, the Most Holy",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ١٤٣٠",
+   "en": "Sunan Abi Dawud 1430"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   1928
+  ]
+ },
+ {
+  "id": "nafath",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "كل ليلة عند النوم: اجمع كفيك وانفث فيهما واقرأ السور الثلاث، ثم امسح ما استطعت من جسدك. افعل ذلك ثلاث مرات",
+   "en": "Each night at bedtime: join your palms, blow into them and recite the three surahs, then wipe over as much of your body as you can. Do this three times"
+  },
+  "units": [
+   {
+    "quran": "112",
+    "en": "Al-Ikhlas",
+    "count": 1
+   },
+   {
+    "quran": "113",
+    "en": "Al-Falaq",
+    "count": 1
+   },
+   {
+    "quran": "114",
+    "en": "An-Nas",
+    "count": 1
+   }
+  ],
+  "more": [
+   "sleep"
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٥٠١٧",
+   "en": "Sahih al-Bukhari 5017"
+  },
+  "src": [
+   735,
+   7572
+  ]
+ },
+ {
+  "id": "janbi",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "إذا أويت إلى فراشك، بعد أن تنفضه",
+   "en": "When you go to bed, after dusting it off"
+  },
+  "units": [
+   {
+    "ar": "بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَاغْفِرْ لَهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+    "en": "In Your name, my Lord, I lay down my side, and by You I raise it. If You keep my soul, forgive it, and if You send it back, protect it as You protect Your righteous servants",
+    "count": 1
+   }
+  ],
+  "more": [
+   "sleep"
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٧٣٩٣",
+   "en": "Sahih al-Bukhari 7393"
+  },
+  "src": [
+   735,
+   11079
+  ]
+ },
+ {
+  "id": "khalaqta",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "عند النوم",
+   "en": "At bedtime"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+    "en": "O Allah, You created my soul and You take it. Its death and its life belong to You. If You give it life, protect it, and if You cause it to die, forgive it. O Allah, I ask You for wellbeing",
+    "count": 1
+   }
+  ],
+  "more": [
+   "sleep"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٧١٢",
+   "en": "Sahih Muslim 2712"
+  },
+  "src": [
+   711,
+   8248
+  ]
+ },
+ {
+  "id": "qini-sleep",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "عند النوم، ويدك اليمنى تحت خدك",
+   "en": "At bedtime, with your right hand under your cheek"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+    "en": "O Allah, protect me from Your punishment on the day You raise Your servants",
+    "count": 1
+   }
+  ],
+  "more": [
+   "sleep"
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥٠٤٥",
+   "en": "Sunan Abi Dawud 5045"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   6903
+  ]
+ },
+ {
+  "id": "awana",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "عند النوم",
+   "en": "At bedtime"
+  },
+  "units": [
+   {
+    "ar": "الْحَمْدُ لِلهِ الَّذِي أَطْعَمَنَا، وَسَقَانَا، وَكَفَانَا، وَآوَانَا فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ، وَلَا مُؤْوِيَ",
+    "en": "Praise be to Allah who fed us, gave us drink, sufficed us and sheltered us. How many there are who have no one to suffice them or shelter them",
+    "count": 1
+   }
+  ],
+  "more": [
+   "sleep"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٧١٥",
+   "en": "Sahih Muslim 2715"
+  },
+  "src": [
+   711,
+   8254
+  ]
+ },
+ {
+  "id": "samawat",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "عند النوم",
+   "en": "At bedtime"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَرَبَّ الْأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ رَبَّنَا، وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ اقْضِ عَنَّا الدَّيْنَ، وَأَغْنِنَا مِنَ الْفَقْرِ",
+    "en": "O Allah, Lord of the heavens, Lord of the earth and Lord of the mighty Throne, our Lord and Lord of everything, Splitter of the grain and the date stone, Revealer of the Torah, the Gospel and the Criterion, I seek refuge in You from the evil of everything You hold by the forelock. O Allah, You are the First, so nothing is before You. You are the Last, so nothing is after You. You are the Most High, so nothing is above You. You are the Most Near, so nothing is closer than You. Settle our debts for us and free us from poverty",
+    "count": 1
+   }
+  ],
+  "more": [
+   "sleep"
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٧١٣",
+   "en": "Sahih Muslim 2713"
+  },
+  "src": [
+   711,
+   8249
+  ]
+ },
+ {
+  "id": "amutu",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "عند النوم",
+   "en": "At bedtime"
+  },
+  "units": [
+   {
+    "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+    "en": "In Your name, O Allah, I die and I live",
+    "count": 1
+   }
+  ],
+  "more": [
+   "sleep"
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٣٢٤",
+   "en": "Sahih al-Bukhari 6324"
+  },
+  "src": [
+   735,
+   9569
+  ]
+ },
+ {
+  "id": "ahyana",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "عند الاستيقاظ",
+   "en": "When you wake up"
+  },
+  "units": [
+   {
+    "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "en": "Praise be to Allah who gave us life after causing us to die, and to Him is the resurrection",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٣٢٤",
+   "en": "Sahih al-Bukhari 6324"
+  },
+  "src": [
+   735,
+   9569
+  ]
+ },
+ {
+  "id": "jasadi",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "عند الاستيقاظ",
+   "en": "When you wake up"
+  },
+  "units": [
+   {
+    "ar": "الحَمدُ للهِ الذِي عَافاني في جَسَدِي، وَرَدَّ عَليَّ رُوحي، وَأذِنَ لي بِذِكْرهِ",
+    "en": "Praise be to Allah who gave me health in my body, returned my soul to me and allowed me to remember Him",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٣٤٠١",
+   "en": "Sunan al-Tirmidhi 3401"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن",
+   "en": "Al-Tirmidhi: hasan"
+  },
+  "src": [
+   1363,
+   3075
+  ]
+ },
+ {
+  "id": "faza",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "إذا فزعت في نومك",
+   "en": "If you wake up frightened"
+  },
+  "units": [
+   {
+    "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ",
+    "en": "I seek refuge in the perfect words of Allah from His anger and His punishment, from the evil of His servants, and from the whispers of the devils and their coming near me",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "فَإِنَّهَا لَنْ تَضُرَّهُ",
+   "en": "It will not harm him"
+  },
+  "ref": {
+   "ar": "سنن الترمذي ٣٥٢٨",
+   "en": "Sunan al-Tirmidhi 3528"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن غريب",
+   "en": "Al-Tirmidhi: hasan gharib"
+  },
+  "src": [
+   1435,
+   5819
+  ]
+ },
+ {
+  "id": "dream",
+  "group": "night",
+  "doors": [],
+  "cue": {
+   "ar": "إذا رأيت حلمًا تكرهه: انفث عن يسارك ثلاثًا وتعوذ بالله من شره",
+   "en": "If you have a dream you dislike: blow lightly to your left three times and seek refuge in Allah from its evil"
+  },
+  "units": [],
+  "reward": {
+   "ar": "فَإِنَّهَا لَنْ تَضُرَّهُ",
+   "en": "It will not harm him"
+  },
+  "ref": {
+   "ar": "صحيح مسلم ٢٢٦١",
+   "en": "Sahih Muslim 2261"
+  },
+  "src": [
+   711,
+   7035
+  ]
+ },
+ {
+  "id": "adilla",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "عند الخروج من البيت",
+   "en": "When leaving home"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ أَعُوذُ بِكَ أَنْ أَضِلَّ، أَوْ أُضَلَّ، أَوْ أَزِلَّ، أَوْ أُزَلَّ، أَوْ أَظْلِمَ، أَوْ أُظْلَمَ، أَوْ أَجْهَلَ، أَوْ يُجْهَلَ عَلَيَّ",
+    "en": "O Allah, I seek refuge in You from going astray or being led astray, from slipping or being made to slip, from wronging or being wronged, and from acting in ignorance or being treated with ignorance",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥٠٩٤",
+   "en": "Sunan Abi Dawud 5094"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   6957
+  ]
+ },
+ {
+  "id": "bismillah",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "عند بدء الطعام. فإن نسيت في أوله فقل: بسم الله في أوله وآخره",
+   "en": "When you start eating. If you forget, say: bismillahi fi awwalihi wa akhirih"
+  },
+  "units": [
+   {
+    "ar": "بِسْمِ اللهِ",
+    "en": "In the name of Allah",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ١٨٥٨",
+   "en": "Sunan al-Tirmidhi 1858"
+  },
+  "grade": {
+   "ar": "صحيح لغيره، بحسب حاشية الطبعة",
+   "en": "Sahih through its supporting reports, by the edition's note"
+  },
+  "src": [
+   1363,
+   1892
+  ]
+ },
+ {
+  "id": "makfi",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "عند رفع المائدة",
+   "en": "When the meal is cleared"
+  },
+  "units": [
+   {
+    "ar": "الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ، رَبَّنَا",
+    "en": "Praise be to Allah, abundant, good and blessed praise, for food we can never repay, never leave behind and never do without, our Lord",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٥٤٥٨",
+   "en": "Sahih al-Bukhari 5458"
+  },
+  "src": [
+   735,
+   8257
+  ]
+ },
+ {
+  "id": "barik-fih",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "عند الطعام. وللّبن: اللهم بارك لنا فيه وزدنا منه",
+   "en": "With food. For milk, end with: and give us more of it"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ بَاركْ لَنا فيهِ، وَأطْعِمْنا خَيْرًا مِنْهُ",
+    "en": "O Allah, bless it for us and feed us something better than it",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٣٤٥٥",
+   "en": "Sunan al-Tirmidhi 3455"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن",
+   "en": "Al-Tirmidhi: hasan"
+  },
+  "src": [
+   1363,
+   3121
+  ]
+ },
+ {
+  "id": "host",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "دعاء الضيف لمن أطعمه",
+   "en": "A guest’s du‘a for the host"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ بَارِكْ لَهُمْ فِي مَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+    "en": "O Allah, bless them in what You have provided for them, forgive them and have mercy on them",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٠٤٢",
+   "en": "Sahih Muslim 2042"
+  },
+  "src": [
+   711,
+   6347
+  ]
+ },
+ {
+  "id": "atim",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "لمن أطعمك أو سقاك",
+   "en": "For someone who gives you food or drink"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَأَسْقِ مَنْ أَسْقَانِي",
+    "en": "O Allah, feed the one who fed me and give drink to the one who gave me drink",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٠٥٥",
+   "en": "Sahih Muslim 2055"
+  },
+  "src": [
+   711,
+   6391
+  ]
+ },
+ {
+  "id": "new-clothes",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "عند لبس الثوب الجديد",
+   "en": "When putting on new clothes"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ لَكَ الحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ خَيْرَهُ وَخَيْرَ مَا صُنِعَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+    "en": "O Allah, praise is Yours. You clothed me in it. I ask You for its good and the good it was made for, and I seek refuge in You from its evil and the evil it was made for",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ١٧٦٧",
+   "en": "Sunan al-Tirmidhi 1767"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1435,
+   3065
+  ]
+ },
+ {
+  "id": "sneeze",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "إذا عطست",
+   "en": "When you sneeze"
+  },
+  "units": [
+   {
+    "ar": "الْحَمْدُ لِلَّهِ",
+    "en": "All praise is for Allah",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٢٢٤",
+   "en": "Sahih al-Bukhari 6224"
+  },
+  "src": [
+   735,
+   9400
+  ]
+ },
+ {
+  "id": "sneeze-reply",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "لمن عطس فحمد الله",
+   "en": "To someone who sneezes and praises Allah"
+  },
+  "units": [
+   {
+    "ar": "يَرْحَمُكَ اللَّهُ",
+    "en": "May Allah have mercy on you",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٢٢٤",
+   "en": "Sahih al-Bukhari 6224"
+  },
+  "src": [
+   735,
+   9400
+  ]
+ },
+ {
+  "id": "sneeze-back",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "ردّك على من قال لك: يرحمك الله",
+   "en": "Your answer to the one who said: may Allah have mercy on you"
+  },
+  "units": [
+   {
+    "ar": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+    "en": "May Allah guide you and set your affairs right",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٢٢٤",
+   "en": "Sahih al-Bukhari 6224"
+  },
+  "src": [
+   735,
+   9400
+  ]
+ },
+ {
+  "id": "jazak",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "لمن صنع إليك معروفًا",
+   "en": "To someone who does you a favour"
+  },
+  "units": [
+   {
+    "ar": "جَزاكَ اللهُ خَيْرًا",
+    "en": "May Allah reward you with good",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "فقد أبْلغَ في الثَّناءِ",
+   "en": "He has thanked him in the best way"
+  },
+  "ref": {
+   "ar": "سنن الترمذي ٢٠٣٥",
+   "en": "Sunan al-Tirmidhi 2035"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن جيد غريب",
+   "en": "Al-Tirmidhi: hasan jayyid gharib"
+  },
+  "src": [
+   1363,
+   2015
+  ]
+ },
+ {
+  "id": "love",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "لمن قال لك: إني أحبك في الله",
+   "en": "To someone who says: I love you for the sake of Allah"
+  },
+  "units": [
+   {
+    "ar": "أَحَبَّكَ الَّذِي أَحْبَبْتَنِي لَهُ",
+    "en": "May the One for whose sake you love me love you",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥١٢٥",
+   "en": "Sunan Abi Dawud 5125"
+  },
+  "grade": {
+   "ar": "حسن، بحسب حاشية الطبعة",
+   "en": "Hasan, by the edition's note"
+  },
+  "src": [
+   1726,
+   6999
+  ]
+ },
+ {
+  "id": "marriage",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "تهنئة المتزوج",
+   "en": "Congratulating someone who gets married"
+  },
+  "units": [
+   {
+    "ar": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+    "en": "May Allah bless you, send blessings upon you and join you both in goodness",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٢١٣٠",
+   "en": "Sunan Abi Dawud 2130"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   2842
+  ]
+ },
+ {
+  "id": "children",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "لتعويذ الأطفال",
+   "en": "Asking protection for children"
+  },
+  "units": [
+   {
+    "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+    "en": "I seek refuge in the perfect words of Allah from every devil and harmful creature, and from every evil eye",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٣٣٧١",
+   "en": "Sahih al-Bukhari 3371"
+  },
+  "src": [
+   735,
+   5305
+  ]
+ },
+ {
+  "id": "tahur",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "عند زيارة المريض",
+   "en": "When visiting someone who is ill"
+  },
+  "units": [
+   {
+    "ar": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
+    "en": "No harm. It is a purification, if Allah wills",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٣٦١٦",
+   "en": "Sahih al-Bukhari 3616"
+  },
+  "src": [
+   735,
+   5599
+  ]
+ },
+ {
+  "id": "albas",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "للمريض، تمسح بيدك اليمنى",
+   "en": "For someone who is ill, wiping with your right hand"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبْ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+    "en": "O Allah, Lord of the people, take away the harm. Heal him, for You are the Healer. There is no healing but Yours, a healing that leaves no illness behind",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٥٧٤٣",
+   "en": "Sahih al-Bukhari 5743"
+  },
+  "src": [
+   735,
+   8690
+  ]
+ },
+ {
+  "id": "pain",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "إذا وجدت ألمًا: ضع يدك على موضعه",
+   "en": "When something hurts: put your hand on the place"
+  },
+  "units": [
+   {
+    "ar": "بِاسْمِ اللهِ",
+    "en": "In the name of Allah",
+    "count": 3
+   },
+   {
+    "ar": "أَعُوذُ بِاللهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+    "en": "I seek refuge in Allah and His power from the evil of what I feel and fear",
+    "count": 7
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٢٠٢",
+   "en": "Sahih Muslim 2202"
+  },
+  "src": [
+   711,
+   6842
+  ]
+ },
+ {
+  "id": "taziya",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "عند التعزية",
+   "en": "When consoling someone after a death"
+  },
+  "units": [
+   {
+    "ar": "إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى، وَكُلٌّ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+    "en": "To Allah belongs what He took and to Him belongs what He gave. Everything with Him has an appointed time, so be patient and seek His reward",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ١٢٨٤",
+   "en": "Sahih al-Bukhari 1284"
+  },
+  "src": [
+   735,
+   2092
+  ]
+ },
+ {
+  "id": "graves",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "عند زيارة القبور",
+   "en": "When visiting graves"
+  },
+  "units": [
+   {
+    "ar": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ، وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللهُ لَلَاحِقُونَ، أَسْأَلُ اللهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+    "en": "Peace be upon you, people of these homes, believers and Muslims. We will join you, if Allah wills. I ask Allah for wellbeing for us and for you",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٩٧٥",
+   "en": "Sahih Muslim 975"
+  },
+  "src": [
+   711,
+   2668
+  ]
+ },
+ {
+  "id": "burial",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "عند وضع الميت في القبر",
+   "en": "When placing the one who died in the grave"
+  },
+  "units": [
+   {
+    "ar": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ",
+    "en": "In the name of Allah and upon the way of the Messenger of Allah",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٣٢١٣",
+   "en": "Sunan Abi Dawud 3213"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   4434
+  ]
+ },
+ {
+  "id": "after-burial",
+  "group": "people",
+  "doors": [],
+  "cue": {
+   "ar": "بعد الدفن: استغفر للميت واسأل الله له التثبيت",
+   "en": "After a burial: ask forgiveness for the one who died and ask Allah to keep them firm"
+  },
+  "units": [],
+  "ref": {
+   "ar": "سنن أبي داود ٣٢٢١",
+   "en": "Sunan Abi Dawud 3221"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   4446
+  ]
+ },
+ {
+  "id": "karb",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "عند الكرب",
+   "en": "In distress"
+  },
+  "units": [
+   {
+    "ar": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السماوات وَرَبُّ الْأَرْضِ، وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+    "en": "There is no god but Allah, the Almighty, the Forbearing. There is no god but Allah, Lord of the mighty Throne. There is no god but Allah, Lord of the heavens, Lord of the earth and Lord of the noble Throne",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٣٤٦",
+   "en": "Sahih al-Bukhari 6346"
+  },
+  "src": [
+   735,
+   9601
+  ]
+ },
+ {
+  "id": "rahmataka",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "دعوات المكروب",
+   "en": "Du‘a of someone in distress"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
+    "en": "O Allah, it is Your mercy that I hope for, so do not leave me to myself even for the blink of an eye. Set right all my affairs. There is no god but You",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٥٠٩٠",
+   "en": "Sunan Abi Dawud 5090"
+  },
+  "grade": {
+   "ar": "حسن الإسناد، بحسب حاشية الطبعة",
+   "en": "Its chain is hasan, by the edition's note"
+  },
+  "src": [
+   1726,
+   6951
+  ]
+ },
+ {
+  "id": "allah-rabbi",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "عند الكرب",
+   "en": "In distress"
+  },
+  "units": [
+   {
+    "ar": "أَللَّهُ أَللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا",
+    "en": "Allah, Allah is my Lord. I associate nothing with Him",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ١٥٢٥",
+   "en": "Sunan Abi Dawud 1525"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   2043
+  ]
+ },
+ {
+  "id": "hamm",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "من الهم والحزن والكسل",
+   "en": "Against worry, sadness and laziness"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+    "en": "O Allah, I seek refuge in You from worry and sadness, from weakness and laziness, from stinginess and cowardice, and from the burden of debt and being overpowered by others",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٢٨٩٣",
+   "en": "Sahih al-Bukhari 2893"
+  },
+  "src": [
+   735,
+   4651
+  ]
+ },
+ {
+  "id": "hasbuna",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "عند الخوف",
+   "en": "When you are afraid"
+  },
+  "units": [
+   {
+    "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+    "en": "Allah is enough for us, and He is the best to rely on",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "قَالَهَا إِبْرَاهِيمُ عليه السلام حِينَ أُلْقِيَ فِي النَّارِ",
+   "en": "Ibrahim said it when he was thrown into the fire"
+  },
+  "ref": {
+   "ar": "صحيح البخاري ٤٥٦٣",
+   "en": "Sahih al-Bukhari 4563"
+  },
+  "src": [
+   735,
+   6709
+  ]
+ },
+ {
+  "id": "sahla",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "إذا صعب عليك أمر",
+   "en": "When something is hard for you"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ لاَ سَهْلَ إِلاَّ مَا جَعَلْتَهُ سَهْلاً، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلاً",
+    "en": "O Allah, nothing is easy except what You make easy, and You make hardship easy when You will",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح ابن حبان (موارد) ٢٤٢٧",
+   "en": "Sahih Ibn Hibban (Mawarid) 2427"
+  },
+  "grade": {
+   "ar": "صححه الحافظ ابن حجر، كما في حصن المسلم رقم ١٣٩",
+   "en": "Graded sahih by Ibn Hajar, as quoted in Hisn al-Muslim no. 139"
+  },
+  "src": [
+   31307,
+   89
+  ]
+ },
+ {
+  "id": "qaddara",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "إذا أصابك ما تكره، بدل «لو أني فعلت»",
+   "en": "When something you dislike happens, instead of “if only I had”"
+  },
+  "units": [
+   {
+    "ar": "قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ",
+    "en": "It is the decree of Allah, and He does what He wills",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٦٦٤",
+   "en": "Sahih Muslim 2664"
+  },
+  "src": [
+   711,
+   8105
+  ]
+ },
+ {
+  "id": "anger",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "عند الغضب",
+   "en": "When you are angry"
+  },
+  "units": [
+   {
+    "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "en": "I seek refuge in Allah from Shaytan the outcast",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "لَوْ قَالَهَا لَذَهَبَ عَنْهُ مَا يَجِدُ",
+   "en": "If he said it, what he feels would leave him"
+  },
+  "ref": {
+   "ar": "صحيح البخاري ٦١١٥",
+   "en": "Sahih al-Bukhari 6115"
+  },
+  "src": [
+   735,
+   9244
+  ]
+ },
+ {
+  "id": "waswasa",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "إذا شغلك الشيطان في صلاتك: تعوذ بالله منه واتفل عن يسارك ثلاثًا",
+   "en": "If Shaytan distracts you in prayer: seek refuge in Allah from him and spit lightly to your left three times"
+  },
+  "units": [],
+  "reward": {
+   "ar": "فَفَعَلْتُ ذَلِكَ فَأَذْهَبَهُ اللهُ عَنِّي",
+   "en": "The Companion who did it said: Allah took it away from me"
+  },
+  "ref": {
+   "ar": "صحيح مسلم ٢٢٠٣",
+   "en": "Sahih Muslim 2203"
+  },
+  "src": [
+   711,
+   6844
+  ]
+ },
+ {
+  "id": "good-news",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "إذا جاءك ما يسرك",
+   "en": "When something good happens"
+  },
+  "units": [
+   {
+    "ar": "الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ",
+    "en": "Praise be to Allah, by whose blessing good things are completed",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "مستدرك الحاكم ١/٤٩٩",
+   "en": "Al-Hakim, al-Mustadrak 1/499"
+  },
+  "grade": {
+   "ar": "صححه الألباني، كما أحال إليه حصن المسلم رقم ٢١٨",
+   "en": "Authenticated by al-Albani, as Hisn al-Muslim no. 218 refers"
+  },
+  "src": [
+   31307,
+   127
+  ]
+ },
+ {
+  "id": "any-news",
+  "group": "hardship",
+  "doors": [],
+  "cue": {
+   "ar": "إذا جاءك ما تكره",
+   "en": "When something unwelcome happens"
+  },
+  "units": [
+   {
+    "ar": "الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ",
+    "en": "Praise be to Allah in every situation",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "مستدرك الحاكم ١/٤٩٩",
+   "en": "Al-Hakim, al-Mustadrak 1/499"
+  },
+  "grade": {
+   "ar": "صححه الألباني، كما أحال إليه حصن المسلم رقم ٢١٨",
+   "en": "Authenticated by al-Albani, as Hisn al-Muslim no. 218 refers"
+  },
+  "src": [
+   31307,
+   127
+  ]
+ },
+ {
+  "id": "travel",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "عند السفر، بعد التكبير ثلاثًا",
+   "en": "When setting out on a journey, after saying Allahu akbar three times"
+  },
+  "units": [
+   {
+    "ar": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+    "en": "Glory be to the One who put this at our service when we could not have done it ourselves, and to our Lord we will surely return",
+    "count": 1
+   },
+   {
+    "ar": "اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا، وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ",
+    "en": "O Allah, we ask You on this journey for righteousness and mindfulness of You, and for deeds that please You. O Allah, make this journey easy for us and shorten its distance. O Allah, You are the Companion on the journey and the Guardian of the family. O Allah, I seek refuge in You from the hardship of travel, from sad sights and from a bad return in wealth and family",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ١٣٤٢",
+   "en": "Sahih Muslim 1342"
+  },
+  "src": [
+   711,
+   3881
+  ]
+ },
+ {
+  "id": "return-home",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "عند الرجوع من السفر، بعد دعاء السفر",
+   "en": "When returning from a journey, after the travel du‘a"
+  },
+  "units": [
+   {
+    "ar": "آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ",
+    "en": "We return, repenting, worshipping and praising our Lord",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ١٣٤٢",
+   "en": "Sahih Muslim 1342"
+  },
+  "src": [
+   711,
+   3881
+  ]
+ },
+ {
+  "id": "return-high",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "عند الرجوع من سفر أو حج، على كل مرتفع بعد التكبير ثلاثًا",
+   "en": "Returning from a journey or Hajj, on each high place after three takbirs"
+  },
+  "units": [
+   {
+    "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، آيِبُونَ تَائِبُونَ عَابِدُونَ سَاجِدُونَ لِرَبِّنَا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+    "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things. We return, repenting, worshipping, prostrating and praising our Lord. Allah kept His promise, helped His servant and defeated the allied enemies alone",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ١٧٩٧",
+   "en": "Sahih al-Bukhari 1797"
+  },
+  "src": [
+   735,
+   2881
+  ]
+ },
+ {
+  "id": "updown",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "في الطريق: كبّر إذا صعدت، وسبّح إذا نزلت",
+   "en": "On the road: say Allahu akbar going up and subhan Allah going down"
+  },
+  "units": [],
+  "ref": {
+   "ar": "صحيح البخاري ٢٩٩٣",
+   "en": "Sahih al-Bukhari 2993"
+  },
+  "src": [
+   735,
+   4803
+  ]
+ },
+ {
+  "id": "farewell",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "توديع المسافر",
+   "en": "To someone who is travelling"
+  },
+  "units": [
+   {
+    "ar": "أَسْتَوْدِعُ اللَّهَ دِينَكَ، وَأَمَانَتَكَ، وَخَوَاتِيمَ عَمَلِكَ",
+    "en": "I entrust to Allah your religion, your trust and the last of your deeds",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٣٤٤٣",
+   "en": "Sunan al-Tirmidhi 3443"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن صحيح غريب",
+   "en": "Al-Tirmidhi: hasan sahih gharib"
+  },
+  "src": [
+   1435,
+   5678
+  ]
+ },
+ {
+  "id": "traveller",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "يقولها المسافر لمن يودعه",
+   "en": "What the traveller says to those staying"
+  },
+  "units": [
+   {
+    "ar": "أَسْتَوْدِعُكَ اللهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ",
+    "en": "I entrust you to Allah, with whom nothing entrusted is ever lost",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن ابن ماجه ٢٨٢٥",
+   "en": "Sunan Ibn Majah 2825"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1194,
+   603
+  ]
+ },
+ {
+  "id": "wind",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "عند هبوب الريح الشديدة",
+   "en": "When a strong wind blows"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَخَيْرَ مَا فِيهَا، وَخَيْرَ مَا أُرْسِلَتْ بِهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ مَا فِيهَا، وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+    "en": "O Allah, I ask You for its good, the good in it and the good it was sent with, and I seek refuge in You from its evil, the evil in it and the evil it was sent with",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٨٩٩",
+   "en": "Sahih Muslim 899"
+  },
+  "src": [
+   711,
+   2453
+  ]
+ },
+ {
+  "id": "rain",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "عند نزول المطر",
+   "en": "When it rains"
+  },
+  "units": [
+   {
+    "ar": "صَيِّبًا نَافِعًا",
+    "en": "Make it a rain that benefits",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ١٠٣٢",
+   "en": "Sahih al-Bukhari 1032"
+  },
+  "src": [
+   735,
+   1680
+  ]
+ },
+ {
+  "id": "mutirna",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "بعد المطر",
+   "en": "After the rain"
+  },
+  "units": [
+   {
+    "ar": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+    "en": "We were given rain by the bounty and mercy of Allah",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٨٤٦",
+   "en": "Sahih al-Bukhari 846"
+  },
+  "src": [
+   735,
+   1385
+  ]
+ },
+ {
+  "id": "aghithna",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "عند طلب المطر",
+   "en": "When asking for rain"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ أَغِثْنَا",
+    "en": "O Allah, send us rain",
+    "count": 3
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ١٠١٤",
+   "en": "Sahih al-Bukhari 1014"
+  },
+  "src": [
+   735,
+   1647
+  ]
+ },
+ {
+  "id": "crescent",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "عند رؤية الهلال",
+   "en": "When you see the new moon"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِاليُمْنِ وَالإِيمَانِ وَالسَّلَامَةِ وَالإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
+    "en": "O Allah, let this moon rise over us with blessing, faith, safety and Islam. My Lord and your Lord is Allah",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٣٤٥١",
+   "en": "Sunan al-Tirmidhi 3451"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن غريب",
+   "en": "Al-Tirmidhi: hasan gharib"
+  },
+  "src": [
+   1435,
+   5693
+  ]
+ },
+ {
+  "id": "rooster",
+  "group": "travel",
+  "doors": [],
+  "cue": {
+   "ar": "إذا سمعت صياح الديك: اسأل الله من فضله. وإذا سمعت نهيق الحمار: تعوذ بالله من الشيطان",
+   "en": "When you hear a rooster, ask Allah for His bounty. When you hear a donkey bray, seek refuge in Allah from Shaytan"
+  },
+  "units": [],
+  "ref": {
+   "ar": "صحيح البخاري ٣٣٠٣",
+   "en": "Sahih al-Bukhari 3303"
+  },
+  "src": [
+   735,
+   5225
+  ]
+ },
+ {
+  "id": "iftar",
+  "group": "seasons",
+  "doors": [],
+  "cue": {
+   "ar": "عند الإفطار من الصيام",
+   "en": "When breaking the fast"
+  },
+  "units": [
+   {
+    "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+    "en": "The thirst is gone, the veins are moist and the reward is certain, if Allah wills",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٢٣٥٧",
+   "en": "Sunan Abi Dawud 2357"
+  },
+  "grade": {
+   "ar": "حسن، بحسب حاشية الطبعة",
+   "en": "Hasan, by the edition's note"
+  },
+  "src": [
+   1726,
+   3159
+  ]
+ },
+ {
+  "id": "iftar-host",
+  "group": "home",
+  "doors": [],
+  "cue": {
+   "ar": "لمن أكلت عنده",
+   "en": "For someone who gave you a meal"
+  },
+  "units": [
+   {
+    "ar": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+    "en": "May those who fast break their fast with you, may the righteous eat your food and may the angels pray for you",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ٣٨٥٤",
+   "en": "Sunan Abi Dawud 3854"
+  },
+  "grade": {
+   "ar": "صحيح، بحسب حاشية الطبعة",
+   "en": "Sahih, by the edition's note"
+  },
+  "src": [
+   1726,
+   5342
+  ]
+ },
+ {
+  "id": "qadr",
+  "group": "seasons",
+  "doors": [],
+  "cue": {
+   "ar": "ليلة القدر",
+   "en": "On Laylat al-Qadr"
+  },
+  "units": [
+   {
+    "ar": "اللهُمَّ إنَّكَ عَفوٌّ تُحبُّ العَفْوَ، فاعْفُ عَنِّي",
+    "en": "O Allah, You are Pardoning and love to pardon, so pardon me",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٣٥١٣",
+   "en": "Sunan al-Tirmidhi 3513"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن صحيح",
+   "en": "Al-Tirmidhi: hasan sahih"
+  },
+  "src": [
+   1363,
+   3167
+  ]
+ },
+ {
+  "id": "talbiyah",
+  "group": "seasons",
+  "doors": [],
+  "cue": {
+   "ar": "في الحج والعمرة",
+   "en": "In Hajj and Umrah"
+  },
+  "units": [
+   {
+    "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
+    "en": "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. All praise, blessing and dominion are Yours. You have no partner",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ١١٨٤",
+   "en": "Sahih Muslim 1184"
+  },
+  "src": [
+   711,
+   3339
+  ]
+ },
+ {
+  "id": "corners",
+  "group": "seasons",
+  "doors": [],
+  "cue": {
+   "ar": "بين الركن اليماني والحجر الأسود",
+   "en": "Between the Yemeni Corner and the Black Stone"
+  },
+  "units": [
+   {
+    "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ",
+    "en": "Our Lord, give us good in this world and good in the next, and protect us from the punishment of the Fire",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن أبي داود ١٨٩٢",
+   "en": "Sunan Abi Dawud 1892"
+  },
+  "grade": {
+   "ar": "حسن، بحسب حاشية الطبعة",
+   "en": "Hasan, by the edition's note"
+  },
+  "src": [
+   1726,
+   2519
+  ]
+ },
+ {
+  "id": "safa",
+  "group": "seasons",
+  "doors": [],
+  "cue": {
+   "ar": "على الصفا والمروة، ثلاث مرات والدعاء بينها",
+   "en": "On Safa and Marwah, three times with du‘a in between"
+  },
+  "units": [
+   {
+    "ar": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+    "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things. There is no god but Allah alone. He fulfilled His promise, helped His servant and defeated the allied enemies alone",
+    "count": 3
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ١٢١٨",
+   "en": "Sahih Muslim 1218"
+  },
+  "src": [
+   711,
+   3495
+  ]
+ },
+ {
+  "id": "arafah",
+  "group": "seasons",
+  "doors": [],
+  "cue": {
+   "ar": "يوم عرفة",
+   "en": "On the day of Arafah"
+  },
+  "units": [
+   {
+    "ar": "لَا إلهَ إلَّا اللهُ وَحْدهُ لَا شَرِيكَ لهُ، لهُ المُلْكُ وَلهُ الْحَمدُ، وهو على كُلَّ شَيْءٍ قَديرٌ",
+    "en": "There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "خَيْرُ الدُّعاءِ دُعَاءُ يَوْمِ عَرَفةَ، وَخَيْرُ مَا قُلْتُ أنا وَالنَّبِيُّونَ من قَبْلي",
+   "en": "The best du‘a is on the day of Arafah, and this is the best that the Prophet ﷺ and the prophets before him said"
+  },
+  "ref": {
+   "ar": "سنن الترمذي ٣٥٨٥",
+   "en": "Sunan al-Tirmidhi 3585"
+  },
+  "grade": {
+   "ar": "حسن لغيره، بحسب حاشية الطبعة",
+   "en": "Hasan through its supporting reports, by the edition's note"
+  },
+  "src": [
+   1363,
+   3229
+  ]
+ },
+ {
+  "id": "afdal",
+  "group": "any",
+  "doors": [
+   "any"
+  ],
+  "cue": {
+   "ar": "في كل وقت",
+   "en": "Any time"
+  },
+  "units": [
+   {
+    "ar": "لا إلهَ إلا اللهُ",
+    "en": "There is no god but Allah",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "أفْضلُ الذِّكْرِ: لا إلهَ إلا اللهُ",
+   "en": "The best dhikr is: there is no god but Allah"
+  },
+  "ref": {
+   "ar": "سنن الترمذي ٣٣٨٣",
+   "en": "Sunan al-Tirmidhi 3383"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن غريب",
+   "en": "Al-Tirmidhi: hasan gharib"
+  },
+  "src": [
+   1363,
+   3062
+  ]
+ },
+ {
+  "id": "arabi",
+  "group": "any",
+  "doors": [],
+  "cue": {
+   "ar": "علّمها النبي ﷺ أعرابيًا سأله كلامًا يقوله",
+   "en": "The Prophet ﷺ taught it to a Bedouin who asked what to say"
+  },
+  "units": [
+   {
+    "ar": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، اللهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلهِ كَثِيرًا، سُبْحَانَ اللهِ رَبِّ الْعَالَمِينَ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَزِيزِ الْحَكِيمِ",
+    "en": "There is no god but Allah alone, without partner. Allah is truly the Greatest, abundant praise is for Allah, and glory be to Allah, Lord of the worlds. There is no power and no strength except through Allah, the Mighty, the Wise",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٦٩٦",
+   "en": "Sahih Muslim 2696"
+  },
+  "src": [
+   711,
+   8201
+  ]
+ },
+ {
+  "id": "ighfirli",
+  "group": "any",
+  "doors": [
+   "any"
+  ],
+  "cue": {
+   "ar": "حين تسأل ربك",
+   "en": "When you ask your Lord"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَارْزُقْنِي",
+    "en": "O Allah, forgive me, have mercy on me, give me wellbeing and provide for me",
+    "count": 1
+   }
+  ],
+  "reward": {
+   "ar": "فَإِنَّ هَؤُلَاءِ تَجْمَعُ لَكَ دُنْيَاكَ، وَآخِرَتَكَ",
+   "en": "These words bring together for you this world and the next"
+  },
+  "ref": {
+   "ar": "صحيح مسلم ٢٦٩٧",
+   "en": "Sahih Muslim 2697"
+  },
+  "src": [
+   711,
+   8204
+  ]
+ },
+ {
+  "id": "muqallib",
+  "group": "any",
+  "doors": [],
+  "cue": {
+   "ar": "كان النبي ﷺ يكثر أن يقولها",
+   "en": "The Prophet ﷺ said it often"
+  },
+  "units": [
+   {
+    "ar": "يا مُقلِّبَ القُلُوبِ ثَبِّتْ قَلْبِي على دِينِكَ",
+    "en": "O Turner of hearts, keep my heart firm on Your religion",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "سنن الترمذي ٢١٤٠",
+   "en": "Sunan al-Tirmidhi 2140"
+  },
+  "grade": {
+   "ar": "قال الترمذي: حسن",
+   "en": "Al-Tirmidhi: hasan"
+  },
+  "src": [
+   1363,
+   2107
+  ]
+ },
+ {
+  "id": "huda",
+  "group": "any",
+  "doors": [],
+  "cue": {
+   "ar": "في كل وقت",
+   "en": "Any time"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى",
+    "en": "O Allah, I ask You for guidance, mindfulness of You, modesty and contentment",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٧٢١",
+   "en": "Sahih Muslim 2721"
+  },
+  "src": [
+   711,
+   8265
+  ]
+ },
+ {
+  "id": "atina",
+  "group": "any",
+  "doors": [],
+  "cue": {
+   "ar": "أكثر دعاء النبي ﷺ",
+   "en": "The Prophet’s ﷺ most frequent du‘a"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ",
+    "en": "O Allah our Lord, give us good in this world and good in the next, and protect us from the punishment of the Fire",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح البخاري ٦٣٨٩",
+   "en": "Sahih al-Bukhari 6389"
+  },
+  "src": [
+   735,
+   9670
+  ]
+ },
+ {
+  "id": "taqwaha",
+  "group": "any",
+  "doors": [],
+  "cue": {
+   "ar": "في كل وقت",
+   "en": "Any time"
+  },
+  "units": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ، وَالْبُخْلِ، وَالْهَرَمِ، وَعَذَابِ الْقَبْرِ اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا",
+    "en": "O Allah, I seek refuge in You from weakness and laziness, cowardice and stinginess, old age and the punishment of the grave. O Allah, give my soul its mindfulness of You and purify it, for You are the best to purify it. You are its Guardian and Master. O Allah, I seek refuge in You from knowledge that does not benefit, a heart that is not humble, a soul that is never satisfied and a du‘a that is not answered",
+    "count": 1
+   }
+  ],
+  "ref": {
+   "ar": "صحيح مسلم ٢٧٢٢",
+   "en": "Sahih Muslim 2722"
+  },
+  "src": [
+   711,
+   8267
   ]
  }
 ]

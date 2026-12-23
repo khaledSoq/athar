@@ -12,7 +12,7 @@ export function Shell({ title, step, steps, children, foot }: { title: string; s
       <div class="bar">
         <button class="x" onClick={close} aria-label={t('close')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
         <h1 ref={head} tabIndex={-1}>{title}</h1>
-        {steps ? <span class="steps" role="img" aria-label={`${(step ?? 0) + 1}/${steps}`}>{Array.from({ length: steps }, (_, i) => <i key={i} class={i <= (step ?? 0) ? 'on' : ''} />)}</span> : <span class="steps" />}
+        {steps && steps > 8 ? <span class="steps">{t('ofN', { n: (step ?? 0) + 1, m: steps })}</span> : steps ? <span class="steps" role="img" aria-label={`${(step ?? 0) + 1}/${steps}`}>{Array.from({ length: steps }, (_, i) => <i key={i} class={i <= (step ?? 0) ? 'on' : ''} />)}</span> : <span class="steps" />}
       </div>
       <div class="body" ref={body}>{children}</div>
       {foot && <div class="foot">{foot}</div>}

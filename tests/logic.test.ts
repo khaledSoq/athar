@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { cityById } from '../src/lib/cities'
-import { choicesFor, DHIKR, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
+import { choicesFor, DHIKR, findDhikr, fullAfterPrayer, fullSet, GROUPS, inSet, stepsOf, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
 import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, type State } from '../src/lib/model'
 import { opening } from '../src/lib/content'
 import { addDays, isRamadan, timesFor, whereAreWe } from '../src/lib/time'
@@ -70,19 +70,38 @@ describe('open doors', () => {
   it('opens each set only in its real time', () => {
     expect((['fajr', 'morning', 'dhuhr', 'asr', 'maghrib', 'isha'] as const).map(openSet)).toEqual(['morning', null, null, 'evening', null, 'sleep'])
   })
-  it('every dhikr has a reward, a source and a place it was read', () => {
+  it('every dhikr has a source, a place it was read and both languages', () => {
     expect(new Set(DHIKR.map((d) => d.id)).size).toBe(DHIKR.length)
     for (const d of DHIKR) {
-      for (const x of [d.reward, d.ref, d.cue]) expect(x.ar && x.en, d.id).toBeTruthy()
+      for (const x of [d.ref, d.cue, ...(d.reward ? [d.reward] : []), ...(d.grade ? [d.grade] : [])]) expect(x.ar && x.en, d.id).toBeTruthy()
+      expect(GROUPS, d.id).toContain(d.group)
+      if (d.doors.length) expect(d.reward, d.id).toBeTruthy()
       expect(d.src, d.id).toHaveLength(2)
       // Anything outside Bukhari and Muslim shows its grade.
-      if (![1681, 711].includes(d.src[0])) expect(d.grade?.ar, d.id).toBeTruthy()
-      for (const u of d.units) { expect(u.count).toBeGreaterThan(0); expect(!!u.ar !== !!u.quran, d.id).toBe(true); if (u.quran) expect(quranById(u.quran), d.id).toBeTruthy() }
+      if (![1681, 735, 1284, 711].includes(d.src[0])) expect(d.grade?.ar, d.id).toBeTruthy()
+      for (const u of d.units) { expect(u.count).toBeGreaterThan(0); expect(u.en, d.id).toBeTruthy(); expect(!!u.ar !== !!u.quran, d.id).toBe(true); if (u.quran) expect(quranById(u.quran), d.id).toBeTruthy() }
     }
   })
   it('leaves out the reports the sources dispute', () => {
     const all = JSON.stringify(DHIKR)
-    expect(all).not.toMatch(/3474|دُبُرِ كُلِّ صَلَاةٍ مَكْتُوبَةٍ|أَجِرْنِي مِنَ النَّارِ/)
+    expect(all).not.toMatch(/3474|دُبُرِ كُلِّ صَلَاةٍ مَكْتُوبَةٍ|أَجِرْنِي مِنَ النَّارِ|التَّوَّابِينَ|اكْفِنِي بِحَلَالِكَ/)
+    expect(all).not.toMatch(/\u2014|[⦗⦘¬_*]/)
+  })
+  it('the full set holds the short one, and sleep still ends with aslamtu', () => {
+    for (const id of ['morning', 'evening', 'sleep'] as const) {
+      const full = fullSet(id); expect(new Set(full).size).toBe(full.length); expect(full.length).toBeGreaterThan(inSet(id).length)
+      for (const d of inSet(id)) expect(full).toContain(d)
+      for (const s of full.flatMap(stepsOf)) expect(s.ref.ar).toBeTruthy()
+    }
+    expect(fullSet('sleep').at(-1)!.id).toBe('aslamtu')
+    // Morning wording never opens in the evening, nor the reverse.
+    expect(JSON.stringify(fullSet('evening').map((d) => d.units))).not.toMatch(/أَصْبَحْن/)
+    expect(JSON.stringify(fullSet('morning').filter((d) => !d.id.startsWith('bika')).map((d) => d.units))).not.toMatch(/أَمْسَيْن/)
+    expect(fullAfterPrayer(true).length).toBe(fullAfterPrayer(false).length + 1)
+  })
+  it('finds adhkar by a word in either language, with or without vowels', () => {
+    const ids = (q: string) => findDhikr(q).map((d) => d.id)
+    expect(ids('مطر')).toContain('rain'); expect(ids('rain')).toContain('rain'); expect(ids('سفر')).toContain('travel'); expect(ids('استخيرك')).toContain('istikhara'); expect(ids('  ')).toEqual([]); expect(ids('zzzz')).toEqual([])
   })
   it('welcomes back after quiet days without counting them', () => {
     const s = { v: 1, lang: 'ar', city: 'riyadh', ready: true, trees: {}, deeds: [], days: { '2026-12-10': { closed: true } } } as unknown as State

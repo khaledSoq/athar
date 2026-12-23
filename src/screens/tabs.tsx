@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks'
 import { CITIES } from '../lib/cities'
-import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, GROUPS, inSet, opening, passageById, PASSAGES, quranById, type Dhikr, type Unit } from '../lib/content'
+import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, findDhikr, GROUPS, inSet, opening, passageById, PASSAGES, quranById, type Dhikr, type Group, type Unit } from '../lib/content'
 import { clock as fmt, num, type Key, type Lang } from '../lib/i18n'
 import { claim, dhikrOfDay, dueTrees, isReturn, last30, nextSet, openSet, pickTask, RAWATIB } from '../lib/model'
 import { eraseAll, once, saveFailed, update, updateDay } from '../lib/store'
@@ -48,8 +48,8 @@ export function Today() {
       <section class="with">
         <h2>{t('openNow')}</h2>
         <Door title={t('afterPrayer', { p: t(prayer) })} reward={AFTER_PRAYER_REWARD[lang]} src={AFTER_PRAYER_REWARD.ref[lang]} did={!!d.adhkar?.includes(prayer)} go={() => open({ kind: 'adhkar', prayer })} />
-        {set && <Door title={t(`s_${set}` as Key)} reward={lead(set).reward[lang]} src={lead(set).ref[lang]} did={!!d.sets?.includes(set)} go={() => open({ kind: 'set', id: set })} />}
-        <Door title={t('ofDay')} text={one.units[0].quran ? undefined : one.units[0].ar} reward={one.reward[lang]} src={one.ref[lang]} did={!!d.said?.includes(one.id)} go={() => open({ kind: 'say', id: one.id })} />
+        {set && <Door title={t(`s_${set}` as Key)} reward={lead(set).reward?.[lang]} src={lead(set).ref[lang]} did={!!d.sets?.includes(set)} go={() => open({ kind: 'set', id: set })} />}
+        <Door title={t('ofDay')} text={one.units[0].quran ? undefined : one.units[0].ar} reward={one.reward?.[lang]} src={one.ref[lang]} did={!!d.said?.includes(one.id)} go={() => open({ kind: 'say', id: one.id })} />
         <p class="hint later">{t('nextDoor', { s: t(`s_${soon.id}` as Key), p: t(soon.at), t: fmt(soonAt, city.tz, lang) })}</p>
       </section>
       {hasRawatib.length > 0 && <section class="with sunnah">
@@ -68,9 +68,9 @@ export function Today() {
 const RETURN = (() => { const p = quranById('return'); return { ...p, ayat: p.ayat.map((a) => ({ ...a, text: a.text.replace(/^\u06de\s*/, '') })) } })()
 /** The set's own short reward line: the bedtime guardian, the "nothing better" hadith for the two ends of the day. */
 const lead = (set: 'morning' | 'evening' | 'sleep') => inSet(set).find((x) => x.id === (set === 'sleep' ? 'kursi' : 'hundred'))!
-function Door({ title, text, reward, src, did, go }: { title: string; text?: string; reward: string; src: string; did: boolean; go: () => void }) {
+function Door({ title, text, reward, src, did, go }: { title: string; text?: string; reward?: string; src: string; did: boolean; go: () => void }) {
   const { t } = useApp()
-  return <button class={`row door${did ? ' did' : ''}`} onClick={go}><span><b>{title}</b>{text && <i lang="ar" dir="rtl">{text}</i>}<q>{reward}</q><small>{src}</small></span>{did ? <em>{t('saidIt')}</em> : <Chevron />}</button>
+  return <button class={`row door${did ? ' did' : ''}`} onClick={go}><span><b>{title}</b>{text && <i lang="ar" dir="rtl">{text}</i>}{reward && <q>{reward}</q>}<small>{src}</small></span>{did ? <em>{t('saidIt')}</em> : <Chevron />}</button>
 }
 const Chevron = () => <svg viewBox="0 0 24 24" class="chev" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
 
@@ -108,23 +108,39 @@ function Entry({ d }: { d: Dhikr }) {
   return (
     <div class="entry">
       {d.units.map((u, i) => { const q = u.quran ? quranById(u.quran) : null; return <div key={i}>{q ? <Passage_ p={q} /> : <p class="dhikr-ar" lang="ar" dir="rtl">{u.ar}</p>}{lang === 'en' && !q && <p class="read">{u.en}</p>}{times(u, t) && <p class="times-n">{times(u, t)}</p>}</div> })}
-      <h3>{t('reward')}</h3><p class="read">{d.reward[lang]}</p>
+      {d.reward && <><h3>{t('reward')}</h3><p class="read">{d.reward[lang]}</p></>}
       <p class="src">{d.ref[lang]}{d.grade && `. ${d.grade[lang]}`}{d.textRef && `. ${d.textRef[lang]}`}{lang === 'en' && `. ${t('ourWords')}.`}</p>
       {d.units.length > 0 && <button class="line" onClick={() => open({ kind: 'say', id: d.id })}>{t('countIt')}</button>}
     </div>
   )
 }
-/** Every dhikr in the app that has a reported reward, by occasion. Always open, whatever the time. */
+const label = (d: Dhikr) => { const u = d.units[0]; return !u ? null : u.quran ? (d.units.length > 1 ? 'الإخلاص والفلق والناس' : u.quran === 'kursi' ? 'آية الكرسي' : u.quran === 'baqarah-end' ? 'آخر آيتين من سورة البقرة' : 'سورة الإخلاص') : opening(u.ar!) }
+const List = ({ of }: { of: Dhikr[] }) => {
+  const { lang } = useApp()
+  return <>{of.map((d) => <details key={d.id} class="dh"><summary><span>{label(d) && <b lang="ar" dir="rtl">{label(d)}</b>}<small class={label(d) ? '' : 'big'}>{d.cue[lang]}</small></span><Chevron /></summary><Entry d={d} /></details>)}</>
+}
+/** Every dhikr in the app, by occasion or by search. Always open, whatever the time. */
 export function Library() {
   const { t, lang } = useApp()
-  const label = (d: Dhikr) => { const u = d.units[0]; return !u ? null : u.quran ? (d.units.length > 1 ? 'الإخلاص والفلق والناس' : u.quran === 'kursi' ? 'آية الكرسي' : u.quran === 'baqarah-end' ? 'آخر آيتين من سورة البقرة' : 'سورة الإخلاص') : opening(u.ar!) }
+  const [group, setGroup] = useState<Group | null>(null), [q, setQ] = useState('')
+  const hits = findDhikr(q), pick = (g: Group | null) => { setGroup(g); scrollTo(0, 0) }
+  if (group) return (
+    <main class="garden">
+      <button class="line back" onClick={() => pick(null)}>{t('occasions')}</button>
+      <h1>{t(`g_${group}` as Key)}</h1>
+      {group === 'daily' && <p class="src">{t('timing')}</p>}
+      {group === 'salah' && <p class="hint">{t('salahNote')}</p>}
+      <section class="with"><List of={DHIKR.filter((d) => d.group === group)} /></section>
+      <p class="src">{t('gradeNote')}</p>
+      <Draft />
+    </main>
+  )
   return (
     <main class="garden">
       <h1>{t('dhikr')}</h1><p class="hint">{t('dhikrIntro')}</p>
-      {GROUPS.map((g) => <section key={g} class="with"><h2>{t(`g_${g}` as Key)}</h2>
-        {DHIKR.filter((d) => d.group === g).map((d) => <details key={d.id} class="dh"><summary><span>{label(d) && <b lang="ar" dir="rtl">{label(d)}</b>}<small class={label(d) ? '' : 'big'}>{d.cue[lang]}</small></span><Chevron /></summary><Entry d={d} /></details>)}
-        {g === 'daily' && <p class="src">{t('timing')}</p>}
-      </section>)}
+      <input class="find" type="search" value={q} dir="auto" placeholder={t('find')} aria-label={t('find')} onInput={(e) => setQ(e.currentTarget.value)} />
+      {q.trim() ? <section class="with"><p class="hint" role="status">{hits.length ? t('found', { n: hits.length }) : t('noHit')}</p><List of={hits} /></section>
+        : <section class="with">{GROUPS.map((g) => <button key={g} class="row" onClick={() => pick(g)}><span>{t(`g_${g}` as Key)}</span><span class="tail">{num(DHIKR.filter((d) => d.group === g).length, lang)}<Chevron /></span></button>)}</section>}
       <p class="src">{t('gradeNote')}</p>
       <Draft />
     </main>

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'preact/hooks'
-import { AFTER_PRAYER, AFTER_PRAYER_REWARD, choicesFor, dhikrById, EDITIONS, hiddenIn, inSet, letters, OCCASIONS, passageById, quranById, wordsOf, type Dhikr, type Passage, type SetId, type Unit } from '../lib/content'
+import { AFTER_PRAYER, AFTER_PRAYER_REWARD, choicesFor, dhikrById, EDITIONS, fullAfterPrayer, fullSet, hiddenIn, inSet, letters, OCCASIONS, passageById, quranById, stepsOf, wordsOf, type Passage, type SetId, type Step } from '../lib/content'
 import { num, type Key, type T, type Lang } from '../lib/i18n'
 import { plant, review, type PlanAct } from '../lib/model'
 import { once, update, updateDay } from '../lib/store'
@@ -133,11 +133,11 @@ export function Recall({ id }: { id: string }) {
   )
 }
 
-type Step = Unit & { ref: Record<Lang, string>; cue?: Record<Lang, string> }
 /** A tap counter. The ring sits at the bottom so one thumb can reach it, however long the text is. */
-function Counter({ title, steps, reward, onDone }: { title: string; steps: Step[]; reward?: { text: Record<Lang, string>; ref: Record<Lang, string> }; onDone: () => void }) {
+function Counter({ title, steps: short, full, reward, onDone }: { title: string; steps: Step[]; full?: Step[]; reward?: { text: Record<Lang, string>; ref: Record<Lang, string> }; onDone: () => void }) {
   const { t, lang, close } = useApp()
-  const [i, setI] = useState(0), [n, setN] = useState(0)
+  const [i, setI] = useState(0), [n, setN] = useState(0), [long, setLong] = useState(false)
+  const steps = long && full ? full : short
   const d = steps[i]
   const tap = () => {
     navigator.vibrate?.(n + 1 === d.count ? 30 : 8)
@@ -155,6 +155,7 @@ function Counter({ title, steps, reward, onDone }: { title: string; steps: Step[
         <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r={R} /><circle cx="100" cy="100" r={R} class="fill" style={{ strokeDasharray: C, strokeDashoffset: C * (1 - n / d.count) }} /></svg>
         <b>{num(d.count - n, lang)}</b>
       </button><span /></div>}>
+      {full && i + n === 0 && <div class="chips pick">{[false, true].map((x) => <button key={String(x)} aria-pressed={long === x} onClick={() => setLong(x)}>{t(x ? 'full' : 'short', { n: (x ? full : short).length })}</button>)}</div>}
       <div class="dhikr" key={i}>
         {d.cue && <p class="hint">{d.cue[lang]}</p>}
         {q ? <Passage_ p={q} /> : <p class="dhikr-ar" lang="ar" dir="rtl">{d.ar}</p>}
@@ -165,19 +166,18 @@ function Counter({ title, steps, reward, onDone }: { title: string; steps: Step[
     </Shell>
   )
 }
-const stepsOf = (d: Dhikr): Step[] => d.units.map((u) => ({ ...u, ref: d.ref, cue: d.cue }))
 export function AfterPrayer({ prayer }: { prayer: Prayer }) {
   const { t, now } = useApp()
-  return <Counter title={t('afterPrayer', { p: t(prayer) })} steps={AFTER_PRAYER} reward={{ text: AFTER_PRAYER_REWARD, ref: AFTER_PRAYER_REWARD.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, adhkar: once(x.adhkar, prayer) }))} />
+  return <Counter title={t('afterPrayer', { p: t(prayer) })} steps={AFTER_PRAYER} full={fullAfterPrayer(prayer === 'fajr')} reward={{ text: AFTER_PRAYER_REWARD, ref: AFTER_PRAYER_REWARD.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, adhkar: once(x.adhkar, prayer) }))} />
 }
 export function DhikrSet({ id }: { id: SetId }) {
   const { t, now } = useApp()
-  return <Counter title={t(`s_${id}` as Key)} steps={inSet(id).flatMap(stepsOf)} onDone={() => updateDay(now.day, (x) => ({ ...x, sets: once(x.sets, id) }))} />
+  return <Counter title={t(`s_${id}` as Key)} steps={inSet(id).flatMap(stepsOf)} full={fullSet(id).flatMap(stepsOf)} onDone={() => updateDay(now.day, (x) => ({ ...x, sets: once(x.sets, id) }))} />
 }
 export function Say({ id }: { id: string }) {
   const { t, now } = useApp()
   const d = dhikrById(id)
-  return <Counter title={t(`g_${d.group}` as Key)} steps={stepsOf(d)} reward={{ text: d.reward, ref: d.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, said: once(x.said, id) }))} />
+  return <Counter title={t(`g_${d.group}` as Key)} steps={stepsOf(d)} reward={d.reward && { text: d.reward, ref: d.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, said: once(x.said, id) }))} />
 }
 
 const ACTS: PlanAct[] = ['adhkar', 'review', 'parents', 'read', 'early']

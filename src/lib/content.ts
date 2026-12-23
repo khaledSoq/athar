@@ -65,16 +65,24 @@ type Both = Record<Lang, string>
 /** One thing to say, a number of times. Either hadith wording or a Quran passage. */
 export interface Unit { ar?: string; quran?: string; en: string; count: number }
 export type SetId = 'morning' | 'evening' | 'sleep'
-export type Group = 'daily' | 'any' | 'prayer' | 'night' | 'home' | 'people'
-export interface Dhikr { id: string; group: Group; doors: (SetId | 'any')[]; cue: Both; units: Unit[]; reward: Both; ref: Both; grade?: Both; textRef?: Both; src: number[] }
+export type Group = 'daily' | 'after' | 'any' | 'prayer' | 'salah' | 'night' | 'home' | 'people' | 'hardship' | 'travel' | 'seasons'
+export interface Dhikr { id: string; group: Group; doors: (SetId | 'any')[]; cue: Both; units: Unit[]; more?: (SetId | 'after' | 'after-fajr')[]; reward?: Both; ref: Both; grade?: Both; textRef?: Both; src: number[] }
 /**
- * Adhkar with a reward reported in the hadith. `src` is the book and page id in the Dalail library where the
+ * Authentic adhkar by occasion. `reward` is there only when the hadith reports one. `doors` puts an entry in the short
+ * set of that time, `more` in the full set only. Entries without units are an instruction, not words to say. `src` is the book and page id in the Dalail library where the
  * wording was read. `reward.ar` is the hadith's own words; `reward.en` and the English meanings are ours.
  */
 export const DHIKR = adhkar as Dhikr[]
-export const GROUPS: Group[] = ['daily', 'any', 'prayer', 'night', 'home', 'people']
+export const GROUPS: Group[] = ['daily', 'after', 'any', 'prayer', 'salah', 'night', 'home', 'people', 'hardship', 'travel', 'seasons']
 export const dhikrById = (id: string) => DHIKR.find((d) => d.id === id)!
 export const inSet = (id: SetId | 'any') => DHIKR.filter((d) => d.doors.includes(id))
+/** The short set, then the rest. "Aslamtu" stays at the end, since the hadith asks for it to be the last words before sleep. */
+export function fullSet(id: SetId): Dhikr[] {
+  const all = [...inSet(id), ...DHIKR.filter((d) => d.more?.includes(id))]
+  return [...all.filter((d) => d.id !== 'aslamtu'), ...all.filter((d) => d.id === 'aslamtu')]
+}
+export type Step = Unit & { ref: Both; cue?: Both }
+export const stepsOf = (d: Dhikr): Step[] => d.units.map((u) => ({ ...u, ref: d.ref, cue: d.cue }))
 
 const M591 = { ar: 'صحيح مسلم ٥٩١', en: 'Sahih Muslim 591' }, M597 = { ar: 'صحيح مسلم ٥٩٧', en: 'Sahih Muslim 597' }
 export const AFTER_PRAYER: (Unit & { ref: Both })[] = [
@@ -86,6 +94,18 @@ export const AFTER_PRAYER: (Unit & { ref: Both })[] = [
   { ar: 'لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', en: 'There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things', count: 1, ref: M597 },
 ]
 export const AFTER_PRAYER_REWARD = { ar: 'غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ', en: 'His sins are forgiven, even if they were like the foam of the sea', ref: M597 }
+
+/** Everything reported after the prayer: the short set with the longer tahlils before the tasbih, then the rest. */
+export function fullAfterPrayer(fajr: boolean): Step[] {
+  const get = (...ids: string[]) => ids.flatMap((id) => dhikrById(id).units.map((u) => ({ ...u, ref: dhikrById(id).ref })))
+  return [...AFTER_PRAYER.slice(0, 2), ...get('mani', 'naabud'), ...AFTER_PRAYER.slice(2), ...get('quls-prayer', 'ainni', 'rabbi-qini'), ...(fajr ? get('nafi') : [])]
+}
+
+/** Search text: letters only, one form of alif, lower case. */
+export const plain = (x: string) => x.toLowerCase().normalize('NFC').replace(/[\u0640\u064B-\u065F\u0670\u06D6-\u06ED]/g, '').replace(/[\u0622\u0623\u0625\u0671]/g, '\u0627').replace(/\u0649/g, '\u064a').replace(/\u0629/g, '\u0647').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+const INDEX = new Map(DHIKR.map((d) => [d.id, plain([d.cue.ar, d.cue.en, d.reward?.ar, d.reward?.en, d.ref.ar, d.ref.en, ...d.units.flatMap((u) => [u.ar, u.en])].join(' '))]))
+/** Every word typed must be found in the entry. */
+export const findDhikr = (q: string) => { const ws = plain(q).split(' ').filter(Boolean); return ws.length ? DHIKR.filter((d) => ws.every((w) => INDEX.get(d.id)!.includes(w))) : [] }
 
 /** A list title from a long dhikr. It only ever stops at a comma, so a phrase such as "no god but Allah" is never cut. */
 export function opening(text: string) {
