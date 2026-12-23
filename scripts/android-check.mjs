@@ -43,7 +43,7 @@ for (const i of [3]) await page.locator('.remind .chips button').nth(i).click()
 for (const i of [0, 1, 2, 3]) await page.locator('.remind input[type=checkbox]').nth(i).click()
 const n = await until(async () => { const p = await pending(); return p.length > 170 ? p.length : null }); check('a month planned', !!n, `${n} reminders`)
 await page.locator('.remind h2').scrollIntoViewIfNeeded(); await wait(500); shot('04-reminders')
-check('closing the day is planned after Isha', (await pending()).some((x) => /ختام اليوم/.test(x.title)))
+check('closing the day is planned after Isha', !!(await until(async () => (await pending()).some((x) => /ختام اليوم/.test(x.title)), 15000)))
 await page.locator('.remind .tries .line').click(); await page.locator('.remind .tries .line').scrollIntoViewIfNeeded(); await wait(500); shot('05-reminders-end')
 check('the sample arrives', !!(await until(async () => /من تطبيق أثر/.test(shade()), 40000))); sh('cmd statusbar expand-notifications'); await wait(1500); shot('06-sample'); sh('cmd statusbar collapse')
 
@@ -108,7 +108,7 @@ await back(); check('back again stays in the app', (await page.locator('.askbox'
 await back(); await page.locator('.askbox .go').click({ noWaitAfter: true }).catch(() => {}); await wait(1500); check('yes closes the app', !sh('dumpsys window | grep mCurrentFocus').includes(PKG))
 
 // the garden: every juz is on the phone, a passage of a far juz opens without internet, and recording works
-start(); await wait(4000); await until(async () => { await connect(); await page.locator('nav').waitFor({ timeout: 4000 }); return true }, 60000); sh('svc wifi disable; svc data disable'); await wait(1500)
+sh(`am kill ${PKG}`); await wait(1500); start(); await wait(4000); await until(async () => { await connect(); await page.locator('nav').waitFor({ timeout: 4000 }); return true }, 60000); sh('svc wifi disable; svc data disable'); await wait(1500)
 await tab(3); await page.locator('.row').first().click(); await wait(800); shot('19-garden'); check('thirty groves', (await page.locator('.every .juzes button').count()) === 30)
 await page.locator('.every .juzes button').nth(14).click(); await wait(600); shot('20-juz'); await page.locator('.grove button').first().click(); await wait(600); shot('21-palm'); await page.locator('.rise .two .line').first().click(); await wait(500); await page.locator('.grove button').first().click(); await wait(500); await page.locator('.rise .go').click(); await wait(900)
 check('juz 15 opens without internet', (await page.locator('.gap').count()) > 5); await page.locator('.rec').click(); await wait(2000); shot('22-mic-ask'); check('asks for the microphone on the tap', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
