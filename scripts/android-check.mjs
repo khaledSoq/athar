@@ -70,11 +70,19 @@ check('finds the place', !!here && Math.abs(here.lat - 26.29) < 0.1 && Math.abs(
 await page.locator('.place-pick').scrollIntoViewIfNeeded(); await wait(400); shot('13-place')
 await tab(0); await page.locator('.to-qibla').click(); await wait(3500); shot('14-qibla'); const q1 = await page.locator('.dial .turning').getAttribute('transform'); console.log('     qibla:', q1, '|', (await page.locator('.qibla').innerText()).replace(/\n+/g, ' | ').slice(0, 220))
 // Lay the phone flat and point its top at a known heading, by giving it the magnetic field it would feel there.
-const point = async (magnetic) => { const r = (magnetic * Math.PI) / 180; adb('emu', 'sensor', 'set', 'acceleration', '0:0:9.81'); adb('emu', 'sensor', 'set', 'magnetic-field', `${(-25 * Math.sin(r)).toFixed(2)}:${(25 * Math.cos(r)).toFixed(2)}:-35`); await wait(12000); return (await page.locator('.qibla [role=status]').innerText()) + ' ' + (await page.locator('.dial .turning').getAttribute('transform')) }
-const target = Number((await page.locator('.dial').getAttribute('aria-label')).match(/[٠-٩]+/)[0].replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))), east = 3.6 // declination in the Riyadh and Khobar area
-const right = await point(target - east - 60); check('says turn right when the qibla is to the right', /اليمين/.test(right), right)
-const facing = await point(target - east); check('says facing when the phone points to the qibla', /أنت باتجاه القبلة/.test(facing), `${target}: ${facing}`); shot('15-qibla-facing')
-const left = await point(target - east + 60); check('says turn left when it is to the left', /اليسار/.test(left), left)
+// The emulator's fused sensor drifts to a new heading slowly, so wait for it to arrive.
+const off = (a, b) => Math.abs((((a - b) % 360) + 540) % 360 - 180)
+const point = async (truth) => {
+  const r = ((truth - 3.6) * Math.PI) / 180 // 3.6: magnetic declination in the Riyadh and Khobar area
+  adb('emu', 'sensor', 'set', 'acceleration', '0:0:9.81'); adb('emu', 'sensor', 'set', 'magnetic-field', `${(-25 * Math.sin(r)).toFixed(2)}:${(25 * Math.cos(r)).toFixed(2)}:-35`)
+  const read = async () => -parseFloat((await page.locator('.dial .turning').getAttribute('transform')).slice(7))
+  await until(async () => { const x = await read(); await wait(2500); const y = await read(); return off(x, y) < 0.3 && off(y, truth) < 4 }, 100000)
+  const h = await read(); return { off: off(h, truth), says: await page.locator('.qibla [role=status]').innerText(), h: (((h % 360) + 360) % 360).toFixed(1) }
+}
+const target = Number((await page.locator('.dial').getAttribute('aria-label')).match(/[٠-٩]+/)[0].replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+const left = await point(target + 50); check('says turn left when the qibla is to the left', left.off < 4 && /اليسار/.test(left.says), JSON.stringify(left))
+const facing = await point(target); check('says facing when the phone points to the qibla', facing.off < 4 && /أنت باتجاه القبلة/.test(facing.says), `${target}: ${JSON.stringify(facing)}`); shot('15-qibla-facing')
+const right = await point(target - 50); check('says turn right when it is to the right', right.off < 4 && /اليمين/.test(right.says), JSON.stringify(right))
 await back(); check('back closes the qibla', (await page.locator('nav').count()) === 1); const sensors = sh('dumpsys sensorservice'); check('the compass stops when closed', !new RegExp(`${PKG}[^\\n]*\\n?`).test(sensors.split('Previous Registrations')[0].split('active connections')[1] ?? ''))
 
 // back button

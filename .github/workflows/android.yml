@@ -39,7 +39,7 @@ jobs:
           timeout 120 adb wait-for-device || { tail -40 emulator.log; adb devices; exit 1; }
           timeout 420 sh -c 'until [ "$(adb shell getprop sys.boot_completed | tr -d "\r")" = 1 ]; do sleep 3; done' || { tail -40 emulator.log; exit 1; }
       - name: Walk through the app
-        timeout-minutes: 15
+        timeout-minutes: 20
         run: PATH=$PATH:$ANDROID_HOME/platform-tools node scripts/android-check.mjs
       - uses: actions/upload-artifact@v4
         if: always()
