@@ -1,5 +1,5 @@
 import { addDays, type Prayer, type Window } from './time'
-import { PASSAGES } from './content'
+import { inSet, PASSAGES, type Dhikr, type SetId } from './content'
 import type { Lang } from './i18n'
 
 /** Days until the next review after each successful recall. A starting point to test, not a proven schedule. */
@@ -8,7 +8,7 @@ export const REVIEWS_PER_DAY = 3
 
 export interface Tree { stage: number; due: string; health: number | null; last: string | null }
 export type Rawatib = 'fajr-before' | 'dhuhr-before' | 'dhuhr-after' | 'maghrib-after' | 'isha-after'
-export interface Day { learned?: string[]; practised?: string[]; recalled?: string[]; adhkar?: Prayer[]; rawatib?: Rawatib[]; closed?: boolean; note?: string }
+export interface Day { learned?: string[]; practised?: string[]; recalled?: string[]; adhkar?: Prayer[]; rawatib?: Rawatib[]; sets?: SetId[]; said?: string[]; closed?: boolean; note?: string }
 export interface Plan { after: Prayer; act: PlanAct; for: string }
 export type PlanAct = 'adhkar' | 'review' | 'parents' | 'read' | 'early'
 export interface Deed { id: number; day: string; text: string }
@@ -51,7 +51,7 @@ export function pickTask(s: State, w: Window, today: string): Task {
   return !planted.length && fresh ? { kind: 'learn', id: fresh } : { kind: 'close' }
 }
 
-export const isActive = (d?: Day) => !!d && !!(d.learned?.length || d.practised?.length || d.recalled?.length || d.adhkar?.length || d.rawatib?.length || d.closed)
+export const isActive = (d?: Day) => !!d && !!(d.learned?.length || d.practised?.length || d.recalled?.length || d.adhkar?.length || d.rawatib?.length || d.sets?.length || d.said?.length || d.closed)
 /** The last 30 days, oldest first. A missed day is one empty mark and resets nothing. */
 export const last30 = (s: State, today: string) => Array.from({ length: 30 }, (_, i) => isActive(s.days[addDays(today, i - 29)]))
 
@@ -60,3 +60,23 @@ export const RAWATIB: { id: Rawatib; prayer: Prayer; when: 'before' | 'after' }[
   { id: 'fajr-before', prayer: 'fajr', when: 'before' }, { id: 'dhuhr-before', prayer: 'dhuhr', when: 'before' }, { id: 'dhuhr-after', prayer: 'dhuhr', when: 'after' },
   { id: 'maghrib-after', prayer: 'maghrib', when: 'after' }, { id: 'isha-after', prayer: 'isha', when: 'after' },
 ]
+
+/**
+ * Which set of adhkar is open now. Morning is Fajr to sunrise and evening is Asr to sunset, the two ends of the
+ * day as Ibn al-Qayyim defines them in al-Wabil al-Sayyib (p. 239). These are real times, never a made-up countdown.
+ */
+export const openSet = (w: Window): SetId | null => (w === 'fajr' ? 'morning' : w === 'asr' ? 'evening' : w === 'isha' ? 'sleep' : null)
+export function nextSet(w: Window): { id: SetId; at: 'asr' | 'isha' | 'fajr' } {
+  return w === 'morning' || w === 'dhuhr' ? { id: 'evening', at: 'asr' } : w === 'asr' || w === 'maghrib' ? { id: 'sleep', at: 'isha' } : w === 'isha' ? { id: 'morning', at: 'fajr' } : { id: 'evening', at: 'asr' }
+}
+/** One short dhikr for the day, the same all day, moving through the list in order. */
+export function dhikrOfDay(today: string): Dhikr {
+  const xs = inSet('any').filter((d) => d.units.every((u) => u.count === 1))
+  return xs[Math.floor(Date.parse(today + 'T00:00:00Z') / 864e5) % xs.length]
+}
+/** True on the first visit after four or more quiet days. Nothing counts or lists those days. */
+export function isReturn(s: State, today: string) {
+  if (isActive(s.days[today])) return false
+  const last = Object.keys(s.days).filter((d) => d < today && isActive(s.days[d])).sort().at(-1)
+  return !!last && last < addDays(today, -4)
+}

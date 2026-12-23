@@ -1,14 +1,15 @@
 import { useState } from 'preact/hooks'
 import { CITIES } from '../lib/cities'
-import { EDITIONS, passageById, PASSAGES } from '../lib/content'
+import { AFTER_PRAYER_REWARD, DHIKR, EDITIONS, GROUPS, inSet, opening, passageById, PASSAGES, quranById, type Dhikr, type Unit } from '../lib/content'
 import { clock as fmt, num, type Key, type Lang } from '../lib/i18n'
-import { dueTrees, last30, pickTask, RAWATIB, claim } from '../lib/model'
+import { claim, dhikrOfDay, dueTrees, isReturn, last30, nextSet, openSet, pickTask, RAWATIB } from '../lib/model'
 import { eraseAll, once, saveFailed, update, updateDay } from '../lib/store'
-import { prayerOf, type Window } from '../lib/time'
+import { prayerOf, timesFor, addDays, type Window } from '../lib/time'
 import { useApp } from '../ui/ctx'
 import { Palm } from '../ui/Palm'
 import { Sky } from '../ui/Sky'
 import { Draft } from '../ui/Shell'
+import { Passage_ } from '../ui/Quran'
 import { dayName, nameOf, rangeOf } from './flows'
 
 export function Today() {
@@ -18,10 +19,20 @@ export function Today() {
   const plan = s.plan?.for === now.day ? s.plan : undefined
   const p = 'id' in task ? passageById(task.id) : undefined
   const hasRawatib = RAWATIB.filter((r) => r.prayer === prayer), doneRak = (d.rawatib?.length ?? 0) * 2
+  const set = openSet(now.window), one = dhikrOfDay(now.day), soon = nextSet(now.window)
+  const soonAt = soon.at === 'fajr' ? timesFor(addDays(now.day, 1), city).fajr : now.times[soon.at]
+  const back = isReturn(s, now.day) ? RETURN : null
   return (
     <main class="today">
       <Sky />
       {saveFailed && <p class="warn" role="alert">{t('saveFail')}</p>}
+      {back && <section class="return">
+        <h2>{t('returnT')}</h2>
+        <Passage_ p={back} />
+        {lang === 'en' && <p class="read">{back.ayat[0].en.text.replace(/\[\d+\]/g, '')}</p>}
+        <p class="src">{nameOf(back, lang)} {num(53, lang)}</p>
+        <p>{t('returnB')}</p>
+      </section>}
       <section class="task">
         {task.kind === 'rest' ? <>
           <h1>{task.closed ? t('closedT') : t('restT')}</h1>
@@ -35,19 +46,31 @@ export function Today() {
         {plan && <p class="planline">{t('planLine', { p: t(plan.after), a: t(`a_${plan.act}` as Key) })}</p>}
       </section>
       <section class="with">
-        <h2>{t('afterPrayer', { p: t(prayer) })}</h2>
-        <button class={`row${d.adhkar?.includes(prayer) ? ' did' : ''}`} onClick={() => open({ kind: 'adhkar', prayer })}>
-          <span>{d.adhkar?.includes(prayer) ? t('adhkarDone') : t('adhkar')}</span><Chevron />
-        </button>
+        <h2>{t('openNow')}</h2>
+        <Door title={t('afterPrayer', { p: t(prayer) })} reward={AFTER_PRAYER_REWARD[lang]} src={AFTER_PRAYER_REWARD.ref[lang]} did={!!d.adhkar?.includes(prayer)} go={() => open({ kind: 'adhkar', prayer })} />
+        {set && <Door title={t(`s_${set}` as Key)} reward={lead(set).reward[lang]} src={lead(set).ref[lang]} did={!!d.sets?.includes(set)} go={() => open({ kind: 'set', id: set })} />}
+        <Door title={t('ofDay')} text={one.units[0].quran ? undefined : one.units[0].ar} reward={one.reward[lang]} src={one.ref[lang]} did={!!d.said?.includes(one.id)} go={() => open({ kind: 'say', id: one.id })} />
+        <p class="hint later">{t('nextDoor', { s: t(`s_${soon.id}` as Key), p: t(soon.at), t: fmt(soonAt, city.tz, lang) })}</p>
+      </section>
+      {hasRawatib.length > 0 && <section class="with sunnah">
+        <h2>{t('rawatib')}</h2>
         {hasRawatib.map((r) => {
           const on = !!d.rawatib?.includes(r.id)
           return <label key={r.id} class="row"><span>{t(r.when, { p: t(r.prayer) })}</span><input type="checkbox" checked={on} onChange={() => updateDay(now.day, (x) => ({ ...x, rawatib: on ? x.rawatib!.filter((y) => y !== r.id) : once(x.rawatib, r.id) }))} /></label>
         })}
-        <p class="src">{t('rawatib')}: {t('rakahs', { n: doneRak })}. {t('rawatibSrc')}.</p>
-      </section>
+        <p class="src">{t('rakahs', { n: doneRak })}. {t('rawatibSrc')}.</p>
+      </section>}
       <Draft />
     </main>
   )
+}
+/** The ayah without the section mark that the mushaf prints before it. */
+const RETURN = (() => { const p = quranById('return'); return { ...p, ayat: p.ayat.map((a) => ({ ...a, text: a.text.replace(/^\u06de\s*/, '') })) } })()
+/** The set's own short reward line: the bedtime guardian, the "nothing better" hadith for the two ends of the day. */
+const lead = (set: 'morning' | 'evening' | 'sleep') => inSet(set).find((x) => x.id === (set === 'sleep' ? 'kursi' : 'hundred'))!
+function Door({ title, text, reward, src, did, go }: { title: string; text?: string; reward: string; src: string; did: boolean; go: () => void }) {
+  const { t } = useApp()
+  return <button class={`row door${did ? ' did' : ''}`} onClick={go}><span><b>{title}</b>{text && <i lang="ar" dir="rtl">{text}</i>}<q>{reward}</q><small>{src}</small></span>{did ? <em>{t('saidIt')}</em> : <Chevron />}</button>
 }
 const Chevron = () => <svg viewBox="0 0 24 24" class="chev" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
 
@@ -61,7 +84,7 @@ export function Garden() {
     <main class="garden">
       <h1>{t('garden')}</h1>
       {planted.length === 0 ? <div class="end"><Palm stage={0} health={1} /><h2>{t('gardenEmpty')}</h2><p>{t('gardenEmptyB')}</p></div> : <>
-        <p class="hint">{t('gardenHow')}</p>
+        <p class="hint">{t('gardenHow')} {t('palmNote')}</p>
         <ul class="grove">{planted.map((p) => (
           <li key={p.id}><button aria-expanded={sel === p.id} class={sel === p.id ? 'sel' : ''} onClick={() => setSel(sel === p.id ? null : p.id)}>
             <Palm stage={s.trees[p.id].stage} health={s.trees[p.id].health} seed={p.surah + p.from} room={room} />
@@ -74,6 +97,35 @@ export function Garden() {
         <div class="two"><button class="line" onClick={() => open({ kind: 'practice', id: cur.id })}>{t('practiseIt')}</button><button class="line" onClick={() => open({ kind: 'learn', id: cur.id })}>{t('readIt2')}</button></div>
       </section>}
       {rest.length > 0 && <section class="with"><h2>{t('notPlanted')}</h2>{rest.map((p) => <button key={p.id} class="row" onClick={() => open({ kind: 'learn', id: p.id })}><span>{nameOf(p, lang)} {rangeOf(p, t)}</span><Chevron /></button>)}</section>}
+      <Draft />
+    </main>
+  )
+}
+
+function times(u: Unit, t: ReturnType<typeof useApp>['t']) { return u.count === 1 ? '' : t(u.count <= 10 ? 'times' : 'timesMany', { n: u.count }) }
+function Entry({ d }: { d: Dhikr }) {
+  const { t, lang, open } = useApp()
+  return (
+    <div class="entry">
+      {d.units.map((u, i) => { const q = u.quran ? quranById(u.quran) : null; return <div key={i}>{q ? <Passage_ p={q} /> : <p class="dhikr-ar" lang="ar" dir="rtl">{u.ar}</p>}{lang === 'en' && !q && <p class="read">{u.en}</p>}{times(u, t) && <p class="times-n">{times(u, t)}</p>}</div> })}
+      <h3>{t('reward')}</h3><p class="read">{d.reward[lang]}</p>
+      <p class="src">{d.ref[lang]}{d.grade && `. ${d.grade[lang]}`}{d.textRef && `. ${d.textRef[lang]}`}{lang === 'en' && `. ${t('ourWords')}.`}</p>
+      {d.units.length > 0 && <button class="line" onClick={() => open({ kind: 'say', id: d.id })}>{t('countIt')}</button>}
+    </div>
+  )
+}
+/** Every dhikr in the app that has a reported reward, by occasion. Always open, whatever the time. */
+export function Library() {
+  const { t, lang } = useApp()
+  const label = (d: Dhikr) => { const u = d.units[0]; return !u ? null : u.quran ? (d.units.length > 1 ? 'الإخلاص والفلق والناس' : u.quran === 'kursi' ? 'آية الكرسي' : u.quran === 'baqarah-end' ? 'آخر آيتين من سورة البقرة' : 'سورة الإخلاص') : opening(u.ar!) }
+  return (
+    <main class="garden">
+      <h1>{t('dhikr')}</h1><p class="hint">{t('dhikrIntro')}</p>
+      {GROUPS.map((g) => <section key={g} class="with"><h2>{t(`g_${g}` as Key)}</h2>
+        {DHIKR.filter((d) => d.group === g).map((d) => <details key={d.id} class="dh"><summary><span>{label(d) && <b lang="ar" dir="rtl">{label(d)}</b>}<small class={label(d) ? '' : 'big'}>{d.cue[lang]}</small></span><Chevron /></summary><Entry d={d} /></details>)}
+        {g === 'daily' && <p class="src">{t('timing')}</p>}
+      </section>)}
+      <p class="src">{t('gradeNote')}</p>
       <Draft />
     </main>
   )

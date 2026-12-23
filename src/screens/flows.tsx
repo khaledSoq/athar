@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'preact/hooks'
-import { ADHKAR, choicesFor, EDITIONS, hiddenIn, letters, OCCASIONS, passageById, wordsOf, type Passage } from '../lib/content'
+import { AFTER_PRAYER, AFTER_PRAYER_REWARD, choicesFor, dhikrById, EDITIONS, hiddenIn, inSet, letters, OCCASIONS, passageById, quranById, wordsOf, type Dhikr, type Passage, type SetId, type Unit } from '../lib/content'
 import { num, type Key, type T, type Lang } from '../lib/i18n'
 import { plant, review, type PlanAct } from '../lib/model'
 import { once, update, updateDay } from '../lib/store'
@@ -133,34 +133,51 @@ export function Recall({ id }: { id: string }) {
   )
 }
 
-export function Adhkar({ prayer }: { prayer: Prayer }) {
-  const { t, lang, now, close } = useApp()
+type Step = Unit & { ref: Record<Lang, string>; cue?: Record<Lang, string> }
+/** A tap counter. The ring sits at the bottom so one thumb can reach it, however long the text is. */
+function Counter({ title, steps, reward, onDone }: { title: string; steps: Step[]; reward?: { text: Record<Lang, string>; ref: Record<Lang, string> }; onDone: () => void }) {
+  const { t, lang, close } = useApp()
   const [i, setI] = useState(0), [n, setN] = useState(0)
-  const d = ADHKAR[i]
+  const d = steps[i]
   const tap = () => {
     navigator.vibrate?.(n + 1 === d.count ? 30 : 8)
     if (n + 1 < d.count) return setN(n + 1)
-    if (i === ADHKAR.length - 1) updateDay(now.day, (x) => ({ ...x, adhkar: once(x.adhkar, prayer) }))
+    if (i === steps.length - 1) onDone()
     setI(i + 1); setN(0)
   }
-  const undo = () => { if (n > 0) setN(n - 1); else if (i > 0) { setI(i - 1); setN(ADHKAR[i - 1].count - 1) } }
-  if (!d) return <Shell title={t('adhkar')} foot={<button class="go" onClick={close}>{t('done')}</button>}><div class="end"><h2>{t('adhkarEnd')}</h2><p>{t('adhkarEndB')}</p></div></Shell>
-  const R = 92, C = 2 * Math.PI * R
+  const undo = () => { if (n > 0) setN(n - 1); else if (i > 0) { setI(i - 1); setN(steps[i - 1].count - 1) } }
+  if (!d) return <Shell title={title} foot={<button class="go" onClick={close}>{t('done')}</button>}><div class="end"><h2>{t('adhkarEnd')}</h2>{reward && <><p class="reward">{reward.text[lang]}</p><p class="src">{reward.ref[lang]}</p></>}</div><Draft /></Shell>
+  const R = 92, C = 2 * Math.PI * R, q = d.quran ? quranById(d.quran) : null
   return (
-    <Shell title={t('afterPrayer', { p: t(prayer) })} step={i} steps={ADHKAR.length} foot={<button class="quiet" onClick={undo} disabled={i + n === 0}>{t('undo')}</button>}>
-      <div class="dhikr">
-        <p class="dhikr-ar" lang="ar" dir="rtl">{d.ar}</p>
+    <Shell title={title} step={i} steps={steps.length} foot={<div class="count">
+      <button class="quiet" onClick={undo} disabled={i + n === 0}>{t('undo')}</button>
+      <button class="ring" onClick={tap} aria-label={`${t('tapCount')} ${n}/${d.count}`}>
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r={R} /><circle cx="100" cy="100" r={R} class="fill" style={{ strokeDasharray: C, strokeDashoffset: C * (1 - n / d.count) }} /></svg>
+        <b>{num(d.count - n, lang)}</b>
+      </button><span /></div>}>
+      <div class="dhikr" key={i}>
+        {d.cue && <p class="hint">{d.cue[lang]}</p>}
+        {q ? <Passage_ p={q} /> : <p class="dhikr-ar" lang="ar" dir="rtl">{d.ar}</p>}
         {lang === 'en' && <p class="read">{d.en}</p>}
-        <button class="ring" onClick={tap} aria-label={`${t('tapCount')} ${n}/${d.count}`}>
-          <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r={R} /><circle cx="100" cy="100" r={R} class="fill" style={{ strokeDasharray: C, strokeDashoffset: C * (1 - n / d.count) }} /></svg>
-          <b>{num(d.count - n, lang)}</b>
-        </button>
-        <p class="hint">{t('tapCount')}</p>
-        <p class="src">{d.ref[lang]}{lang === 'en' && `. ${t('ourWords')}.`}</p>
+        <p class="src">{d.ref[lang]}{lang === 'en' && !q && `. ${t('ourWords')}.`}</p>
       </div>
       <Draft />
     </Shell>
   )
+}
+const stepsOf = (d: Dhikr): Step[] => d.units.map((u) => ({ ...u, ref: d.ref, cue: d.cue }))
+export function AfterPrayer({ prayer }: { prayer: Prayer }) {
+  const { t, now } = useApp()
+  return <Counter title={t('afterPrayer', { p: t(prayer) })} steps={AFTER_PRAYER} reward={{ text: AFTER_PRAYER_REWARD, ref: AFTER_PRAYER_REWARD.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, adhkar: once(x.adhkar, prayer) }))} />
+}
+export function DhikrSet({ id }: { id: SetId }) {
+  const { t, now } = useApp()
+  return <Counter title={t(`s_${id}` as Key)} steps={inSet(id).flatMap(stepsOf)} onDone={() => updateDay(now.day, (x) => ({ ...x, sets: once(x.sets, id) }))} />
+}
+export function Say({ id }: { id: string }) {
+  const { t, now } = useApp()
+  const d = dhikrById(id)
+  return <Counter title={t(`g_${d.group}` as Key)} steps={stepsOf(d)} reward={{ text: d.reward, ref: d.ref }} onDone={() => updateDay(now.day, (x) => ({ ...x, said: once(x.said, id) }))} />
 }
 
 const ACTS: PlanAct[] = ['adhkar', 'review', 'parents', 'read', 'early']

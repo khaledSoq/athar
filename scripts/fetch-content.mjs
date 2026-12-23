@@ -11,6 +11,10 @@ const PASSAGES = [
   ['108', 108, 1, 3], ['110', 110, 1, 3], ['111', 111, 1, 5],
   ['93a', 93, 1, 5], ['93b', 93, 6, 11],
 ]
+// Ayat used in the adhkar and on the return screen, not for memorizing.
+const EXTRA = [['kursi', 2, 255, 255], ['baqarah-end', 2, 285, 286], ['return', 39, 53, 53]]
+const USED = [...PASSAGES, ...EXTRA]
+const used = (s, n) => USED.some(([, x, a, b]) => x === s && n >= a && n <= b)
 
 const get = async (url) => {
   for (let i = 0; ; i++) {
@@ -56,7 +60,7 @@ const edition = (key) => {
 }
 
 const names = { ar: await get(`${QE}/translations/sowar_names?iso_code=ar`), en: await get(`${QE}/translations/sowar_names?iso_code=en`) }
-const surahs = [...new Set(PASSAGES.map((p) => p[1]))]
+const surahs = [...new Set(USED.map((p) => p[1]))]
 const data = {}
 for (const s of surahs) {
   const [ar, en, tanzil, qcom] = await Promise.all([
@@ -64,7 +68,9 @@ for (const s of surahs) {
     get(`https://api.alquran.cloud/v1/surah/${s}/quran-uthmani`),
     get(`https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=${s}`),
   ])
+  if (ar.result.length !== tanzil.data.numberOfAyahs) throw new Error(`Ayah count ${s}`)
   data[s] = ar.result.map((row, i) => {
+    if (!used(s, i + 1)) return null
     const e = en.result[i]
     if (row.arabic_text !== e.arabic_text) throw new Error(`QuranEnc editions differ at ${s}:${i + 1}`)
     const mine = skeleton(row.arabic_text)
@@ -78,14 +84,15 @@ for (const s of surahs) {
     if (v !== vq) throw new Error(`Vowel mismatch ${s}:${i + 1}\n${row.arabic_text}\n${qcom.verses[i].text_uthmani}\n${[...v].map((c) => c.codePointAt(0).toString(16)).join(' ')}\n${[...vq].map((c) => c.codePointAt(0).toString(16)).join(' ')}`)
     return { n: Number(row.aya), id: Number(row.id), text: row.arabic_text, ar: { text: row.translation, notes: row.footnotes || '' }, en: { text: e.translation, notes: e.footnotes || '' } }
   })
-  if (data[s].length !== tanzil.data.numberOfAyahs) throw new Error(`Ayah count ${s}`)
-  console.log(`surah ${s}: ${data[s].length} ayat match (letters in 3 sources, vowels in 2)`)
+  console.log(`surah ${s}: ${data[s].filter(Boolean).length} ayat match (letters in 3 sources, vowels in 2)`)
 }
 const basmala = (await get(`${QE}/translation/aya/${EDITIONS.en}/1/1`)).result.arabic_text
+const build = ([id, s, a, b]) => ({ id, surah: s, from: a, to: b, name: { ar: names.ar[s], en: names.en[s] }, ayat: data[s].slice(a - 1, b) })
 const out = {
   basmala,
   editions: { ar: edition(EDITIONS.ar), en: edition(EDITIONS.en) },
-  passages: PASSAGES.map(([id, s, a, b]) => ({ id, surah: s, from: a, to: b, name: { ar: names.ar[s], en: names.en[s] }, ayat: data[s].slice(a - 1, b) })),
+  passages: PASSAGES.map(build),
+  extra: EXTRA.map(build),
 }
 await writeFile(new URL('../src/content/quran.json', import.meta.url), JSON.stringify(out, null, 1) + '\n')
 console.log(JSON.stringify(out.editions))

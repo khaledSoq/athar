@@ -1,3 +1,4 @@
+import adhkar from '../content/adhkar.json'
 import raw from '../content/quran.json'
 import type { Lang } from './i18n'
 
@@ -7,6 +8,8 @@ export const PASSAGES = raw.passages as Passage[]
 export const BASMALA = raw.basmala
 export const EDITIONS = raw.editions
 export const passageById = (id: string) => PASSAGES.find((p) => p.id === id)!
+/** Passages plus the ayat used in the adhkar. */
+export const quranById = (id: string) => [...PASSAGES, ...(raw.extra as Passage[])].find((p) => p.id === id)!
 
 export interface Word { key: string; text: string; ayah: number; index: number }
 export const wordsOf = (p: Passage): Word[] =>
@@ -58,13 +61,38 @@ export const OCCASIONS: Record<string, { text: Record<Lang, string>; source: Rec
   },
 }
 
-export interface Dhikr { id: string; ar: string; en: string; count: number; ref: Record<Lang, string> }
+type Both = Record<Lang, string>
+/** One thing to say, a number of times. Either hadith wording or a Quran passage. */
+export interface Unit { ar?: string; quran?: string; en: string; count: number }
+export type SetId = 'morning' | 'evening' | 'sleep'
+export type Group = 'daily' | 'any' | 'prayer' | 'night' | 'home' | 'people'
+export interface Dhikr { id: string; group: Group; doors: (SetId | 'any')[]; cue: Both; units: Unit[]; reward: Both; ref: Both; grade?: Both; textRef?: Both; src: number[] }
+/**
+ * Adhkar with a reward reported in the hadith. `src` is the book and page id in the Dalail library where the
+ * wording was read. `reward.ar` is the hadith's own words; `reward.en` and the English meanings are ours.
+ */
+export const DHIKR = adhkar as Dhikr[]
+export const GROUPS: Group[] = ['daily', 'any', 'prayer', 'night', 'home', 'people']
+export const dhikrById = (id: string) => DHIKR.find((d) => d.id === id)!
+export const inSet = (id: SetId | 'any') => DHIKR.filter((d) => d.doors.includes(id))
+
 const M591 = { ar: 'صحيح مسلم ٥٩١', en: 'Sahih Muslim 591' }, M597 = { ar: 'صحيح مسلم ٥٩٧', en: 'Sahih Muslim 597' }
-export const ADHKAR: Dhikr[] = [
-  { id: 'istighfar', ar: 'أَسْتَغْفِرُ اللهَ', en: 'I ask Allah for forgiveness', count: 3, ref: M591 },
-  { id: 'salam', ar: 'اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ', en: 'O Allah, You are Peace and from You is peace. Blessed are You, Owner of majesty and honour', count: 1, ref: M591 },
-  { id: 'tasbih', ar: 'سُبْحَانَ اللهِ', en: 'Glory be to Allah', count: 33, ref: M597 },
-  { id: 'tahmid', ar: 'الْحَمْدُ لِلهِ', en: 'All praise is for Allah', count: 33, ref: M597 },
-  { id: 'takbir', ar: 'اللهُ أَكْبَرُ', en: 'Allah is the Greatest', count: 33, ref: M597 },
-  { id: 'tahlil', ar: 'لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', en: 'There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things', count: 1, ref: M597 },
+export const AFTER_PRAYER: (Unit & { ref: Both })[] = [
+  { ar: 'أَسْتَغْفِرُ اللهَ', en: 'I ask Allah for forgiveness', count: 3, ref: M591 },
+  { ar: 'اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ', en: 'O Allah, You are Peace and from You is peace. Blessed are You, Owner of majesty and honour', count: 1, ref: M591 },
+  { ar: 'سُبْحَانَ اللهِ', en: 'Glory be to Allah', count: 33, ref: M597 },
+  { ar: 'الْحَمْدُ لِلهِ', en: 'All praise is for Allah', count: 33, ref: M597 },
+  { ar: 'اللهُ أَكْبَرُ', en: 'Allah is the Greatest', count: 33, ref: M597 },
+  { ar: 'لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', en: 'There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things', count: 1, ref: M597 },
 ]
+export const AFTER_PRAYER_REWARD = { ar: 'غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ', en: 'His sins are forgiven, even if they were like the foam of the sea', ref: M597 }
+
+/** A list title from a long dhikr. It only ever stops at a comma, so a phrase such as "no god but Allah" is never cut. */
+export function opening(text: string) {
+  const size = (x: string) => letters(x).length
+  if (size(text) <= 48) return text
+  const parts = text.split('،')
+  let out = parts[0]
+  for (const x of parts.slice(1)) { if (size(out + x) > 48) break; out += '،' + x }
+  return out === text ? text : out + ' …'
+}

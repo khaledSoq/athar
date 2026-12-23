@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { cityById } from '../src/lib/cities'
-import { choicesFor, hiddenIn, letters, OCCASIONS, PASSAGES, wordsOf } from '../src/lib/content'
-import { claim, last30, pickTask, plant, review, type State } from '../src/lib/model'
+import { choicesFor, DHIKR, hiddenIn, letters, OCCASIONS, PASSAGES, quranById, wordsOf } from '../src/lib/content'
+import { claim, dhikrOfDay, isReturn, last30, openSet, pickTask, plant, review, type State } from '../src/lib/model'
+import { opening } from '../src/lib/content'
 import { addDays, isRamadan, timesFor, whereAreWe } from '../src/lib/time'
 
 const S = (x: Partial<State> = {}): State => ({ v: 1, lang: 'ar', city: 'riyadh', ready: true, trees: {}, days: {}, deeds: [], ...x })
@@ -63,4 +64,45 @@ describe('prayer times', () => {
   it('add 30 minutes to Isha in Ramadan', () => { const r = Array.from({ length: 365 }, (_, i) => addDays('2027-01-01', i)).filter(isRamadan); expect([29, 30]).toContain(r.length); const t = timesFor(r[3], riyadh); expect((+t.isha - +t.maghrib) / 6e4).toBe(120) })
   it('count the hours after midnight as the evening before', () => { const w = whereAreWe(new Date('2026-12-22T22:30:00Z'), riyadh); expect(w.window).toBe('isha'); expect(w.day).toBe(D); expect(w.next.prayer).toBe('fajr') })
   it('knows the window by the city clock', () => { expect(whereAreWe(new Date('2026-12-22T10:00:00Z'), riyadh).window).toBe('dhuhr'); expect(whereAreWe(new Date('2026-12-22T10:00:00Z'), cityById('jakarta')).window).toBe('asr') })
+})
+
+describe('open doors', () => {
+  it('opens each set only in its real time', () => {
+    expect((['fajr', 'morning', 'dhuhr', 'asr', 'maghrib', 'isha'] as const).map(openSet)).toEqual(['morning', null, null, 'evening', null, 'sleep'])
+  })
+  it('every dhikr has a reward, a source and a place it was read', () => {
+    expect(new Set(DHIKR.map((d) => d.id)).size).toBe(DHIKR.length)
+    for (const d of DHIKR) {
+      for (const x of [d.reward, d.ref, d.cue]) expect(x.ar && x.en, d.id).toBeTruthy()
+      expect(d.src, d.id).toHaveLength(2)
+      // Anything outside Bukhari and Muslim shows its grade.
+      if (![1681, 711].includes(d.src[0])) expect(d.grade?.ar, d.id).toBeTruthy()
+      for (const u of d.units) { expect(u.count).toBeGreaterThan(0); expect(!!u.ar !== !!u.quran, d.id).toBe(true); if (u.quran) expect(quranById(u.quran), d.id).toBeTruthy() }
+    }
+  })
+  it('leaves out the reports the sources dispute', () => {
+    const all = JSON.stringify(DHIKR)
+    expect(all).not.toMatch(/3474|دُبُرِ كُلِّ صَلَاةٍ مَكْتُوبَةٍ|أَجِرْنِي مِنَ النَّارِ/)
+  })
+  it('welcomes back after quiet days without counting them', () => {
+    const s = { v: 1, lang: 'ar', city: 'riyadh', ready: true, trees: {}, deeds: [], days: { '2026-12-10': { closed: true } } } as unknown as State
+    expect(isReturn(s, '2026-12-22')).toBe(true)
+    expect(isReturn(s, '2026-12-13')).toBe(false)
+    expect(isReturn({ ...s, days: { ...s.days, '2026-12-22': { said: ['palm'] } } }, '2026-12-22')).toBe(false)
+    expect(isReturn({ ...s, days: {} }, '2026-12-22')).toBe(false)
+  })
+  it('shows one dhikr for the whole day and moves on the next', () => {
+    expect(dhikrOfDay('2026-12-22').id).toBe(dhikrOfDay('2026-12-22').id)
+    expect(dhikrOfDay('2026-12-23').id).not.toBe(dhikrOfDay('2026-12-22').id)
+  })
+})
+
+describe('adhkar titles', () => {
+  it('never cut a phrase short', () => {
+    for (const d of DHIKR) for (const u of d.units) if (u.ar) {
+      const t = opening(u.ar).replace(/ …$/, '')
+      expect(u.ar.startsWith(t), d.id).toBe(true)
+      expect(t === u.ar || u.ar[t.length] === '،', d.id).toBe(true)
+    }
+  })
 })

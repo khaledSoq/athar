@@ -1,7 +1,7 @@
 export type Lang = 'ar' | 'en'
 const D = {
   app: ['أثر', 'Athar'],
-  today: ['اليوم', 'Today'], garden: ['البستان', 'Garden'], me: ['ملفي', 'Me'],
+  today: ['اليوم', 'Today'], garden: ['البستان', 'Garden'], dhikr: ['الأذكار', 'Adhkar'], me: ['ملفي', 'Me'],
   fajr: ['الفجر', 'Fajr'], dhuhr: ['الظهر', 'Dhuhr'], asr: ['العصر', 'Asr'], maghrib: ['المغرب', 'Maghrib'], isha: ['العشاء', 'Isha'],
   jumuah: ['الجمعة', 'Jumuah'],
   w_fajr: ['وقت الفجر', 'Fajr time'], w_morning: ['بعد الشروق', 'After sunrise'], w_dhuhr: ['وقت الظهر', 'Dhuhr time'], w_asr: ['وقت العصر', 'Asr time'], w_maghrib: ['وقت المغرب', 'Maghrib time'], w_isha: ['وقت العشاء', 'Isha time'],
@@ -47,7 +47,17 @@ const D = {
   teacher: ['التطبيق لا يصحح التجويد. اقرأ على معلم متى استطعت.', 'The app cannot correct tajwid. Recite to a teacher when you can.'],
   // adhkar
   tapCount: ['المس الدائرة للعد', 'Tap the circle to count'], undo: ['تراجع', 'Undo'], ourWords: ['المعنى بصياغتنا', 'Meaning in our own words'],
-  adhkarEnd: ['تقبّل الله', 'May Allah accept it'], adhkarEndB: ['اكتملت أذكار ما بعد الصلاة.', 'You finished the adhkar after prayer.'],
+  adhkarEnd: ['تقبّل الله', 'May Allah accept it'], adhkarEndB: ['اكتملت {s}.', 'You finished: {s}.'],
+  openNow: ['أبواب مفتوحة الآن', 'Open now'], ofDay: ['ذكر اليوم', 'Dhikr of the day'], saidIt: ['تم', 'Done'],
+  s_morning: ['أذكار الصباح', 'Morning adhkar'], s_evening: ['أذكار المساء', 'Evening adhkar'], s_sleep: ['أذكار النوم', 'Adhkar before sleep'],
+  nextDoor: ['{s} تُفتح مع {p}، {t}.', '{s} open at {p}, {t}.'],
+  g_daily: ['الصباح والمساء', 'Morning and evening'], g_any: ['في كل وقت', 'Any time'], g_prayer: ['الأذان والوضوء والصلاة', 'Adhan, wudu and prayer'], g_night: ['النوم والليل', 'Sleep and night'], g_home: ['البيت والطعام واللباس', 'Home, food and clothes'], g_people: ['مع الناس وعند الشدة', 'With people and in hardship'],
+  dhikrIntro: ['أذكار ورد لها فضل في الحديث. الأجر والقبول عند الله، والتطبيق لا يحسب أجرك.', 'Adhkar with a reward reported in the hadith. Reward and acceptance are with Allah, and the app never counts yours.'],
+  reward: ['الفضل', 'Reward'], times: ['{n} مرات', '{n} times'], timesMany: ['{n} مرة', '{n} times'], countIt: ['ابدأ العد', 'Count it'],
+  timing: ['الصباح من الفجر إلى طلوع الشمس، والمساء من العصر إلى الغروب. ابن القيم، الوابل الصيب ص ٢٣٩.', 'Morning is Fajr to sunrise and evening is Asr to sunset. Ibn al-Qayyim, al-Wabil al-Sayyib, p. 239.'],
+  gradeNote: ['درجات الأحاديث خارج الصحيحين منقولة من الطبعات، ويراجعها العالم.', 'Grades outside Bukhari and Muslim are quoted from the printed editions, for the scholar to confirm.'],
+  returnT: ['أهلًا بعودتك', 'Good to see you'], returnB: ['لم يضع شيء هنا، ولعلك كنت في خير بدون التطبيق. ابدأ بشيء صغير.', 'Nothing here was lost, and you may have been doing good without the app. Start with one small thing.'],
+  palmNote: ['نخيل البستان تذكير فقط، لا أجر.', 'These palms are only a reminder, not a reward.'],
   // close
   closeQ: ['ما الذي بقي معك من اليوم؟', 'What stayed with you today?'], optional: ['اختياري، ويبقى على جهازك', 'Optional, and stays on your phone'],
   planQ: ['خطة صغيرة للغد', 'A small plan for tomorrow'], ifI: ['إذا انتهيت من صلاة', 'When I finish'], thenI: ['فسوف', 'I will'],
