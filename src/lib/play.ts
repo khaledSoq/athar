@@ -1,24 +1,26 @@
-import { rng, shuffled, letters } from './content'
+import { rng, shuffled } from './content'
 import { LESSONS, courseOf } from './lessons'
 import type { Lang } from './i18n'
 
 type Both = Record<Lang, string>
-/** Where to read more: a stop of a journey or a lesson. */
-export interface From { stop?: string; lesson?: string }
+/** Where to read more: a stop of a journey, a lesson or a person. */
+export interface From { stop?: string; lesson?: string; who?: string }
 /** The first choice is the right one. `l` is how hard it is, 1 to 3. `why` is the context shown after the round. */
 export interface PQ extends From { id: string; l: number; q: Both; o: Both[]; why?: Both; ref?: Both }
 export interface Stop { id: string; title: Both; story: Both; ref: Both; qs: PQ[] }
 export interface Journey { id: JourneyId; title: Both; sub: Both; stops: Stop[] }
 /** Things to put in order. They are written in the right order. */
 export interface Order extends From { id: string; l: number; title: Both; items: Both[]; why: Both; ref?: Both }
-/** One hadith whose words fall. */
-export interface Catch { id: string; l: number; words: string[]; en: string; ref: Both; lesson: string }
+/** Someone to find from three hints. `g`: companions (men, women), scholars, leaders, sciences and travel. The wrong choices come from the same group. */
+export interface Person { id: string; g: 'm' | 'w' | 's' | 'l' | 'k'; name: Both; clue: Both; hints: Both[]; story: Both; ref: Both }
+/** One whole hadith and the companion who narrated it. `not`: others who narrated it too, so they are never a wrong choice. */
+export interface Said { id: string; l: number; who: string; ar: string; en: string; ref: Both; tip?: Both; grade?: Both; not: string[] }
 export type JourneyId = 'hijrah' | 'prophets' | 'seerah' | 'sahabah' | 'history'
 export type TopicId = JourneyId | 'quran' | 'worship' | 'mix'
-export type GameId = 'race' | 'order' | 'catch' | 'trivia'
-export const GAMES: GameId[] = ['race', 'trivia', 'order', 'catch']
+export type GameId = 'race' | 'order' | 'trivia' | 'who' | 'said'
+export const GAMES: GameId[] = ['who', 'race', 'trivia', 'order', 'said']
 
-export interface Content { journeys: Journey[]; topics: { id: TopicId; title: Both; qs: PQ[] }[]; orders: Order[]; catch: Catch[] }
+export interface Content { journeys: Journey[]; topics: { id: TopicId; title: Both; qs: PQ[] }[]; orders: Order[]; people: Person[]; said: Said[] }
 let content: Content | null = null
 export const playContent = () => content
 /** The questions are a file of their own, so the rest of the app opens without them. */
@@ -57,13 +59,17 @@ export interface PlayState {
   daily?: { day: string; marks: string }
   /** Minutes played on this day, for the break. */
   time?: { day: string; sec: number; told?: boolean }
+  /** People met since the last full turn. No one comes twice before all of them have come once. */
+  met?: string[]
+  /** People found from their hints. */
+  known?: string[]
   mute?: boolean
 }
 export const freshPlay = (): PlayState => ({ best: {}, stars: {}, miss: [], seen: [], skill: 1 })
 export const SEEN = 110, BREAK_AFTER = 20 * 60
 
 /** One thing that was asked in a round, for the page after it. */
-export interface Mark extends From { id: string; q: Both; a: Both; ok: boolean; why?: Both; ref?: Both }
+export interface Mark extends From { id: string; q: Both; a: Both; ok: boolean; why?: Both; ref?: Both; ar?: string }
 export const markOf = (q: PQ, ok: boolean): Mark => ({ id: q.id, q: q.q, a: q.o[0], ok, why: q.why, ref: q.ref, stop: q.stop, lesson: q.lesson })
 
 const clamp = (x: number, a: number, b: number) => Math.max(a, Math.min(b, x))
@@ -116,20 +122,30 @@ export const orderSet = (p: PlayState, n: number, rand: () => number) => {
 /** Never the right order to begin with. */
 export function mixed<T>(xs: T[], rand: () => number): T[] { for (;;) { const y = shuffled(xs, rand); if (y.some((x, i) => x !== xs[i])) return y } }
 
-/** The name of Allah is never one of the falling words. It is written in its place for the player. */
-export const holy = (w: string) => /^[وف]?(ا|با|كا|تا|وا|فا|ل)?لله$|^اللهم$/.test(letters(w)) || w.includes('ﷺ')
-export const catchSet = (p: PlayState, rand: () => number) =>
-  content!.catch.map((c) => [Math.max(0, c.l - p.skill - 0.5) + (p.seen.includes(c.id) ? 2 : 0) - (p.miss.includes(c.id) ? 1 : 0) + rand() * 0.8, c] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1])
-/** The next word and two others that do not belong here. */
-export function fall(c: Catch, at: number, rand: () => number): string[] {
-  const right = c.words[at], seen = new Set([letters(right)]), out: string[] = []
-  for (const w of shuffled([...c.words.slice(at + 2), ...content!.catch.filter((x) => x !== c).flatMap((x) => x.words)], rand)) {
-    const l = letters(w); if (l.length > 1 && !seen.has(l) && !holy(w)) { seen.add(l); out.push(w) } if (out.length === 2) break
-  }
-  return shuffled([right, ...out], rand)
+export const personById = (id: string) => content?.people.find((x) => x.id === id)
+export const WHO_N = 10, SAID_N = 8
+/** What the answer is worth after some hints. */
+export const worth = (hints: number) => 100 - 25 * hints
+/** People for one game, in a new order. When the last ones run out, a new turn starts and fills the round. */
+export function whoSet(p: PlayState, rand: () => number): Person[] {
+  const all = content!.people, met = new Set(p.met ?? []), left = shuffled(all.filter((x) => !met.has(x.id)), rand), first = left.slice(0, WHO_N)
+  return first.length < WHO_N ? [...first, ...shuffled(all.filter((x) => !first.includes(x)), rand).slice(0, WHO_N - first.length)] : first
 }
-/** Milliseconds a row of words takes to fall. Faster with skill and with each hadith. */
-export const fallTime = (skill: number, done: number) => Math.max(2400, 7000 - skill * 700 - done * 600)
+/** Marks who was met. After everyone has come, a new turn starts. */
+export function meet(p: PlayState, ids: string[], right: string[]): PlayState {
+  const met = [...new Set([...(p.met ?? []), ...ids])]
+  return { ...p, met: met.length >= content!.people.length ? [] : met, known: [...new Set([...(p.known ?? []), ...right])] }
+}
+export const whoChoices = (x: Person, rand: () => number) => shuffled([x, ...shuffled(content!.people.filter((y) => y.g === x.g && y !== x), rand).slice(0, 3)], rand)
+/** Hadiths for one round, the ones not met lately first, easy ones before hard ones, and no narrator more than twice. */
+export function saidSet(p: PlayState, rand: () => number): Said[] {
+  const rate = (x: Said) => Math.max(0, x.l - p.skill - 0.5) + (p.seen.includes(x.id) ? 2 : 0) - (p.miss.includes(x.id) ? 1 : 0) + rand() * 0.9, n: Record<string, number> = {}
+  return content!.said.map((x) => [rate(x), x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]).filter((x) => (n[x.who] = (n[x.who] ?? 0) + 1) <= 2).slice(0, SAID_N).sort((a, b) => a.l - b.l)
+}
+export function saidChoices(x: Said, rand: () => number): Person[] {
+  const others = [...new Set(content!.said.map((y) => y.who))].filter((y) => y !== x.who && !x.not.includes(y))
+  return shuffled([x.who, ...shuffled(others, rand).slice(0, 3)], rand).map((id) => personById(id)!)
+}
 
 export const STOP_N = 7, END_N = 12, PASS = 0.6
 /** A stop asks its own questions, and a few from the stops before it. */

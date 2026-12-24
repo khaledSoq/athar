@@ -7392,500 +7392,4257 @@
 "stop": "pr5"
 }
 ],
-"catch": [
+"people": [
 {
-"id": "c-n1-0",
-"l": 1,
-"words": [
-"إِنَّمَا",
-"الْأَعْمَالُ",
-"بِالنِّيَّاتِ",
-"وَإِنَّمَا",
-"لِكُلِّ",
-"امْرِئٍ",
-"مَا",
-"نَوَى"
+"id": "abubakr",
+"g": "m",
+"name": {
+"ar": "أبو بكر الصديق",
+"en": "Abu Bakr al-Siddiq"
+},
+"clue": {
+"ar": "تاجر من مكة عالم بأنساب العرب",
+"en": "A trader of Makkah who knew the family lines of the Arabs"
+},
+"hints": [
+{
+"ar": "لم يشرب الخمر حتى قبل الإسلام",
+"en": "He never drank wine, even before Islam"
+},
+{
+"ar": "جاهد من منعوا الزكاة",
+"en": "He fought those who refused to pay zakah"
+},
+{
+"ar": "رافق النبي ﷺ في الغار",
+"en": "He was with the Prophet ﷺ in the cave"
+}
 ],
-"en": "Actions are only by intentions, and each person will have only what he intended",
+"story": {
+"ar": "لما وقف المشركون على باب الغار خاف على النبي ﷺ، فقال له: ما ظنك باثنين الله ثالثهما؟ ثم صار أول الخلفاء الراشدين، وفي أيامه بدأ جمع القرآن في صحف.",
+"en": "When the idolaters stood at the cave he feared for the Prophet ﷺ, who told him: “What do you think of two whose third is Allah?” He became the first rightly guided caliph, and in his time the Quran began to be gathered in writing."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٥٣، صحيح البخاري ٤٩٨٦، الزركلي، الأعلام، ج ٤ ص ١٠٢",
+"en": "Sahih al-Bukhari 3653, Sahih al-Bukhari 4986, al-Zirikli, al-A‘lam, vol. 4, p. 102"
+}
+},
+{
+"id": "umar",
+"g": "m",
+"name": {
+"ar": "عمر بن الخطاب",
+"en": "Umar ibn al-Khattab"
+},
+"clue": {
+"ar": "خليفة كان يمشي في الأسواق وحده",
+"en": "A caliph who walked the markets alone"
+},
+"hints": [
+{
+"ar": "أول من وضع التاريخ الهجري",
+"en": "The first to set the Hijri calendar"
+},
+{
+"ar": "في أيامه فُتحت القدس ومصر",
+"en": "Jerusalem and Egypt were opened in his time"
+},
+{
+"ar": "أول من لُقب بأمير المؤمنين",
+"en": "The first to be called Commander of the Believers"
+}
+],
+"story": {
+"ar": "قال ابن مسعود: ما كنا نقدر أن نصلي عند الكعبة حتى أسلم. وقال له النبي ﷺ إن الشيطان ما لقيه سالكًا طريقًا إلا سلك طريقًا غيره. وكان يقضي بين الناس حيث لقوه.",
+"en": "Ibn Mas‘ud said: we could not pray by the Ka‘bah until he became Muslim. The Prophet ﷺ told him that Satan never met him on a road without taking another. He judged between people wherever they met him."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٨٣، الزركلي، الأعلام، ج ٥ ص ٤٥",
+"en": "Sahih al-Bukhari 3683, al-Zirikli, al-A‘lam, vol. 5, p. 45"
+}
+},
+{
+"id": "uthman",
+"g": "m",
+"name": {
+"ar": "عثمان بن عفان",
+"en": "Uthman ibn Affan"
+},
+"clue": {
+"ar": "غني من مكة أسلم بعد البعثة بقليل",
+"en": "A rich man of Makkah who became Muslim early"
+},
+"hints": [
+{
+"ar": "جهز جيش العسرة من ماله",
+"en": "He equipped the army of hardship from his own money"
+},
+{
+"ar": "أمر بنسخ المصاحف",
+"en": "He ordered the copies of the Quran to be made"
+},
+{
+"ar": "لقبه ذو النورين",
+"en": "He was called “the one of the two lights”"
+}
+],
+"story": {
+"ar": "كان شديد الحياء، حتى قال فيه النبي ﷺ: ألا أستحي من رجل تستحي منه الملائكة؟ وهو ثالث الخلفاء الراشدين، والمصاحف التي بين أيدينا على رسم المصاحف التي أمر بنسخها.",
+"en": "He was so modest that the Prophet ﷺ said: “Should I not be shy of a man of whom the angels are shy?” He was the third rightly guided caliph, and the copies of the Quran we read follow the writing of those he had made."
+},
+"ref": {
+"ar": "صحيح مسلم ٢٤٠١، الزركلي، الأعلام، ج ٤ ص ٢١٠",
+"en": "Sahih Muslim 2401, al-Zirikli, al-A‘lam, vol. 4, p. 210"
+}
+},
+{
+"id": "ali",
+"g": "m",
+"name": {
+"ar": "علي بن أبي طالب",
+"en": "Ali ibn Abi Talib"
+},
+"clue": {
+"ar": "تربى في بيت النبي ﷺ",
+"en": "He grew up in the Prophet’s ﷺ house"
+},
+"hints": [
+{
+"ar": "من أول من أسلم",
+"en": "One of the very first Muslims"
+},
+{
+"ar": "حمل الراية يوم خيبر",
+"en": "He carried the banner at Khaybar"
+},
+{
+"ar": "زوج فاطمة بنت النبي ﷺ",
+"en": "Husband of Fatimah, the Prophet’s ﷺ daughter"
+}
+],
+"story": {
+"ar": "قال النبي ﷺ قبل فتح خيبر: لأعطين الراية رجلًا يحبه الله ورسوله. فأعطاها إياه وفتح الله على يديه. ووجده مرة نائمًا في المسجد وعليه تراب، فقال له: قم أبا تراب. وهو رابع الخلفاء الراشدين.",
+"en": "Before Khaybar was opened the Prophet ﷺ said: “I will give the banner to a man whom Allah and His Messenger love.” He gave it to him and Allah opened it by his hand. Once he found him asleep in the mosque covered in dust, and said: “Get up, Abu Turab”, father of dust. He was the fourth rightly guided caliph."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٢١٠، صحيح البخاري ٤٤١، الزركلي، الأعلام، ج ٤ ص ٢٩٥",
+"en": "Sahih al-Bukhari 4210, Sahih al-Bukhari 441, al-Zirikli, al-A‘lam, vol. 4, p. 295"
+}
+},
+{
+"id": "talhah",
+"g": "m",
+"name": {
+"ar": "طلحة بن عبيد الله",
+"en": "Talhah ibn Ubaydullah"
+},
+"clue": {
+"ar": "كريم لُقب بالجود والفياض",
+"en": "So generous that he was called “the overflowing”"
+},
+"hints": [
+{
+"ar": "أحد العشرة المبشرين بالجنة",
+"en": "One of the ten promised Paradise"
+},
+{
+"ar": "كان يسدد ديون الفقراء من قبيلته",
+"en": "He paid the debts of the poor in his clan"
+},
+{
+"ar": "شُلت يده وهو يحمي النبي ﷺ يوم أحد",
+"en": "His hand was crippled guarding the Prophet ﷺ at Uhud"
+}
+],
+"story": {
+"ar": "ثبت مع النبي ﷺ يوم أحد حين اشتد القتال، وأصيب بأربعة وعشرين جرحًا. وقال من رآه بعدها: رأيت يده شلاء، وقى بها النبي ﷺ.",
+"en": "He stood firm with the Prophet ﷺ when the fighting was hardest at Uhud, and took twenty four wounds. A man who saw him later said: I saw his hand crippled, the hand he guarded the Prophet ﷺ with."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٧٢٤، الزركلي، الأعلام، ج ٣ ص ٢٢٩",
+"en": "Sahih al-Bukhari 3724, al-Zirikli, al-A‘lam, vol. 3, p. 229"
+}
+},
+{
+"id": "zubayr",
+"g": "m",
+"name": {
+"ar": "الزبير بن العوام",
+"en": "al-Zubayr ibn al-Awwam"
+},
+"clue": {
+"ar": "أسلم وعمره اثنتا عشرة سنة",
+"en": "He became Muslim at twelve"
+},
+"hints": [
+{
+"ar": "ابن عمة النبي ﷺ",
+"en": "Son of the Prophet’s ﷺ aunt"
+},
+{
+"ar": "أول من سل سيفه في الإسلام",
+"en": "The first to draw a sword in Islam"
+},
+{
+"ar": "سماه النبي ﷺ حواريَّه",
+"en": "The Prophet ﷺ called him his close helper"
+}
+],
+"story": {
+"ar": "في الخندق سأل النبي ﷺ: من يأتيني بخبر القوم؟ فقال: أنا، مرة بعد مرة. فقال النبي ﷺ: لكل نبي حواري، وسماه حواريَّه. وهو من العشرة المبشرين بالجنة.",
+"en": "At the Trench the Prophet ﷺ asked who would bring him news of the enemy, and each time he said: I will. The Prophet ﷺ said: “Every prophet has a close helper”, and named him as his own. He is one of the ten promised Paradise."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٨٤٦، الزركلي، الأعلام، ج ٣ ص ٤٣",
+"en": "Sahih al-Bukhari 2846, al-Zirikli, al-A‘lam, vol. 3, p. 43"
+}
+},
+{
+"id": "sad",
+"g": "m",
+"name": {
+"ar": "سعد بن أبي وقاص",
+"en": "Sa‘d ibn Abi Waqqas"
+},
+"clue": {
+"ar": "أسلم وهو ابن سبع عشرة سنة",
+"en": "He became Muslim at seventeen"
+},
+"hints": [
+{
+"ar": "قاد المسلمين في القادسية",
+"en": "He led the Muslims at al-Qadisiyyah"
+},
+{
+"ar": "أول من رمى بسهم في سبيل الله",
+"en": "The first to shoot an arrow for Allah"
+},
+{
+"ar": "قال له النبي ﷺ: ارم فداك أبي وأمي",
+"en": "The Prophet ﷺ told him: “Shoot, may my father and mother be given for you”"
+}
+],
+"story": {
+"ar": "كان راميًا لا يكاد يخطئ، وفتح العراق ومدائن كسرى في خلافة عمر. وهو من العشرة المبشرين بالجنة، ومن الستة الذين جعل عمر الخلافة فيهم.",
+"en": "He was a famous archer. He opened Iraq and the cities of the Persian king in Umar’s time. He is one of the ten promised Paradise, and one of the six among whom Umar left the choice of the next caliph."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٩٠٥، الزركلي، الأعلام، ج ٣ ص ٨٧",
+"en": "Sahih al-Bukhari 2905, al-Zirikli, al-A‘lam, vol. 3, p. 87"
+}
+},
+{
+"id": "said",
+"g": "m",
+"name": {
+"ar": "سعيد بن زيد",
+"en": "Sa‘id ibn Zayd"
+},
+"clue": {
+"ar": "من أوائل المسلمين في مكة",
+"en": "One of the early Muslims of Makkah"
+},
+"hints": [
+{
+"ar": "شهد اليرموك وحصار دمشق",
+"en": "He was at al-Yarmuk and the siege of Damascus"
+},
+{
+"ar": "أحد العشرة المبشرين بالجنة",
+"en": "One of the ten promised Paradise"
+},
+{
+"ar": "ربطه عمر لأنه أسلم، قبل أن يسلم عمر",
+"en": "Umar tied him up for being Muslim, before Umar himself became one"
+}
+],
+"story": {
+"ar": "حكى أن عمر أوثقه على الإسلام قبل أن يسلم، ثم صار عمر من أقوى المسلمين. وشهد المشاهد كلها إلا بدرًا، وكان يومها في مهمة أرسله فيها النبي ﷺ.",
+"en": "He told how Umar tied him up over Islam before Umar became Muslim, and Umar later became one of its strongest men. He was at every battle except Badr, when the Prophet ﷺ had sent him on a task."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٨٦٢، الزركلي، الأعلام، ج ٣ ص ٩٤",
+"en": "Sahih al-Bukhari 3862, al-Zirikli, al-A‘lam, vol. 3, p. 94"
+}
+},
+{
+"id": "ibnawf",
+"g": "m",
+"name": {
+"ar": "عبد الرحمن بن عوف",
+"en": "Abd al-Rahman ibn Awf"
+},
+"clue": {
+"ar": "هاجر بلا مال ثم صار من كبار التجار",
+"en": "He emigrated with nothing and became a great trader"
+},
+"hints": [
+{
+"ar": "سماه النبي ﷺ باسمه الذي نعرفه به",
+"en": "The Prophet ﷺ gave him the name we know him by"
+},
+{
+"ar": "تصدق بقافلة من سبعمئة راحلة",
+"en": "He gave away a caravan of seven hundred camels"
+},
+{
+"ar": "قال لأخيه الأنصاري: دلني على السوق",
+"en": "He told his Ansari brother: “Show me the market”"
+}
+],
+"story": {
+"ar": "عرض عليه سعد بن الربيع نصف ماله، فقال: بارك الله لك في أهلك ومالك، أين سوقكم؟ فباع واشترى حتى اغتنى. وهو من العشرة المبشرين بالجنة.",
+"en": "Sa‘d ibn al-Rabi‘ offered him half his wealth. He said: “May Allah bless your family and your wealth. Where is your market?” He bought and sold until he was rich. He is one of the ten promised Paradise."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٧٨٠، الزركلي، الأعلام، ج ٣ ص ٣٢١",
+"en": "Sahih al-Bukhari 3780, al-Zirikli, al-A‘lam, vol. 3, p. 321"
+}
+},
+{
+"id": "abuubaydah",
+"g": "m",
+"name": {
+"ar": "أبو عبيدة بن الجراح",
+"en": "Abu Ubaydah ibn al-Jarrah"
+},
+"clue": {
+"ar": "قائد فُتحت على يده بلاد الشام",
+"en": "A commander who opened the lands of al-Sham"
+},
+"hints": [
+{
+"ar": "أحبه الناس لرفقه وتواضعه",
+"en": "People loved him for his gentleness and humility"
+},
+{
+"ar": "توفي في طاعون عمواس",
+"en": "He died in the plague of Amwas"
+},
+{
+"ar": "لقبه أمين هذه الأمة",
+"en": "He is “the trusted one of this ummah”"
+}
+],
+"story": {
+"ar": "قال النبي ﷺ: لكل أمة أمين، وإن أميننا أيتها الأمة أبو عبيدة. ويوم أحد نزع بأسنانه نصلًا من جبهة النبي ﷺ فسقطت ثنيتاه. وهو من العشرة المبشرين بالجنة.",
+"en": "The Prophet ﷺ said: “Every nation has a trusted one, and our trusted one is Abu Ubaydah.” At Uhud he pulled a blade from the Prophet’s ﷺ forehead with his teeth and lost two of them. He is one of the ten promised Paradise."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٧٤٤، الزركلي، الأعلام، ج ٣ ص ٢٥٢",
+"en": "Sahih al-Bukhari 3744, al-Zirikli, al-A‘lam, vol. 3, p. 252"
+}
+},
+{
+"id": "hamzah",
+"g": "m",
+"name": {
+"ar": "حمزة بن عبد المطلب",
+"en": "Hamzah ibn Abd al-Muttalib"
+},
+"clue": {
+"ar": "من أشد فتيان قريش وأعزهم",
+"en": "One of the strongest men of Quraysh"
+},
+"hints": [
+{
+"ar": "ضرب أبا جهل ثم أعلن إسلامه",
+"en": "He struck Abu Jahl, then declared his Islam"
+},
+{
+"ar": "استشهد يوم أحد",
+"en": "He was martyred at Uhud"
+},
+{
+"ar": "عم النبي ﷺ",
+"en": "The Prophet’s ﷺ uncle"
+}
+],
+"story": {
+"ar": "علم أن أبا جهل آذى النبي ﷺ فقصده وضربه، ثم أعلن إسلامه، فكفت قريش عن بعض أذاها. وشهد بدرًا، واستشهد يوم أحد، رماه وحشي بحربته، ثم أسلم وحشي بعد ذلك.",
+"en": "He heard that Abu Jahl had hurt the Prophet ﷺ, so he went and struck him, then declared his Islam, and Quraysh held back some of their harm. He was at Badr and was martyred at Uhud by the spear of Wahshi, who later became Muslim."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٠٧٢، الزركلي، الأعلام، ج ٢ ص ٢٧٨",
+"en": "Sahih al-Bukhari 4072, al-Zirikli, al-A‘lam, vol. 2, p. 278"
+}
+},
+{
+"id": "abbas",
+"g": "m",
+"name": {
+"ar": "العباس بن عبد المطلب",
+"en": "al-Abbas ibn Abd al-Muttalib"
+},
+"clue": {
+"ar": "كان يسقي الحجاج في مكة",
+"en": "He gave the pilgrims water in Makkah"
+},
+"hints": [
+{
+"ar": "ثبت مع النبي ﷺ يوم حنين",
+"en": "He stood firm with the Prophet ﷺ at Hunayn"
+},
+{
+"ar": "اشترى سبعين عبدًا وأعتقهم",
+"en": "He bought seventy slaves and freed them"
+},
+{
+"ar": "طلب عمر من الناس أن يدعو لهم عم النبي ﷺ",
+"en": "Umar had this uncle of the Prophet ﷺ pray for rain"
+}
+],
+"story": {
+"ar": "في سنة جدب خرج عمر بالناس وقال: اللهم إنا نتوسل إليك بعم نبينا فاسقنا، أي بدعائه وهو حي بينهم، فسُقوا. وكان عمر إذا مر به راكبًا نزل إكرامًا له.",
+"en": "In a year of drought Umar went out with the people and said: “O Allah, we come to You by the uncle of our Prophet, so give us rain”, meaning by his du‘a, as he was alive among them. And it rained. When Umar rode past him he would dismount out of respect."
+},
+"ref": {
+"ar": "صحيح البخاري ١٠١٠، الزركلي، الأعلام، ج ٣ ص ٢٦٢",
+"en": "Sahih al-Bukhari 1010, al-Zirikli, al-A‘lam, vol. 3, p. 262"
+}
+},
+{
+"id": "jafar",
+"g": "m",
+"name": {
+"ar": "جعفر بن أبي طالب",
+"en": "Ja‘far ibn Abi Talib"
+},
+"clue": {
+"ar": "هاجر إلى الحبشة وبقي فيها سنين",
+"en": "He emigrated to Abyssinia and stayed for years"
+},
+"hints": [
+{
+"ar": "قال له النبي ﷺ: أشبهت خَلقي وخُلقي",
+"en": "The Prophet ﷺ told him: “You look like me and have my character”"
+},
+{
+"ar": "حمل الراية في مؤتة حتى قُطعت يداه",
+"en": "He held the banner at Mu’tah until both hands were cut off"
+},
+{
+"ar": "لقبه الطيار ذو الجناحين",
+"en": "He is called “the flier”, the one with two wings"
+}
+],
+"story": {
+"ar": "قاد المسلمين في مؤتة بعد زيد بن حارثة. حمل الراية بيمينه ثم بيساره ثم احتضنها، ووُجد في جسده بضع وتسعون من طعنة ورمية. وكان ابن عمر يسلم على ابنه فيقول: السلام عليك يا ابن ذي الجناحين.",
+"en": "He led the Muslims at Mu’tah after Zayd. He held the banner with his right hand, then his left, then against his chest. More than ninety wounds were counted on him. Ibn Umar greeted his son as “son of the one with two wings”."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٦٩٩، صحيح البخاري ٤٢٦١، صحيح البخاري ٣٧٠٩، الزركلي، الأعلام، ج ٢ ص ١٢٥",
+"en": "Sahih al-Bukhari 2699, Sahih al-Bukhari 4261, Sahih al-Bukhari 3709, al-Zirikli, al-A‘lam, vol. 2, p. 125"
+}
+},
+{
+"id": "zayd",
+"g": "m",
+"name": {
+"ar": "زيد بن حارثة",
+"en": "Zayd ibn Harithah"
+},
+"clue": {
+"ar": "خُطف صغيرًا وبيع في مكة",
+"en": "He was kidnapped as a child and sold in Makkah"
+},
+"hints": [
+{
+"ar": "أعتقه النبي ﷺ وأحبه",
+"en": "The Prophet ﷺ freed him and loved him"
+},
+{
+"ar": "كان قائد المسلمين في مؤتة",
+"en": "He was the commander at Mu’tah"
+},
+{
+"ar": "الصحابي الوحيد الذي ذُكر اسمه في القرآن",
+"en": "The only companion named in the Quran"
+}
+],
+"story": {
+"ar": "كانوا يدعونه زيد بن محمد حتى نزل قول الله: ادعوهم لآبائهم. ثم ورد اسمه في سورة الأحزاب. واستشهد في مؤتة وهو يحمل الراية.",
+"en": "People called him Zayd son of Muhammad until Allah revealed: “Call them by their fathers.” His name then came in Surat al-Ahzab. He was martyred at Mu’tah holding the banner."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٧٨٢، سورة الأحزاب ٣٧، الزركلي، الأعلام، ج ٣ ص ٥٧",
+"en": "Sahih al-Bukhari 4782, Al-Ahzāb 33:37, al-Zirikli, al-A‘lam, vol. 3, p. 57"
+}
+},
+{
+"id": "usamah",
+"g": "m",
+"name": {
+"ar": "أسامة بن زيد",
+"en": "Usamah ibn Zayd"
+},
+"clue": {
+"ar": "شاب أمّره النبي ﷺ على جيش قبل العشرين",
+"en": "Put in command of an army before he was twenty"
+},
+"hints": [
+{
+"ar": "كان النبي ﷺ يدعو له وللحسن: اللهم أحبهما",
+"en": "The Prophet ﷺ prayed for him and al-Hasan: “O Allah, love them both”"
+},
+{
+"ar": "أمه أم أيمن حاضنة النبي ﷺ",
+"en": "His mother was Umm Ayman, who looked after the Prophet ﷺ"
+},
+{
+"ar": "قيل له: أتشفع في حد من حدود الله؟",
+"en": "He was asked: “Do you plead against a limit set by Allah?”"
+}
+],
+"story": {
+"ar": "سرقت امرأة من قوم أشراف، فطلبوا منه أن يكلم النبي ﷺ فيها. فغضب ﷺ وبيّن أن الناس قبلكم هلكوا لأنهم تركوا الشريف وعاقبوا الضعيف.",
+"en": "A woman of a noble clan stole, and they asked him to speak to the Prophet ﷺ for her. He ﷺ was angry, and explained that people before were ruined because they let the noble go and punished the weak."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٤٧٥، صحيح البخاري ٣٧٣٥، صحيح البخاري ٣٧٣٧، الزركلي، الأعلام، ج ١ ص ٢٩١",
+"en": "Sahih al-Bukhari 3475, Sahih al-Bukhari 3735, Sahih al-Bukhari 3737, al-Zirikli, al-A‘lam, vol. 1, p. 291"
+}
+},
+{
+"id": "bilal",
+"g": "m",
+"name": {
+"ar": "بلال بن رباح",
+"en": "Bilal ibn Rabah"
+},
+"clue": {
+"ar": "حبشي من السابقين إلى الإسلام",
+"en": "An Abyssinian, among the first Muslims"
+},
+"hints": [
+{
+"ar": "ترك عمله بعد وفاة النبي ﷺ وسافر إلى الشام",
+"en": "After the Prophet ﷺ died he left his post and went to al-Sham"
+},
+{
+"ar": "سُمع صوت نعليه في الجنة",
+"en": "The sound of his sandals was heard in Paradise"
+},
+{
+"ar": "أول مؤذن في الإسلام",
+"en": "The first muezzin of Islam"
+}
+],
+"story": {
+"ar": "سأله النبي ﷺ عن أرجى عمل عمله، لأنه سمع صوت نعليه في الجنة. فقال إنه ما توضأ في ليل أو نهار إلا صلى بعده ما كُتب له.",
+"en": "The Prophet ﷺ asked him about the deed he hoped in most, because he had heard his sandals in Paradise. He said that he never made wudu, night or day, without praying after it."
+},
+"ref": {
+"ar": "صحيح البخاري ١١٤٩، الزركلي، الأعلام، ج ٢ ص ٧٣",
+"en": "Sahih al-Bukhari 1149, al-Zirikli, al-A‘lam, vol. 2, p. 73"
+}
+},
+{
+"id": "ammar",
+"g": "m",
+"name": {
+"ar": "عمار بن ياسر",
+"en": "Ammar ibn Yasir"
+},
+"clue": {
+"ar": "عُذب أهله كلهم بسبب الإسلام",
+"en": "His whole family was tortured for Islam"
+},
+"hints": [
+{
+"ar": "حمل لبنتين والناس يحملون لبنة",
+"en": "He carried two bricks while others carried one"
+},
+{
+"ar": "لقبه النبي ﷺ الطيب المطيب",
+"en": "The Prophet ﷺ called him “the good and purified”"
+},
+{
+"ar": "أمه سمية أول شهيدة",
+"en": "His mother Sumayyah was the first martyr"
+}
+],
+"story": {
+"ar": "لما بنوا المسجد كان الصحابة يحملون لبنة لبنة، وهو يحمل لبنتين، فجعل النبي ﷺ ينفض التراب عنه. وولاه عمر الكوفة زمنًا.",
+"en": "When the mosque was built each man carried one brick and he carried two, and the Prophet ﷺ brushed the dust off him. Umar made him governor of Kufah for a time."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٤٧، الزركلي، الأعلام، ج ٥ ص ٣٦، الزركلي، الأعلام، ج ٣ ص ١٤٠",
+"en": "Sahih al-Bukhari 447, al-Zirikli, al-A‘lam, vol. 5, p. 36, al-Zirikli, al-A‘lam, vol. 3, p. 140"
+}
+},
+{
+"id": "salman",
+"g": "m",
+"name": {
+"ar": "سلمان الفارسي",
+"en": "Salman al-Farisi"
+},
+"clue": {
+"ar": "خرج من بلاده يبحث عن الدين الحق",
+"en": "He left his land looking for the true religion"
+},
+"hints": [
+{
+"ar": "تنقل من سيد إلى سيد حتى وصل المدينة",
+"en": "He passed from one master to another until he reached Madinah"
+},
+{
+"ar": "وضع النبي ﷺ يده عليه وقال: لو كان الإيمان عند الثريا لناله رجال من هؤلاء",
+"en": "The Prophet ﷺ put his hand on him: “If faith were at the Pleiades, men of these people would reach it”"
+},
+{
+"ar": "أصله من فارس",
+"en": "He came from Persia"
+}
+],
+"story": {
+"ar": "قال عن نفسه إنه تداوله بضعة عشر سيدًا قبل أن يصل إلى المدينة. وآخى النبي ﷺ بينه وبين أبي الدرداء، فنصحه أن يعطي ربه ونفسه وأهله حقهم، فقال النبي ﷺ: صدق.",
+"en": "He said that more than ten masters had owned him before he reached Madinah. The Prophet ﷺ made him a brother to Abu al-Darda, and he advised him to give his Lord, himself and his family their rights. The Prophet ﷺ said: “He told the truth.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٩٤٦، صحيح البخاري ٤٨٩٧، صحيح البخاري ١٩٦٨",
+"en": "Sahih al-Bukhari 3946, Sahih al-Bukhari 4897, Sahih al-Bukhari 1968"
+}
+},
+{
+"id": "suhayb",
+"g": "m",
+"name": {
+"ar": "صهيب الرومي",
+"en": "Suhayb al-Rumi"
+},
+"clue": {
+"ar": "من أمهر العرب في الرماية",
+"en": "One of the best archers of the Arabs"
+},
+"hints": [
+{
+"ar": "سباه الروم صغيرًا فنشأ بينهم",
+"en": "The Romans captured him as a boy and he grew up among them"
+},
+{
+"ar": "صار تاجرًا غنيًا في مكة",
+"en": "He became a rich trader in Makkah"
+},
+{
+"ar": "ترك ماله كله لقريش ليهاجر",
+"en": "He left all his money to Quraysh so he could emigrate"
+}
+],
+"story": {
+"ar": "منعته قريش من الهجرة وقالوا: جئتنا فقيرًا وكثر مالك عندنا. فقال: أرأيتم إن تركت مالي، أتخلون سبيلي؟ قالوا: نعم. فتركه لهم ولحق بالنبي ﷺ.",
+"en": "Quraysh stopped him from emigrating: “You came to us poor and grew rich here.” He said: “If I leave my money, will you let me go?” They agreed, so he left it and joined the Prophet ﷺ."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ٢١٠",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 210"
+}
+},
+{
+"id": "abudharr",
+"g": "m",
+"name": {
+"ar": "أبو ذر الغفاري",
+"en": "Abu Dharr al-Ghifari"
+},
+"clue": {
+"ar": "جاء إلى مكة وحده يسأل عن النبي ﷺ",
+"en": "He came to Makkah alone, asking about the Prophet ﷺ"
+},
+"hints": [
+{
+"ar": "بقي ثلاثين ليلة ويومًا طعامه ماء زمزم",
+"en": "For thirty days and nights his only food was Zamzam water"
+},
+{
+"ar": "يُضرب به المثل في الصدق",
+"en": "He is an example of truthfulness"
+},
+{
+"ar": "من قبيلة غفار",
+"en": "He was from the tribe of Ghifar"
+}
+],
+"story": {
+"ar": "أرسل أخاه أولًا فلم يكفه الخبر، فسافر بنفسه. وبقي عند الكعبة ثلاثين بين ليلة ويوم ليس له طعام إلا زمزم، حتى لقي النبي ﷺ فأسلم. وقال ﷺ عن زمزم: إنها مباركة، إنها طعام طُعم.",
+"en": "He first sent his brother, but the news did not satisfy him, so he went himself. He stayed by the Ka‘bah for thirty days and nights with nothing but Zamzam until he met the Prophet ﷺ and became Muslim. He ﷺ said of Zamzam: “It is blessed. It is food that feeds.”"
+},
+"ref": {
+"ar": "صحيح مسلم ٢٤٧٣، الزركلي، الأعلام، ج ٢ ص ١٤٠",
+"en": "Sahih Muslim 2473, al-Zirikli, al-A‘lam, vol. 2, p. 140"
+}
+},
+{
+"id": "ibnmasud",
+"g": "m",
+"name": {
+"ar": "عبد الله بن مسعود",
+"en": "Abdullah ibn Mas‘ud"
+},
+"clue": {
+"ar": "قصير نحيل، ملئ علمًا",
+"en": "Short and slight, but full of knowledge"
+},
+"hints": [
+{
+"ar": "كان صاحب سر النبي ﷺ ورفيقه في السفر",
+"en": "He kept the Prophet’s ﷺ secrets and travelled with him"
+},
+{
+"ar": "أول من جهر بالقرآن في مكة",
+"en": "The first to recite the Quran aloud in Makkah"
+},
+{
+"ar": "قال له النبي ﷺ: اقرأ علي",
+"en": "The Prophet ﷺ said to him: “Recite to me”"
+}
+],
+"story": {
+"ar": "قال له النبي ﷺ: اقرأ علي القرآن. قال: أقرأ عليك وعليك أُنزل؟ قال: إني أحب أن أسمعه من غيري. فقرأ من سورة النساء حتى رأى عيني النبي ﷺ تدمعان.",
+"en": "The Prophet ﷺ said: “Recite to me.” He said: “Recite to you, when it was sent down to you?” He said: “I love to hear it from others.” He recited from an-Nisa until he saw the Prophet’s ﷺ eyes in tears."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٥٨٢، الزركلي، الأعلام، ج ٤ ص ١٣٧",
+"en": "Sahih al-Bukhari 4582, al-Zirikli, al-A‘lam, vol. 4, p. 137"
+}
+},
+{
+"id": "musab",
+"g": "m",
+"name": {
+"ar": "مصعب بن عمير",
+"en": "Mus‘ab ibn Umayr"
+},
+"clue": {
+"ar": "كان أكثر شباب مكة نعمة وأناقة",
+"en": "The best dressed and most pampered youth of Makkah"
+},
+"hints": [
+{
+"ar": "حبسه أهله لأنه أسلم",
+"en": "His family locked him up for being Muslim"
+},
+{
+"ar": "أول من علّم القرآن في المدينة",
+"en": "He was the first to teach the Quran in Madinah"
+},
+{
+"ar": "حمل اللواء يوم أحد واستشهد",
+"en": "He carried the banner at Uhud and was martyred"
+}
+],
+"story": {
+"ar": "ترك النعيم كله لله. ولما استشهد يوم أحد لم يجدوا ما يكفنونه به إلا ثوبًا قصيرًا: إذا غطوا رأسه بدت رجلاه، وإذا غطوا رجليه بدا رأسه.",
+"en": "He gave up all that comfort for Allah. When he was martyred at Uhud they found only one short cloth to bury him in: if they covered his head his feet showed, and if they covered his feet his head showed."
+},
+"ref": {
+"ar": "صحيح البخاري ١٢٧٦، صحيح البخاري ٣٩٢٥، الزركلي، الأعلام، ج ٧ ص ٢٤٨",
+"en": "Sahih al-Bukhari 1276, Sahih al-Bukhari 3925, al-Zirikli, al-A‘lam, vol. 7, p. 248"
+}
+},
+{
+"id": "sadmuadh",
+"g": "m",
+"name": {
+"ar": "سعد بن معاذ",
+"en": "Sa‘d ibn Mu‘adh"
+},
+"clue": {
+"ar": "سيد الأوس في المدينة",
+"en": "Chief of the Aws in Madinah"
+},
+"hints": [
+{
+"ar": "حمل لواء قومه يوم بدر",
+"en": "He carried his people’s banner at Badr"
+},
+{
+"ar": "أصابه سهم يوم الخندق",
+"en": "An arrow hit him at the Trench"
+},
+{
+"ar": "اهتز العرش لموته",
+"en": "The Throne shook at his death"
+}
+],
+"story": {
+"ar": "أسلم على يد مصعب بن عمير. ولما أقبل يحكم في بني قريظة قال النبي ﷺ للأنصار: قوموا إلى سيدكم. ومات من جرحه وعمره سبع وثلاثون سنة، وقال ﷺ: اهتز العرش لموت سعد بن معاذ.",
+"en": "He became Muslim through Mus‘ab ibn Umayr. When he came to judge, the Prophet ﷺ told the Ansar: “Stand up for your master.” He died of his wound at thirty seven, and he ﷺ said: “The Throne shook at the death of Sa‘d ibn Mu‘adh.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٣٨٠٣، صحيح البخاري ٣٨٠٤، الزركلي، الأعلام، ج ٣ ص ٨٨، الزركلي، الأعلام، ج ٧ ص ٢٤٨",
+"en": "Sahih al-Bukhari 3803, Sahih al-Bukhari 3804, al-Zirikli, al-A‘lam, vol. 3, p. 88, al-Zirikli, al-A‘lam, vol. 7, p. 248"
+}
+},
+{
+"id": "muadh",
+"g": "m",
+"name": {
+"ar": "معاذ بن جبل",
+"en": "Mu‘adh ibn Jabal"
+},
+"clue": {
+"ar": "شاب من أعلم الناس بالحلال والحرام",
+"en": "A young man who knew halal and haram best"
+},
+"hints": [
+{
+"ar": "كان من الذين جمعوا القرآن في حياة النبي ﷺ",
+"en": "One of those who knew the whole Quran in the Prophet’s ﷺ life"
+},
+{
+"ar": "مات في طاعون عمواس",
+"en": "He died in the plague of Amwas"
+},
+{
+"ar": "بعثه النبي ﷺ إلى اليمن",
+"en": "The Prophet ﷺ sent him to Yemen"
+}
+],
+"story": {
+"ar": "أرسله النبي ﷺ معلمًا وقاضيًا إلى اليمن، وأوصاه أن يبدأ بالدعوة إلى التوحيد ثم الصلاة ثم الزكاة، وقال له ولصاحبه: يسرا ولا تعسرا، وبشرا ولا تنفرا.",
+"en": "The Prophet ﷺ sent him to Yemen as a teacher and judge, to call first to tawhid, then prayer, then zakah. He told him and his companion: “Make things easy, not hard. Give good news, and do not drive people away.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٤٣٤١، صحيح البخاري ٧٣٧٢، الزركلي، الأعلام، ج ٧ ص ٢٥٨",
+"en": "Sahih al-Bukhari 4341, Sahih al-Bukhari 7372, al-Zirikli, al-A‘lam, vol. 7, p. 258"
+}
+},
+{
+"id": "ubayy",
+"g": "m",
+"name": {
+"ar": "أبي بن كعب",
+"en": "Ubayy ibn Ka‘b"
+},
+"clue": {
+"ar": "كان يكتب الوحي للنبي ﷺ",
+"en": "He wrote down the revelation for the Prophet ﷺ"
+},
+"hints": [
+{
+"ar": "قال له النبي ﷺ: ليهنك العلم أبا المنذر",
+"en": "The Prophet ﷺ said: “May knowledge bring you joy, Abu al-Mundhir”"
+},
+{
+"ar": "عرف أن أعظم آية هي آية الكرسي",
+"en": "He knew that the greatest ayah is Ayat al-Kursi"
+},
+{
+"ar": "أمر الله نبيه ﷺ أن يقرأ عليه سورة البينة",
+"en": "Allah told His Prophet ﷺ to recite Surat al-Bayyinah to him"
+}
+],
+"story": {
+"ar": "قال له النبي ﷺ: إن الله أمرني أن أقرأ عليك القرآن. قال: آلله سماني لك؟ قال: نعم. فبكى من الفرح.",
+"en": "The Prophet ﷺ told him: “Allah has ordered me to recite the Quran to you.” He asked: “Did Allah name me to you?” He said: “Yes.” So he wept."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٥٩، صحيح مسلم ٨١٠، الزركلي، الأعلام، ج ١ ص ٨٢",
+"en": "Sahih al-Bukhari 4959, Sahih Muslim 810, al-Zirikli, al-A‘lam, vol. 1, p. 82"
+}
+},
+{
+"id": "zaydthabit",
+"g": "m",
+"name": {
+"ar": "زيد بن ثابت",
+"en": "Zayd ibn Thabit"
+},
+"clue": {
+"ar": "هاجر النبي ﷺ وعمره إحدى عشرة سنة",
+"en": "He was eleven at the time of the Hijrah"
+},
+"hints": [
+{
+"ar": "كان مرجع الناس في قسمة المواريث",
+"en": "People turned to him on dividing inheritance"
+},
+{
+"ar": "كان كاتبًا للوحي",
+"en": "He wrote down the revelation"
+},
+{
+"ar": "جمع القرآن في صحف بأمر أبي بكر",
+"en": "He gathered the Quran in writing for Abu Bakr"
+}
+],
+"story": {
+"ar": "قال: لو كلفوني نقل جبل ما كان أثقل علي مما أمرني به من جمع القرآن. ثم كتب المصاحف في عهد عثمان. وكان ابن عباس يأخذ بركاب دابته ويقول: هكذا أُمرنا أن نفعل بعلمائنا.",
+"en": "He said: “If they had told me to move a mountain it would not have been heavier than gathering the Quran.” Later he wrote the copies in Uthman’s time. Ibn Abbas would hold his stirrup and say: “This is how we were told to treat our scholars.”"
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٦، الزركلي، الأعلام، ج ٣ ص ٥٧",
+"en": "Sahih al-Bukhari 4986, al-Zirikli, al-A‘lam, vol. 3, p. 57"
+}
+},
+{
+"id": "abuayyub",
+"g": "m",
+"name": {
+"ar": "أبو أيوب الأنصاري",
+"en": "Abu Ayyub al-Ansari"
+},
+"clue": {
+"ar": "من بني النجار أخوال جد النبي ﷺ",
+"en": "From Banu al-Najjar of Madinah"
+},
+"hints": [
+{
+"ar": "كان لا يترك الغزو حتى كبر",
+"en": "He kept going out in the army until he was old"
+},
+{
+"ar": "توفي عند أسوار القسطنطينية",
+"en": "He died by the walls of Constantinople"
+},
+{
+"ar": "نزل النبي ﷺ في بيته أول الهجرة",
+"en": "The Prophet ﷺ stayed in his house after the Hijrah"
+}
+],
+"story": {
+"ar": "سارت ناقة النبي ﷺ حتى بركت بفناء داره، فنزل عنده. وعاش حتى خرج في جيش القسطنطينية، فمرض وأوصى أن يُدفن أبعد ما يصل إليه المسلمون في أرض العدو، فدُفن عند أسوارها.",
+"en": "The Prophet’s ﷺ camel walked on until it stopped at his door, so he stayed with him. He lived to go out with the army to Constantinople, fell ill, and asked to be buried as far into enemy land as they could reach. He lies by its walls."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٢٨، الزركلي، الأعلام، ج ٢ ص ٢٩٥",
+"en": "Sahih al-Bukhari 428, al-Zirikli, al-A‘lam, vol. 2, p. 295"
+}
+},
+{
+"id": "anas",
+"g": "m",
+"name": {
+"ar": "أنس بن مالك",
+"en": "Anas ibn Malik"
+},
+"clue": {
+"ar": "دعا له النبي ﷺ بالمال والولد",
+"en": "The Prophet ﷺ prayed that he have wealth and children"
+},
+"hints": [
+{
+"ar": "من أكثر الصحابة رواية للحديث",
+"en": "One of the companions who narrated most hadiths"
+},
+{
+"ar": "آخر من مات من الصحابة في البصرة",
+"en": "The last companion to die in Basrah"
+},
+{
+"ar": "خدم النبي ﷺ عشر سنين",
+"en": "He served the Prophet ﷺ for ten years"
+}
+],
+"story": {
+"ar": "جاءت به أمه أم سليم صغيرًا ليخدم النبي ﷺ. قال: خدمته عشر سنين فما قال لي أف قط، ولا لمَ صنعت؟ ولا ألا صنعت؟",
+"en": "His mother, Umm Sulaym, brought him as a boy to serve the Prophet ﷺ. He said: “I served him ten years. He never said ‘uff’ to me, nor ‘why did you do that?’ nor ‘why did you not do that?’”"
+},
+"ref": {
+"ar": "صحيح البخاري ٦٠٣٨، صحيح البخاري ١٩٨٢، الزركلي، الأعلام، ج ٢ ص ٢٥",
+"en": "Sahih al-Bukhari 6038, Sahih al-Bukhari 1982, al-Zirikli, al-A‘lam, vol. 2, p. 25"
+}
+},
+{
+"id": "abuhurayrah",
+"g": "m",
+"name": {
+"ar": "أبو هريرة",
+"en": "Abu Hurayrah"
+},
+"clue": {
+"ar": "نشأ يتيمًا فقيرًا في قبيلة دوس",
+"en": "He grew up a poor orphan in the tribe of Daws"
+},
+"hints": [
+{
+"ar": "أسلم في السنة السابعة ولزم النبي ﷺ",
+"en": "He became Muslim in year 7 and stayed close to the Prophet ﷺ"
+},
+{
+"ar": "بسط رداءه فما نسي بعدها",
+"en": "He spread his cloak and forgot nothing after"
+},
+{
+"ar": "أكثر الصحابة رواية للحديث",
+"en": "He narrated more hadiths than any companion"
+}
+],
+"story": {
+"ar": "شكا إلى النبي ﷺ أنه ينسى، فقال له: ابسط رداءك. فبسطه، فغرف بيديه ثم قال: ضمه. قال: فما نسيت شيئًا بعده. وروى أكثر من خمسة آلاف حديث.",
+"en": "He told the Prophet ﷺ that he forgot what he heard. He said: “Spread your cloak”, made a scooping motion with his hands, and said: “Gather it.” He said: “I forgot nothing after that.” Over five thousand hadiths come through him."
+},
+"ref": {
+"ar": "صحيح البخاري ١١٩، الزركلي، الأعلام، ج ٣ ص ٣٠٨",
+"en": "Sahih al-Bukhari 119, al-Zirikli, al-A‘lam, vol. 3, p. 308"
+}
+},
+{
+"id": "ibnabbas",
+"g": "m",
+"name": {
+"ar": "عبد الله بن عباس",
+"en": "Abdullah ibn Abbas"
+},
+"clue": {
+"ar": "كان يطلب العلم وهو صغير",
+"en": "He sought knowledge as a boy"
+},
+"hints": [
+{
+"ar": "كان عمر يدخله مع كبار أهل بدر",
+"en": "Umar seated him with the elders of Badr"
+},
+{
+"ar": "ابن عم النبي ﷺ",
+"en": "The Prophet’s ﷺ cousin"
+},
+{
+"ar": "دعا له النبي ﷺ: اللهم فقهه في الدين",
+"en": "The Prophet ﷺ prayed: “O Allah, give him understanding of the religion”"
+}
+],
+"story": {
+"ar": "وضع للنبي ﷺ ماء الوضوء من نفسه، فدعا له بالفقه في الدين. فصار حبر الأمة، يأتيه الناس للتفسير والفقه والعربية، فيجيب كل طالب بما يريد.",
+"en": "He put out water for the Prophet’s ﷺ wudu without being asked, and the Prophet ﷺ prayed that he be given understanding. He became the great scholar of the ummah, and people came to him for the meaning of the Quran, for fiqh and for Arabic."
+},
+"ref": {
+"ar": "صحيح البخاري ١٤٣، صحيح البخاري ٤٩٧٠، الزركلي، الأعلام، ج ٤ ص ٩٥",
+"en": "Sahih al-Bukhari 143, Sahih al-Bukhari 4970, al-Zirikli, al-A‘lam, vol. 4, p. 95"
+}
+},
+{
+"id": "ibnumar",
+"g": "m",
+"name": {
+"ar": "عبد الله بن عمر",
+"en": "Abdullah ibn Umar"
+},
+"clue": {
+"ar": "أفتى الناس ستين سنة",
+"en": "He answered people’s questions for sixty years"
+},
+"hints": [
+{
+"ar": "عرف جواب سؤال النبي ﷺ واستحيا أن يتكلم",
+"en": "He knew the answer to the Prophet’s ﷺ question but was too shy to speak"
+},
+{
+"ar": "عُرض عليه أن يكون خليفة فأبى",
+"en": "He was offered the caliphate and refused"
+},
+{
+"ar": "قيل فيه: نعم الرجل لو كان يصلي من الليل",
+"en": "It was said of him: “What a good man, if only he prayed at night”"
+}
+],
+"story": {
+"ar": "قال النبي ﷺ: نعم الرجل عبد الله لو كان يصلي من الليل. فكان بعدها لا ينام من الليل إلا قليلًا. وسأل ﷺ مرة عن شجرة تشبه المسلم، فعرف في نفسه أنها النخلة وسكت لأنه أصغر القوم.",
+"en": "The Prophet ﷺ said: “What a good man Abdullah is, if only he prayed at night.” After that he slept only a little of the night. Once he ﷺ asked about a tree that is like a Muslim. He knew it was the palm, but kept quiet as the youngest there."
+},
+"ref": {
+"ar": "صحيح البخاري ١١٢٢، صحيح البخاري ٧٢، الزركلي، الأعلام، ج ٤ ص ١٠٨",
+"en": "Sahih al-Bukhari 1122, Sahih al-Bukhari 72, al-Zirikli, al-A‘lam, vol. 4, p. 108"
+}
+},
+{
+"id": "hudhayfah",
+"g": "m",
+"name": {
+"ar": "حذيفة بن اليمان",
+"en": "Hudhayfah ibn al-Yaman"
+},
+"clue": {
+"ar": "كان يسأل عن الشر ليتقيه",
+"en": "He asked about evil so as to avoid it"
+},
+"hints": [
+{
+"ar": "أرسله النبي ﷺ ليلة الخندق ليأتي بخبر العدو",
+"en": "The Prophet ﷺ sent him for news of the enemy on a night of the Trench"
+},
+{
+"ar": "ولاه عمر المدائن",
+"en": "Umar made him governor of al-Mada’in"
+},
+{
+"ar": "صاحب سر النبي ﷺ في المنافقين",
+"en": "He knew from the Prophet ﷺ who the hypocrites were"
+}
+],
+"story": {
+"ar": "قال: كان الناس يسألون رسول الله ﷺ عن الخير، وكنت أسأله عن الشر مخافة أن يدركني. وفي ليلة الخندق الباردة دخل معسكر العدو وحده ورجع بالخبر.",
+"en": "He said: “People asked the Messenger of Allah ﷺ about good, and I asked him about evil, for fear it would reach me.” On a cold night of the Trench he went into the enemy camp alone and came back with the news."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٠٦، صحيح مسلم ١٧٨٨، الزركلي، الأعلام، ج ٢ ص ١٧١",
+"en": "Sahih al-Bukhari 3606, Sahih Muslim 1788, al-Zirikli, al-A‘lam, vol. 2, p. 171"
+}
+},
+{
+"id": "khalid",
+"g": "m",
+"name": {
+"ar": "خالد بن الوليد",
+"en": "Khalid ibn al-Walid"
+},
+"clue": {
+"ar": "كان قائد خيل قريش",
+"en": "He led the horsemen of Quraysh"
+},
+"hints": [
+{
+"ar": "انكسرت في يده تسعة أسياف يوم مؤتة",
+"en": "Nine swords broke in his hand at Mu’tah"
+},
+{
+"ar": "عزله عمر فبقي يقاتل جنديًا",
+"en": "Umar removed him from command, and he fought on as a soldier"
+},
+{
+"ar": "سيف الله",
+"en": "The Sword of Allah"
+}
+],
+"story": {
+"ar": "بعد استشهاد القادة الثلاثة في مؤتة أخذ الراية ففتح الله عليه، وقال فيه النبي ﷺ: سيف من سيوف الله. ثم قاد الجيوش في العراق والشام.",
+"en": "After the three commanders were martyred at Mu’tah he took the banner and Allah gave him success. The Prophet ﷺ called him “a sword among the swords of Allah”. He later led armies in Iraq and al-Sham."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٢٦٢، صحيح البخاري ٤٢٦٥، الزركلي، الأعلام، ج ٢ ص ٣٠٠",
+"en": "Sahih al-Bukhari 4262, Sahih al-Bukhari 4265, al-Zirikli, al-A‘lam, vol. 2, p. 300"
+}
+},
+{
+"id": "amr",
+"g": "m",
+"name": {
+"ar": "عمرو بن العاص",
+"en": "Amr ibn al-As"
+},
+"clue": {
+"ar": "من أذكى العرب وأدهاهم",
+"en": "One of the cleverest of the Arabs"
+},
+"hints": [
+{
+"ar": "قال له النبي ﷺ: الإسلام يهدم ما كان قبله",
+"en": "The Prophet ﷺ told him: “Islam wipes out what came before it”"
+},
+{
+"ar": "أمّره النبي ﷺ في ذات السلاسل",
+"en": "The Prophet ﷺ made him commander at Dhat al-Salasil"
+},
+{
+"ar": "فاتح مصر",
+"en": "He opened Egypt"
+}
+],
+"story": {
+"ar": "لما أراد أن يبايع قبض يده وقال: أشترط أن يُغفر لي. فقال النبي ﷺ: أما علمت أن الإسلام يهدم ما كان قبله؟ ثم فتح مصر في خلافة عمر.",
+"en": "When he came to pledge he held back his hand: “On condition that I am forgiven.” The Prophet ﷺ said: “Do you not know that Islam wipes out what came before it?” He later opened Egypt in Umar’s time."
+},
+"ref": {
+"ar": "صحيح مسلم ١٢١، صحيح البخاري ٣٦٦٢، الزركلي، الأعلام، ج ٥ ص ٧٩",
+"en": "Sahih Muslim 121, Sahih al-Bukhari 3662, al-Zirikli, al-A‘lam, vol. 5, p. 79"
+}
+},
+{
+"id": "muawiyah",
+"g": "m",
+"name": {
+"ar": "معاوية بن أبي سفيان",
+"en": "Mu‘awiyah ibn Abi Sufyan"
+},
+"clue": {
+"ar": "عُرف بالحلم والفصاحة",
+"en": "Known for patience and fine speech"
+},
+"hints": [
+{
+"ar": "كان يكتب للنبي ﷺ",
+"en": "He was one of the Prophet’s ﷺ scribes"
+},
+{
+"ar": "ولاه عمر دمشق",
+"en": "Umar made him governor of Damascus"
+},
+{
+"ar": "مؤسس الدولة الأموية",
+"en": "He founded the Umayyad state"
+}
+],
+"story": {
+"ar": "طلب أبوه من النبي ﷺ أن يجعله كاتبًا عنده فأجابه. وقال عنه ابن عباس: إنه فقيه. وحكم الشام سنين طويلة ثم صار خليفة، وكانت دمشق عاصمته.",
+"en": "His father asked the Prophet ﷺ to make him a scribe, and he agreed. Ibn Abbas said of him: “He is a man of understanding.” He governed al-Sham for many years, then became caliph with Damascus as his capital."
+},
+"ref": {
+"ar": "صحيح مسلم ٢٥٠١، صحيح البخاري ٣٧٦٥، الزركلي، الأعلام، ج ٧ ص ٢٦١",
+"en": "Sahih Muslim 2501, Sahih al-Bukhari 3765, al-Zirikli, al-A‘lam, vol. 7, p. 261"
+}
+},
+{
+"id": "hasan",
+"g": "m",
+"name": {
+"ar": "الحسن بن علي",
+"en": "al-Hasan ibn Ali"
+},
+"clue": {
+"ar": "وُلد في المدينة سنة ثلاث",
+"en": "Born in Madinah in year 3"
+},
+"hints": [
+{
+"ar": "حج عشرين مرة ماشيًا",
+"en": "He made hajj twenty times on foot"
+},
+{
+"ar": "ترك الخلافة ليصلح بين المسلمين",
+"en": "He gave up the caliphate to bring peace among Muslims"
+},
+{
+"ar": "قال النبي ﷺ: إن ابني هذا سيد",
+"en": "The Prophet ﷺ said: “This son of mine is a leader”"
+}
+],
+"story": {
+"ar": "صعد النبي ﷺ المنبر وهو معه، وقال: إن ابني هذا سيد، ولعل الله أن يصلح به بين فئتين عظيمتين من المسلمين. فوقع ذلك: ترك الخلافة سنة ٤١، وسُمي ذلك العام عام الجماعة.",
+"en": "The Prophet ﷺ stood on the minbar with him and said: “This son of mine is a leader, and Allah may make peace through him between two great groups of Muslims.” It happened: he gave up the caliphate in 41 AH, and that year was called the Year of Unity."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٧٠٤، الزركلي، الأعلام، ج ٢ ص ٢٠٠",
+"en": "Sahih al-Bukhari 2704, al-Zirikli, al-A‘lam, vol. 2, p. 200"
+}
+},
+{
+"id": "husayn",
+"g": "m",
+"name": {
+"ar": "الحسين بن علي",
+"en": "al-Husayn ibn Ali"
+},
+"clue": {
+"ar": "وُلد في المدينة سنة أربع",
+"en": "Born in Madinah in year 4"
+},
+"hints": [
+{
+"ar": "من سيدي شباب أهل الجنة",
+"en": "One of the two masters of the youth of Paradise"
+},
+{
+"ar": "استشهد في كربلاء",
+"en": "He was martyred at Karbala"
+},
+{
+"ar": "سماه النبي ﷺ هو وأخاه: ريحانتاي من الدنيا",
+"en": "The Prophet ﷺ called him and his brother “my two sweet basils in this world”"
+}
+],
+"story": {
+"ar": "هو ابن فاطمة وعلي. كان النبي ﷺ يحبه ويحمله هو وأخاه. وقُتل مظلومًا في كربلاء بالعراق سنة ٦١، فحزن المسلمون عليه.",
+"en": "He was the son of Fatimah and Ali. The Prophet ﷺ loved him and his brother. He was wrongfully killed at Karbala in Iraq in 61 AH, and the Muslims grieved for him."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٧٥٣، الزركلي، الأعلام، ج ٢ ص ٢٤٣",
+"en": "Sahih al-Bukhari 3753, al-Zirikli, al-A‘lam, vol. 2, p. 243"
+}
+},
+{
+"id": "hassan",
+"g": "m",
+"name": {
+"ar": "حسان بن ثابت",
+"en": "Hassan ibn Thabit"
+},
+"clue": {
+"ar": "عاش في الجاهلية ثم في الإسلام",
+"en": "He lived long before Islam and long after"
+},
+"hints": [
+{
+"ar": "كان يمدح الملوك قبل الإسلام",
+"en": "He praised kings before Islam"
+},
+{
+"ar": "دعا له النبي ﷺ: اللهم أيده بروح القدس",
+"en": "The Prophet ﷺ prayed: “O Allah, support him with the Holy Spirit”, Jibril"
+},
+{
+"ar": "شاعر النبي ﷺ",
+"en": "The Prophet’s ﷺ poet"
+}
+],
+"story": {
+"ar": "كانت قريش تهجو المسلمين بالشعر، فقال له النبي ﷺ: أجب عني. فكان لسانه سلاحًا يدافع به، وينشد الشعر في المسجد.",
+"en": "Quraysh attacked the Muslims in verse, so the Prophet ﷺ told him: “Answer for me.” His tongue was his weapon, and he recited his poems in the mosque."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٢١٢، الزركلي، الأعلام، ج ٢ ص ١٧٥",
+"en": "Sahih al-Bukhari 3212, al-Zirikli, al-A‘lam, vol. 2, p. 175"
+}
+},
+{
+"id": "maktum",
+"g": "m",
+"name": {
+"ar": "عبد الله بن أم مكتوم",
+"en": "Abdullah ibn Umm Maktum"
+},
+"clue": {
+"ar": "كان ضرير البصر",
+"en": "He was blind"
+},
+"hints": [
+{
+"ar": "استخلفه النبي ﷺ على المدينة ليصلي بالناس",
+"en": "The Prophet ﷺ left him in Madinah to lead the prayer"
+},
+{
+"ar": "نزلت فيه: عبس وتولى",
+"en": "“He frowned and turned away” came down about him"
+},
+{
+"ar": "كان يؤذن للفجر بعد أذان بلال",
+"en": "He gave the Fajr adhan after Bilal’s"
+}
+],
+"story": {
+"ar": "قال النبي ﷺ: إن بلالًا يؤذن بليل، فكلوا واشربوا حتى ينادي هو. وحضر القادسية وهو أعمى ومعه راية سوداء.",
+"en": "The Prophet ﷺ said: “Bilal calls while it is still night, so eat and drink until he calls.” He was at al-Qadisiyyah, blind, carrying a black banner."
+},
+"ref": {
+"ar": "صحيح البخاري ٦١٧، سورة عبس ١-٢، الزركلي، الأعلام، ج ٥ ص ٨٣",
+"en": "Sahih al-Bukhari 617, ‘Abasa 80:1-2, al-Zirikli, al-A‘lam, vol. 5, p. 83"
+}
+},
+{
+"id": "khubayb",
+"g": "m",
+"name": {
+"ar": "خبيب بن عدي",
+"en": "Khubayb ibn Adi"
+},
+"clue": {
+"ar": "من الأنصار، غُدر به وبأصحابه",
+"en": "One of the Ansar, betrayed with his companions"
+},
+"hints": [
+{
+"ar": "كان يأكل العنب في مكة وليس فيها ثمر",
+"en": "He was seen eating grapes in Makkah when there was no fruit there"
+},
+{
+"ar": "كان أسيرًا في مكة فلم يؤذ طفلًا اقترب منه",
+"en": "As a captive in Makkah he did not harm a child who came near him"
+},
+{
+"ar": "أول من صلى ركعتين قبل القتل",
+"en": "The first to pray two rak‘ahs before being killed"
+}
+],
+"story": {
+"ar": "أسروه وباعوه لأهل مكة ليقتلوه. فطلب أن يصلي ركعتين، وقال: لولا أن تظنوا أن بي جزعًا لأطلت. فصارت سنة لكل مسلم يُقتل صبرًا.",
+"en": "He was captured and sold to people of Makkah who wanted to kill him. He asked to pray two rak‘ahs and said: “If you would not think I was afraid, I would have made them longer.” It became the way of every Muslim held and put to death."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٠٤٥",
+"en": "Sahih al-Bukhari 3045"
+}
+},
+{
+"id": "khadijah",
+"g": "w",
+"name": {
+"ar": "خديجة بنت خويلد",
+"en": "Khadijah bint Khuwaylid"
+},
+"clue": {
+"ar": "تاجرة غنية من أشراف مكة",
+"en": "A rich trader from a noble family of Makkah"
+},
+"hints": [
+{
+"ar": "أول من آمن بالنبي ﷺ",
+"en": "The first to believe in the Prophet ﷺ"
+},
+{
+"ar": "قالت: والله ما يخزيك الله أبدًا",
+"en": "She said: “By Allah, Allah will never disgrace you”"
+},
+{
+"ar": "أولى زوجات النبي ﷺ",
+"en": "The Prophet’s ﷺ first wife"
+}
+],
+"story": {
+"ar": "رجع إليها النبي ﷺ من غار حراء يرجف فؤاده، فطمأنته: إنك لتصل الرحم، وتحمل الكل، وتقري الضيف. وبشرها جبريل ببيت في الجنة لا صخب فيه ولا نصب.",
+"en": "The Prophet ﷺ came back from the cave of Hira with his heart trembling, and she calmed him: “You keep family ties, carry the weak and honour the guest.” Jibril gave her good news of a house in Paradise with no noise and no tiredness."
+},
+"ref": {
+"ar": "صحيح البخاري ٣، صحيح البخاري ٣٨٢٠، الزركلي، الأعلام، ج ٢ ص ٣٠٢",
+"en": "Sahih al-Bukhari 3, Sahih al-Bukhari 3820, al-Zirikli, al-A‘lam, vol. 2, p. 302"
+}
+},
+{
+"id": "aishah",
+"g": "w",
+"name": {
+"ar": "عائشة بنت أبي بكر",
+"en": "Aishah bint Abi Bakr"
+},
+"clue": {
+"ar": "كان كبار الصحابة يسألونها",
+"en": "The senior companions came to her with questions"
+},
+"hints": [
+{
+"ar": "روت أكثر من ألفي حديث",
+"en": "She narrated more than two thousand hadiths"
+},
+{
+"ar": "أرسل إليها جبريل السلام",
+"en": "Jibril sent her his greeting of peace"
+},
+{
+"ar": "أم المؤمنين بنت الصديق",
+"en": "Mother of the believers, daughter of al-Siddiq"
+}
+],
+"story": {
+"ar": "قال لها النبي ﷺ: هذا جبريل يقرئك السلام. فردت: وعليه السلام ورحمة الله وبركاته، ترى ما لا أرى. وكانت أفقه نساء المسلمين.",
+"en": "The Prophet ﷺ told her: “This is Jibril, greeting you with peace.” She answered: “And on him be peace, and Allah’s mercy and blessings. You see what I do not.” She was the most learned of the Muslim women."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٧٦٨، الزركلي، الأعلام، ج ٣ ص ٢٤٠",
+"en": "Sahih al-Bukhari 3768, al-Zirikli, al-A‘lam, vol. 3, p. 240"
+}
+},
+{
+"id": "hafsah",
+"g": "w",
+"name": {
+"ar": "حفصة بنت عمر",
+"en": "Hafsah bint Umar"
+},
+"clue": {
+"ar": "هاجرت مع زوجها الأول ثم مات عنها",
+"en": "She emigrated with her first husband, who then died"
+},
+"hints": [
+{
+"ar": "من أمهات المؤمنين",
+"en": "One of the mothers of the believers"
+},
+{
+"ar": "أبوها ثاني الخلفاء",
+"en": "Her father was the second caliph"
+},
+{
+"ar": "حُفظت عندها صحف القرآن",
+"en": "The pages of the Quran were kept with her"
+}
+],
+"story": {
+"ar": "الصحف التي جُمع فيها القرآن كانت عند أبي بكر، ثم عند عمر، ثم عندها. ومنها أخذ عثمان ما نُسخت منه المصاحف، ثم ردها إليها.",
+"en": "The pages in which the Quran was gathered were with Abu Bakr, then Umar, then her. Uthman borrowed them to make the copies, then gave them back to her."
+},
+"ref": {
+"ar": "صحيح البخاري ٤٩٨٦، صحيح البخاري ٤٩٨٧، الزركلي، الأعلام، ج ٢ ص ٢٦٥",
+"en": "Sahih al-Bukhari 4986, Sahih al-Bukhari 4987, al-Zirikli, al-A‘lam, vol. 2, p. 265"
+}
+},
+{
+"id": "ummsalamah",
+"g": "w",
+"name": {
+"ar": "أم سلمة",
+"en": "Umm Salamah"
+},
+"clue": {
+"ar": "هاجرت إلى الحبشة ثم إلى المدينة",
+"en": "She emigrated to Abyssinia, then to Madinah"
+},
+"hints": [
+{
+"ar": "عُرفت بكمال العقل",
+"en": "She was known for her wisdom"
+},
+{
+"ar": "مات زوجها من جرحه فتزوجها النبي ﷺ",
+"en": "Her husband died of a wound and the Prophet ﷺ married her"
+},
+{
+"ar": "أشارت برأي حل الأمر يوم الحديبية",
+"en": "Her advice settled the matter at al-Hudaybiyah"
+}
+],
+"story": {
+"ar": "بعد صلح الحديبية أمر النبي ﷺ أصحابه أن ينحروا ويحلقوا فلم يقم أحد من شدة الحزن. فقالت له: اخرج ولا تكلم أحدًا حتى تنحر وتحلق. ففعل، فقاموا كلهم.",
+"en": "After the treaty the Prophet ﷺ told his companions to sacrifice and shave, but in their grief no one rose. She said: “Go out, speak to no one, and sacrifice and shave yourself.” He did, and they all got up."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٧٣١، الزركلي، الأعلام، ج ٨ ص ٩٨",
+"en": "Sahih al-Bukhari 2731, al-Zirikli, al-A‘lam, vol. 8, p. 98"
+}
+},
+{
+"id": "zaynab",
+"g": "w",
+"name": {
+"ar": "زينب بنت جحش",
+"en": "Zaynab bint Jahsh"
+},
+"clue": {
+"ar": "كان اسمها برة فغُير",
+"en": "Her name was changed from Barrah"
+},
+"hints": [
+{
+"ar": "كانت تعمل بيدها وتتصدق",
+"en": "She worked with her hands and gave to charity"
+},
+{
+"ar": "أول أمهات المؤمنين وفاة بعد النبي ﷺ",
+"en": "The first of his wives to die after the Prophet ﷺ"
+},
+{
+"ar": "قالت: زوجني الله من فوق سبع سماوات",
+"en": "She said: “Allah married me from above seven heavens”"
+}
+],
+"story": {
+"ar": "قال النبي ﷺ لأزواجه: أسرعكن لحاقًا بي أطولكن يدًا. فكن يقسن أيديهن، ثم عرفن أن طول اليد هو الصدقة، لأنها كانت تعمل بيدها وتتصدق.",
+"en": "The Prophet ﷺ told his wives: “The first of you to follow me is the one with the longest hand.” They measured their hands, then understood that it meant charity, because she worked with her hands and gave."
+},
+"ref": {
+"ar": "صحيح البخاري ٧٤٢٠، صحيح مسلم ٢٤٥٢، الزركلي، الأعلام، ج ٣ ص ٦٦",
+"en": "Sahih al-Bukhari 7420, Sahih Muslim 2452, al-Zirikli, al-A‘lam, vol. 3, p. 66"
+}
+},
+{
+"id": "safiyyah",
+"g": "w",
+"name": {
+"ar": "صفية بنت حيي",
+"en": "Safiyyah bint Huyayy"
+},
+"clue": {
+"ar": "كان أبوها زعيمًا في قومه من اليهود",
+"en": "Her father was a chief among his Jewish people"
+},
+"hints": [
+{
+"ar": "أسلمت بعد خيبر",
+"en": "She became Muslim after Khaybar"
+},
+{
+"ar": "زارت النبي ﷺ في اعتكافه فمشى معها",
+"en": "She visited the Prophet ﷺ in i‘tikaf and he walked her back"
+},
+{
+"ar": "أعتقها النبي ﷺ وتزوجها",
+"en": "The Prophet ﷺ freed her and married her"
+}
+],
+"story": {
+"ar": "زارته في المسجد ليلًا فقام يوصلها، فمر رجلان فأسرعا، فقال ﷺ: على رسلكما، إنما هي صفية. فعلّمنا أن نزيل الشك من قلوب الناس.",
+"en": "She visited him in the mosque at night and he rose to see her home. Two men hurried past, and he ﷺ said: “Slow down. It is Safiyyah.” He taught us to clear doubt from people’s hearts."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٠٣٥، صحيح البخاري ٥٠٨٦، الزركلي، الأعلام، ج ٣ ص ٢٠٦",
+"en": "Sahih al-Bukhari 2035, Sahih al-Bukhari 5086, al-Zirikli, al-A‘lam, vol. 3, p. 206"
+}
+},
+{
+"id": "fatimah",
+"g": "w",
+"name": {
+"ar": "فاطمة الزهراء",
+"en": "Fatimah al-Zahra"
+},
+"clue": {
+"ar": "كانت تطحن بالرحى حتى أثرت في يدها",
+"en": "She ground grain until it marked her hands"
+},
+"hints": [
+{
+"ar": "أم الحسن والحسين",
+"en": "Mother of al-Hasan and al-Husayn"
+},
+{
+"ar": "علّمها النبي ﷺ التسبيح قبل النوم بدل خادم",
+"en": "The Prophet ﷺ taught her tasbih before sleep instead of a servant"
+},
+{
+"ar": "بنت النبي ﷺ وسيدة نساء أهل الجنة",
+"en": "The Prophet’s ﷺ daughter and first of the women of Paradise"
+}
+],
+"story": {
+"ar": "أسرّ إليها النبي ﷺ في مرضه فبكت، ثم أسرّ إليها فضحكت: أخبرها أنها أول أهله لحاقًا به، وأنها سيدة نساء أهل الجنة. وتوفيت بعده بستة أشهر.",
+"en": "In his illness the Prophet ﷺ whispered to her and she wept, then whispered again and she laughed. He told her that she would be the first of his family to follow him, and that she is the first lady of Paradise. She died six months after him."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٦٢٤، صحيح البخاري ٥٣٦١، الزركلي، الأعلام، ج ٥ ص ١٣٢",
+"en": "Sahih al-Bukhari 3624, Sahih al-Bukhari 5361, al-Zirikli, al-A‘lam, vol. 5, p. 132"
+}
+},
+{
+"id": "asma",
+"g": "w",
+"name": {
+"ar": "أسماء بنت أبي بكر",
+"en": "Asma bint Abi Bakr"
+},
+"clue": {
+"ar": "عاشت نحو مئة سنة وعقلها حاضر",
+"en": "She lived about a hundred years with a sharp mind"
+},
+"hints": [
+{
+"ar": "زوجها الزبير وابنها عبد الله",
+"en": "Her husband was al-Zubayr and her son Abdullah"
+},
+{
+"ar": "أخت عائشة لأبيها",
+"en": "A half sister of Aishah"
+},
+{
+"ar": "ذات النطاقين",
+"en": "“She of the two belts”"
+}
+],
+"story": {
+"ar": "صنعت طعام النبي ﷺ وأبيها للهجرة، فلم تجد ما تربطه به، فشقت نطاقها نصفين: ربطت السقاء بواحد والسفرة بالآخر.",
+"en": "She made the food for the Prophet ﷺ and her father for the Hijrah and found nothing to tie it with. So she tore her belt in two and tied the water skin with one half and the food with the other."
+},
+"ref": {
+"ar": "صحيح البخاري ٢٩٧٩، الزركلي، الأعلام، ج ١ ص ٣٠٥",
+"en": "Sahih al-Bukhari 2979, al-Zirikli, al-A‘lam, vol. 1, p. 305"
+}
+},
+{
+"id": "sumayyah",
+"g": "w",
+"name": {
+"ar": "سمية بنت خباط",
+"en": "Sumayyah bint Khabbat"
+},
+"clue": {
+"ar": "أسلمت وهي كبيرة في السن",
+"en": "She became Muslim in old age"
+},
+"hints": [
+{
+"ar": "من أوائل من أظهروا إسلامهم في مكة",
+"en": "Among the first to show their Islam openly in Makkah"
+},
+{
+"ar": "أم عمار بن ياسر",
+"en": "Mother of Ammar ibn Yasir"
+},
+{
+"ar": "أول شهيدة في الإسلام",
+"en": "The first martyr in Islam"
+}
+],
+"story": {
+"ar": "عذبتها قريش مع زوجها ياسر وابنها عمار ليتركوا دينهم فصبروا. وطعنها أبو جهل بحربة فاستشهدت.",
+"en": "Quraysh tortured her with her husband Yasir and son Ammar to make them leave their religion, and they held on. Abu Jahl struck her with a spear and she was martyred."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ١٤٠، ابن سعد، الطبقات الكبرى، ج ٨ ص ٢٦٥",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 140, Ibn Sa‘d, al-Tabaqat al-Kubra, vol. 8, p. 265"
+}
+},
+{
+"id": "ummsulaym",
+"g": "w",
+"name": {
+"ar": "أم سليم",
+"en": "Umm Sulaym"
+},
+"clue": {
+"ar": "كان مهرها إسلام زوجها",
+"en": "Her dowry was her husband’s Islam"
+},
+"hints": [
+{
+"ar": "كانت تسقي الجرحى في الغزوات",
+"en": "She carried water to the wounded in battle"
+},
+{
+"ar": "اتخذت خنجرًا يوم حنين",
+"en": "She carried a dagger at Hunayn"
+},
+{
+"ar": "أم أنس بن مالك",
+"en": "Mother of Anas ibn Malik"
+}
+],
+"story": {
+"ar": "خطبها أبو طلحة قبل أن يسلم، فقالت: مهري إسلامك، فأسلم. وسمع النبي ﷺ حركتها في الجنة. وهي التي أهدت ابنها أنسًا ليخدمه.",
+"en": "Abu Talhah asked to marry her before he was Muslim. She said: “My dowry is your Islam”, and he accepted it. The Prophet ﷺ heard her footsteps in Paradise. It was she who gave her son Anas to serve him."
+},
+"ref": {
+"ar": "صحيح مسلم ٢٤٥٦، صحيح مسلم ١٨٠٩، الزركلي، الأعلام، ج ٣ ص ٣٣",
+"en": "Sahih Muslim 2456, Sahih Muslim 1809, al-Zirikli, al-A‘lam, vol. 3, p. 33"
+}
+},
+{
+"id": "nusaybah",
+"g": "w",
+"name": {
+"ar": "نسيبة بنت كعب (أم عمارة)",
+"en": "Nusaybah bint Ka‘b (Umm Umarah)"
+},
+"clue": {
+"ar": "شهدت بيعة العقبة",
+"en": "She was at the pledge of al-Aqabah"
+},
+"hints": [
+{
+"ar": "قُطعت يدها في اليمامة",
+"en": "She lost her hand at al-Yamamah"
+},
+{
+"ar": "جُرحت اثني عشر جرحًا يوم أحد",
+"en": "She took twelve wounds at Uhud"
+},
+{
+"ar": "دافعت عن النبي ﷺ يوم أحد",
+"en": "She defended the Prophet ﷺ at Uhud"
+}
+],
+"story": {
+"ar": "خرجت يوم أحد تسقي الجرحى، فلما تراجع الناس ثبتت تقاتل عند النبي ﷺ. ويُروى أنه قال: ما التفت يمينًا ولا شمالًا إلا رأيتها تقاتل دوني.",
+"en": "She went out at Uhud to give water to the wounded. When people fell back she stood and fought beside the Prophet ﷺ. It is reported that he said: “I did not turn right or left without seeing her fighting to protect me.”"
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٨ ص ١٩",
+"en": "al-Zirikli, al-A‘lam, vol. 8, p. 19"
+}
+},
+{
+"id": "ummayman",
+"g": "w",
+"name": {
+"ar": "أم أيمن",
+"en": "Umm Ayman"
+},
+"clue": {
+"ar": "اسمها بركة",
+"en": "Her name was Barakah"
+},
+"hints": [
+{
+"ar": "ابنها أسامة بن زيد",
+"en": "Usamah ibn Zayd was her son"
+},
+{
+"ar": "حاضنة النبي ﷺ في صغره",
+"en": "She looked after the Prophet ﷺ when he was small"
+},
+{
+"ar": "زارها أبو بكر وعمر فأبكتهما",
+"en": "Abu Bakr and Umar visited her and she made them weep"
+}
+],
+"story": {
+"ar": "كان النبي ﷺ يزورها. وبعد وفاته زارها أبو بكر وعمر فبكت، وقالت: ما أبكي إلا أن الوحي قد انقطع من السماء. فبكيا معها.",
+"en": "The Prophet ﷺ used to visit her. After he died Abu Bakr and Umar visited her and she wept: “I weep only because revelation from heaven has stopped.” And they wept with her."
+},
+"ref": {
+"ar": "صحيح مسلم ٢٤٥٤، صحيح البخاري ٣٧٣٧",
+"en": "Sahih Muslim 2454, Sahih al-Bukhari 3737"
+}
+},
+{
+"id": "safiyyahm",
+"g": "w",
+"name": {
+"ar": "صفية بنت عبد المطلب",
+"en": "Safiyyah bint Abd al-Muttalib"
+},
+"clue": {
+"ar": "شاعرة من سادة قريش",
+"en": "A poet from the leading family of Quraysh"
+},
+"hints": [
+{
+"ar": "قتلت جاسوسًا اقترب من حصن النساء",
+"en": "She killed a spy who came near the women’s fort"
+},
+{
+"ar": "أخت حمزة وأم الزبير",
+"en": "Sister of Hamzah and mother of al-Zubayr"
+},
+{
+"ar": "عمة النبي ﷺ",
+"en": "The Prophet’s ﷺ aunt"
+}
+],
+"story": {
+"ar": "ذكر المؤرخون أن جاسوسًا دار حول الحصن الذي فيه النساء والأطفال، فأخذت عمودًا ونزلت إليه فقتلته. ولما استشهد أخوها حمزة جاءت حتى رأته، ورثته بشعرها.",
+"en": "Historians tell that a spy went round the fort where the women and children were, so she took a pole, went down and killed him. When her brother Hamzah was martyred she came to see him, and mourned him in her poems."
+},
+"ref": {
+"ar": "صحيح البخاري ٣٥٢٧، الزركلي، الأعلام، ج ٣ ص ٢٠٦",
+"en": "Sahih al-Bukhari 3527, al-Zirikli, al-A‘lam, vol. 3, p. 206"
+}
+},
+{
+"id": "khansa",
+"g": "w",
+"name": {
+"ar": "الخنساء",
+"en": "al-Khansa"
+},
+"clue": {
+"ar": "أدركت الجاهلية والإسلام",
+"en": "She lived before Islam and in it"
+},
+"hints": [
+{
+"ar": "كان النبي ﷺ يعجبه شعرها",
+"en": "The Prophet ﷺ liked her poetry"
+},
+{
+"ar": "رثت أخاها صخرًا",
+"en": "She mourned her brother Sakhr in verse"
+},
+{
+"ar": "أشهر شاعرات العرب",
+"en": "The most famous woman poet of the Arabs"
+}
+],
+"story": {
+"ar": "وفدت على النبي ﷺ مع قومها فأسلمت، وكان يستنشدها ويقول: هيه يا خنساء. ويذكر المؤرخون أن أبناءها الأربعة استشهدوا في القادسية فحمدت الله.",
+"en": "She came to the Prophet ﷺ with her people and became Muslim. He would ask her for verses, saying: “Go on, Khansa.” Historians mention that her four sons were martyred at al-Qadisiyyah and that she praised Allah."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٢ ص ٨٦",
+"en": "al-Zirikli, al-A‘lam, vol. 2, p. 86"
+}
+},
+{
+"id": "musayyib",
+"g": "s",
+"name": {
+"ar": "سعيد بن المسيب",
+"en": "Sa‘id ibn al-Musayyib"
+},
+"clue": {
+"ar": "كان يعيش من تجارة الزيت",
+"en": "He lived from trading in oil"
+},
+"hints": [
+{
+"ar": "أحفظ الناس لأقضية عمر",
+"en": "He knew Umar’s judgments better than anyone"
+},
+{
+"ar": "أحد الفقهاء السبعة في المدينة",
+"en": "One of the seven jurists of Madinah"
+},
+{
+"ar": "سيد التابعين",
+"en": "The master of the tabi‘in"
+}
+],
+"story": {
+"ar": "وُلد بعد وفاة النبي ﷺ بسنين، وأخذ العلم عن الصحابة. جمع الحديث والفقه والزهد، وكان لا يأخذ عطاء من الحكام.",
+"en": "He was born some years after the Prophet ﷺ died and learned from the companions. He joined hadith, fiqh and a simple life, and took no money from the rulers."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ١٠٢",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 102"
+}
+},
+{
+"id": "hasanbasri",
+"g": "s",
+"name": {
+"ar": "الحسن البصري",
+"en": "al-Hasan al-Basri"
+},
+"clue": {
+"ar": "كلامه يشبه الحكم",
+"en": "His words were full of wisdom"
+},
+"hints": [
+{
+"ar": "وُلد في المدينة وعاش في العراق",
+"en": "Born in Madinah, he lived in Iraq"
+},
+{
+"ar": "كان ينصح الولاة ولا يخاف",
+"en": "He advised governors without fear"
+},
+{
+"ar": "إمام أهل البصرة",
+"en": "The imam of Basrah"
+}
+],
+"story": {
+"ar": "لما صار عمر بن عبد العزيز خليفة كتب إليه يطلب أعوانًا، فأجابه: أما أبناء الدنيا فلا تريدهم، وأما أبناء الآخرة فلا يريدونك، فاستعن بالله.",
+"en": "When Umar ibn Abd al-Aziz became caliph he wrote to him asking for helpers. He answered: “You do not want those who love this world, and those who love the next do not want you. So ask Allah for help.”"
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٢ ص ٢٢٦",
+"en": "al-Zirikli, al-A‘lam, vol. 2, p. 226"
+}
+},
+{
+"id": "ata",
+"g": "s",
+"name": {
+"ar": "عطاء بن أبي رباح",
+"en": "Ata ibn Abi Rabah"
+},
+"clue": {
+"ar": "وُلد في اليمن",
+"en": "Born in Yemen"
+},
+"hints": [
+{
+"ar": "تابعي من كبار الفقهاء",
+"en": "A tabi‘i and a great jurist"
+},
+{
+"ar": "كان عبدًا ثم صار إمامًا",
+"en": "He was a slave, then became an imam"
+},
+{
+"ar": "مفتي أهل مكة",
+"en": "The mufti of Makkah"
+}
+],
+"story": {
+"ar": "نشأ في مكة وتعلم فيها حتى صار مفتي أهلها ومحدثهم. رفعه العلم فوق أصحاب المال والنسب.",
+"en": "He grew up in Makkah and studied until he became its mufti and teacher of hadith. Knowledge raised him above those with money and noble families."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٤ ص ٢٣٥",
+"en": "al-Zirikli, al-A‘lam, vol. 4, p. 235"
+}
+},
+{
+"id": "abuhanifah",
+"g": "s",
+"name": {
+"ar": "أبو حنيفة",
+"en": "Abu Hanifah"
+},
+"clue": {
+"ar": "كان يبيع القماش في الكوفة",
+"en": "He sold cloth in Kufah"
+},
+"hints": [
+{
+"ar": "رفض منصب القضاء فحُبس",
+"en": "He refused to be a judge and was imprisoned"
+},
+{
+"ar": "قال الشافعي: الناس عيال في الفقه عليه",
+"en": "al-Shafi‘i said: “In fiqh, people depend on him”"
+},
+{
+"ar": "إليه يُنسب المذهب الحنفي",
+"en": "The Hanafi school is named after him"
+}
+],
+"story": {
+"ar": "اسمه النعمان بن ثابت. كان تاجرًا يطلب العلم حتى صار أحد الأئمة الأربعة. طلب منه المنصور أن يتولى القضاء فأبى ورعًا.",
+"en": "His name was al-Nu‘man ibn Thabit. He was a trader who studied until he became one of the four imams. The caliph al-Mansur wanted him as a judge and he refused out of caution."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٨ ص ٣٦",
+"en": "al-Zirikli, al-A‘lam, vol. 8, p. 36"
+}
+},
+{
+"id": "malik",
+"g": "s",
+"name": {
+"ar": "مالك بن أنس",
+"en": "Malik ibn Anas"
+},
+"clue": {
+"ar": "عاش ومات في المدينة",
+"en": "He lived and died in Madinah"
+},
+"hints": [
+{
+"ar": "قال للخليفة: العلم يؤتى",
+"en": "He told the caliph: “One goes to knowledge”"
+},
+{
+"ar": "ألف كتاب الموطأ",
+"en": "He wrote al-Muwatta’"
+},
+{
+"ar": "إمام دار الهجرة",
+"en": "The imam of the city of the Hijrah"
+}
+],
+"story": {
+"ar": "أرسل إليه هارون الرشيد ليأتيه فيحدثه، فقال: العلم يؤتى. فجاءه الخليفة إلى بيته وجلس بين يديه. وهو أحد الأئمة الأربعة.",
+"en": "Harun al-Rashid sent for him to come and teach him. He said: “One goes to knowledge.” So the caliph came to his house and sat before him. He is one of the four imams."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٥ ص ٢٥٧",
+"en": "al-Zirikli, al-A‘lam, vol. 5, p. 257"
+}
+},
+{
+"id": "shafii",
+"g": "s",
+"name": {
+"ar": "الشافعي",
+"en": "al-Shafi‘i"
+},
+"clue": {
+"ar": "وُلد في غزة ونشأ في مكة",
+"en": "Born in Gaza, he grew up in Makkah"
+},
+"hints": [
+{
+"ar": "كان راميًا يصيب عشرة من عشرة",
+"en": "An archer who hit ten out of ten"
+},
+{
+"ar": "أفتى وهو ابن عشرين سنة",
+"en": "He gave fatwas at twenty"
+},
+{
+"ar": "ألف كتاب الأم",
+"en": "He wrote “al-Umm”"
+}
+],
+"story": {
+"ar": "اسمه محمد بن إدريس. برع في الشعر واللغة والرمي ثم أقبل على الفقه والحديث، فصار أحد الأئمة الأربعة. وتوفي في مصر.",
+"en": "His name was Muhammad ibn Idris. He excelled in poetry, language and archery, then turned to fiqh and hadith and became one of the four imams. He died in Egypt."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٢٦",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 26"
+}
+},
+{
+"id": "ahmad",
+"g": "s",
+"name": {
+"ar": "أحمد بن حنبل",
+"en": "Ahmad ibn Hanbal"
+},
+"clue": {
+"ar": "سافر في طلب الحديث إلى بلاد كثيرة",
+"en": "He travelled to many lands for hadith"
+},
+"hints": [
+{
+"ar": "وُلد في بغداد",
+"en": "Born in Baghdad"
+},
+{
+"ar": "جمع في كتابه المسند نحو ثلاثين ألف حديث",
+"en": "He gathered about thirty thousand hadiths in his Musnad"
+},
+{
+"ar": "سُجن لأنه ثبت على أن القرآن كلام الله غير مخلوق",
+"en": "He was jailed for holding that the Quran is Allah’s speech, not created"
+}
+],
+"story": {
+"ar": "سُجن ثمانية وعشرين شهرًا ليقول إن القرآن مخلوق فأبى وصبر. ثم خرج وأكرمه الناس. وإليه يُنسب المذهب الحنبلي.",
+"en": "He was jailed for twenty eight months to make him say the Quran is created. He refused and was patient, then came out honoured by the people. The Hanbali school is named after him."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ١ ص ٢٠٣",
+"en": "al-Zirikli, al-A‘lam, vol. 1, p. 203"
+}
+},
+{
+"id": "bukhari",
+"g": "s",
+"name": {
+"ar": "البخاري",
+"en": "al-Bukhari"
+},
+"clue": {
+"ar": "نشأ يتيمًا",
+"en": "He grew up an orphan"
+},
+"hints": [
+{
+"ar": "سمع الحديث من نحو ألف شيخ",
+"en": "He heard hadith from about a thousand teachers"
+},
+{
+"ar": "اختار أحاديث كتابه من مئات الألوف",
+"en": "He chose his book from hundreds of thousands of narrations"
+},
+{
+"ar": "كتابه أصح كتب الحديث",
+"en": "His book is the most authentic book of hadith"
+}
+],
+"story": {
+"ar": "رحل إلى خراسان والعراق ومصر والشام، وجمع نحو ستمئة ألف حديث، واختار منها ما صح عنده. وهو منسوب إلى مدينة بخارى.",
+"en": "He travelled to Khurasan, Iraq, Egypt and al-Sham and gathered about six hundred thousand narrations, then chose what he found authentic. He is named after the city of Bukhara."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٣٤",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 34"
+}
+},
+{
+"id": "muslim",
+"g": "s",
+"name": {
+"ar": "مسلم بن الحجاج",
+"en": "Muslim ibn al-Hajjaj"
+},
+"clue": {
+"ar": "من مدينة نيسابور",
+"en": "From the city of Nishapur"
+},
+"hints": [
+{
+"ar": "رحل إلى الحجاز ومصر والشام",
+"en": "He travelled to the Hijaz, Egypt and al-Sham"
+},
+{
+"ar": "كتب صحيحه في خمس عشرة سنة",
+"en": "He wrote his Sahih in fifteen years"
+},
+{
+"ar": "صاحب الكتاب الثاني بعد البخاري",
+"en": "His is the second book after al-Bukhari’s"
+}
+],
+"story": {
+"ar": "جمع في صحيحه آلاف الأحاديث ورتبها ترتيبًا دقيقًا، فتجد طرق الحديث الواحد في مكان واحد. وهو أحد الصحيحين.",
+"en": "He gathered thousands of hadiths in his Sahih and arranged them with care, so all the versions of one hadith stand together. It is one of the two Sahihs."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٧ ص ٢٢١",
+"en": "al-Zirikli, al-A‘lam, vol. 7, p. 221"
+}
+},
+{
+"id": "abudawud",
+"g": "s",
+"name": {
+"ar": "أبو داود",
+"en": "Abu Dawud"
+},
+"clue": {
+"ar": "أصله من سجستان",
+"en": "From Sijistan"
+},
+"hints": [
+{
+"ar": "إمام أهل الحديث في زمانه",
+"en": "The leading scholar of hadith in his time"
+},
+{
+"ar": "اختار في كتابه ٤٨٠٠ حديث",
+"en": "He chose 4,800 hadiths for his book"
+},
+{
+"ar": "صاحب السنن، وكنيته فيها اسم نبي",
+"en": "Author of a Sunan, and his nickname holds the name of a prophet"
+}
+],
+"story": {
+"ar": "اسمه سليمان بن الأشعث. انتخب كتابه السنن من خمسمئة ألف حديث، وهو من الكتب الستة. وتوفي بالبصرة.",
+"en": "His name was Sulayman ibn al-Ash‘ath. He chose his Sunan from five hundred thousand narrations, and it is one of the six books. He died in Basrah."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ١٢٢",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 122"
+}
+},
+{
+"id": "tirmidhi",
+"g": "s",
+"name": {
+"ar": "الترمذي",
+"en": "al-Tirmidhi"
+},
+"clue": {
+"ar": "يُضرب به المثل في الحفظ",
+"en": "A byword for memory"
+},
+"hints": [
+{
+"ar": "تعلم على يد البخاري",
+"en": "He studied with al-Bukhari"
+},
+{
+"ar": "عمي في آخر عمره",
+"en": "He lost his sight late in life"
+},
+{
+"ar": "ألف كتاب الشمائل في صفات النبي ﷺ",
+"en": "He wrote the “Shama’il”, on the Prophet’s ﷺ looks and manners"
+}
+],
+"story": {
+"ar": "هو من مدينة ترمذ على نهر جيحون. كتابه الجامع من الكتب الستة، وفيه يبين درجة كل حديث، كقوله: حسن صحيح.",
+"en": "He was from Tirmidh on the river Jayhun. His Jami‘ is one of the six books, and in it he gives the grade of each hadith, such as “hasan sahih”."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٣٢٢",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 322"
+}
+},
+{
+"id": "nasai",
+"g": "s",
+"name": {
+"ar": "النسائي",
+"en": "al-Nasa’i"
+},
+"clue": {
+"ar": "من بلدة نسا في خراسان",
+"en": "From the town of Nasa in Khurasan"
+},
+"hints": [
+{
+"ar": "كان قاضيًا وحافظًا",
+"en": "He was a judge and a master of hadith"
+},
+{
+"ar": "عاش في مصر",
+"en": "He settled in Egypt"
+},
+{
+"ar": "صاحب أحد كتب السنن، ونسبته إلى بلدته",
+"en": "Author of one of the Sunan books, named after his town"
+}
+],
+"story": {
+"ar": "اسمه أحمد بن شعيب، على ما اشتهر. طاف البلاد في طلب الحديث ثم استوطن مصر. وكتابه السنن أحد الكتب الستة.",
+"en": "He is known as Ahmad ibn Shu‘ayb. He travelled widely for hadith, then settled in Egypt. His Sunan is one of the six books."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ١ ص ١٧١، الزركلي، الأعلام، ج ٦ ص ٣٤",
+"en": "al-Zirikli, al-A‘lam, vol. 1, p. 171, al-Zirikli, al-A‘lam, vol. 6, p. 34"
+}
+},
+{
+"id": "ibnmajah",
+"g": "s",
+"name": {
+"ar": "ابن ماجه",
+"en": "Ibn Majah"
+},
+"clue": {
+"ar": "من مدينة قزوين",
+"en": "From the city of Qazwin"
+},
+"hints": [
+{
+"ar": "رحل إلى ست بلاد في طلب الحديث",
+"en": "He travelled to six lands for hadith"
+},
+{
+"ar": "له كتاب في التفسير وكتاب في التاريخ",
+"en": "He also wrote on tafsir and history"
+},
+{
+"ar": "كتابه السنن آخر الكتب الستة ترتيبًا",
+"en": "His Sunan is listed last of the six books"
+}
+],
+"story": {
+"ar": "اسمه محمد بن يزيد. رحل إلى البصرة وبغداد والشام ومصر والحجاز والري، ثم صنف كتابه السنن.",
+"en": "His name was Muhammad ibn Yazid. He travelled to Basrah, Baghdad, al-Sham, Egypt, the Hijaz and al-Rayy, then wrote his Sunan."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٧ ص ١٤٤",
+"en": "al-Zirikli, al-A‘lam, vol. 7, p. 144"
+}
+},
+{
+"id": "mubarak",
+"g": "s",
+"name": {
+"ar": "عبد الله بن المبارك",
+"en": "Abdullah ibn al-Mubarak"
+},
+"clue": {
+"ar": "عالم وتاجر وغازٍ في آن",
+"en": "Scholar, trader and soldier at once"
+},
+"hints": [
+{
+"ar": "قضى عمره بين الحج والغزو والتجارة",
+"en": "He spent his life between hajj, the frontier and trade"
+},
+{
+"ar": "من خراسان",
+"en": "He was from Khurasan"
+},
+{
+"ar": "أول من ألف كتابًا في الجهاد",
+"en": "The first to write a book on jihad"
+}
+],
+"story": {
+"ar": "جمع الحديث والفقه والعربية والشجاعة والسخاء. ومات على الفرات وهو راجع من غزو الروم.",
+"en": "He joined hadith, fiqh, Arabic, courage and generosity. He died by the Euphrates on his way back from the Roman frontier."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٤ ص ١١٥",
+"en": "al-Zirikli, al-A‘lam, vol. 4, p. 115"
+}
+},
+{
+"id": "thawri",
+"g": "s",
+"name": {
+"ar": "سفيان الثوري",
+"en": "Sufyan al-Thawri"
+},
+"clue": {
+"ar": "وُلد ونشأ في الكوفة",
+"en": "He was born and raised in Kufah"
+},
+"hints": [
+{
+"ar": "طلبه الخليفة للقضاء فأبى",
+"en": "The caliph wanted him as a judge and he refused"
+},
+{
+"ar": "مات مختفيًا في البصرة",
+"en": "He died in hiding in Basrah"
+},
+{
+"ar": "أمير المؤمنين في الحديث",
+"en": "“Commander of the believers” in hadith"
+}
+],
+"story": {
+"ar": "كان سيد أهل زمانه في العلم والتقوى. هرب من المنصب وتنقل بين مكة والمدينة والبصرة حتى لا يُجبر عليه.",
+"en": "He was the leading man of his time in knowledge and piety. He fled from office and moved between Makkah, Madinah and Basrah so as not to be forced into it."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ١٠٤",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 104"
+}
+},
+{
+"id": "tabari",
+"g": "s",
+"name": {
+"ar": "ابن جرير الطبري",
+"en": "Ibn Jarir al-Tabari"
+},
+"clue": {
+"ar": "عُرض عليه القضاء فامتنع",
+"en": "He was offered a judge’s post and declined"
+},
+"hints": [
+{
+"ar": "وُلد في طبرستان وعاش في بغداد",
+"en": "Born in Tabaristan, he lived in Baghdad"
+},
+{
+"ar": "كتب تاريخًا كبيرًا من بدء الخلق إلى زمانه",
+"en": "He wrote a great history from creation to his own time"
+},
+{
+"ar": "صاحب جامع البيان في التفسير",
+"en": "Author of the tafsir “Jami‘ al-Bayan”"
+}
+],
+"story": {
+"ar": "قال ابن الأثير: هو أوثق من نقل التاريخ. وتفسيره من أول التفاسير الكبيرة، وعليه اعتمد من جاء بعده.",
+"en": "Ibn al-Athir said he was the most reliable of those who passed on history. His tafsir is one of the first great ones, and those after him built on it."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٦٩",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 69"
+}
+},
+{
+"id": "ibnqudamah",
+"g": "s",
+"name": {
+"ar": "ابن قدامة المقدسي",
+"en": "Ibn Qudamah al-Maqdisi"
+},
+"clue": {
+"ar": "وُلد في قرية من قرى نابلس",
+"en": "Born in a village near Nablus"
+},
+"hints": [
+{
+"ar": "تعلم في دمشق ثم بغداد",
+"en": "He studied in Damascus, then Baghdad"
+},
+{
+"ar": "من كبار فقهاء الحنابلة",
+"en": "A leading Hanbali jurist"
+},
+{
+"ar": "ألف المغني والعمدة",
+"en": "He wrote “al-Mughni” and “al-Umdah”"
+}
+],
+"story": {
+"ar": "ألف كتبه في الفقه على درجات: العمدة للمبتدئ، ثم المقنع، ثم الكافي، ثم المغني. ومن العمدة أخذنا كثيرًا من دروس الفقه في هذا التطبيق.",
+"en": "He wrote his fiqh books in steps: al-Umdah for beginners, then al-Muqni‘, al-Kafi and al-Mughni. Many fiqh lessons in this app come from al-Umdah."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٤ ص ٦٧",
+"en": "al-Zirikli, al-A‘lam, vol. 4, p. 67"
+}
+},
+{
+"id": "nawawi",
+"g": "s",
+"name": {
+"ar": "النووي",
+"en": "al-Nawawi"
+},
+"clue": {
+"ar": "من قرية نوى في حوران بالشام",
+"en": "From the village of Nawa in Hawran"
+},
+"hints": [
+{
+"ar": "شرح صحيح مسلم",
+"en": "He explained Sahih Muslim"
+},
+{
+"ar": "مات وعمره نحو خمس وأربعين سنة",
+"en": "He died at about forty five"
+},
+{
+"ar": "ألف رياض الصالحين والأربعين",
+"en": "He wrote “Riyad al-Salihin” and the Forty Hadith"
+}
+],
+"story": {
+"ar": "عاش من سنة ٦٣١ إلى ٦٧٦، وترك في هذا العمر القصير كتبًا يقرؤها المسلمون في كل مكان: رياض الصالحين، والأذكار، وشرح مسلم.",
+"en": "He lived from 631 to 676 AH, and in that short life left books that Muslims read everywhere: Riyad al-Salihin, al-Adhkar and his commentary on Muslim."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٨ ص ١٤٩",
+"en": "al-Zirikli, al-A‘lam, vol. 8, p. 149"
+}
+},
+{
+"id": "ibntaymiyyah",
+"g": "s",
+"name": {
+"ar": "ابن تيمية",
+"en": "Ibn Taymiyyah"
+},
+"clue": {
+"ar": "وُلد في حران ونشأ في دمشق",
+"en": "Born in Harran, he grew up in Damascus"
+},
+"hints": [
+{
+"ar": "أفتى ودرّس قبل العشرين",
+"en": "He taught and gave fatwas before twenty"
+},
+{
+"ar": "سُجن أكثر من مرة ومات في سجن القلعة",
+"en": "He was jailed more than once and died in the citadel"
+},
+{
+"ar": "لُقب بشيخ الإسلام، وتلميذه ابن القيم",
+"en": "Called “Shaykh al-Islam”, teacher of Ibn al-Qayyim"
+}
+],
+"story": {
+"ar": "كان آية في التفسير والأصول، فصيح القلم واللسان. ولما مات في قلعة دمشق خرج أهل المدينة كلهم في جنازته.",
+"en": "He was outstanding in tafsir and the principles of the religion, and fluent in pen and speech. When he died in the citadel of Damascus the whole city came out for his funeral."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ١ ص ١٤٤، الزركلي، الأعلام، ج ٦ ص ٥٦",
+"en": "al-Zirikli, al-A‘lam, vol. 1, p. 144, al-Zirikli, al-A‘lam, vol. 6, p. 56"
+}
+},
+{
+"id": "ibnqayyim",
+"g": "s",
+"name": {
+"ar": "ابن القيم",
+"en": "Ibn al-Qayyim"
+},
+"clue": {
+"ar": "كان يحب الكتب ويجمعها",
+"en": "He loved books and collected them"
+},
+"hints": [
+{
+"ar": "وُلد ومات في دمشق",
+"en": "He was born and died in Damascus"
+},
+{
+"ar": "سُجن مع شيخه في القلعة",
+"en": "He was jailed in the citadel with his teacher"
+},
+{
+"ar": "تلميذ ابن تيمية ومؤلف زاد المعاد",
+"en": "Student of Ibn Taymiyyah and author of “Zad al-Ma‘ad”"
+}
+],
+"story": {
+"ar": "لازم شيخه ونشر علمه وصبر معه على السجن، وأُطلق بعد موته. وكتب بخطه كتبًا كثيرة، وكان حسن الخلق يحبه الناس.",
+"en": "He stayed with his teacher, spread his knowledge and shared his prison, and was freed after his death. He copied many books by hand, and people loved him for his good manners."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٥٦",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 56"
+}
+},
+{
+"id": "ibnkathir",
+"g": "s",
+"name": {
+"ar": "ابن كثير",
+"en": "Ibn Kathir"
+},
+"clue": {
+"ar": "وُلد قرب بصرى الشام",
+"en": "Born near Busra in al-Sham"
+},
+"hints": [
+{
+"ar": "انتقل صغيرًا إلى دمشق",
+"en": "He moved to Damascus as a child"
+},
+{
+"ar": "كتب في التاريخ البداية والنهاية",
+"en": "He wrote the history “al-Bidayah wa-l-Nihayah”"
+},
+{
+"ar": "له أشهر التفاسير بين الناس اليوم",
+"en": "His is the best known tafsir today"
+}
+],
+"story": {
+"ar": "كان حافظًا ومؤرخًا وفقيهًا، وانتشرت كتبه في حياته. ومن كتبه أخذنا كثيرًا من أخبار الرحلات في هذا التطبيق.",
+"en": "He was a hadith master, historian and jurist, and his books spread in his own lifetime. Much of the history in the journeys of this app comes from his books."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ١ ص ٣٢٠",
+"en": "al-Zirikli, al-A‘lam, vol. 1, p. 320"
+}
+},
+{
+"id": "ibnhajar",
+"g": "s",
+"name": {
+"ar": "ابن حجر العسقلاني",
+"en": "Ibn Hajar al-Asqalani"
+},
+"clue": {
+"ar": "أحب الشعر ثم أقبل على الحديث",
+"en": "He loved poetry, then turned to hadith"
+},
+"hints": [
+{
+"ar": "وُلد ومات في القاهرة",
+"en": "He was born and died in Cairo"
+},
+{
+"ar": "تولى قضاء مصر مرات",
+"en": "He was chief judge of Egypt several times"
+},
+{
+"ar": "شرح صحيح البخاري في فتح الباري",
+"en": "He explained Sahih al-Bukhari in “Fath al-Bari”"
+}
+],
+"story": {
+"ar": "كان حافظ الإسلام في عصره، ورحل إليه الناس، وتهادت الملوك كتبه. وأصل أهله من عسقلان في فلسطين.",
+"en": "He was the hadith master of his age. People travelled to him and kings gave his books as gifts. His family came from Asqalan in Palestine."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ١ ص ١٧٨",
+"en": "al-Zirikli, al-A‘lam, vol. 1, p. 178"
+}
+},
+{
+"id": "suyuti",
+"g": "s",
+"name": {
+"ar": "جلال الدين السيوطي",
+"en": "Jalal al-Din al-Suyuti"
+},
+"clue": {
+"ar": "نشأ في القاهرة يتيمًا",
+"en": "He grew up an orphan in Cairo"
+},
+"hints": [
+{
+"ar": "مات أبوه وعمره خمس سنين",
+"en": "His father died when he was five"
+},
+{
+"ar": "اعتزل الناس في الأربعين ليكتب",
+"en": "At forty he withdrew from people to write"
+},
+{
+"ar": "ألف نحو ستمئة كتاب",
+"en": "He wrote about six hundred works"
+}
+],
+"story": {
+"ar": "كتب في التفسير والحديث واللغة والتاريخ. وهو أحد صاحبي تفسير الجلالين الذي يقرؤه الطلاب إلى اليوم.",
+"en": "He wrote on tafsir, hadith, language and history. He is one of the two authors of Tafsir al-Jalalayn, which students read to this day."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ٣٠١",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 301"
+}
+},
+{
+"id": "muhammadaw",
+"g": "s",
+"name": {
+"ar": "محمد بن عبد الوهاب",
+"en": "Muhammad ibn Abd al-Wahhab"
+},
+"clue": {
+"ar": "وُلد في العيينة بنجد",
+"en": "Born in al-Uyaynah in Najd"
+},
+"hints": [
+{
+"ar": "كان أبوه قاضيًا",
+"en": "His father was a judge"
+},
+{
+"ar": "استقبله أمير الدرعية محمد بن سعود",
+"en": "The emir of al-Dir‘iyyah, Muhammad ibn Saud, welcomed him"
+},
+{
+"ar": "ألف ثلاثة الأصول وكتاب التوحيد",
+"en": "He wrote “The Three Principles” and “Kitab al-Tawhid”"
+}
+],
+"story": {
+"ar": "رحل في طلب العلم إلى المدينة والبصرة، ثم عاد يدعو إلى التوحيد وترك البدع. وقصد الدرعية سنة ١١٥٧. وكتابه ثلاثة الأصول في قسم الأسس من هذا التطبيق.",
+"en": "He travelled for knowledge to Madinah and Basrah, then returned to call people to tawhid and away from innovations. He went to al-Dir‘iyyah in 1157 AH. His Three Principles is in the Foundations section of this app."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٢٥٧",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 257"
+}
+},
+{
+"id": "umar2",
+"g": "l",
+"name": {
+"ar": "عمر بن عبد العزيز",
+"en": "Umar ibn Abd al-Aziz"
+},
+"clue": {
+"ar": "ضربته دابة وهو صغير فبقي أثرها في وجهه",
+"en": "An animal kicked him as a boy and left a scar on his face"
+},
+"hints": [
+{
+"ar": "كان والي المدينة",
+"en": "He was governor of Madinah"
+},
+{
+"ar": "حكم سنتين ونصفًا فقط",
+"en": "He ruled for only two and a half years"
+},
+{
+"ar": "يُسمى أحيانًا خامس الخلفاء الراشدين",
+"en": "Sometimes called the fifth rightly guided caliph"
+}
+],
+"story": {
+"ar": "خليفة أموي تولى سنة ٩٩، واشتهر بالعدل حتى ضُرب به المثل في مدة قصيرة. وهو الذي منع سب علي بن أبي طالب رضي الله عنه.",
+"en": "An Umayyad caliph from 99 AH, famous for justice in so short a time. He put a stop to the insulting of Ali ibn Abi Talib, may Allah be pleased with him."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٥ ص ٥٠",
+"en": "al-Zirikli, al-A‘lam, vol. 5, p. 50"
+}
+},
+{
+"id": "abdulmalik",
+"g": "l",
+"name": {
+"ar": "عبد الملك بن مروان",
+"en": "Abd al-Malik ibn Marwan"
+},
+"clue": {
+"ar": "كان فقيهًا في المدينة قبل أن يحكم",
+"en": "A scholar in Madinah before he ruled"
+},
+"hints": [
+{
+"ar": "جُعلت العربية لغة الدواوين في أيامه",
+"en": "Arabic became the language of government in his time"
+},
+{
+"ar": "خليفة أموي عُرف بالحزم",
+"en": "An Umayyad caliph known for firmness"
+},
+{
+"ar": "أول من ضرب الدنانير الإسلامية",
+"en": "The first to mint Islamic gold dinars"
+}
+],
+"story": {
+"ar": "كانت سجلات الدولة تُكتب بالفارسية والرومية فنُقلت إلى العربية. وفي أيامه ضُبطت الحروف بالنقط والحركات، فسهلت القراءة.",
+"en": "State records were written in Persian and Greek and were moved into Arabic. In his time letters were given their dots and marks, which made reading easier."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٤ ص ١٦٥",
+"en": "al-Zirikli, al-A‘lam, vol. 4, p. 165"
+}
+},
+{
+"id": "musa",
+"g": "l",
+"name": {
+"ar": "موسى بن نصير",
+"en": "Musa ibn Nusayr"
+},
+"clue": {
+"ar": "غزا قبرص وبنى فيها حصونًا",
+"en": "He went to Cyprus and built forts there"
+},
+"hints": [
+{
+"ar": "أصله من وادي القرى في الحجاز",
+"en": "His family came from Wadi al-Qura in the Hijaz"
+},
+{
+"ar": "ولي إفريقية والمغرب",
+"en": "He governed North Africa"
+},
+{
+"ar": "أرسل طارق بن زياد إلى الأندلس",
+"en": "He sent Tariq ibn Ziyad to al-Andalus"
+}
+],
+"story": {
+"ar": "أقام في القيروان، وولى طارقًا على طنجة، ثم أمره بعبور البحر. ولحق به بعد ذلك فاكتمل فتح الأندلس.",
+"en": "He lived in Qayrawan, put Tariq in charge of Tangier and then ordered him to cross the sea. He followed later, and the opening of al-Andalus was completed."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٧ ص ٣٣٠",
+"en": "al-Zirikli, al-A‘lam, vol. 7, p. 330"
+}
+},
+{
+"id": "tariq",
+"g": "l",
+"name": {
+"ar": "طارق بن زياد",
+"en": "Tariq ibn Ziyad"
+},
+"clue": {
+"ar": "أصله من البربر",
+"en": "He was a Berber"
+},
+"hints": [
+{
+"ar": "كان أميرًا على طنجة",
+"en": "He was in charge of Tangier"
+},
+{
+"ar": "عبر البحر باثني عشر ألفًا",
+"en": "He crossed the sea with twelve thousand men"
+},
+{
+"ar": "سُمي باسمه جبل عند مضيق البحر",
+"en": "Gibraltar, “Jabal Tariq”, is named after him"
+}
+],
+"story": {
+"ar": "نزل عند الجبل الذي حمل اسمه سنة ٩٢، وهزم الملك رذريق، ثم فتح طليطلة عاصمة الأندلس.",
+"en": "He landed in 92 AH at the rock that bears his name, defeated King Roderic, then opened Toledo, the capital."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ٢١٧",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 217"
+}
+},
+{
+"id": "qutaybah",
+"g": "l",
+"name": {
+"ar": "قتيبة بن مسلم",
+"en": "Qutaybah ibn Muslim"
+},
+"clue": {
+"ar": "كان راوية للشعر",
+"en": "He knew poetry by heart"
+},
+"hints": [
+{
+"ar": "والي خراسان ثلاث عشرة سنة",
+"en": "Governor of Khurasan for thirteen years"
+},
+{
+"ar": "وصل إلى أطراف الصين",
+"en": "He reached the edges of China"
+},
+{
+"ar": "فاتح سمرقند",
+"en": "He opened Samarqand"
+}
+],
+"story": {
+"ar": "قاد الجيوش وراء النهر في زمن الوليد، ففُتحت خوارزم وسمرقند. ومن تلك البلاد خرج بعد ذلك علماء كبار مثل البخاري.",
+"en": "He led armies beyond the river in the time of al-Walid, and Khwarizm and Samarqand were opened. Great scholars such as al-Bukhari later came from those lands."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٥ ص ١٨٩-١٩٠",
+"en": "al-Zirikli, al-A‘lam, vol. 5, p. 189-190"
+}
+},
+{
+"id": "dakhil",
+"g": "l",
+"name": {
+"ar": "عبد الرحمن الداخل",
+"en": "Abd al-Rahman al-Dakhil"
+},
+"clue": {
+"ar": "نشأ يتيمًا في دمشق",
+"en": "He grew up an orphan in Damascus"
+},
+"hints": [
+{
+"ar": "هرب من بلاده وعبر إفريقية",
+"en": "He fled his land and crossed Africa"
+},
+{
+"ar": "لُقب صقر قريش",
+"en": "He was called “the falcon of Quraysh”"
+},
+{
+"ar": "أسس دولة الأمويين في الأندلس",
+"en": "He founded the Umayyad state in al-Andalus"
+}
+],
+"story": {
+"ar": "طاردته الخيل حتى اختبأ بين الشجر، ثم تنقل في المغرب سنين. ودخل الأندلس سنة ١٣٨ فبنى فيها دولة، وأمر ببناء جامع قرطبة.",
+"en": "Horsemen chased him until he hid among the trees, and he moved about North Africa for years. He entered al-Andalus in 138 AH, built a state there and ordered the great mosque of Cordoba."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ٣٣٨، تاريخ ابن الوردي، ج ١ ص ١٩٤",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 338, Tarikh Ibn al-Wardi, vol. 1, p. 194"
+}
+},
+{
+"id": "rashid",
+"g": "l",
+"name": {
+"ar": "هارون الرشيد",
+"en": "Harun al-Rashid"
+},
+"clue": {
+"ar": "وُلد في الري ونشأ في بغداد",
+"en": "Born in al-Rayy, he grew up in Baghdad"
+},
+"hints": [
+{
+"ar": "تهادى الهدايا مع شارلمان ملك الفرنجة",
+"en": "He exchanged gifts with Charlemagne"
+},
+{
+"ar": "كان يحضر مجالس العلماء",
+"en": "He sat with scholars"
+},
+{
+"ar": "أشهر خلفاء بني العباس",
+"en": "The most famous Abbasid caliph"
+}
+],
+"story": {
+"ar": "خامس خلفاء بني العباس، تولى سنة ١٧٠ وازدهرت الدولة في أيامه. وقصد الإمام مالكًا في بيته ليسمع منه.",
+"en": "The fifth Abbasid caliph, from 170 AH, and the state flourished in his time. He went to Imam Malik’s house to learn from him."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٨ ص ٦٢، الزركلي، الأعلام، ج ٥ ص ٢٥٧",
+"en": "al-Zirikli, al-A‘lam, vol. 8, p. 62, al-Zirikli, al-A‘lam, vol. 5, p. 257"
+}
+},
+{
+"id": "mutasim",
+"g": "l",
+"name": {
+"ar": "المعتصم",
+"en": "al-Mu‘tasim"
+},
+"clue": {
+"ar": "كان قوي الساعد",
+"en": "He had great strength in his arms"
+},
+"hints": [
+{
+"ar": "بنى مدينة سامراء",
+"en": "He built the city of Samarra"
+},
+{
+"ar": "تولى بعد أخيه المأمون",
+"en": "He followed his brother al-Ma’mun"
+},
+{
+"ar": "فاتح عمورية",
+"en": "He opened Amorium"
+}
+],
+"story": {
+"ar": "خليفة عباسي ضاقت بغداد بجنده فبنى سامراء. وهو أول خليفة أضاف إلى لقبه اسم الله، فقيل: المعتصم بالله.",
+"en": "An Abbasid caliph whose army grew too big for Baghdad, so he built Samarra. He was the first caliph to add the name of Allah to his title: “al-Mu‘tasim billah”."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٧ ص ١٢٧-١٢٨",
+"en": "al-Zirikli, al-A‘lam, vol. 7, p. 127-128"
+}
+},
+{
+"id": "tashfin",
+"g": "l",
+"name": {
+"ar": "يوسف بن تاشفين",
+"en": "Yusuf ibn Tashfin"
+},
+"clue": {
+"ar": "وُلد في صحراء المغرب",
+"en": "Born in the desert of Morocco"
+},
+"hints": [
+{
+"ar": "بنى مدينة مراكش",
+"en": "He built the city of Marrakesh"
+},
+{
+"ar": "أول من دُعي أمير المسلمين",
+"en": "The first to be called “Commander of the Muslims”"
+},
+{
+"ar": "انتصر في معركة الزلاقة",
+"en": "He won the battle of al-Zallaqah"
+}
+],
+"story": {
+"ar": "طلب منه أهل الأندلس النجدة فعبر البحر بجيشه، وانتصر في الزلاقة سنة ٤٧٩، فبقي المسلمون في الأندلس زمنًا طويلًا بعدها.",
+"en": "The people of al-Andalus asked for his help, so he crossed with his army and won at al-Zallaqah in 479 AH. The Muslims stayed in al-Andalus for a long time after."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٨ ص ٢٢٢",
+"en": "al-Zirikli, al-A‘lam, vol. 8, p. 222"
+}
+},
+{
+"id": "nuraldin",
+"g": "l",
+"name": {
+"ar": "نور الدين زنكي",
+"en": "Nur al-Din Zanki"
+},
+"clue": {
+"ar": "وُلد في حلب",
+"en": "Born in Aleppo"
+},
+"hints": [
+{
+"ar": "كان أعدل ملوك زمانه",
+"en": "The most just king of his time"
+},
+{
+"ar": "ضم دمشق ثم مصر إلى حكمه",
+"en": "He brought Damascus and then Egypt under his rule"
+},
+{
+"ar": "خدم صلاح الدين في جيشه",
+"en": "Salah al-Din served in his army"
+}
+],
+"story": {
+"ar": "كان يقاتل بنفسه، ويهتم بحاجات الناس، وأسقط الضرائب الظالمة. وجمع كلمة المسلمين قبل أن يستعيد صلاح الدين القدس.",
+"en": "He fought in person, cared for people’s needs and dropped unjust taxes. He brought the Muslims together before Salah al-Din won back Jerusalem."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٧ ص ١٧٠، الزركلي، الأعلام، ج ٨ ص ٢٢٠",
+"en": "al-Zirikli, al-A‘lam, vol. 7, p. 170, al-Zirikli, al-A‘lam, vol. 8, p. 220"
+}
+},
+{
+"id": "saladin",
+"g": "l",
+"name": {
+"ar": "صلاح الدين الأيوبي",
+"en": "Salah al-Din al-Ayyubi"
+},
+"clue": {
+"ar": "كردي وُلد في تكريت",
+"en": "A Kurd born in Tikrit"
+},
+"hints": [
+{
+"ar": "لم يترك مالًا ولا عقارًا",
+"en": "He left behind no money and no land"
+},
+{
+"ar": "انتصر في حطين",
+"en": "He won at Hittin"
+},
+{
+"ar": "استعاد القدس سنة ٥٨٣",
+"en": "He won back Jerusalem in 583 AH"
+}
+],
+"story": {
+"ar": "جمع مصر والشام، ثم هزم الصليبيين في حطين ودخل القدس، وعفا عن كثير من أهلها. وكان يحفظ الحديث والشعر.",
+"en": "He joined Egypt and al-Sham, defeated the Crusaders at Hittin, entered Jerusalem and pardoned many of its people. He knew hadith and poetry."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٨ ص ٢٢٠، ابن كثير، البداية والنهاية، ج ١٢ ص ٣٩٥",
+"en": "al-Zirikli, al-A‘lam, vol. 8, p. 220, Ibn Kathir, al-Bidayah wa-l-Nihayah, vol. 12, p. 395"
+}
+},
+{
+"id": "qutuz",
+"g": "l",
+"name": {
+"ar": "سيف الدين قطز",
+"en": "Sayf al-Din Qutuz"
+},
+"clue": {
+"ar": "كان مملوكًا ثم صار سلطانًا",
+"en": "He was a slave soldier, then a sultan"
+},
+"hints": [
+{
+"ar": "حكم مصر نحو سنة",
+"en": "He ruled Egypt for about a year"
+},
+{
+"ar": "واجه جيشًا ظنه الناس لا يُهزم",
+"en": "He faced an army people thought could not be beaten"
+},
+{
+"ar": "هزم التتار في عين جالوت",
+"en": "He defeated the Mongols at Ayn Jalut"
+}
+],
+"story": {
+"ar": "أخذ التتار بغداد ثم دمشق وهددوا مصر، فجمع الجيش وخرج إليهم قبل أن يصلوا. وانتصر في عين جالوت في رمضان سنة ٦٥٨.",
+"en": "The Mongols took Baghdad and Damascus and threatened Egypt. He gathered the army and went out before they came, and won at Ayn Jalut in Ramadan 658 AH."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٥ ص ٢٠١، ابن كثير، البداية والنهاية (ت التركي)، ج ١٧ ص ٣٩٩",
+"en": "al-Zirikli, al-A‘lam, vol. 5, p. 201, Ibn Kathir, al-Bidayah wa-l-Nihayah (al-Turki ed.), vol. 17, p. 399"
+}
+},
+{
+"id": "fatih",
+"g": "l",
+"name": {
+"ar": "محمد الفاتح",
+"en": "Muhammad al-Fatih"
+},
+"clue": {
+"ar": "سلطان عثماني شاب",
+"en": "A young Ottoman sultan"
+},
+"hints": [
+{
+"ar": "أبوه السلطان مراد",
+"en": "His father was Sultan Murad"
+},
+{
+"ar": "زُينت القاهرة أيامًا فرحًا بما فعل",
+"en": "Cairo was decorated for days in joy at what he did"
+},
+{
+"ar": "فاتح القسطنطينية",
+"en": "He opened Constantinople"
+}
+],
+"story": {
+"ar": "حاصر المسلمون القسطنطينية مرات منذ القرن الأول، وفُتحت على يده يوم الثلاثاء ٢٠ جمادى الأولى سنة ٨٥٧.",
+"en": "Muslims had besieged Constantinople several times since the first century. It was opened at his hand on Tuesday, 20 Jumada al-Ula 857 AH."
+},
+"ref": {
+"ar": "ابن تغري بردي، النجوم الزاهرة، ج ١٦ ص ٧٠",
+"en": "Ibn Taghribirdi, al-Nujum al-Zahirah, vol. 16, p. 70"
+}
+},
+{
+"id": "khalil",
+"g": "k",
+"name": {
+"ar": "الخليل بن أحمد",
+"en": "al-Khalil ibn Ahmad"
+},
+"clue": {
+"ar": "عاش فقيرًا صابرًا في البصرة",
+"en": "He lived poor and patient in Basrah"
+},
+"hints": [
+{
+"ar": "أستاذ سيبويه في النحو",
+"en": "He taught Sibawayh grammar"
+},
+{
+"ar": "ألف العين، من أوائل المعاجم العربية",
+"en": "He wrote “al-Ayn”, one of the first Arabic dictionaries"
+},
+{
+"ar": "واضع علم العروض وأوزان الشعر",
+"en": "He worked out the metres of Arabic poetry"
+}
+],
+"story": {
+"ar": "كان لا يهتم بثيابه ولا بشهرته، وعقله مشغول بالعلم. واستمع إلى الشعر حتى استخرج أوزانه، وهي التي يزن بها الشعراء إلى اليوم.",
+"en": "He cared little for his clothes or for fame; his mind was busy with knowledge. He listened to poetry until he worked out its metres, which poets still use today."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٢ ص ٣١٤",
+"en": "al-Zirikli, al-A‘lam, vol. 2, p. 314"
+}
+},
+{
+"id": "khwarizmi",
+"g": "k",
+"name": {
+"ar": "الخوارزمي",
+"en": "al-Khwarizmi"
+},
+"clue": {
+"ar": "كان قيمًا على مكتبة الخليفة المأمون",
+"en": "He kept the library of the caliph al-Ma’mun"
+},
+"hints": [
+{
+"ar": "كتب في الفلك ورسم الأرض",
+"en": "He wrote on astronomy and the map of the earth"
+},
+{
+"ar": "تُرجم كتابه إلى اللاتينية",
+"en": "His book was translated into Latin"
+},
+{
+"ar": "ألف الجبر والمقابلة",
+"en": "He wrote “al-Jabr”, from which algebra gets its name"
+}
+],
+"story": {
+"ar": "عمل في بغداد، وكتابه في الجبر علّم الناس حل المسائل بخطوات. ومن اسمه جاءت كلمة خوارزمية التي تعمل بها الحواسيب.",
+"en": "He worked in Baghdad, and his book on algebra taught people to solve problems in steps. The word “algorithm”, which computers run on, comes from his name."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٧ ص ١١٦",
+"en": "al-Zirikli, al-A‘lam, vol. 7, p. 116"
+}
+},
+{
+"id": "zahrawi",
+"g": "k",
+"name": {
+"ar": "أبو القاسم الزهراوي",
+"en": "Abu al-Qasim al-Zahrawi"
+},
+"clue": {
+"ar": "وُلد قرب قرطبة",
+"en": "Born near Cordoba"
+},
+"hints": [
+{
+"ar": "ألف كتاب التصريف",
+"en": "He wrote the book “al-Tasrif”"
+},
+{
+"ar": "استعمل ربط الشرايين لوقف النزيف",
+"en": "He tied arteries to stop bleeding"
+},
+{
+"ar": "أشهر جراحي المسلمين",
+"en": "The most famous Muslim surgeon"
+}
+],
+"story": {
+"ar": "نسبته إلى الزهراء مدينة قرب قرطبة. أكثر كتابه التصريف في الجراحة، وتُرجم إلى اللاتينية وتعلم منه الأطباء.",
+"en": "He is named after al-Zahra, near Cordoba. Most of his book al-Tasrif is on surgery. It was translated into Latin and doctors learned from it."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٢ ص ٣١٠",
+"en": "al-Zirikli, al-A‘lam, vol. 2, p. 310"
+}
+},
+{
+"id": "haytham",
+"g": "k",
+"name": {
+"ar": "ابن الهيثم",
+"en": "Ibn al-Haytham"
+},
+"clue": {
+"ar": "مهندس من البصرة",
+"en": "An engineer from Basrah"
+},
+"hints": [
+{
+"ar": "أراد تنظيم ماء النيل ثم اعتذر",
+"en": "He hoped to control the Nile, then admitted he could not"
+},
+{
+"ar": "سكن عند الجامع الأزهر يؤلف",
+"en": "He lived by al-Azhar, writing"
+},
+{
+"ar": "ألف كتاب المناظر في الضوء والبصر",
+"en": "He wrote the “Book of Optics”, on light and sight"
+}
+],
+"story": {
+"ar": "سافر إلى مصر ورأى النيل فعرف أن خطته لا تصلح، فاعترف. ثم انقطع للعلم وألف أكثر من سبعين كتابًا، وتُرجم كتابه المناظر إلى اللاتينية.",
+"en": "He went to Egypt, saw the Nile and knew his plan would not work, so he said so. He then gave himself to study and wrote more than seventy books. His Optics was translated into Latin."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٨٣-٨٤",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 83-84"
+}
+},
+{
+"id": "biruni",
+"g": "k",
+"name": {
+"ar": "البيروني",
+"en": "al-Biruni"
+},
+"clue": {
+"ar": "من أهل خوارزم",
+"en": "From Khwarizm"
+},
+"hints": [
+{
+"ar": "أقام في الهند سنين يدرس أهلها",
+"en": "He lived in India for years, studying its people"
+},
+{
+"ar": "كتب عن الجواهر والأسطرلاب",
+"en": "He wrote on gemstones and the astrolabe"
+},
+{
+"ar": "ألف الآثار الباقية عن القرون الخالية",
+"en": "He wrote “The Remaining Signs of Past Centuries”"
+}
+],
+"story": {
+"ar": "جمع الرياضيات والفلك والتاريخ، وكتب كثيرًا حتى إن قائمة كتبه وحدها كانت في ستين ورقة.",
+"en": "He joined mathematics, astronomy and history, and wrote so much that the list of his books alone filled sixty pages."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٥ ص ٣١٤",
+"en": "al-Zirikli, al-A‘lam, vol. 5, p. 314"
+}
+},
+{
+"id": "idrisi",
+"g": "k",
+"name": {
+"ar": "الشريف الإدريسي",
+"en": "al-Idrisi"
+},
+"clue": {
+"ar": "وُلد في سبتة وتعلم في قرطبة",
+"en": "Born in Ceuta, he studied in Cordoba"
+},
+"hints": [
+{
+"ar": "عاش في صقلية عند ملكها",
+"en": "He lived in Sicily with its king"
+},
+{
+"ar": "كتب عن النبات أيضًا",
+"en": "He wrote on plants too"
+},
+{
+"ar": "ألف نزهة المشتاق في وصف الأرض",
+"en": "He wrote a famous book describing the lands of the world"
+}
+],
+"story": {
+"ar": "من أكبر علماء الجغرافيا. رحل طويلًا ثم وصف البلاد لملك صقلية روجار، وأكمل كتابه سنة ٥٤٨، فأخذ عنه من كتب عن الغرب بعده.",
+"en": "One of the greatest geographers. He travelled far, then described the lands for King Roger of Sicily, and finished his book in 548 AH. Those who wrote on the West after him drew on it."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٧ ص ٢٤",
+"en": "al-Zirikli, al-A‘lam, vol. 7, p. 24"
+}
+},
+{
+"id": "nafis",
+"g": "k",
+"name": {
+"ar": "ابن النفيس",
+"en": "Ibn al-Nafis"
+},
+"clue": {
+"ar": "وُلد في دمشق ومات في مصر",
+"en": "Born in Damascus, he died in Egypt"
+},
+"hints": [
+{
+"ar": "ألف الموجز والشامل",
+"en": "He wrote “al-Mujaz” and “al-Shamil”"
+},
+{
+"ar": "أعلم أهل عصره بالطب",
+"en": "The most learned doctor of his time"
+},
+{
+"ar": "وصف مرور الدم في الرئة",
+"en": "He described how blood passes through the lungs"
+}
+],
+"story": {
+"ar": "درس كتب من قبله ولم يقلدها. قال إن الدم ينتقل من القلب إلى الرئة ثم يعود، وعُرف بأنه أول من وصف الدورة الدموية الصغرى.",
+"en": "He studied the books before him but did not just copy them. He said that blood goes from the heart to the lungs and back, and is known as the first to describe this."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٤ ص ٢٧١",
+"en": "al-Zirikli, al-A‘lam, vol. 4, p. 271"
+}
+},
+{
+"id": "battutah",
+"g": "k",
+"name": {
+"ar": "ابن بطوطة",
+"en": "Ibn Battutah"
+},
+"clue": {
+"ar": "وُلد في طنجة",
+"en": "Born in Tangier"
+},
+"hints": [
+{
+"ar": "خرج من بلده سنة ٧٢٥",
+"en": "He left home in 725 AH"
+},
+{
+"ar": "وصل إلى الهند والصين",
+"en": "He reached India and China"
+},
+{
+"ar": "أشهر رحالة في تاريخ المسلمين",
+"en": "The most famous traveller in Muslim history"
+}
+],
+"story": {
+"ar": "طاف المغرب ومصر والشام والحجاز والعراق وفارس واليمن والهند والصين وأواسط إفريقية، ثم عاد إلى المغرب وأملى أخبار رحلته.",
+"en": "He went through North Africa, Egypt, al-Sham, the Hijaz, Iraq, Persia, Yemen, India, China and central Africa, then came home and told the story of his journey."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٦ ص ٢٣٥-٢٣٦",
+"en": "al-Zirikli, al-A‘lam, vol. 6, p. 235-236"
+}
+},
+{
+"id": "khaldun",
+"g": "k",
+"name": {
+"ar": "ابن خلدون",
+"en": "Ibn Khaldun"
+},
+"clue": {
+"ar": "وُلد ونشأ في تونس",
+"en": "Born and raised in Tunis"
+},
+"hints": [
+{
+"ar": "تولى قضاء المالكية في مصر",
+"en": "He was the Maliki judge of Egypt"
+},
+{
+"ar": "درس كيف تقوم الدول وتسقط",
+"en": "He studied how states rise and fall"
+},
+{
+"ar": "صاحب المقدمة",
+"en": "Author of the “Muqaddimah”"
+}
+],
+"story": {
+"ar": "تنقل بين فاس وغرناطة وتلمسان ومصر، ورأى أحوال الدول بنفسه. فكتب تاريخه وقدم له بالمقدمة، وهي من أول ما كُتب في علم الاجتماع.",
+"en": "He moved between Fez, Granada, Tlemcen and Egypt and saw states from the inside. He wrote his history with its famous introduction, one of the first works on how societies work."
+},
+"ref": {
+"ar": "الزركلي، الأعلام، ج ٣ ص ٣٣٠",
+"en": "al-Zirikli, al-A‘lam, vol. 3, p. 330"
+}
+}
+],
+"said": [
+{
+"id": "r-n10",
+"l": 1,
+"who": "umar",
+"ar": "سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
+"en": "I heard the Messenger of Allah ﷺ say: “Actions are only by intentions, and each person will have only what he intended. Whoever migrated for Allah and His Messenger, his migration is for Allah and His Messenger. Whoever migrated for some worldly gain, or for a woman to marry, his migration is for what he migrated to.”",
 "ref": {
 "ar": "صحيح البخاري ١، صحيح مسلم ١٩٠٧",
 "en": "Sahih al-Bukhari 1, Sahih Muslim 1907"
 },
-"lesson": "n1"
+"tip": {
+"ar": "قاله عمر على المنبر، وبه بدأ البخاري كتابه.",
+"en": "Umar said it on the minbar, and al-Bukhari opened his book with it."
+},
+"not": []
 },
 {
-"id": "c-n5-0",
+"id": "r-b1597",
+"l": 1,
+"who": "umar",
+"ar": "إِنِّي أَعْلَمُ أَنَّكَ حَجَرٌ لاَ تَضُرُّ وَلاَ تَنْفَعُ، وَلَوْلاَ أَنِّي رَأَيْتُ النَّبِيَّ ﷺ يُقَبِّلُكَ مَا قَبَّلْتُكَ",
+"en": "I know that you are a stone that neither harms nor helps. If I had not seen the Prophet ﷺ kiss you, I would not have kissed you.",
+"ref": {
+"ar": "صحيح البخاري ١٥٩٧",
+"en": "Sahih al-Bukhari 1597"
+},
+"tip": {
+"ar": "قاله للحجر الأسود حين قبّله في خلافته.",
+"en": "He said it to the Black Stone as he kissed it."
+},
+"not": []
+},
+{
+"id": "r-m817",
+"l": 3,
+"who": "umar",
+"ar": "«إِنَّ اللَّهَ يَرْفَعُ بِهَذَا الْكِتَابِ أَقْوَامًا وَيَضَعُ بِهِ آخَرِينَ»",
+"en": "Allah raises some people by this Book, and lowers others by it.",
+"ref": {
+"ar": "صحيح مسلم ٨١٧",
+"en": "Sahih Muslim 817"
+},
+"tip": {
+"ar": "ذكره حين علم أن أمير أهل مكة رجل كان عبدًا فأعتق، لأنه قارئ لكتاب الله.",
+"en": "He quoted it when he heard that a freed slave had been put in charge of Makkah because he knew the Quran."
+},
+"not": []
+},
+{
+"id": "r-b5027",
+"l": 1,
+"who": "uthman",
+"ar": "«خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ»",
+"en": "The best of you are those who learn the Quran and teach it.",
+"ref": {
+"ar": "صحيح البخاري ٥٠٢٧",
+"en": "Sahih al-Bukhari 5027"
+},
+"tip": {
+"ar": "هو الذي نُسخت المصاحف بأمره.",
+"en": "He is the one who had the copies of the Quran made."
+},
+"not": [
+"ali",
+"ibnmasud",
+"sad"
+]
+},
+{
+"id": "r-b450",
 "l": 2,
-"words": [
-"مَنْ",
-"أَحْدَثَ",
-"فِي",
-"أَمْرِنَا",
-"هَذَا",
-"مَا",
-"لَيْسَ",
-"مِنْهُ",
-"فَهُوَ",
-"رَدٌّ"
-],
-"en": "Whoever brings into this matter of ours something that is not from it, it is rejected",
+"who": "uthman",
+"ar": "«مَنْ بَنَى مَسْجِدًا يَبْتَغِي بِهِ وَجْهَ اللَّهِ، بَنَى اللَّهُ لَهُ مِثْلَهُ فِي الْجَنَّةِ»",
+"en": "Whoever builds a mosque, seeking the face of Allah, Allah builds the like of it for him in Paradise.",
 "ref": {
-"ar": "صحيح البخاري ٢٦٩٧، صحيح مسلم ١٧١٨",
-"en": "Sahih al-Bukhari 2697, Sahih Muslim 1718"
+"ar": "صحيح البخاري ٤٥٠",
+"en": "Sahih al-Bukhari 450"
 },
-"lesson": "n5"
+"tip": {
+"ar": "ذكره حين وسع مسجد النبي ﷺ وتكلم الناس في ذلك.",
+"en": "He quoted it when he enlarged the Prophet’s ﷺ mosque and people talked about it."
+},
+"not": [
+"ali",
+"umar",
+"ibnabbas",
+"anas",
+"abudharr",
+"abuhurayrah",
+"abubakr"
+]
 },
 {
-"id": "c-n11-0",
-"l": 1,
-"words": [
-"دَعْ",
-"مَا",
-"يَرِيبُكَ",
-"إِلَى",
-"مَا",
-"لاَ",
-"يَرِيبُكَ"
-],
-"en": "Leave what makes you doubt for what does not make you doubt",
+"id": "r-l10",
+"l": 3,
+"who": "ali",
+"ar": "رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ وَعَنِ الصَّبِيِّ حَتَّى يَحْتَلِمَ وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ",
+"en": "The pen has been lifted from three: from the sleeper until he wakes, from the child until he reaches puberty, and from the insane until he regains his mind.",
 "ref": {
-"ar": "جامع الترمذي ٢٥١٨، سنن النسائي ٥٧١١",
-"en": "Jami‘ al-Tirmidhi 2518, Sunan al-Nasa’i 5711"
+"ar": "سنن أبي داود ٤٤٠٣",
+"en": "Sunan Abi Dawud 4403"
 },
-"lesson": "n11"
+"grade": {
+"ar": "صححه الألباني",
+"en": "Graded sahih by al-Albani"
+},
+"not": [
+"aishah",
+"umar"
+]
 },
 {
-"id": "c-n12-0",
-"l": 1,
-"words": [
-"مِنْ",
-"حُسْنِ",
-"إِسْلاَمِ",
-"الْمَرْءِ",
-"تَرْكُهُ",
-"مَا",
-"لاَ",
-"يَعْنِيهِ"
-],
-"en": "Part of the excellence of a person’s Islam is that he leaves what does not concern him",
-"ref": {
-"ar": "جامع الترمذي ٢٣١٧",
-"en": "Jami‘ al-Tirmidhi 2317"
-},
-"lesson": "n12"
-},
-{
-"id": "c-n13-0",
-"l": 1,
-"words": [
-"لا",
-"يُؤْمِنُ",
-"أَحَدُكُمْ",
-"حَتَّى",
-"يُحِبَّ",
-"لأَخِيهِ",
-"مَا",
-"يُحِبُّ",
-"لِنَفْسِهِ"
-],
-"en": "None of you truly believes until he loves for his brother what he loves for himself",
-"ref": {
-"ar": "صحيح البخاري ١٣، صحيح مسلم ٤٥",
-"en": "Sahih al-Bukhari 13, Sahih Muslim 45"
-},
-"lesson": "n13"
-},
-{
-"id": "c-n15-0",
+"id": "r-m2725",
 "l": 2,
-"words": [
-"مَنْ",
-"كَانَ",
-"يُؤْمِنُ",
-"بِاللَّهِ",
-"وَالْيَوْمِ",
-"الآخِرِ",
-"فَلْيَقُلْ",
-"خَيْرًا",
-"أَوْ",
-"لِيَصْمُتْ"
-],
-"en": "Whoever believes in Allah and the Last Day, let him say what is good or stay silent",
+"who": "ali",
+"ar": "قَالَ لِي رَسُولُ اللَّهِ ﷺ: «قُلِ اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي وَاذْكُرْ بِالْهُدَى هِدَايَتَكَ الطَّرِيقَ وَالسَّدَادِ سَدَادَ السَّهْمِ»",
+"en": "The Messenger of Allah ﷺ told me: Say: “O Allah, guide me and make me right.” With “guidance” think of being guided along a road, and with “right” think of an arrow going straight.",
+"ref": {
+"ar": "صحيح مسلم ٢٧٢٥",
+"en": "Sahih Muslim 2725"
+},
+"not": []
+},
+{
+"id": "r-b834",
+"l": 2,
+"who": "abubakr",
+"ar": "عَلِّمْنِي دُعَاءً أَدْعُو بِهِ فِي صَلاَتِي. قَالَ: «قُلِ اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ»",
+"en": "“Teach me a du‘a to say in my prayer.” He said: “Say: O Allah, I have wronged myself greatly, and none forgives sins but You. So forgive me with a forgiveness from You, and have mercy on me. You are the Forgiving, the Merciful.”",
+"ref": {
+"ar": "صحيح البخاري ٨٣٤",
+"en": "Sahih al-Bukhari 834"
+},
+"tip": {
+"ar": "أفضل الأمة بعد نبيها يطلب دعاء يستغفر به.",
+"en": "The best of this ummah after its Prophet asked for a du‘a to seek forgiveness."
+},
+"not": []
+},
+{
+"id": "r-n150",
+"l": 1,
+"who": "abuhurayrah",
+"ar": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+"en": "“Whoever believes in Allah and the Last Day, let him say what is good or stay silent. Whoever believes in Allah and the Last Day, let him honour his neighbour. Whoever believes in Allah and the Last Day, let him honour his guest.”",
 "ref": {
 "ar": "صحيح البخاري ٦٠١٨، صحيح مسلم ٤٧",
 "en": "Sahih al-Bukhari 6018, Sahih Muslim 47"
 },
-"lesson": "n15"
+"not": [
+"abuayyub",
+"aishah",
+"ibnabbas"
+]
 },
 {
-"id": "c-n18-0",
+"id": "r-n160",
 "l": 2,
-"words": [
-"اتَّقِ",
-"اللَّهَ",
-"حَيْثُمَا",
-"كُنْتَ",
-"وَأَتْبِعِ",
-"السَّيِّئَةَ",
-"الْحَسَنَةَ",
-"تَمْحُهَا",
-"وَخَالِقِ",
-"النَّاسَ",
-"بِخُلُقٍ",
-"حَسَنٍ"
-],
-"en": "Be mindful of Allah wherever you are, follow a bad deed with a good one and it will wipe it out, and treat people with good character",
+"who": "abuhurayrah",
+"ar": "أن رجلاً قال للنبي ﷺ: أَوْصِنِي، قَالَ لاَ تَغْضَبْ فَرَدَّدَ مِرَارًا، قَالَ لاَ تَغْضَبْ",
+"en": "A man said to the Prophet ﷺ: “Advise me.” He said: “Do not get angry.” The man repeated his request several times, and he said: “Do not get angry.”",
 "ref": {
-"ar": "جامع الترمذي ١٩٨٧",
-"en": "Jami‘ al-Tirmidhi 1987"
+"ar": "صحيح البخاري ٦١١٦",
+"en": "Sahih al-Bukhari 6116"
 },
-"lesson": "n18"
+"not": []
 },
 {
-"id": "c-n19-0",
+"id": "r-f12",
+"l": 1,
+"who": "abuhurayrah",
+"ar": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+"en": "Whoever fasts Ramadan out of faith and hoping for reward, his past sins are forgiven",
+"ref": {
+"ar": "صحيح البخاري ٣٨",
+"en": "Sahih al-Bukhari 38"
+},
+"not": [
+"aishah"
+]
+},
+{
+"id": "r-h13",
 "l": 2,
-"words": [
-"احْفَظِ",
-"اللَّهَ",
-"يَحْفَظْكَ",
-"احْفَظِ",
-"اللَّهَ",
-"تَجِدْهُ",
-"تُجَاهَكَ",
-"إِذَا",
-"سَأَلْتَ",
-"فَاسْأَلِ",
-"اللَّهَ",
-"وَإِذَا",
-"اسْتَعَنْتَ",
-"فَاسْتَعِنْ",
-"بِاللَّهِ"
-],
-"en": "Keep Allah in mind and He will protect you. If you ask, ask Allah. If you seek help, seek help from Allah",
+"who": "abuhurayrah",
+"ar": "الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا، وَالْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلَّا الْجَنَّةُ",
+"en": "One umrah to the next wipes away what is between them, and an accepted hajj has no reward but Paradise",
+"ref": {
+"ar": "صحيح البخاري ١٧٧٣",
+"en": "Sahih al-Bukhari 1773"
+},
+"not": [
+"ibnmasud",
+"ibnabbas",
+"umar"
+]
+},
+{
+"id": "r-p12",
+"l": 2,
+"who": "abuhurayrah",
+"ar": "أَرَأَيْتُمْ لَوْ أَنَّ نَهَرًا بِبَابِ أَحَدِكُمْ، يَغْتَسِلُ فِيهِ كُلَّ يَوْمٍ خَمْسًا، مَا تَقُولُ: ذَلِكَ يُبْقِي مِنْ دَرَنِهِ. قَالُوا: لَا يُبْقِي مِنْ دَرَنِهِ شَيْئًا، قَالَ: فَذَلِكَ مِثْلُ الصَّلَوَاتِ الْخَمْسِ، يَمْحُو اللَّهُ بها الْخَطَايَا",
+"en": "“If there were a river at your door and you washed in it five times a day, would any dirt stay on you?” They said: no dirt would stay. He said: “That is like the five prayers. Allah wipes away sins by them”",
+"ref": {
+"ar": "صحيح البخاري ٥٢٨",
+"en": "Sahih al-Bukhari 528"
+},
+"not": []
+},
+{
+"id": "r-n50",
+"l": 2,
+"who": "aishah",
+"ar": "قال رسول الله ﷺ: مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ. وَفِي رِوَايَةٍ لِمُسْلِمٍ: مَنْ عَمِلَ عَمَلاً لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ",
+"en": "The Messenger of Allah ﷺ said: “Whoever brings into this matter of ours something that is not from it, it is rejected.” In a version of Muslim: “Whoever does a deed that is not in line with our matter, it is rejected.”",
+"ref": {
+"ar": "صحيح البخاري ٢٦٩٧، صحيح مسلم ١٧١٨",
+"en": "Sahih al-Bukhari 2697, Sahih Muslim 1718"
+},
+"not": []
+},
+{
+"id": "r-l121",
+"l": 3,
+"who": "aishah",
+"ar": "مَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ، وَمَنْ نَذَرَ أَنْ يَعْصِيَهُ فَلاَ يَعْصِهِ",
+"en": "Whoever vows to obey Allah, let him obey Him. Whoever vows to disobey Him, let him not disobey Him.",
+"ref": {
+"ar": "صحيح البخاري ٦٦٩٦",
+"en": "Sahih al-Bukhari 6696"
+},
+"not": []
+},
+{
+"id": "r-b676",
+"l": 1,
+"who": "aishah",
+"ar": "[سُئل الراوي: ما كان النبي ﷺ يصنع في بيته؟] كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ (تَعْنِي خِدْمَةَ أَهْلِهِ) فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ",
+"en": "(Asked what the Prophet ﷺ did at home:) He used to be at the service of his family, and when the prayer came he went out to pray.",
+"ref": {
+"ar": "صحيح البخاري ٦٧٦",
+"en": "Sahih al-Bukhari 676"
+},
+"tip": {
+"ar": "لا يعرف ما كان يفعله ﷺ في بيته إلا أهله.",
+"en": "Only his family knew what he ﷺ did at home."
+},
+"not": []
+},
+{
+"id": "r-f52",
+"l": 2,
+"who": "aishah",
+"ar": "تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ، مِنَ الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ",
+"en": "Seek Laylat al-Qadr in the odd nights of the last ten of Ramadan",
+"ref": {
+"ar": "صحيح البخاري ٢٠١٧",
+"en": "Sahih al-Bukhari 2017"
+},
+"not": [
+"ibnumar",
+"ibnabbas",
+"abuhurayrah",
+"ibnmasud"
+]
+},
+{
+"id": "r-b6038",
+"l": 1,
+"who": "anas",
+"ar": "خَدَمْتُ النَّبِيَّ ﷺ عَشْرَ سِنِينَ، فَمَا قَالَ لِي أُفٍّ. وَلاَ لِمَ صَنَعْتَ وَلاَ أَلاَّ صَنَعْتَ",
+"en": "I served the Prophet ﷺ for ten years. He never said “uff” to me, nor “why did you do that?” nor “why did you not do that?”",
+"ref": {
+"ar": "صحيح البخاري ٦٠٣٨",
+"en": "Sahih al-Bukhari 6038"
+},
+"tip": {
+"ar": "هو خادم النبي ﷺ.",
+"en": "He was the Prophet’s ﷺ servant."
+},
+"not": []
+},
+{
+"id": "r-n130",
+"l": 2,
+"who": "anas",
+"ar": "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+"en": "“None of you truly believes until he loves for his brother what he loves for himself.”",
+"ref": {
+"ar": "صحيح البخاري ١٣، صحيح مسلم ٤٥",
+"en": "Sahih al-Bukhari 13, Sahih Muslim 45"
+},
+"not": []
+},
+{
+"id": "r-l20",
+"l": 3,
+"who": "anas",
+"ar": "مَنْ نَسِيَ صَلاَةً أَوْ نَامَ عَنْهَا فَكَفَّارَتُهَا أَنْ يُصَلِّيَهَا إِذَا ذَكَرَهَا",
+"en": "Whoever forgets a prayer or sleeps through it, its expiation is to pray it when he remembers it.",
+"ref": {
+"ar": "صحيح مسلم ٦٨٤",
+"en": "Sahih Muslim 684"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-f40",
+"l": 2,
+"who": "anas",
+"ar": "تَسَحَّرُوا، فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+"en": "Eat suhur, for there is blessing in suhur",
+"ref": {
+"ar": "صحيح البخاري ١٩٢٣",
+"en": "Sahih al-Bukhari 1923"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-n190",
+"l": 1,
+"who": "ibnabbas",
+"ar": "كُنْتُ خَلْفَ النَّبِيِّ ﷺ يَوْمًا فَقَالَ يَا غُلاَمُ، إِنِّي أُعَلِّمُكَ كَلِمَاتٍ: احْفَظِ اللَّهَ يَحْفَظْكَ، احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ، إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ، وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ، وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ، وَإِنِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ، رُفِعَتِ الأَقْلاَمُ وَجَفَّتِ الصُّحُفُ",
+"en": "I was riding behind the Prophet ﷺ and he said: “Young man, I will teach you some words. Keep Allah in mind and He will protect you. Keep Allah in mind and you will find Him before you. If you ask, ask Allah. If you seek help, seek help from Allah. Know that if the whole nation gathered to benefit you, they could benefit you only with what Allah has written for you, and if they gathered to harm you, they could harm you only with what Allah has written against you. The pens have been lifted and the pages have dried.”",
 "ref": {
 "ar": "جامع الترمذي ٢٥١٦",
 "en": "Jami‘ al-Tirmidhi 2516"
 },
-"lesson": "n19"
+"tip": {
+"ar": "كان غلامًا يركب خلف النبي ﷺ.",
+"en": "He was a boy riding behind the Prophet ﷺ."
+},
+"grade": {
+"ar": "قال الترمذي: حديث حسن صحيح",
+"en": "al-Tirmidhi: hasan sahih"
+},
+"not": []
 },
 {
-"id": "c-n20-0",
+"id": "r-b6412",
 "l": 2,
-"words": [
-"إِنَّ",
-"مِمَّا",
-"أَدْرَكَ",
-"النَّاسُ",
-"مِنْ",
-"كَلاَمِ",
-"النُّبُوَّةِ",
-"الأُولَى",
-"إِذَا",
-"لَمْ",
-"تَسْتَحِ",
-"فَاصْنَعْ",
-"مَا",
-"شِئْتَ"
-],
-"en": "Among the words of early prophethood that have reached people is: If you feel no shame, do whatever you like",
-"ref": {
-"ar": "صحيح البخاري ٣٤٨٣",
-"en": "Sahih al-Bukhari 3483"
-},
-"lesson": "n20"
-},
-{
-"id": "c-n23-0",
-"l": 3,
-"words": [
-"الطُّهُورُ",
-"شَطْرُ",
-"الإِيمَانِ",
-"وَالْحَمْدُ",
-"لِلَّهِ",
-"تَمْلأُ",
-"الْمِيزَانَ"
-],
-"en": "Purification is half of faith, and “praise be to Allah” fills the scale",
-"ref": {
-"ar": "صحيح مسلم ٢٢٣",
-"en": "Sahih Muslim 223"
-},
-"lesson": "n23"
-},
-{
-"id": "c-n27-0",
-"l": 2,
-"words": [
-"الْبِرُّ",
-"حُسْنُ",
-"الْخُلُقِ",
-"وَالإِثْمُ",
-"مَا",
-"حَاكَ",
-"فِي",
-"نَفْسِكَ",
-"وَكَرِهْتَ",
-"أَنْ",
-"يَطَّلِعَ",
-"عَلَيْهِ",
-"النَّاسُ"
-],
-"en": "Goodness is good character, and sin is what stirs uneasily in yourself and you would hate people to find out about it",
-"ref": {
-"ar": "صحيح مسلم ٢٥٥٣",
-"en": "Sahih Muslim 2553"
-},
-"lesson": "n27"
-},
-{
-"id": "c-n31-0",
-"l": 2,
-"words": [
-"ازْهَدْ",
-"فِي",
-"الدُّنْيَا",
-"يُحِبَّكَ",
-"اللَّهُ",
-"وَازْهَدْ",
-"فِيمَا",
-"عِنْدَ",
-"النَّاسِ",
-"يُحِبَّكَ",
-"النَّاسُ"
-],
-"en": "Do not cling to the world and Allah will love you. Do not long for what people have and people will love you",
-"ref": {
-"ar": "سنن ابن ماجه ٤١٠٢",
-"en": "Sunan Ibn Majah 4102"
-},
-"lesson": "n31"
-},
-{
-"id": "c-n34-0",
-"l": 3,
-"words": [
-"مَنْ",
-"رَأَى",
-"مِنْكُمْ",
-"مُنْكَرًا",
-"فَلْيُغَيِّرْهُ",
-"بِيَدِهِ",
-"فَإِنْ",
-"لَمْ",
-"يَسْتَطِعْ",
-"فَبِلِسَانِهِ",
-"فَإِنْ",
-"لَمْ",
-"يَسْتَطِعْ",
-"فَبِقَلْبِهِ",
-"وَذَلِكَ",
-"أَضْعَفُ",
-"الإِيمَانِ"
-],
-"en": "Whoever of you sees a wrong, let him change it with his hand, then with his tongue, then with his heart, and that is the weakest of faith",
-"ref": {
-"ar": "صحيح مسلم ٤٩",
-"en": "Sahih Muslim 49"
-},
-"lesson": "n34"
-},
-{
-"id": "c-n35-0",
-"l": 3,
-"words": [
-"الْمُسْلِمُ",
-"أَخُو",
-"الْمُسْلِمِ",
-"لاَ",
-"يَظْلِمُهُ",
-"وَلاَ",
-"يَخْذُلُهُ",
-"وَلاَ",
-"يَكْذِبُهُ",
-"وَلَا",
-"يَحْقِرُهُ"
-],
-"en": "A Muslim is the brother of a Muslim. He does not wrong him, let him down, lie to him or look down on him",
-"ref": {
-"ar": "صحيح مسلم ٢٥٦٤",
-"en": "Sahih Muslim 2564"
-},
-"lesson": "n35"
-},
-{
-"id": "c-n36-0",
-"l": 3,
-"words": [
-"مَنْ",
-"نَفَّسَ",
-"عَنْ",
-"مُؤْمِنٍ",
-"كُرْبَةً",
-"مِنْ",
-"كُرَبِ",
-"الدُّنْيَا",
-"نَفَّسَ",
-"اللَّهُ",
-"عَنْهُ",
-"كُرْبَةً",
-"مِنْ",
-"كُرَبِ",
-"يَوْمِ",
-"الْقِيَامَةِ"
-],
-"en": "Whoever relieves a believer of a hardship of this world, Allah will relieve him of a hardship of the Day of Resurrection",
-"ref": {
-"ar": "صحيح مسلم ٢٦٩٩",
-"en": "Sahih Muslim 2699"
-},
-"lesson": "n36"
-},
-{
-"id": "c-n36-1",
-"l": 2,
-"words": [
-"وَمَنْ",
-"سَلَكَ",
-"طَرِيقًا",
-"يَلْتَمِسُ",
-"فِيهِ",
-"عِلْمًا",
-"سَهَّلَ",
-"اللَّهُ",
-"لَهُ",
-"بِهِ",
-"طَرِيقًا",
-"إِلَى",
-"الْجَنَّةِ"
-],
-"en": "Whoever takes a path seeking knowledge, Allah will make easy for him a path to Paradise",
-"ref": {
-"ar": "صحيح مسلم ٢٦٩٩",
-"en": "Sahih Muslim 2699"
-},
-"lesson": "n36"
-},
-{
-"id": "c-n40-0",
-"l": 1,
-"words": [
-"كُنْ",
-"فِي",
-"الدُّنْيَا",
-"كَأَنَّكَ",
-"غَرِيبٌ",
-"أَوْ",
-"عَابِرُ",
-"سَبِيلٍ"
-],
-"en": "Be in this world as if you were a stranger or a traveller passing through",
-"ref": {
-"ar": "صحيح البخاري ٦٤١٦",
-"en": "Sahih al-Bukhari 6416"
-},
-"lesson": "n40"
-},
-{
-"id": "c-a10-0",
-"l": 1,
-"words": [
-"إِذَا",
-"دَخَلَ",
-"أَحَدُكُمُ",
-"الْمَسْجِدَ",
-"فَلْيَرْكَعْ",
-"رَكْعَتَيْنِ",
-"قَبْلَ",
-"أَنْ",
-"يَجْلِسَ"
-],
-"en": "When one of you enters the mosque, let him pray two rak‘ahs before he sits down",
-"ref": {
-"ar": "صحيح البخاري ٤٤٤",
-"en": "Sahih al-Bukhari 444"
-},
-"lesson": "a10"
-},
-{
-"id": "c-a13-0",
-"l": 1,
-"words": [
-"كَفَى",
-"بِالْمَرْءِ",
-"إِثْمًا",
-"أَنْ",
-"يُحَدِّثَ",
-"بِكُلِّ",
-"مَا",
-"سَمِعَ"
-],
-"en": "It is enough of a sin for a person to pass on everything he hears",
-"ref": {
-"ar": "سنن أبي داود ٤٩٩٢",
-"en": "Sunan Abi Dawud 4992"
-},
-"lesson": "a13"
-},
-{
-"id": "c-a13-1",
-"l": 2,
-"words": [
-"نِعْمَتَانِ",
-"مَغْبُونٌ",
-"فِيهِمَا",
-"كَثِيرٌ",
-"مِنَ",
-"النَّاسِ",
-"الصِّحَّةُ",
-"وَالْفَرَاغُ"
-],
-"en": "There are two blessings that many people lose out on: health and free time",
+"who": "ibnabbas",
+"ar": "«نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ»",
+"en": "There are two blessings in which many people lose out: health and free time.",
 "ref": {
 "ar": "صحيح البخاري ٦٤١٢",
 "en": "Sahih al-Bukhari 6412"
 },
-"lesson": "a13"
+"not": [
+"anas"
+]
 },
 {
-"id": "c-a12-0",
+"id": "r-p75",
+"l": 3,
+"who": "ibnabbas",
+"ar": "أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ، عَلَى الْجَبْهَةِ - وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ - وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ، وَأَطْرَافِ الْقَدَمَيْنِ",
+"en": "I was commanded to prostrate on seven bones: the forehead (and he pointed to his nose), the two hands, the two knees and the tips of the feet",
+"ref": {
+"ar": "صحيح البخاري ٨١٢",
+"en": "Sahih al-Bukhari 812"
+},
+"not": []
+},
+{
+"id": "r-n30",
 "l": 2,
-"words": [
-"الرَّجُلُ",
-"عَلَى",
-"دِينِ",
-"خَلِيلِهِ",
-"فَلْيَنْظُرْ",
-"أَحَدُكُمْ",
-"مَنْ",
-"يُخَالِلُ"
-],
-"en": "A man follows the way of his close friend, so let each of you look at whom he takes as a close friend",
+"who": "ibnumar",
+"ar": "سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ",
+"en": "I heard the Messenger of Allah ﷺ say: “Islam is built on five: testifying that none has the right to be worshipped but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving zakah, pilgrimage to the House, and fasting Ramadan.”",
 "ref": {
-"ar": "سنن أبي داود ٤٨٣٣",
-"en": "Sunan Abi Dawud 4833"
+"ar": "صحيح البخاري ٨، صحيح مسلم ١٦",
+"en": "Sahih al-Bukhari 8, Sahih Muslim 16"
 },
-"lesson": "a12"
+"not": [
+"ibnabbas"
+]
 },
 {
-"id": "c-a2-0",
-"l": 1,
-"words": [
-"إِذَا",
-"اسْتَأْذَنَ",
-"أَحَدُكُمْ",
-"ثَلاَثًا",
-"فَلَمْ",
-"يُؤْذَنْ",
-"لَهُ",
-"فَلْيَرْجِعْ"
-],
-"en": "If one of you asks permission three times and is not given it, let him go back",
+"id": "r-n400",
+"l": 2,
+"who": "ibnumar",
+"ar": "أَخَذَ رَسُولُ اللَّهِ ﷺ بِمَنْكِبِي فَقَالَ: كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",
+"en": "The Messenger of Allah ﷺ took hold of my shoulder and said: “Be in this world as if you were a stranger or a traveller passing through.”",
 "ref": {
-"ar": "صحيح البخاري ٦٢٤٥",
-"en": "Sahih al-Bukhari 6245"
+"ar": "صحيح البخاري ٦٤١٦",
+"en": "Sahih al-Bukhari 6416"
 },
-"lesson": "a2"
+"tip": {
+"ar": "كان شابًا أخذ النبي ﷺ بمنكبه ووعظه.",
+"en": "He was a young man, and the Prophet ﷺ took him by the shoulder to advise him."
+},
+"not": []
+},
+{
+"id": "r-p90",
+"l": 3,
+"who": "ibnumar",
+"ar": "صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً",
+"en": "Prayer in congregation is better than prayer alone by twenty-seven degrees",
+"ref": {
+"ar": "صحيح البخاري ٦٤٥",
+"en": "Sahih al-Bukhari 645"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-l110",
+"l": 3,
+"who": "ibnumar",
+"ar": "أَلاَ إِنَّ اللَّهَ يَنْهَاكُمْ أَنْ تَحْلِفُوا بِآبَائِكُمْ، مَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ، أَوْ لِيَصْمُتْ",
+"en": "Allah forbids you to swear by your fathers. Whoever swears, let him swear by Allah or stay silent.",
+"ref": {
+"ar": "صحيح البخاري ٦٦٤٦",
+"en": "Sahih al-Bukhari 6646"
+},
+"not": [
+"umar"
+]
+},
+{
+"id": "r-b527",
+"l": 2,
+"who": "ibnmasud",
+"ar": "سَأَلْتُ النَّبِيَّ ﷺ أَىُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ قَالَ: «الصَّلاَةُ عَلَى وَقْتِهَا». قَالَ ثُمَّ أَىُّ قَالَ: «ثُمَّ بِرُّ الْوَالِدَيْنِ». قَالَ ثُمَّ أَىُّ قَالَ: «الْجِهَادُ فِي سَبِيلِ اللَّهِ». قَالَ حَدَّثَنِي بِهِنَّ وَلَوِ اسْتَزَدْتُهُ لَزَادَنِي",
+"en": "I asked the Prophet ﷺ which deed is most loved by Allah. He said: “Prayer at its time.” I said: “Then which?” He said: “Kindness to parents.” I said: “Then which?” He said: “Striving in the way of Allah.” He told me these, and if I had asked for more he would have told me more.",
+"ref": {
+"ar": "صحيح البخاري ٥٢٧",
+"en": "Sahih al-Bukhari 527"
+},
+"not": [
+"abudharr"
+]
+},
+{
+"id": "r-b6094",
+"l": 2,
+"who": "ibnmasud",
+"ar": "«إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا، وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، وَإِنَّ الرَّجُلَ لَيَكْذِبُ، حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا»",
+"en": "Truthfulness leads to goodness, and goodness leads to Paradise. A man keeps telling the truth until he is a truthful one. Lying leads to wickedness, and wickedness leads to the Fire. A man keeps lying until he is written with Allah as a liar.",
+"ref": {
+"ar": "صحيح البخاري ٦٠٩٤",
+"en": "Sahih al-Bukhari 6094"
+},
+"not": [
+"abubakr"
+]
+},
+{
+"id": "r-b4582",
+"l": 1,
+"who": "ibnmasud",
+"ar": "قَالَ لِي النَّبِيُّ ﷺ: «اقْرَأْ عَلَىَّ». قُلْتُ آقْرَأُ عَلَيْكَ وَعَلَيْكَ أُنْزِلَ قَالَ: «فَإِنِّي أُحِبُّ أَنْ أَسْمَعَهُ مِنْ غَيْرِي». فَقَرَأْتُ عَلَيْهِ سُورَةَ النِّسَاءِ حَتَّى بَلَغْتُ فَكَيْفَ إِذَا جِئْنَا مِنْ كُلِّ أُمَّةٍ بِشَهِيدٍ وَجِئْنَا بِكَ عَلَى هَؤُلاَءِ شَهِيدًا قَالَ: «أَمْسِكْ». فَإِذَا عَيْنَاهُ تَذْرِفَانِ",
+"en": "The Prophet ﷺ said to me: “Recite to me.” I said: “Recite to you, when it was sent down to you?” He said: “I love to hear it from someone else.” So I recited Surat an-Nisa to him until I reached: “So how will it be when We bring from every nation a witness, and bring you as a witness over these?” He said: “Stop.” And his eyes were in tears.",
+"ref": {
+"ar": "صحيح البخاري ٤٥٨٢",
+"en": "Sahih al-Bukhari 4582"
+},
+"tip": {
+"ar": "هو أول من جهر بالقرآن في مكة، وكان حسن القراءة.",
+"en": "He was the first to recite the Quran aloud in Makkah."
+},
+"not": []
+},
+{
+"id": "r-m2626",
+"l": 2,
+"who": "abudharr",
+"ar": "«لاَ تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ»",
+"en": "Do not think little of any good deed, even meeting your brother with a cheerful face.",
+"ref": {
+"ar": "صحيح مسلم ٢٦٢٦",
+"en": "Sahih Muslim 2626"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-f47",
+"l": 3,
+"who": "abuayyub",
+"ar": "مَنْ صَامَ رَمَضَانَ، ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ، كَانَ كَصِيَامِ الدَّهْرِ",
+"en": "Whoever fasts Ramadan and then follows it with six days of Shawwal, it is like fasting the whole year",
+"ref": {
+"ar": "صحيح مسلم ١١٦٤",
+"en": "Sahih Muslim 1164"
+},
+"not": []
+},
+{
+"id": "r-b6077",
+"l": 2,
+"who": "abuayyub",
+"ar": "«لاَ يَحِلُّ لِرَجُلٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثِ لَيَالٍ، يَلْتَقِيَانِ فَيُعْرِضُ هَذَا وَيُعْرِضُ هَذَا، وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلاَمِ»",
+"en": "It is not lawful for a man to cut off his brother for more than three nights, so that they meet and this one turns away and that one turns away. The better of them is the one who gives salam first.",
+"ref": {
+"ar": "صحيح البخاري ٦٠٧٧",
+"en": "Sahih al-Bukhari 6077"
+},
+"not": [
+"anas",
+"aishah",
+"abuhurayrah"
+]
+},
+{
+"id": "r-n110",
+"l": 1,
+"who": "hasan",
+"ar": "حَفِظْتُ مِنْ رَسُولِ اللَّهِ ﷺ دَعْ مَا يَرِيبُكَ إِلَى مَا لاَ يَرِيبُكَ",
+"en": "I memorized from the Messenger of Allah ﷺ: “Leave what makes you doubt for what does not make you doubt.”",
+"ref": {
+"ar": "جامع الترمذي ٢٥١٨، سنن النسائي ٥٧١١",
+"en": "Jami‘ al-Tirmidhi 2518, Sunan al-Nasa’i 5711"
+},
+"tip": {
+"ar": "حفظه من جده ﷺ وهو صغير.",
+"en": "He learned it from his grandfather ﷺ as a small boy."
+},
+"grade": {
+"ar": "قال الترمذي: حديث حسن صحيح",
+"en": "al-Tirmidhi: hasan sahih"
+},
+"not": [
+"anas",
+"ibnumar"
+]
+},
+{
+"id": "r-b1284",
+"l": 2,
+"who": "usamah",
+"ar": "أَرْسَلَتِ ابْنَةُ النَّبِيِّ ﷺ إِلَيْهِ إِنَّ ابْنًا لِي قُبِضَ فَائْتِنَا. فَأَرْسَلَ يُقْرِئُ السَّلاَمَ وَيَقُولُ: «إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى وَكُلٌّ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ». فَأَرْسَلَتْ إِلَيْهِ تُقْسِمُ عَلَيْهِ لَيَأْتِيَنَّهَا، فَقَامَ وَمَعَهُ سَعْدُ بْنُ عُبَادَةَ وَمُعَاذُ بْنُ جَبَلٍ وَأُبَىُّ بْنُ كَعْبٍ وَزَيْدُ بْنُ ثَابِتٍ وَرِجَالٌ، فَرُفِعَ إِلَى رَسُولِ اللَّهِ ﷺ الصَّبِيُّ وَنَفْسُهُ تَتَقَعْقَعُ كَأَنَّهَا شَنٌّ. فَفَاضَتْ عَيْنَاهُ. فَقَالَ سَعْدٌ يَا رَسُولَ اللَّهِ مَا هَذَا فَقَالَ: «هَذِهِ رَحْمَةٌ جَعَلَهَا اللَّهُ فِي قُلُوبِ عِبَادِهِ، وَإِنَّمَا يَرْحَمُ اللَّهُ مِنْ عِبَادِهِ الرُّحَمَاءَ»",
+"en": "The Prophet’s ﷺ daughter sent to him: “A son of mine is dying, so come to us.” He sent his salam and said: “To Allah belongs what He took, and to Him belongs what He gave, and everything with Him has a set time. So let her be patient and hope for reward.” She sent again, swearing that he must come. He rose, and with him Sa‘d ibn Ubadah, Mu‘adh ibn Jabal, Ubayy ibn Ka‘b, Zayd ibn Thabit and other men. The boy was lifted to the Messenger of Allah ﷺ, his breath rattling, and his eyes filled with tears. Sa‘d said: “Messenger of Allah, what is this?” He said: “This is a mercy that Allah has put in the hearts of His servants. Allah shows mercy only to those of His servants who are merciful.”",
+"ref": {
+"ar": "صحيح البخاري ١٢٨٤",
+"en": "Sahih al-Bukhari 1284"
+},
+"tip": {
+"ar": "كان قريبًا من بيت النبي ﷺ، حِبه وابن حِبه.",
+"en": "He was close to the Prophet’s ﷺ household, loved by him like his father before him."
+},
+"not": []
+},
+{
+"id": "r-b731",
+"l": 3,
+"who": "zaydthabit",
+"ar": "أَنَّ رَسُولَ اللَّهِ ﷺ اتَّخَذَ حُجْرَةً مِنْ حَصِيرٍ فِي رَمَضَانَ فَصَلَّى فِيهَا لَيَالِيَ، فَصَلَّى بِصَلاَتِهِ نَاسٌ مِنْ أَصْحَابِهِ، فَلَمَّا عَلِمَ بِهِمْ جَعَلَ يَقْعُدُ، فَخَرَجَ إِلَيْهِمْ فَقَالَ: «قَدْ عَرَفْتُ الَّذِي رَأَيْتُ مِنْ صَنِيعِكُمْ، فَصَلُّوا أَيُّهَا النَّاسُ فِي بُيُوتِكُمْ، فَإِنَّ أَفْضَلَ الصَّلاَةِ صَلاَةُ الْمَرْءِ فِي بَيْتِهِ إِلاَّ الْمَكْتُوبَةَ»",
+"en": "The Messenger of Allah ﷺ made a small room of matting in Ramadan and prayed in it for some nights, and some of his companions prayed behind him. When he knew of them he stayed sitting. Then he came out to them and said: “I know what I saw you do. Pray in your homes, everyone, for the best prayer is a person’s prayer at home, except the obligatory one.”",
+"ref": {
+"ar": "صحيح البخاري ٧٣١",
+"en": "Sahih al-Bukhari 731"
+},
+"not": []
+},
+{
+"id": "r-b6312",
+"l": 2,
+"who": "hudhayfah",
+"ar": "كَانَ النَّبِيُّ ﷺ إِذَا أَوَى إِلَى فِرَاشِهِ قَالَ: «بِاسْمِكَ أَمُوتُ وَأَحْيَا». وَإِذَا قَامَ قَالَ: «الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ»",
+"en": "When the Prophet ﷺ went to bed he said: “In Your name I die and I live.” And when he rose he said: “Praise be to Allah who gave us life after He made us die, and to Him is the rising.”",
+"ref": {
+"ar": "صحيح البخاري ٦٣١٢",
+"en": "Sahih al-Bukhari 6312"
+},
+"not": [
+"abudharr"
+]
+},
+{
+"id": "r-b3606",
+"l": 1,
+"who": "hudhayfah",
+"ar": "كَانَ النَّاسُ يَسْأَلُونَ رَسُولَ اللَّهِ ﷺ عَنِ الْخَيْرِ، وَكُنْتُ أَسْأَلُهُ عَنِ الشَّرِّ مَخَافَةَ أَنْ يُدْرِكَنِي",
+"en": "People used to ask the Messenger of Allah ﷺ about good, and I used to ask him about evil, for fear that it would reach me.",
+"ref": {
+"ar": "صحيح البخاري ٣٦٠٦",
+"en": "Sahih al-Bukhari 3606"
+},
+"tip": {
+"ar": "هو صاحب السر الذي أخبره النبي ﷺ عن المنافقين. وللحديث بقية طويلة عن الفتن.",
+"en": "He is the keeper of the secret about the hypocrites. The hadith goes on at length about times of trial."
+},
+"not": []
+},
+{
+"id": "r-b2680",
+"l": 2,
+"who": "ummsalamah",
+"ar": "«إِنَّكُمْ تَخْتَصِمُونَ إِلَىَّ، وَلَعَلَّ بَعْضَكُمْ أَلْحَنُ بِحُجَّتِهِ مِنْ بَعْضٍ، فَمَنْ قَضَيْتُ لَهُ بِحَقِّ أَخِيهِ شَيْئًا بِقَوْلِهِ، فَإِنَّمَا أَقْطَعُ لَهُ قِطْعَةً مِنَ النَّارِ فَلاَ يَأْخُذْهَا»",
+"en": "You bring your disputes to me, and some of you may argue your case better than others. So if I give someone something of his brother’s right because of what he said, I am only cutting him a piece of the Fire. Let him not take it.",
+"ref": {
+"ar": "صحيح البخاري ٢٦٨٠",
+"en": "Sahih al-Bukhari 2680"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-b618",
+"l": 3,
+"who": "hafsah",
+"ar": "أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ إِذَا اعْتَكَفَ الْمُؤَذِّنُ لِلصُّبْحِ وَبَدَا الصُّبْحُ صَلَّى رَكْعَتَيْنِ خَفِيفَتَيْنِ قَبْلَ أَنْ تُقَامَ الصَّلاَةُ",
+"en": "When the muezzin stood waiting for the dawn prayer and dawn had shown, the Messenger of Allah ﷺ prayed two light rak‘ahs before the prayer was called.",
+"ref": {
+"ar": "صحيح البخاري ٦١٨",
+"en": "Sahih al-Bukhari 618"
+},
+"tip": {
+"ar": "أخبرت به أخاها عبد الله بن عمر، لأنه كان في بيتها.",
+"en": "She told it to her brother Abdullah ibn Umar, for it was something she saw at home."
+},
+"not": [
+"aishah",
+"ibnumar"
+]
+},
+{
+"id": "r-b2620",
+"l": 1,
+"who": "asma",
+"ar": "قَدِمَتْ عَلَىَّ أُمِّي وَهْىَ مُشْرِكَةٌ، فِي عَهْدِ رَسُولِ اللَّهِ ﷺ، فَاسْتَفْتَيْتُ رَسُولَ اللَّهِ ﷺ قُلْتُ إِنَّ أُمِّي قَدِمَتْ وَهْىَ رَاغِبَةٌ، أَفَأَصِلُ أُمِّي قَالَ: «نَعَمْ صِلِي أُمَّكِ»",
+"en": "My mother came to me while she was an idolater, in the time of the Messenger of Allah ﷺ. I asked him: “My mother has come, hoping for something from me. Shall I keep ties with her?” He said: “Yes, keep ties with your mother.”",
+"ref": {
+"ar": "صحيح البخاري ٢٦٢٠",
+"en": "Sahih al-Bukhari 2620"
+},
+"tip": {
+"ar": "جاءت أمها من مكة إلى المدينة بعد هجرة ابنتها.",
+"en": "Her mother came from Makkah to Madinah after the daughter had emigrated."
+},
+"not": []
+},
+{
+"id": "r-b1433",
+"l": 3,
+"who": "asma",
+"ar": "«لاَ تُوكِي فَيُوكَى عَلَيْكِ»",
+"en": "Do not tie up your purse, or it will be tied up against you.",
+"ref": {
+"ar": "صحيح البخاري ١٤٣٣",
+"en": "Sahih al-Bukhari 1433"
+},
+"tip": {
+"ar": "كان النبي ﷺ يحثها على الصدقة.",
+"en": "The Prophet ﷺ was encouraging her to give."
+},
+"not": []
+},
+{
+"id": "r-b7352",
+"l": 2,
+"who": "amr",
+"ar": "«إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ»",
+"en": "When a judge judges, does his best and is right, he has two rewards. When he judges, does his best and is wrong, he has one reward.",
+"ref": {
+"ar": "صحيح البخاري ٧٣٥٢",
+"en": "Sahih al-Bukhari 7352"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-b3662",
+"l": 1,
+"who": "amr",
+"ar": "أَنَّ النَّبِيَّ ﷺ بَعَثَهُ عَلَى جَيْشِ ذَاتِ السَّلاَسِلِ، فَأَتَيْتُهُ فَقُلْتُ أَىُّ النَّاسِ أَحَبُّ إِلَيْكَ قَالَ: «عَائِشَةُ». فَقُلْتُ مِنَ الرِّجَالِ فَقَالَ: «أَبُوهَا». قُلْتُ ثُمَّ مَنْ قَالَ: «ثُمَّ عُمَرُ بْنُ الْخَطَّابِ». فَعَدَّ رِجَالاً",
+"en": "The Prophet ﷺ sent him with the army of Dhat al-Salasil. I came to him and said: “Which person is dearest to you?” He said: “Aishah.” I said: “And among men?” He said: “Her father.” I said: “Then who?” He said: “Then Umar ibn al-Khattab”, and he counted some men.",
+"ref": {
+"ar": "صحيح البخاري ٣٦٦٢",
+"en": "Sahih al-Bukhari 3662"
+},
+"tip": {
+"ar": "كان أمير جيش ذات السلاسل.",
+"en": "He was the commander at Dhat al-Salasil."
+},
+"not": []
+},
+{
+"id": "r-b5445",
+"l": 2,
+"who": "sad",
+"ar": "«مَنْ تَصَبَّحَ كُلَّ يَوْمٍ سَبْعَ تَمَرَاتٍ عَجْوَةً لَمْ يَضُرُّهُ فِي ذَلِكَ الْيَوْمِ سُمٌّ وَلاَ سِحْرٌ»",
+"en": "Whoever eats seven ajwah dates every morning, no poison or magic will harm him that day.",
+"ref": {
+"ar": "صحيح البخاري ٥٤٤٥",
+"en": "Sahih al-Bukhari 5445"
+},
+"not": []
+},
+{
+"id": "r-m2698",
+"l": 3,
+"who": "sad",
+"ar": "«أَيَعْجِزُ أَحَدُكُمْ أَنْ يَكْسِبَ كُلَّ يَوْمٍ أَلْفَ حَسَنَةٍ». فَسَأَلَهُ سَائِلٌ مِنْ جُلَسَائِهِ كَيْفَ يَكْسِبُ أَحَدُنَا أَلْفَ حَسَنَةٍ قَالَ: «يُسَبِّحُ مِائَةَ تَسْبِيحَةٍ فَيُكْتَبُ لَهُ أَلْفُ حَسَنَةٍ أَوْ يُحَطُّ عَنْهُ أَلْفُ خَطِيئَةٍ»",
+"en": "“Is any of you unable to earn a thousand good deeds each day?” One of those sitting asked: “How can one of us earn a thousand good deeds?” He said: “He says ‘subhan Allah’ a hundred times, and a thousand good deeds are written for him, or a thousand sins are taken away.”",
+"ref": {
+"ar": "صحيح مسلم ٢٦٩٨",
+"en": "Sahih Muslim 2698"
+},
+"not": []
+},
+{
+"id": "r-b71",
+"l": 2,
+"who": "muawiyah",
+"ar": "«مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ، وَإِنَّمَا أَنَا قَاسِمٌ وَاللَّهُ يُعْطِي، وَلَنْ تَزَالَ هَذِهِ الأُمَّةُ قَائِمَةً عَلَى أَمْرِ اللَّهِ لاَ يَضُرُّهُمْ مَنْ خَالَفَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ»",
+"en": "When Allah wants good for someone, He gives him understanding of the religion. I only share out, and Allah gives. This ummah will keep standing by Allah’s command, and those who oppose them will not harm them, until Allah’s command comes.",
+"ref": {
+"ar": "صحيح البخاري ٧١",
+"en": "Sahih al-Bukhari 71"
+},
+"tip": {
+"ar": "قاله في خطبته وهو خليفة.",
+"en": "He said it in a sermon while he was caliph."
+},
+"not": [
+"ibnabbas",
+"abuhurayrah",
+"ibnmasud"
+]
+},
+{
+"id": "r-b1471",
+"l": 3,
+"who": "zubayr",
+"ar": "«لأَنْ يَأْخُذَ أَحَدُكُمْ حَبْلَهُ فَيَأْتِيَ بِحُزْمَةِ الْحَطَبِ عَلَى ظَهْرِهِ فَيَبِيعَهَا فَيَكُفَّ اللَّهُ بِهَا وَجْهَهُ، خَيْرٌ لَهُ مِنْ أَنْ يَسْأَلَ النَّاسَ أَعْطَوْهُ أَوْ مَنَعُوهُ»",
+"en": "That one of you takes his rope and brings a bundle of firewood on his back and sells it, so that Allah spares his face by it, is better for him than asking people, whether they give him or refuse.",
+"ref": {
+"ar": "صحيح البخاري ١٤٧١",
+"en": "Sahih al-Bukhari 1471"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-b5730",
+"l": 2,
+"who": "ibnawf",
+"ar": "«إِذَا سَمِعْتُمْ بِهِ بِأَرْضٍ فَلاَ تَقْدَمُوا عَلَيْهِ وَإِذَا وَقَعَ بِأَرْضٍ وَأَنْتُمْ بِهَا فَلاَ تَخْرُجُوا فِرَارًا مِنْهُ»",
+"en": "If you hear of it in a land, do not go there. If it breaks out in a land while you are in it, do not leave to flee from it.",
+"ref": {
+"ar": "صحيح البخاري ٥٧٣٠",
+"en": "Sahih al-Bukhari 5730"
+},
+"tip": {
+"ar": "الكلام عن الطاعون. احتار الناس مع عمر في طريق الشام، فجاءهم بهذا الحديث.",
+"en": "This is about plague. Umar and the people were unsure on the road to al-Sham, and he came to them with this hadith."
+},
+"not": [
+"usamah",
+"sad"
+]
+},
+{
+"id": "r-b883",
+"l": 2,
+"who": "salman",
+"ar": "«لاَ يَغْتَسِلُ رَجُلٌ يَوْمَ الْجُمُعَةِ، وَيَتَطَهَّرُ مَا اسْتَطَاعَ مِنْ طُهْرٍ، وَيَدَّهِنُ مِنْ دُهْنِهِ، أَوْ يَمَسُّ مِنْ طِيبِ بَيْتِهِ ثُمَّ يَخْرُجُ، فَلاَ يُفَرِّقُ بَيْنَ اثْنَيْنِ، ثُمَّ يُصَلِّي مَا كُتِبَ لَهُ، ثُمَّ يُنْصِتُ إِذَا تَكَلَّمَ الإِمَامُ، إِلاَّ غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الأُخْرَى»",
+"en": "No man bathes on Friday, cleans himself as well as he can, puts on oil or some of the scent in his house, then goes out, does not squeeze between two people, prays what is written for him, and listens when the imam speaks, without being forgiven what is between it and the next Friday.",
+"ref": {
+"ar": "صحيح البخاري ٨٨٣",
+"en": "Sahih al-Bukhari 883"
+},
+"not": [
+"abudharr",
+"abuhurayrah"
+]
+},
+{
+"id": "r-m1913",
+"l": 3,
+"who": "salman",
+"ar": "«رِبَاطُ يَوْمٍ وَلَيْلَةٍ خَيْرٌ مِنْ صِيَامِ شَهْرٍ وَقِيَامِهِ وَإِنْ مَاتَ جَرَى عَلَيْهِ عَمَلُهُ الَّذِي كَانَ يَعْمَلُهُ وَأُجْرِيَ عَلَيْهِ رِزْقُهُ وَأَمِنَ الْفَتَّانَ»",
+"en": "Keeping guard for a day and a night is better than fasting and praying for a month. If he dies, the reward of the deed he used to do goes on, his provision goes on, and he is safe from the trial of the grave.",
+"ref": {
+"ar": "صحيح مسلم ١٩١٣",
+"en": "Sahih Muslim 1913"
+},
+"not": []
+},
+{
+"id": "r-b2452",
+"l": 2,
+"who": "said",
+"ar": "«مَنْ ظَلَمَ مِنَ الأَرْضِ شَيْئًا طُوِّقَهُ مِنْ سَبْعِ أَرَضِينَ»",
+"en": "Whoever wrongfully takes any land will have it put round his neck from seven earths.",
+"ref": {
+"ar": "صحيح البخاري ٢٤٥٢",
+"en": "Sahih al-Bukhari 2452"
+},
+"not": [
+"aishah",
+"sad"
+]
+},
+{
+"id": "r-b4478",
+"l": 3,
+"who": "said",
+"ar": "«الْكَمْأَةُ مِنَ الْمَنِّ، وَمَاؤُهَا شِفَاءٌ لِلْعَيْنِ»",
+"en": "Truffles are from the manna, and their water is a cure for the eye.",
+"ref": {
+"ar": "صحيح البخاري ٤٤٧٨",
+"en": "Sahih al-Bukhari 4478"
+},
+"not": [
+"abuhurayrah"
+]
+},
+{
+"id": "r-m869",
+"l": 3,
+"who": "ammar",
+"ar": "«إِنَّ طُولَ صَلاَةِ الرَّجُلِ وَقِصَرَ خُطْبَتِهِ مَئِنَّةٌ مِنْ فِقْهِهِ فَأَطِيلُوا الصَّلاَةَ وَاقْصُرُوا الْخُطْبَةَ وَإِنَّ مِنَ الْبَيَانِ سِحْرًا»",
+"en": "A man’s long prayer and short sermon are a sign of his understanding. So make the prayer long and the sermon short, and some speech is magic.",
+"ref": {
+"ar": "صحيح مسلم ٨٦٩",
+"en": "Sahih Muslim 869"
+},
+"tip": {
+"ar": "خطب خطبة قصيرة بليغة، فقيل له: لو أطلت، فذكر هذا الحديث.",
+"en": "He gave a short, fine sermon. People wished it were longer, and he quoted this hadith."
+},
+"not": []
+},
+{
+"id": "r-b46",
+"l": 2,
+"who": "talhah",
+"ar": "جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ ﷺ مِنْ أَهْلِ نَجْدٍ، ثَائِرُ الرَّأْسِ، يُسْمَعُ دَوِيُّ صَوْتِهِ، وَلاَ يُفْقَهُ مَا يَقُولُ حَتَّى دَنَا، فَإِذَا هُوَ يَسْأَلُ عَنِ الإِسْلاَمِ فَقَالَ رَسُولُ اللَّهِ ﷺ: «خَمْسُ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ». فَقَالَ هَلْ عَلَىَّ غَيْرُهَا قَالَ: «لاَ، إِلاَّ أَنْ تَطَوَّعَ». قَالَ رَسُولُ اللَّهِ ﷺ: «وَصِيَامُ رَمَضَانَ». قَالَ هَلْ عَلَىَّ غَيْرُهُ قَالَ: «لاَ، إِلاَّ أَنْ تَطَوَّعَ». قَالَ وَذَكَرَ لَهُ رَسُولُ اللَّهِ ﷺ الزَّكَاةَ. قَالَ هَلْ عَلَىَّ غَيْرُهَا قَالَ: «لاَ، إِلاَّ أَنْ تَطَوَّعَ». قَالَ فَأَدْبَرَ الرَّجُلُ وَهُوَ يَقُولُ وَاللَّهِ لاَ أَزِيدُ عَلَى هَذَا وَلاَ أَنْقُصُ. قَالَ رَسُولُ اللَّهِ ﷺ: «أَفْلَحَ إِنْ صَدَقَ»",
+"en": "A man of Najd came to the Messenger of Allah ﷺ with his hair untidy. We could hear the hum of his voice but not make out his words until he came near. He was asking about Islam. The Messenger of Allah ﷺ said: “Five prayers in the day and night.” He said: “Must I do any others?” He said: “No, unless you choose to.” He ﷺ said: “And fasting Ramadan.” He said: “Must I fast any other?” He said: “No, unless you choose to.” And he told him of zakah. He said: “Must I give anything else?” He said: “No, unless you choose to.” The man left, saying: “By Allah, I will not add to this or take away from it.” The Messenger of Allah ﷺ said: “He will succeed if he is truthful.”",
+"ref": {
+"ar": "صحيح البخاري ٤٦",
+"en": "Sahih al-Bukhari 46"
+},
+"not": []
 }
 ]
 }

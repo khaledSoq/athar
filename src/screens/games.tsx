@@ -4,7 +4,7 @@ import { rng } from '../lib/content'
 import { num, type Key } from '../lib/i18n'
 import { LESSONS } from '../lib/lessons'
 import { shareText } from '../lib/native'
-import { bank, catchSet, dailyOf, END_N, endSet, fall, fallTime, freshPlay, holy, isOpen, journeyOf, learnFrom, loadPlay, markOf, mixed, needsBreak, orderSet, pick, playContent, playTime, raceSet, shuffleChoices, starsFor, stopById, stopSet, times, type Catch, type From, type GameId, type JourneyId, type Mark, type Order, type PlayState, type PQ, type TopicId } from '../lib/play'
+import { bank, dailyOf, END_N, endSet, freshPlay, isOpen, journeyOf, learnFrom, loadPlay, markOf, meet, mixed, needsBreak, orderSet, personById, pick, playContent, playTime, raceSet, saidChoices, saidSet, shuffleChoices, starsFor, stopById, stopSet, times, whoChoices, whoSet, worth, type From, type GameId, type JourneyId, type Mark, type Order, type Person, type PlayState, type PQ, type Said, type TopicId } from '../lib/play'
 import { getState, update } from '../lib/store'
 import { useApp } from '../ui/ctx'
 import { Glyph, Stars } from '../ui/Marks'
@@ -13,7 +13,7 @@ import { Draft, Sheet, Shell } from '../ui/Shell'
 import { feel, useTick } from '../ui/tick'
 import { Part } from './learn'
 
-export type Round = { game: 'race' | 'order' | 'catch' } | { game: 'trivia'; topic?: TopicId } | { game: 'daily' } | { game: 'stop'; stop: string } | { game: 'end'; journey: JourneyId }
+export type Round = { game: 'race' | 'order' | 'who' | 'said' } | { game: 'trivia'; topic?: TopicId } | { game: 'daily' } | { game: 'stop'; stop: string } | { game: 'end'; journey: JourneyId }
 /** Everything a game needs. It calls `done` once, with the points and what was asked. */
 interface Run { p: PlayState; paused: boolean; seed: number; done: (score: number, marks: Mark[]) => void }
 const fmt = (x: number, l: 'ar' | 'en') => num(Math.ceil(x), l)
@@ -84,39 +84,52 @@ function Ordering({ p, paused, seed, done }: Run) {
   </>
 }
 const orderMark = (o: Order, ok: boolean): Mark => ({ id: o.id, ok, why: o.why, ref: o.ref, stop: o.stop, lesson: o.lesson, q: { ar: `رتّب: ${o.title.ar}`, en: `In order: ${o.title.en}` }, a: { ar: o.items.map((x) => x.ar).join('، ثم '), en: o.items.map((x) => x.en).join(', then ') } })
-const catchMark = (c: Catch, ok: boolean): Mark => ({ id: c.id, ok, ref: c.ref, lesson: c.lesson, q: { ar: `${c.words.slice(0, 3).join(' ')} …`, en: `“${c.en.split(' ').slice(0, 5).join(' ')} …”` }, a: { ar: c.words.join(' '), en: c.en } })
+const Line = ({ q, a }: { q: Key; a: string }) => { const { t } = useApp(); return <p class="told" role="status">{t(q)} <b>{a}</b></p> }
+const whoMark = (x: Person, ok: boolean): Mark => ({ id: `w-${x.id}`, who: x.id, ok, q: { ar: `من هو؟ ${x.clue.ar}`, en: `Who is it? ${x.clue.en}` }, a: x.name, why: x.story, ref: x.ref })
 
-/** Three words fall together. Tap the one that comes next in the hadith. */
-function Catching({ p, paused, seed, done }: Run) {
-  const { t, lang } = useApp(), rand = useMemo(() => rng(seed), []), set = useMemo(() => catchSet(p, rand), []), still = useMemo(() => matchMedia('(prefers-reduced-motion: reduce)').matches, [])
-  const start = (c: Catch, i = 1) => { let k = i; while (k < c.words.length && holy(c.words[k])) k++; return k }
-  const [n, setN] = useState(0), c = set[n % set.length], [at, setAt] = useState(start(set[0])), [y, setY] = useState(0), [turn, setTurn] = useState(0), [lives, setLives] = useState(3), [score, setScore] = useState(0), [streak, setStreak] = useState(0), [bad, setBad] = useState(''), [slip, setSlip] = useState(false), [rest, setRest] = useState(false)
-  const marks = useRef<Mark[]>([]), whole = at >= c.words.length, row = useMemo(() => (whole ? [] : fall(c, at, rand)), [n, at, turn]), end = useRef(false)
-  const lose = (w = '') => {
-    if (end.current) return
-    feel('no', p.mute); setStreak(0); setSlip(true); setBad(w); const k = lives - 1; setLives(k)
-    if (k <= 0) { end.current = true; marks.current.push(catchMark(c, false)); setTimeout(() => done(score, marks.current), 900); return }
-    setRest(true); setTimeout(() => { setBad(''); setY(0); setTurn((v) => v + 1); setRest(false) }, 550)
+/** Three hints, each one costs a quarter of the points. There is no clock. The story comes before the next person. */
+function Who({ p, paused, seed, done }: Run) {
+  const { t, lang } = useApp(), rand = useMemo(() => rng(seed), []), set = useMemo(() => whoSet(p, rand), [])
+  const [at, setAt] = useState(0), x = set[at], opts = useMemo(() => whoChoices(x, rand), [at]), [hints, setHints] = useState(0), [score, setScore] = useState(0), [said, setSaid] = useState<string | null>(null), marks = useRef<Mark[]>([]), top = useRef<HTMLDivElement>(null)
+  const answer = (id: string) => {
+    if (said || paused) return
+    const ok = id === x.id; setSaid(id); marks.current.push(whoMark(x, ok)); update((y) => ({ ...y, play: meet(y.play ?? freshPlay(), [x.id], ok ? [x.id] : []) })); feel(ok ? 'win' : 'no', p.mute); if (ok) setScore(score + worth(hints))
   }
-  useTick(!paused && !rest && !whole && lives > 0, (d) => setY((v) => v + d / (fallTime(p.skill, n) / 1000)))
-  useEffect(() => { if (y >= 1 && !rest && lives > 0) lose() }, [y])
-  const tap = (w: string) => {
-    if (rest || paused || whole || lives <= 0) return
-    if (w !== c.words[at]) return lose(w)
-    feel('yes', p.mute); setScore(score + 10 * times(streak + 1)); setStreak(streak + 1); setY(0); setAt(start(c, at + 1))
-  }
-  useEffect(() => {
-    if (!whole || lives <= 0) return
-    marks.current.push(catchMark(c, !slip)); feel('win', p.mute); setScore((v) => v + (slip ? 20 : 50))
-    const id = setTimeout(() => { if (n + 1 >= 6) { end.current = true; done(score + (slip ? 20 : 50), marks.current) } else { setN(n + 1); setAt(start(set[(n + 1) % set.length])); setY(0); setSlip(false) } }, 1700)
-    return () => clearTimeout(id)
-  }, [whole])
+  useEffect(() => { if (said) top.current?.scrollIntoView({ block: 'start' }) }, [said])
+  const next = () => { if (at + 1 >= set.length) return done(score, marks.current); setAt(at + 1); setHints(0); setSaid(null); scrollTo(0, 0) }
+  if (said) return <div class="met" ref={top}>
+    <Hud score={score} streak={0}><span class="hint">{t('ofN', { n: at + 1, m: set.length })}</span></Hud>
+    <p class={`verdict${said === x.id ? ' yes' : ''}`} role="status">{said === x.id ? t('whoYes', { n: worth(hints) }) : t('whoNo')}</p>
+    <h2 class="gt">{x.name[lang]}</h2><p class="read">{x.story[lang]}</p><p class="src">{x.ref[lang]}</p>
+    <button class="go wide" onClick={next}>{t(at + 1 >= set.length ? 'seeScore' : 'whoNext')}</button>
+  </div>
   return <>
-    <Hud score={score} streak={streak} lives={lives} {...(still ? { left: (1 - y) * 6, of: 6 } : {})}><span class="hint">{t('ofN', { n: Math.min(n + 1, 6), m: 6 })}</span></Hud>
-    <p class="built" lang="ar" dir="rtl">{c.words.slice(0, at).join(' ')} {!whole && <i class="hole" />}</p>
-    {lang === 'en' && <p class="hint">{c.en}</p>}
-    {whole ? <p class="src">{c.ref[lang]}</p> : null}
-    <div class="air" dir="rtl"><div class="drop" style={{ top: `${(still ? 0.35 : Math.min(1, y)) * 100}%`, transform: `translateY(-${(still ? 0.35 : Math.min(1, y)) * 100}%)` }}>{lives > 0 && row.map((w) => <button key={w} lang="ar" class={bad === w ? 'bad' : bad && w === c.words[at] ? 'good' : ''} onPointerDown={(e) => { e.preventDefault(); tap(w) }} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && tap(w)}>{w}</button>)}</div></div>
+    <Hud score={score} streak={0}><span class="hint">{t('ofN', { n: at + 1, m: set.length })}</span></Hud>
+    <ol class="clues" aria-live="polite">{[x.clue, ...x.hints.slice(0, hints)].map((c, i) => <li key={`${at}-${i}`}>{c[lang]}</li>)}</ol>
+    <div class="hintbar"><span>{t('worthN', { n: worth(hints) })}</span>{hints < 3 && <button class="line" onClick={() => { feel('tap', p.mute); setHints(hints + 1) }}>{t('hintNext', { n: 3 - hints })}</button>}</div>
+    <div class="opts names">{opts.map((o) => <button key={o.id} class="pickone" onClick={() => answer(o.id)}>{o.name[lang]}</button>)}</div>
+  </>
+}
+
+const SAYS = 100, HELPED = 50
+const saidMark = (x: Said, ok: boolean): Mark => { const cut = (s: string) => s.split(' ').slice(0, 7).join(' '); return { id: x.id, who: x.who, ok, q: { ar: `من راوي: ${cut(x.ar)} …`, en: `Who narrated: ${cut(x.en)} …` }, a: personById(x.who)!.name, ar: x.ar, why: x.tip, ref: x.ref } }
+/** A whole hadith, and four companions. Which one narrated it? There is no clock, so the hadith is read calmly. */
+function Narrator({ p, paused, seed, done }: Run) {
+  const { t, lang } = useApp(), rand = useMemo(() => rng(seed), []), set = useMemo(() => saidSet(p, rand), [])
+  const [at, setAt] = useState(0), x = set[at], who = personById(x.who)!, opts = useMemo(() => saidChoices(x, rand), [at]), [help, setHelp] = useState(false), [score, setScore] = useState(0), [said, setSaid] = useState<string | null>(null), marks = useRef<Mark[]>([]), end = useRef<HTMLDivElement>(null)
+  const answer = (id: string) => {
+    if (said || paused) return
+    const ok = id === x.who; setSaid(id); marks.current.push(saidMark(x, ok)); feel(ok ? 'yes' : 'no', p.mute); if (ok) setScore(score + (help ? HELPED : SAYS))
+  }
+  useEffect(() => { if (said) end.current?.scrollIntoView({ block: 'nearest' }) }, [said])
+  const next = () => { if (at + 1 >= set.length) return done(score, marks.current); setAt(at + 1); setHelp(false); setSaid(null); scrollTo(0, 0) }
+  return <>
+    <Hud score={score} streak={0}><span class="hint">{t('ofN', { n: at + 1, m: set.length })}</span></Hud>
+    <h2 class="gt">{t('saidAsk')}</h2>
+    <figure class="hadith" key={at}><p lang="ar" dir="rtl">{x.ar}</p>{lang === 'en' && <p class="en">{x.en}</p>}<figcaption class="src">{x.ref[lang]}{x.grade && `. ${x.grade[lang]}`}</figcaption></figure>
+    {!said && (help ? <p class="clue1">{who.clue[lang]}</p> : <div class="hintbar"><span>{t('worthN', { n: SAYS })}</span><button class="line" onClick={() => { feel('tap', p.mute); setHelp(true) }}>{t('hintSaid')}</button></div>)}
+    <div class="opts names">{opts.map((o) => <button key={`${at}-${o.id}`} class={`pickone${said && o.id === x.who ? ' yes' : ''}${said === o.id && o.id !== x.who ? ' no' : ''}`} disabled={!!said && o.id !== x.who && said !== o.id} aria-pressed={said === o.id} onClick={() => answer(o.id)}>{o.name[lang]}</button>)}</div>
+    {said && <div class="met" ref={end}><Line q={said === x.who ? 'saidYes' : 'saidNo'} a={who.name[lang]} />{x.tip && <p class="read">{x.tip[lang]}</p>}<button class="go wide" onClick={next}>{t(at + 1 >= set.length ? 'seeScore' : 'nextOne')}</button></div>}
   </>
 }
 
@@ -151,6 +164,8 @@ function Trivia({ p, paused, seed, done, set, helps, lives: hasLives }: Run & { 
 /** A story or a lesson, over the page of the round. */
 export function ReadMore({ from, up }: { from: From; up: () => void }) {
   const { t, lang } = useApp(), st = from.stop ? stopById(from.stop) : undefined, l = from.lesson ? LESSONS.find((x) => x.id === from.lesson) : undefined
+  const w = from.who ? personById(from.who) : undefined
+  if (w) return <Sheet title={w.name[lang]} onClose={up}><p class="read">{w.story[lang]}</p><p class="src">{w.ref[lang]}</p><h3>{t('whoAlso')}</h3><ul class="points">{[w.clue, ...w.hints].map((c, i) => <li key={i}><span>{c[lang]}</span></li>)}</ul><Draft /></Sheet>
   if (st) return <Sheet title={st.title[lang]} onClose={up}><p class="read">{st.story[lang]}</p><p class="src">{st.ref[lang]}</p><h3>{t('alsoKnow')}</h3><ul class="points">{st.qs.filter((q) => q.why).map((q) => <li key={q.id}><span>{q.why![lang]}</span><p class="src">{q.ref?.[lang]}</p></li>)}</ul><Draft /></Sheet>
   return l ? <Sheet title={l.title[lang]} onClose={up}><div class="lesson">{l.blocks.map((b, i) => <Part key={i} b={b} />)}<Draft /></div></Sheet> : null
 }
@@ -170,18 +185,18 @@ function After({ r, round, again, onward }: { r: Result; round: Round; again: ()
     {tired && <aside class="aside"><b>{t('breakT')}</b><p>{t('breakB')}</p><button class="line wide" onClick={() => { update((x) => ({ ...x, play: { ...x.play!, time: { ...x.play!.time!, told: true } } })); close() }}>{t('breakYes')}</button></aside>}
     <section class="review"><h2>{t('knowMore')}</h2><p class="hint">{t('knowMoreB')}</p>
       {list.map((m, i) => <details key={m.id} class={m.ok ? 'ok' : 'missed'} open={i === 0 && !m.ok}><summary><i aria-label={t(m.ok ? 'gotIt' : 'missedIt')} role="img"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={m.ok ? 'M5 12.500l4.500 4.500L19 7.500' : 'M6.500 6.500l11 11M17.500 6.500l-11 11'} /></svg></i><span>{m.q[lang]}</span></summary>
-        <p class="ans">{m.a[lang]}</p>{m.why && <p class="read">{m.why[lang]}</p>}{!m.why && m.lesson && <p class="hint">{t('fromLesson', { l: LESSONS.find((x) => x.id === m.lesson)!.title[lang] })}</p>}
-        {m.ref && <p class="src">{m.ref[lang]}</p>}{(m.stop || m.lesson) && <button class="line" onClick={() => goRead(m.stop ? { stop: m.stop } : { lesson: m.lesson }, 'still')}>{t('readMore')}</button>}</details>)}
+        <p class="ans">{m.a[lang]}</p>{m.ar && <p class="read" lang="ar" dir="rtl">{m.ar}</p>}{m.why && <p class="read">{m.why[lang]}</p>}{!m.why && m.lesson && <p class="hint">{t('fromLesson', { l: LESSONS.find((x) => x.id === m.lesson)!.title[lang] })}</p>}
+        {m.ref && <p class="src">{m.ref[lang]}</p>}{(m.stop || m.lesson || (m.who && m.ar)) && <button class="line" onClick={() => goRead(m.stop ? { stop: m.stop } : m.who ? { who: m.who } : { lesson: m.lesson }, 'still')}>{m.who ? t('whoStory') : t('readMore')}</button>}</details>)}
       <Draft />
     </section>
     {read && <ReadMore from={read} up={up} />}
   </Shell>
 }
 
-const HOW: Record<GameId, Key> = { race: 'howRace', order: 'howOrder', catch: 'howCatch', trivia: 'howTrivia' }
+const HOW: Record<GameId, Key> = { race: 'howRace', order: 'howOrder', who: 'howWho', said: 'howSaid', trivia: 'howTrivia' }
 export function PlayFlow({ round: first }: { round: Round }) {
   const { s, t, lang, now, close } = useApp(), [round, setRound] = useState(first), [ready, setReady] = useState(!!playContent()), [failed, setFailed] = useState(false)
-  const named = round.game === 'race' || round.game === 'order' || round.game === 'catch' || round.game === 'trivia', game = named ? (round.game as GameId) : null
+  const named = round.game === 'race' || round.game === 'order' || round.game === 'who' || round.game === 'said' || round.game === 'trivia', game = named ? (round.game as GameId) : null
   const [phase, setPhase] = useState<'ready' | 'run' | 'end'>(named ? 'ready' : 'run'), [topic, setTopic] = useState<TopicId>((round.game === 'trivia' && round.topic) || 'mix'), [seed, setSeed] = useState(() => Math.floor(Math.random() * 1e9)), [res, setRes] = useState<Result | null>(null)
   const load = () => { setFailed(false); loadPlay().then(() => setReady(true), () => setFailed(true)) }
   useEffect(() => { if (!ready) load() }, [])
@@ -195,7 +210,7 @@ export function PlayFlow({ round: first }: { round: Round }) {
     const old = p.best[game ?? 'race'] ?? 0, right = marks.filter((m) => m.ok).length, stars = round.game === 'stop' ? starsFor(right, marks.length) : round.game === 'end' ? (marks.length < END_N && marks.length < set.length ? 0 : starsFor(right, set.length)) : undefined
     const id = round.game === 'stop' ? round.stop : round.game === 'end' ? `end-${round.journey}` : null, sec = Math.round(clock.current); clock.current = 0
     update((x) => {
-      let y = playTime(learnFrom(x.play ?? freshPlay(), marks), now.day, sec)
+      let y = playTime(game === 'who' ? x.play ?? freshPlay() : learnFrom(x.play ?? freshPlay(), marks), now.day, sec)
       if (game && score > old) y = { ...y, best: { ...y.best, [game]: score } }
       if (id && stars) y = { ...y, stars: { ...y.stars, [id]: Math.max(y.stars[id] ?? 0, stars) } }
       if (round.game === 'daily' && y.daily?.day !== now.day) y = { ...y, daily: { day: now.day, marks: marks.map((m) => (m.ok ? 1 : 0)).join('') } }
@@ -216,7 +231,7 @@ export function PlayFlow({ round: first }: { round: Round }) {
   }
   const run: Run = { p, paused: called, seed, done: finish }
   return <Shell title={title} still>
-    <div class="play" key={seed}>{round.game === 'race' ? <Race {...run} /> : round.game === 'order' ? <Ordering {...run} /> : round.game === 'catch' ? <Catching {...run} /> : <Trivia {...run} set={set} helps={round.game === 'trivia'} lives={round.game === 'end'} />}</div>
+    <div class="play" key={seed}>{round.game === 'race' ? <Race {...run} /> : round.game === 'order' ? <Ordering {...run} /> : round.game === 'who' ? <Who {...run} /> : round.game === 'said' ? <Narrator {...run} /> : <Trivia {...run} set={set} helps={round.game === 'trivia'} lives={round.game === 'end'} />}</div>
     {called && <div class="scrim mid"><div class="askbox" role="alertdialog" aria-modal="true" aria-label={t('prayNow', { p: t(`w_${now.window}` as Key) })}><h2>{t('prayNow', { p: t(`w_${now.window}` as Key) })}</h2><p>{t('prayNowB')}</p><div class="two"><button class="line" onClick={() => setCalled(false)}>{t('prayLater')}</button><button class="go" onClick={close}>{t('prayGo')}</button></div></div></div>}
   </Shell>
 }

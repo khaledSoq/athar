@@ -12,7 +12,7 @@ import { tr } from '../src/lib/i18n'
 import { upgrade } from '../src/lib/store'
 import { byDay, digits, lockWith, seal, unlock } from '../src/lib/vault'
 import { AFTER_ISHA, channelsFor, DAYS, NONE, planReminders, remindOf, SOUNDS } from '../src/lib/reminders'
-import { bank, claims, dailyOf, fall, fallTime, freshPlay, holy, isOpen, learnFrom, LESSON_QS, loadPlay, markOf, mixed, needsBreak, pick, playTime, starsFor, stopById, stopSet } from '../src/lib/play'
+import { bank, claims, dailyOf, freshPlay, isOpen, learnFrom, LESSON_QS, loadPlay, markOf, meet, mixed, needsBreak, personById, pick, playTime, saidChoices, saidSet, starsFor, stopById, stopSet, whoChoices, whoSet, worth } from '../src/lib/play'
 import { DRAWN } from '../src/ui/Marks'
 import { ayahById, choices, findLessons, LESSONS, LIFE, PILLARS } from '../src/lib/lessons'
 import { amount, pure, zakat, type Wealth } from '../src/lib/zakat'
@@ -408,9 +408,26 @@ describe('games', async () => {
   it('ordering puzzles never start solved and lead somewhere', () => {
     for (const o of c.orders) { expect(o.items.length, o.id).toBeGreaterThan(3); expect(new Set(o.items.map((x) => x.ar)).size, o.id).toBe(o.items.length); expect(o.stop ? stopById(o.stop) : LESSONS.find((l) => l.id === o.lesson), o.id).toBeTruthy(); expect(both(o.why), o.id).toBe(true); expect(mixed(o.items, rand())).not.toEqual(o.items) }
   })
-  it('falling words hold the right one once, and never the name of Allah', () => {
-    expect(['اللَّهَ', 'لِلَّهِ', 'بِاللَّهِ', 'وَاللَّهِ', 'فَلِلَّهِ', 'اللَّهُمَّ', 'ﷺ'].every(holy)).toBe(true); expect(['لَهُ', 'اللَّيْلِ', 'إِلَيْهِ'].some(holy)).toBe(false)
-    for (const x of c.catch) for (let i = 1; i < x.words.length; i++) { if (holy(x.words[i])) continue; const f = fall(x, i, rng(i)); expect(f, x.id).toHaveLength(3); expect(f.filter((w) => w === x.words[i]), x.id).toHaveLength(1); expect(f.some(holy), x.id).toBe(false) }
+  it('a hundred people, each with three hints, a story and a source, and no hint gives the name', () => {
+    expect(c.people).toHaveLength(100); expect(new Set(c.people.map((x) => x.id)).size).toBe(100); expect(new Set(c.people.map((x) => x.name.ar)).size).toBe(100)
+    for (const x of c.people) { expect([x.name, x.clue, ...x.hints, x.story, x.ref].every(both), x.id).toBe(true); expect(x.hints, x.id).toHaveLength(3); expect([x.clue, ...x.hints].some((h) => h.ar.includes(x.name.ar) || h.en.includes(x.name.en)), x.id).toBe(false) }
+  })
+  it('no one comes back before all hundred have come', () => {
+    let q = p; const order: string[] = []
+    for (let k = 0; k < 10; k++) { const set = whoSet(q, rng(k + 1)); expect(set).toHaveLength(10); for (const x of set) { order.push(x.id); q = meet(q, [x.id], []) } }
+    expect(new Set(order).size).toBe(100); expect(q.met).toEqual([]); expect(whoSet({ ...p, met: c.people.slice(0, 96).map((x) => x.id) }, rand())).toHaveLength(10)
+  })
+  it('each hint takes a quarter, and the choices are four people of one kind', () => {
+    expect([0, 1, 2, 3].map(worth)).toEqual([100, 75, 50, 25])
+    for (const x of c.people) { const o = whoChoices(x, rand()); expect(new Set(o.map((y) => y.id)).size, x.id).toBe(4); expect(o.includes(x) && o.every((y) => y.g === x.g), x.id).toBe(true) }
+  })
+  it('each hadith is whole, sourced, hides its narrator and never offers another who narrated it', () => {
+    expect(new Set(c.said.map((x) => x.id)).size).toBe(c.said.length); expect(c.said.length).toBeGreaterThan(50)
+    for (const x of c.said) {
+      const w = personById(x.who)!; expect(w, x.id).toBeTruthy(); expect(both(x.ref) && !!x.ar && !/[\u0600-\u06FF]/.test(x.en.replace(/ﷺ/g, '')), x.id).toBe(true); expect(x.en.includes(w.name.en), x.id).toBe(false); expect(x.ar, x.id).not.toMatch(/\uFFFD/); expect((x.ar.match(/«/g) ?? []).length, x.id).toBe((x.ar.match(/»/g) ?? []).length)
+      for (let k = 0; k < 6; k++) { const o = saidChoices(x, rng(k)); expect(new Set(o.map((y) => y.id)).size, x.id).toBe(4); expect(o.includes(w), x.id).toBe(true); expect(o.some((y) => x.not.includes(y.id)), x.id).toBe(false) }
+    }
+    const set = saidSet(p, rand()); expect(set).toHaveLength(8); expect(new Set(set.map((x) => x.id)).size).toBe(8)
   })
   it('the challenge of the day is the same for everyone and changes each day', () => {
     const a = dailyOf('2026-12-24').map((q) => q.id); expect(a).toHaveLength(10); expect(new Set(a).size).toBe(10); expect(dailyOf('2026-12-24').map((q) => q.id)).toEqual(a); expect(dailyOf('2026-12-25').map((q) => q.id)).not.toEqual(a)
@@ -421,7 +438,7 @@ describe('games', async () => {
   })
   it('gets harder with right answers and easier with mistakes', () => {
     const good = learnFrom({ ...p, skill: 1.5 }, bank('history').slice(0, 10).map((q) => markOf(q, true))), poor = learnFrom({ ...p, skill: 1.5 }, bank('history').slice(0, 10).map((q) => markOf(q, false)))
-    expect(good.skill).toBeGreaterThan(1.5); expect(poor.skill).toBeLessThan(1.5); expect(fallTime(3, 5)).toBeLessThan(fallTime(1, 0)); expect(fallTime(3, 50)).toBe(2400)
+    expect(good.skill).toBeGreaterThan(1.5); expect(poor.skill).toBeLessThan(1.5)
     const mean = (skill: number) => pick(bank('mix'), 20, { ...p, skill }, rand()).reduce((a, q) => a + q.l, 0) / 20; expect(mean(3)).toBeGreaterThan(mean(1) + 0.8)
   })
   it('does not repeat what was met lately', () => {

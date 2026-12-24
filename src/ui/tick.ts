@@ -23,8 +23,8 @@ function knock(freq: number, len: number, loud: number, wait = 0) {
     s.connect(band).connect(g).connect(ctx.destination); s.start(ctx.currentTime + wait)
   } catch { /* no sound on this device */ }
 }
-export const feel = (what: 'yes' | 'no' | 'win', mute?: boolean) => {
-  try { navigator.vibrate?.(what === 'yes' ? 14 : what === 'no' ? 55 : [20, 60, 20]) } catch { /* no vibration */ }
+export const feel = (what: 'yes' | 'no' | 'win' | 'tap', mute?: boolean) => {
+  try { navigator.vibrate?.(what === 'yes' ? 14 : what === 'tap' ? 8 : what === 'no' ? 55 : [20, 60, 20]) } catch { /* no vibration */ }
   if (mute) return
-  if (what === 'yes') knock(1900, 0.06, 0.9); else if (what === 'no') knock(240, 0.14, 1.6); else { knock(1300, 0.07, 0.9); knock(1700, 0.07, 0.9, 0.11); knock(2100, 0.09, 0.9, 0.22) }
+  if (what === 'tap') knock(900, 0.05, 0.6); else if (what === 'yes') knock(1900, 0.06, 0.9); else if (what === 'no') knock(240, 0.14, 1.6); else { knock(1300, 0.07, 0.9); knock(1700, 0.07, 0.9, 0.11); knock(2100, 0.09, 0.9, 0.22) }
 }
