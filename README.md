@@ -15,13 +15,14 @@ A phone app for Muslim teens (13 to 18) that ties short Quran memorization and d
 - **Play**: five short games and five journeys. *Who am I?*: a hundred people from Muslim history. Each has an opening line, four names and three hints; a hint takes a quarter of the points, and the person's story comes before the next one. No one returns until all hundred have come. *Minute race*: right or wrong, for one minute. *Trivia*: ten questions from a chosen topic, with three helps. *Put in order*: tap what comes first, then the next. *Who said it?*: a whole hadith with no clock, and four companions; choose the one who narrated it. Learning the Quran by heart stays apart, with no timer and no points. The journeys are the Hijrah, the prophets, the Prophet's ﷺ life, the companions and caliphs, and Muslim history: 34 stops, each with a short story, a few questions and up to three stars. After every round each question opens to its answer, its story and its source, with a way to read more.
 - **What the games will not do**: points are for knowledge and speed only. Prayer, dhikr and good deeds never earn any. There are no loot boxes, paid chances, public rankings or losses for a missed day. The game pauses when a prayer time comes in, and suggests a rest after twenty minutes in a day. Taps make a knock, not music.
 - **Zakat calculator**: money, trade goods, money owed to you, gold by karat and silver. It shows each step. Worn gold and debts can be counted either way, because scholars differ. Nothing typed is saved or sent. Shares, crops and livestock are not covered.
+- **Mushaf**: the 604 pages of the Madinah mushaf as printed, with tajweed colours on by default and their key under the page, or one tap away on a small screen. Swipe to turn, an index by surah and juz, two larger text sizes, a bookmark. It opens at the page where it was left. Tap a word for its meaning, the tafsir of its ayah and its tajweed rules. Listen to one ayah, or from it to the end of the surah, by al-Husary, murattal or mujawwad: the page follows, and listening can go on later from the same ayah. Reading and listening earn no points.
 - **Garden** (inside Learn): the whole Quran as thirty groves, one for each juz. A short surah is one palm, and a long one has a palm for each page of the Madinah mushaf. Inside, the text is cut into short passages of about 20 words. A palm grows with reviews at 1, 3, 7, 14, 21 and 30 days. Time away never makes it wilt.
 - **Recording**: while reciting from memory you can record yourself and hear it once the words are shown. It stays in memory and is erased when you leave the page.
 - **Reminders** (Android app): prayer times, morning, evening and sleep adhkar, and closing the day after Isha. The sound is the phone's own tone, the takbir of al-Masjid al-Haram or al-Masjid al-Nabawi, vibration, or none. All off until chosen, planned on the phone for 30 days ahead, and never worded as blame.
 - **Place**: a city from the list, or the phone's approximate place, asked for only on a tap. It is kept on the phone and updated when the app opens. Precise and background location are never requested.
 - **Qibla**: a compass corrected to true north with the World Magnetic Model, without internet. It asks for calibration when the reading is poor, and tells people near the Ka'bah to follow the mosque instead.
 - **Feedback**: testers write a note and send it themselves through the phone's share sheet.
-- **Me**: the last 30 days, each opening to what was done, planned and written that day, a private list of good deeds encrypted with a PIN, language, city, sources, erase everything.
+- **Me** (a button on top of Today): the last 30 days, each opening to what was done, planned and written that day, a private list of good deeds encrypted with a PIN, language, city, sources, erase everything.
 - Works offline after the first visit, except recitation audio.
 
 The Quran text, tafsir and translation are from QuranEnc, compared with Quran.com (letters, vowels, pages, juz) and AlQuran Cloud (letters, pages, juz) on all 6,236 ayat. Long ayat are cut only at a pause mark where stopping is allowed.
@@ -39,6 +40,7 @@ npm test         # logic and content tests
 npm run build    # type check and production build
 npm run content  # fetch the ayat used in duas and lessons again and compare the sources
 npm run mushaf   # the same for the whole Quran in the garden
+npm run pages    # open the packed mushaf pages (runs by itself before dev, test, build and android)
 ```
 
 `npm run content` stops if the letters differ between QuranEnc, AlQuran Cloud and Quran.com, or if the vowels differ between QuranEnc and Quran.com.
@@ -57,6 +59,9 @@ The *Android test build* workflow builds the test APK on GitHub, installs it on 
 | Content | Source |
 |---|---|
 | Quran text | King Fahd Glorious Quran Printing Complex, through QuranEnc.com |
+| Mushaf pages | King Fahd Glorious Quran Printing Complex, Madinah mushaf, Hafs, 1441 print, as vector pages with letter layers by [quran.ws](https://quran.ws) v0.8.0, drawn by its open-source engine. All 6,236 ayat were compared with the app's own text: the letters are the same. 56 ayat stand one page away from where Quran.com, which follows an older print, puts them |
+| Tajweed colours | The letters and their rules: Quran.com's 17 classes, from `@quran.ws/tajweed-schemes` 0.3.0, not edited. Compared with the Quran.com API here: 5,960 ayat have exactly the same set of rules, and the publisher lists the reasons for the rest. The colours themselves and the grouping under eight names are ours |
+| Word meanings | *Al-Siraj fi Bayan Gharib al-Quran*, Muhammad al-Khudayri, 1st ed. 1429, through quranpedia.net (dump of 2026-12-22): 6,107 meanings, each linked to its word by `scripts/link-meanings.py`. It explains difficult words only, about 8,460 of 77,432 |
 | Arabic meaning | Al-Tafsir al-Muyassar, through QuranEnc.com |
 | English meaning | Saheeh International, Noor International Center, v1.1.2, through QuranEnc.com |
 | Reasons for revelation | Al-Wadi'i, *Al-Sahih al-Musnad min Asbab al-Nuzul*, pp. 233 and 238 |
@@ -99,7 +104,11 @@ The *Android test build* workflow builds the test APK on GitHub, installs it on 
 - Daily fiqh: marriage, because of the age, and music, whose ruling and wording are left to the scholar.
 - Lessons: capital and court rulings, the "by the right of those who ask You" dua on the way to the mosque, slavery rules, and the details of menstruation counts. They are in the books but do not belong in a self-study lesson for this age.
 
+- Mushaf: the heavy ra (tafkhim) is not coloured. Quran.com does not mark it, and the one open data set that does is missing about a thousand places. The words of the app Surah (Tafsir Center and al-Borhan) were not copied: all rights reserved.
+
 ### For the scholar to look at first
+
+- **The tajweed colours and the wording of their key**: a qualified Quran teacher should check a sample of pages, and the eight short names. Quran.com colours both the noon and the letter after it in ikhfa, iqlab and idgham.
 
 - **The lessons as a whole**: which passages of *Thalathat al-Usul* suit this age without a teacher. Four lessons (allegiance, worship given to others, hijrah, taghut) carry a "read this with a teacher" note in our words.
 - **Hadiths 8 and 14 of the Forty** (fighting, and the three cases): each carries a note in our words that these belong to the ruler and the courts, never to individuals.
@@ -131,3 +140,5 @@ See [NOTICE.md](NOTICE.md) for licences.
 2. A licence for the recitation if the app ever charges money.
 3. The edition number for al-Tafsir al-Muyassar, which QuranEnc's list leaves blank.
 4. Reminders at prayer time. These need the store version of the app.
+5. Written permission from the author or publisher of *al-Siraj fi Bayan Gharib al-Quran* for the word meanings.
+6. A check of the tajweed colours and their key by a qualified Quran teacher.

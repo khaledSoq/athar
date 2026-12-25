@@ -48,6 +48,8 @@ export function loadJuz(j: number): Promise<void> {
   }).finally(() => going.delete(j))
   going.set(j, p); return p
 }
+/** One ayah of a juz that is loaded. */
+export const ayahIn = (j: number, surah: number, ayah: number) => text.get(j)?.get(`${surah}:${ayah}`)
 /** These passages of one palm, in order, as one text. Pieces of the same ayah are joined again. Its juz must be loaded. */
 export function readParts(list: Part[]): Passage {
   const first = list[0], palm = palms.get(first.palm)!, rows = text.get(palm.juz)!, ayat: Ayah[] = []

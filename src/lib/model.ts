@@ -6,6 +6,7 @@ import type { Lang } from './i18n'
 import type { Remind } from './reminders'
 import type { Vault } from './vault'
 import type { PlayState } from './play'
+import type { MushafState } from './mushaf'
 
 /** Days until the next review after each successful recall. A starting point to test, not a proven schedule. */
 export const INTERVALS = [1, 3, 7, 14, 21, 30]
@@ -19,7 +20,7 @@ export interface PlanItem { after: Prayer; act: PlanAct; done?: boolean }
 export type PlanAct = 'adhkar' | 'review' | 'parents' | 'read' | 'early'
 export const ACTS: PlanAct[] = ['adhkar', 'review', 'parents', 'read', 'early']
 export interface Deed { id: number; day: string; text: string }
-export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; deeds: Deed[]; vault?: Vault; /** The passage learned last, so that the next one follows it. */ at?: string; saved?: string[]; lessons?: string[]; remind?: Remind; place?: Place; play?: PlayState }
+export interface State { v: 1; lang: Lang; city: string; ready: boolean; trees: Record<string, Tree>; days: Record<string, Day>; deeds: Deed[]; vault?: Vault; /** The passage learned last, so that the next one follows it. */ at?: string; saved?: string[]; lessons?: string[]; remind?: Remind; place?: Place; play?: PlayState; mushaf?: MushafState }
 
 export const plant = (today: string): Tree => ({ stage: 0, due: addDays(today, 1), health: null, last: null })
 /** Passages the teen says they already know are checked first, not taken on trust. */

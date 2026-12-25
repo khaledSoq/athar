@@ -15,7 +15,8 @@ import { palmTitle, partTitle } from './flows'
 import { DayPage, Deeds, fullDate, PlanList } from './log'
 import { Feedback, PlacePick, Reminders } from './settings'
 
-export function Today() {
+const PERSON = 'M12 12a4 4 0 1 0 0-8a4 4 0 0 0 0 8M4.500 20c1-4 4-5.500 7.500-5.500s6.500 1.500 7.500 5.500'
+export function Today({ me }: { me: () => void }) {
   const { s, t, lang, now, city, open } = useApp()
   const task = pickTask(s, now.window, now.day), d = s.days[now.day] ?? {}, prayer = prayerOf(now.window)
   const at = fmt(now.next.at, city.tz, lang)
@@ -29,6 +30,7 @@ export function Today() {
   return (
     <main class="today">
       <Sky />
+      <button class="me-btn" onClick={me}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={PERSON} /></svg>{t('me')}</button>
       {saveFailed && <p class="warn" role="alert">{t('saveFail')}</p>}
       {back && <section class="return">
         <h2>{t('returnT')}</h2>
@@ -116,13 +118,14 @@ export function Library() {
 
 const LangPick = () => { const { lang } = useApp(); return <div class="chips">{(['ar', 'en'] as Lang[]).map((l) => <button key={l} lang={l} aria-pressed={lang === l} onClick={() => update((s) => ({ ...s, lang: l }))}>{l === 'ar' ? 'العربية' : 'English'}</button>)}</div> }
 
-export function Me({ preview, setPreview }: { preview: Window | null; setPreview: (w: Window | null) => void }) {
+export function Me({ preview, setPreview, up: home }: { preview: Window | null; setPreview: (w: Window | null) => void; up: () => void }) {
   const { s, t, lang, now } = useApp()
   const [ask, setAsk] = useState(false), [day, goDay, up] = usePage<string>('day')
   if (day) return <DayPage day={day} go={(x) => goDay(x, 'replace')} up={up} />
   const m = last30(s, now.day), date = (i: number) => addDays(now.day, i - 29)
   return (
     <main class="me">
+      <button class="line back" onClick={home}>{t('backToday')}</button>
       <h1>{t('meter', { n: m.filter(Boolean).length })}</h1>
       <div class="meter">{m.map((on, i) => <button key={i} class={on ? 'on' : ''} aria-label={fullDate(date(i), lang)} onClick={() => goDay(date(i))}><i /></button>)}</div>
       <p class="hint">{t('meterTap')} {t('meterB')}</p>
@@ -131,7 +134,7 @@ export function Me({ preview, setPreview }: { preview: Window | null; setPreview
         <label class="field"><span>{t('preview')}</span><select value={preview ?? ''} onChange={(e) => setPreview((e.currentTarget.value || null) as Window | null)}><option value="">{t('realTime')}</option>{(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as Window[]).map((w) => <option key={w} value={w}>{t(`w_${w}` as Key)}</option>)}</select></label></section>
       <Reminders />
       <Feedback />
-      <section><h2>{t('sources')}</h2>{(['srcText', 'srcAr', 'srcEn', 'srcAudio', 'srcLessons'] as Key[]).map((k) => <p key={k} class="note">{t(k, { v: EDITIONS.en.version ?? '' })}</p>)}</section>
+      <section><h2>{t('sources')}</h2>{(['srcText', 'srcPages', 'srcAr', 'srcEn', 'srcGloss', 'srcAudio', 'srcLessons'] as Key[]).map((k) => <p key={k} class="note">{t(k, { v: EDITIONS.en.version ?? '' })}</p>)}</section>
       <section><p class="hint">{t('privacy')} <a class="link" href="./privacy.html">{t('privacyMore')}</a></p>
         {ask ? <div class="danger"><p>{t('eraseQ')}</p><div class="two"><button class="line" onClick={() => setAsk(false)}>{t('cancel')}</button><button class="line red" onClick={eraseAll}>{t('eraseYes')}</button></div></div> : <button class="line red" onClick={() => setAsk(true)}>{t('erase')}</button>}</section>
       <Draft />

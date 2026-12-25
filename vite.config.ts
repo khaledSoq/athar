@@ -6,6 +6,7 @@ import { version } from './package.json'
 // `--mode android` builds the files that go inside the installed app. They are already on the phone, so no service worker.
 export default defineConfig(({ mode }) => ({
   base: './',
+  assetsInclude: ['**/*.qtd'],
   define: { __VERSION__: JSON.stringify(version) },
   build: { outDir: mode === 'android' ? 'dist-android' : 'dist' },
   plugins: [
@@ -25,8 +26,12 @@ export default defineConfig(({ mode }) => ({
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2,png,svg}'],
         // Juz 1 and juz Amma come with the first visit. Each of the others is kept once it has been opened.
-        globIgnores: ['**/juz-{02,03,04,05,06,07,08,09,1?,2?}-*.js'],
-        runtimeCaching: [{ urlPattern: /\/assets\/juz-\d\d-[\w-]+\.js$/, handler: 'CacheFirst', options: { cacheName: 'quran', expiration: { maxEntries: 60 } } }],
+        globIgnores: ['**/meanings-*.js', '**/juz-{02,03,04,05,06,07,08,09,1?,2?}-*.js'],
+        runtimeCaching: [
+          // The mushaf: its engine, its colours, and each page once it has been opened.
+          { urlPattern: /\/pages\/v[\d.]+\/\d{3}\.qz$|\/assets\/(qvp_ffi|qurancom)-[\w-]+\.(wasm|qtd)$/, handler: 'CacheFirst', options: { cacheName: 'mushaf', expiration: { maxEntries: 640 } } },
+          { urlPattern: /\/assets\/(juz-\d\d|meanings)-[\w-]+\.js$/, handler: 'CacheFirst', options: { cacheName: 'quran', expiration: { maxEntries: 60 } } },
+        ],
       },
     }),
   ],

@@ -1,16 +1,19 @@
 {
   "name": "athar",
   "private": true,
-  "version": "0.7.0",
+  "version": "0.8.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "android": "tsc --noEmit && vite build --mode android && cap sync android",
+    "dev": "npm run pages && vite",
+    "build": "npm run pages && tsc --noEmit && vite build",
+    "android": "npm run pages && tsc --noEmit && vite build --mode android && cap sync android",
     "preview": "vite preview",
     "test": "vitest run",
     "content": "node scripts/fetch-content.mjs",
-    "mushaf": "node scripts/fetch-mushaf.mjs"
+    "mushaf": "node scripts/fetch-mushaf.mjs",
+    "pages": "node scripts/unpack-pages.mjs",
+    "pages:fetch": "node scripts/fetch-pages.mjs",
+    "pretest": "npm run -s pages"
   },
   "dependencies": {
     "@capacitor/android": "^9.2.1",
@@ -20,6 +23,7 @@
     "@capacitor/share": "^9.0.3",
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
     "@fontsource/reem-kufi": "^5.3.1",
+    "@quran.ws/engine": "0.12.0",
     "adhan": "^4.4.6",
     "geomagnetism": "^0.2.0",
     "preact": "^11.3.0"

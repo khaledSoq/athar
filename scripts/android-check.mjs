@@ -20,6 +20,8 @@ const connect = async () => {
 }
 const start = () => sh(`monkey -p ${PKG} -c android.intent.category.LAUNCHER 1`)
 const h1 = () => page.locator('h1').first().innerText(), tab = (i) => page.locator('nav button').nth(i).click(), back = () => { sh('input keyevent 4'); return wait(900) }
+/** ملفي has no place in the bar: a button on top of اليوم opens it. */
+const me = async () => { await tab(0); await page.locator('.me-btn').click(); await page.locator('main.me').waitFor() }
 const pending = () => page.evaluate(async () => (await window.Capacitor.Plugins.LocalNotifications.getPending()).notifications.map((n) => ({ id: n.id, title: n.title, at: n.schedule?.at })))
 /** Taps a system button by its id, as a person would. */
 const tapId = async (id) => { const m = await until(async () => { sh('uiautomator dump /sdcard/u.xml'); return sh('cat /sdcard/u.xml').match(new RegExp(`resource-id="[^"]*${id}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`)) }, 15000); if (m) sh(`input tap ${(+m[1] + +m[3]) / 2} ${(+m[2] + +m[4]) / 2}`); await wait(1500); return !!m }
@@ -35,7 +37,7 @@ check('start button clear of the bottom edge', box[0] > 8 && box[1] <= 0, box.jo
 await page.locator('.foot .go').click(); await page.locator('.foot .go').click(); await page.locator('nav').waitFor(); await wait(800); shot('02-today')
 
 // reminders: off at first, asked for only on the first choice
-await tab(5); check('nothing planned at first', (await pending()).length === 0)
+await me(); check('nothing planned at first', (await pending()).length === 0)
 await page.locator('.remind').scrollIntoViewIfNeeded(); await page.locator('.remind .chips button').nth(2).click(); await wait(2500); shot('03-permission')
 check('asks for permission on the first choice', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
 check('allow tapped', await tapId('permission_allow_button'))
@@ -70,7 +72,7 @@ const tapAt = (text) => { sh('uiautomator dump /sdcard/u.xml'); const m = sh('ca
 check('the reminder can be tapped', tapAt('أذكار المساء')); await wait(3000); await connect(); await page.locator('h1').first().waitFor(); check('tapping it opens the evening adhkar', (await page.locator('.flow').count()) === 1, await h1()); shot('08-opened'); if (await page.locator('.flow').count()) { await back(); check('back closes the adhkar', (await page.locator('nav').count()) === 1) }
 
 // place and qibla
-await tab(5); await page.locator('.place-pick > .line').click(); await wait(2500); shot('12-place-ask')
+await me(); await page.locator('.place-pick > .line').click(); await wait(2500); shot('12-place-ask')
 check('asks for approximate place only', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')) && !/ACCESS_FINE_LOCATION|ACCESS_BACKGROUND/.test(sh(`dumpsys package ${PKG}`)))
 check('no tapped', await tapId('permission_deny_button')); console.log('     after saying no:', await page.locator('.place-pick [role=status]').innerText().catch(() => 'nothing shown'))
 sh(`pm grant ${PKG} android.permission.ACCESS_COARSE_LOCATION`); sh('cmd location set-location-enabled true'); await wait(1000)
@@ -97,11 +99,19 @@ const facing = await point(target); check('says facing when the phone points to 
 const right = await point(target - 50); check('says turn right when it is to the right', right.off < 4 && /اليمين/.test(right.says), JSON.stringify(right))
 await back(); check('back closes the qibla', (await page.locator('nav').count()) === 1); const sensors = sh('dumpsys sensorservice'); check('the compass stops when closed', !new RegExp(`${PKG}[^\\n]*\\n?`).test(sensors.split('Previous Registrations')[0].split('active connections')[1] ?? ''))
 
+// the mushaf: a page as it is printed, and a recitation that goes on by itself
+const leaf = (n) => page.waitForSelector(`.m-pane[aria-hidden=false] [data-page="${n}"][data-ready]`, { timeout: 30000 }).then(() => wait(1200)), kept = () => page.evaluate(() => JSON.parse(localStorage['athar.v1']).mushaf)
+const t0 = Date.now(); await tab(1); await leaf(1); console.log('     first page in', Date.now() - t0 - 1200, 'ms'); shot('35-mushaf-1')
+await page.locator('.m-where').click(); await wait(500); await page.locator('.rise .find').fill('الإخلاص'); await page.locator('.m-list .row').first().click(); await leaf(604); shot('36-mushaf-604')
+await page.locator('header .x').first().click(); await wait(500); await page.locator('.rise .go').click(); await wait(1500); shot('37-listening')
+const heard = await until(async () => { const x = (await kept()).heard; return x?.[1] >= 2 ? x : null }, 60000); check('the recitation moves on to the next ayah', !!heard, JSON.stringify(heard)); await page.locator('.m-play .x').last().click().catch(() => {})
+await tab(0)
+
 // back button
 start(); await wait(800); check('app still open', (await page.locator('nav').count()) === 1)
-await tab(3); const home = await h1(); await page.locator('.row').nth(3).click(); const course = await h1(); await page.locator('.row').first().click(); const lesson = await h1(); await wait(500); shot('09-lesson')
+await tab(4); const home = await h1(); await page.locator('.row').nth(3).click(); const course = await h1(); await page.locator('.row').first().click(); const lesson = await h1(); await wait(500); shot('09-lesson')
 await back(); const b1 = await h1(); await back(); const b2 = await h1(); check('back goes up one page at a time', b1 === course && b2 === home && lesson !== course, `${lesson} > ${b1} > ${b2}`)
-await tab(1); await page.locator('.row').first().click(); await page.evaluate(() => scrollTo(0, 700)); await wait(500); shot('16-adhkar-page'); await page.locator('.tap').nth(2).click(); await back(); check('back works in the adhkar tab', (await page.locator('.find').count()) === 1)
+await tab(2); await page.locator('.row').first().click(); await page.evaluate(() => scrollTo(0, 700)); await wait(500); shot('16-adhkar-page'); await page.locator('.tap').nth(2).click(); await back(); check('back works in the adhkar tab', (await page.locator('.find').count()) === 1)
 await back(); check('back goes to the tab before', (await h1()) === home, await h1())
 await tab(0); await wait(600); await page.evaluate(() => scrollTo(0, 260)); await wait(500); shot('17-strip'); check('nothing shows behind the clock', await page.evaluate(() => { const r = document.querySelector('.strip'), old = Number(navigator.userAgent.match(/Chrome\/(\d+)/)[1]) < 140; return getComputedStyle(r).opacity === '1' && (old ? r.offsetHeight === 0 : r.offsetHeight > 10) }))
 await back(); await wait(400); shot('18-leave'); check('back on Today asks first', (await page.locator('.askbox').count()) === 1 && sh('dumpsys window | grep mCurrentFocus').includes(PKG))
@@ -110,7 +120,7 @@ await back(); await page.locator('.askbox .go').click({ noWaitAfter: true }).cat
 
 // the garden: every juz is on the phone, a passage of a far juz opens without internet, and recording works
 sh(`am kill ${PKG}`); await wait(1500); start(); await wait(4000); await until(async () => { await connect(); await page.locator('nav').waitFor({ timeout: 4000 }); return true }, 60000); sh('svc wifi disable; svc data disable'); await wait(1500)
-await tab(3); await page.locator('.row').first().click(); await wait(800); shot('19-garden'); check('thirty groves', (await page.locator('.every .juzes button').count()) === 30)
+await tab(4); await page.locator('.row').first().click(); await wait(800); shot('19-garden'); check('thirty groves', (await page.locator('.every .juzes button').count()) === 30)
 await page.locator('.every .juzes button').nth(14).click(); await wait(600); shot('20-juz'); await page.locator('.grove button').first().click(); await wait(600); shot('21-palm'); await page.locator('.rise .two .line').first().click(); await wait(500); await page.locator('.grove button').first().click(); await wait(500); await page.locator('.rise .go').click(); await wait(900)
 check('juz 15 opens without internet', (await page.locator('.gap').count()) > 5); await page.locator('.rec').click(); await wait(2000); shot('22-mic-ask'); check('asks for the microphone on the tap', /permissioncontroller/.test(sh('dumpsys window | grep mCurrentFocus')))
 await tapId('permission_allow_foreground_only_button'); const on = await until(async () => (await page.locator('.rec.on').count()) === 1, 12000); check('it records', !!on, on ? '' : await page.locator('.record').innerText()); await wait(3000); shot('23-recording')
@@ -120,7 +130,7 @@ await back(); await back(); await back(); await page.locator('.row', { hasText: 
 
 // the games, still without internet: the race runs, and a stop of the journey is played to its end
 const { journeys } = JSON.parse(readFileSync('src/content/play.json')), answers = new Map(journeys[0].stops[0].qs.map((q) => [q.q.ar, q.o[0].ar]))
-await tab(4); await page.locator('.tiles').waitFor(); await wait(500); shot('26-games'); await page.locator('.t-race').click(); await page.locator('.foot .go').click(); await wait(1200); shot('27-race'); await page.locator('.say.yes').click()
+await tab(5); await page.locator('.tiles').waitFor(); await wait(500); shot('26-games'); await page.locator('.t-race').click(); await page.locator('.foot .go').click(); await wait(1200); shot('27-race'); await page.locator('.say.yes').click()
 const t1 = await page.locator('.secs').innerText(); await wait(2500); check('the race counts down', t1 !== (await page.locator('.secs').innerText())); await back(); check('back leaves the game', (await page.locator('.tiles').count()) === 1)
 const { people, said } = JSON.parse(readFileSync('src/content/play.json'))
 await page.locator('.t-who').click(); await page.locator('.foot .go').click(); await wait(500); await page.locator('.hintbar .line').click(); await wait(500); shot('31-who')
@@ -131,6 +141,12 @@ await page.locator('.jrow').first().click(); await wait(600); shot('28-map'); aw
 for (let i = 0; i < 9 && (await page.locator('.play .ask').count()); i++) { const want = answers.get(await page.locator('.play .ask').innerText()); await page.locator('.opts .pickone', { hasText: want }).first().click(); await page.locator('.play > .go').click(); await wait(400) }
 await page.locator('.after').waitFor(); await wait(500); shot('30-after'); const won = await page.evaluate(() => JSON.parse(localStorage['athar.v1']).play.stars.hj1); check('a stop is won and kept without internet', won === 3, String(won)); check('every question has its story', (await page.locator('.review details').count()) === answers.size)
 await page.locator('.foot .quiet').click(); await wait(400); await back()
+// the mushaf without internet: it opens where it was left, turns with a swipe, and explains a word
+await tab(1); await leaf(604); check('the mushaf opens where it was left', (await kept()).page === 604)
+await page.locator('.m-where').click(); await wait(400); await page.locator('.rise .find').fill('67'); await page.locator('.m-list .row').first().click(); await leaf(562); shot('38-mulk'); check('any page opens without internet', true)
+const px = await page.evaluate(() => devicePixelRatio), size = await page.evaluate(() => [innerWidth, innerHeight]); sh(`input swipe ${Math.round(size[0] * 0.25 * px)} ${Math.round(size[1] * 0.45 * px)} ${Math.round(size[0] * 0.8 * px)} ${Math.round(size[1] * 0.45 * px)} 180`); await leaf(563).catch(() => {}); check('a finger to the right turns to the next page', (await kept()).page === 563, JSON.stringify(await kept())); shot('39-swiped')
+sh(`input tap ${Math.round(size[0] * 0.5 * px)} ${Math.round(size[1] * 0.4 * px)}`); await wait(1500); shot('40-word'); check('a tap opens the card', (await page.locator('.m-tabs [aria-selected=true]').count()) === 1 && (await page.locator('.m-mean').innerText()).length > 20); await page.locator('.rise .m-tabs button').nth(1).click(); await wait(400); shot('41-tafsir'); await back(); check('back closes the card', (await page.locator('.rise').count()) === 0 && (await page.locator('main.mushaf').count()) === 1)
+await page.locator('header .x').nth(1).click(); await wait(400); await page.locator('.rise fieldset').first().locator('button').nth(1).click(); await back(); await wait(900); shot('42-larger'); await page.locator('header .x').nth(1).click(); await wait(400); await page.locator('.rise fieldset').first().locator('button').first().click(); await back()
 sh('svc wifi enable; svc data enable')
 
 // restart of the phone
@@ -140,7 +156,7 @@ const alarms = await until(async () => { const x = (sh('dumpsys alarm').match(ne
 
 // no internet
 // The emulator's own System UI is slow after a restart and its "isn't responding" box would take the back key.
-sh('settings put global hide_error_dialogs 1'); sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await tab(5)
-check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(3); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
-await back(); await tab(5); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
+sh('settings put global hide_error_dialogs 1'); sh('svc wifi disable; svc data disable'); await wait(2000); sh('input keyevent 224; wm dismiss-keyguard'); start(); await connect(); await page.locator('nav').waitFor(); await me()
+check('settings kept', (await page.locator('.remind .chips [aria-pressed=true]').count()) === 2); await tab(4); await page.locator('.row', { hasText: 'حاسبة الزكاة' }).click(); check('works without internet', (await page.locator('.zakat').count()) === 1); await wait(500); shot('10-offline')
+await back(); await me(); await page.locator('.link').first().click(); await wait(1500); shot('11-privacy'); check('privacy page opens', /سياسة الخصوصية/.test(await h1())); await back(); check('and closes', !!(await until(async () => (await page.locator('nav').count()) === 1)))
 console.log(fails.length ? `FAILED: ${fails.join(', ')}` : 'All checks passed'); await device.close(); process.exit(fails.length ? 1 : 0)
