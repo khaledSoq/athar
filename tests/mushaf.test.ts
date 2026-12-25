@@ -4,11 +4,12 @@ import { gunzipSync } from 'zlib'
 import '@quran.ws/engine'
 import { beforeAll, describe, expect, it } from 'vitest'
 import raw from '../src/content/pages.json'
+import hidden from '../docs/hidden-meanings.json'
 import meanings from '../src/content/meanings.json'
 import { ayahIn, JUZ, loadJuz, PALMS } from '../src/lib/garden'
-import { firstOf, idOf, INK, JUZ_LIST, juzOfAyah, juzOfPage, lastAyah, pageOf, ruleOf, RULES, SURAH_LIST, type At, type Gloss } from '../src/lib/mushaf'
+import { firstOf, idOf, INK, JUZ_LIST, juzOfAyah, juzOfPage, lastAyah, meaningOf, pageOf, ruleOf, RULES, SURAH_LIST, type At, type Meanings } from '../src/lib/mushaf'
 
-const G = meanings.ayat as unknown as Record<string, Gloss[]>
+const B = meanings as unknown as Meanings, G = B.ayat
 /** Letters only, so that two ways of writing the same vowel or hamzah count as one. */
 const bare = (x: string) => x.normalize('NFKD').replace(/\u0670/g, 'ا').replace(/[^\u0621-\u064a\u0671]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/[ىيئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه').replace(/[ءـ]/g, '')
 const thin = (x: string) => bare(x).replace(/[اوي]/g, '')
@@ -47,8 +48,14 @@ describe('the pages, opened with the engine', () => {
     for (const a of all) { const mine = ayahIn(juzOfAyah(a), a[0], a[1])!.text; expect(thin(words.get(a.join(':'))!.join('')), a.join(':')).toBe(thin(mine)) }
     let n = 0; const odd: string[] = []
     for (const [k, xs] of Object.entries(G)) for (const [from, to, text, meaning] of xs) { n++; const w = words.get(k)!; expect(to, k).toBeLessThanOrEqual(w.length); expect(from).toBeGreaterThan(0); expect(meaning.length).toBeGreaterThan(1); const x = said(w.slice(from - 1, to).join('')), y = said(text); if (!x.includes(y) && !y.includes(x)) odd.push(`${k} ${text} / ${w.slice(from - 1, to).join(' ')}`) }
-    expect(n).toBe(6107); expect(odd, odd.join('\n')).toHaveLength(0)
+    expect(n).toBe(2275); expect(odd, odd.join('\n')).toHaveLength(0)
   }, 120000)
+  it('explains a word from the old books, stays silent where none does, and never where the word speaks of Allah', () => {
+    expect(meaningOf(B, [67, 3], 16).here.length + meaningOf(B, [67, 3], 15).here.length + meaningOf(B, [67, 3], 17).here.length).toBeGreaterThan(0)
+    expect(meaningOf(B, [2, 4], 1)).toEqual({ here: [], root: undefined }); expect(meaningOf(B, [2, 255])).toEqual({ here: [] })
+    for (const [k, ws] of Object.entries(hidden.places as Record<string, number[]>)) for (const w of ws) { const m = meaningOf(B, k.split(':').map(Number) as unknown as At, w); expect(m.here.length + (m.root ? 1 : 0), `${k} word ${w}`).toBe(0) }
+    for (const ws of Object.values(B.words)) for (let i = 1; i < ws.length; i += 2) expect(B.roots[ws[i]!]).toBeTruthy()
+  })
   it('gives each group of rules its own colour, readable on the page', () => {
     const lum = (h: string) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)); return 0.2126 * r + 0.7152 * g + 0.0722 * b }, ratio = (a: string, b: string) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05) }
     for (const [sky, bg] of [['day', '#EDF2EC'], ['night', '#0F1B2B']] as const) { expect(new Set(Object.values(INK[sky])).size).toBe(RULES.length); for (const r of RULES) expect(ratio(INK[sky][r], bg), `${sky} ${r}`).toBeGreaterThan(r === 'sil' ? 2.5 : 3) }

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
 import type { EnginePage, View } from '@quran.ws/engine'
 import { ayahIn, hasJuz, loadJuz } from '../lib/garden'
 import { num, type Key } from '../lib/i18n'
-import { firstOf, INK, JUZ_LIST, juzOfAyah, juzOfPage, loadGlosses, loadKit, loadPage, PAGE_COUNT, pageOf, ruleOf, RULES, same, SURAH_LIST, surahOfPage, type At, type Gloss, type MushafState, type Voice } from '../lib/mushaf'
+import { firstOf, INK, JUZ_LIST, juzOfAyah, juzOfPage, loadKit, loadMeanings, loadPage, meaningOf, PAGE_COUNT, pageOf, ruleOf, RULES, same, SURAH_LIST, surahOfPage, type At, type Meanings, type MushafState, type Voice } from '../lib/mushaf'
 import { update } from '../lib/store'
 import { useReciter } from '../ui/audio'
 import { useApp } from '../ui/ctx'
@@ -173,23 +173,23 @@ function Leaf({ p, w, h, size, colours, lit, pick, onPick, front }: { p: number;
 /** One word and its ayah: the meaning of the word, the tafsir of the ayah, and listening. */
 function PickCard({ pick, close, hear, mark }: { pick: Pick; close: () => void; hear: (at: At, toEnd: boolean) => void; mark?: At }) {
   const { t, lang } = useApp(), name = useNames(), { at } = pick, juz = juzOfAyah(at)
-  const [ready, setReady] = useState(hasJuz(juz)), [all, setAll] = useState<Gloss[] | null>(null), [side, setSide] = useState<'word' | 'ayah' | null>(null), [err, setErr] = useState(false)
-  useEffect(() => { loadJuz(juz).then(() => setReady(true), () => setErr(true)); loadGlosses().then((g) => setAll(g[at.join(':')] ?? []), () => setErr(true)) }, [])
-  const mine = all?.filter((g) => pick.word && pick.word >= g[0] && pick.word <= g[1]) ?? [], others = all?.filter((g) => !mine.includes(g)) ?? []
+  const [ready, setReady] = useState(hasJuz(juz)), [books, setBooks] = useState<Meanings | null>(null), [side, setSide] = useState<'word' | 'ayah' | null>(null), [err, setErr] = useState(false)
+  useEffect(() => { loadJuz(juz).then(() => setReady(true), () => setErr(true)); loadMeanings().then(setBooks, () => setErr(true)) }, [])
+  // A word that no book explains shows the tafsir alone, with nothing said about it.
+  const { here, root } = books ? meaningOf(books, at, pick.word) : { here: [], root: undefined }, has = here.length > 0 || !!root
   const row = ready ? ayahIn(juz, at[0], at[1]) : undefined
   // Words as the app's own checked text writes them, when it counts them the same way.
   const ws = row?.text.split(/\s+/).filter((x) => /[\u0621-\u064a\u0671]/.test(x)), word = pick.word ? ws?.[pick.word - 1] : undefined
-  const on = side ?? (all === null ? null : mine.length ? 'word' : 'ayah'), isMark = same(mark, at)
+  const on = !books && !err ? null : has ? side ?? 'word' : 'ayah', isMark = same(mark, at)
   return (
     <Sheet title={name(at)} onClose={close}>
       {pick.word && <p class="quran m-word" lang="ar" dir="rtl">{(at[0] === 27 && at[1] === 20) || (at[0] === 36 && at[1] === 22) ? pick.text : word ?? pick.text}</p>}
-      <div class="m-tabs" role="tablist">{(['word', 'ayah'] as const).map((x) => <button key={x} role="tab" aria-selected={on === x} onClick={() => setSide(x)}>{t(x === 'word' ? 'wordMean' : 'ayahMean')}</button>)}</div>
+      {has && <div class="m-tabs" role="tablist">{(['word', 'ayah'] as const).map((x) => <button key={x} role="tab" aria-selected={on === x} onClick={() => setSide(x)}>{t(x === 'word' ? 'wordMean' : 'ayahMean')}</button>)}</div>}
+      {on === 'ayah' && !has && <h3>{t('ayahMean')}</h3>}
       {err && <p class="hint" role="alert">{t('pageErr')}</p>}
-      {on === 'word' && all && <div class="m-mean">
-        {mine.map((g) => <p key={g[0]} lang="ar" dir="rtl" class="m-gloss">{g[1] > g[0] && <b>{g[2]}</b>}{g[3]}</p>)}
-        {pick.word && !mine.length && <p class="hint">{t('noGloss')}</p>}
-        {others.length > 0 && <><h3>{t('alsoIn')}</h3><ul lang="ar" dir="rtl">{others.map((g) => <li key={g[0]}><b>{g[2]}</b> {g[3]}</li>)}</ul></>}
-        {all.length > 0 && <p class="src">{t('srcGloss')}</p>}
+      {on === 'word' && <div class="m-mean">
+        {here.map((g) => <div key={g[0] + g[3]}><p lang="ar" dir="rtl" class="m-gloss">{g[1] > g[0] && <b>{g[2]}</b>}{g[3]}</p><p class="src">{t(g[4] ? 'srcJawzi' : 'srcHaim')}</p></div>)}
+        {root && <>{here.length > 0 && <h3>{t('rootMean')}</h3>}<p lang="ar" dir="rtl" class="m-gloss">{root}</p><p class="src">{t('srcRaghib')}</p></>}
       </div>}
       {on === 'ayah' && row && <div class="m-mean">{lang === 'en' && <p class="read">{row.en.text.replace(/\[\d+\]/g, '')}</p>}<p class="read" lang="ar" dir="rtl">{row.ar.text}</p><p class="src">{lang === 'en' && <>{t('srcEn', { v: '1.1.2' })}<br /></>}{t('srcAr')}</p></div>}
       {!!pick.rules?.length && <div class="m-tj"><h3>{t('wordRules')}</h3><Rules ids={pick.rules} /></div>}

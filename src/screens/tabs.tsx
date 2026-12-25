@@ -134,7 +134,7 @@ export function Me({ preview, setPreview, up: home }: { preview: Window | null; 
         <label class="field"><span>{t('preview')}</span><select value={preview ?? ''} onChange={(e) => setPreview((e.currentTarget.value || null) as Window | null)}><option value="">{t('realTime')}</option>{(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as Window[]).map((w) => <option key={w} value={w}>{t(`w_${w}` as Key)}</option>)}</select></label></section>
       <Reminders />
       <Feedback />
-      <section><h2>{t('sources')}</h2>{(['srcText', 'srcPages', 'srcAr', 'srcEn', 'srcGloss', 'srcAudio', 'srcLessons'] as Key[]).map((k) => <p key={k} class="note">{t(k, { v: EDITIONS.en.version ?? '' })}</p>)}</section>
+      <section><h2>{t('sources')}</h2>{(['srcText', 'srcPages', 'srcAr', 'srcEn', 'srcMeans', 'srcAudio', 'srcLessons'] as Key[]).map((k) => <p key={k} class="note">{t(k, { v: EDITIONS.en.version ?? '' })}</p>)}</section>
       <section><p class="hint">{t('privacy')} <a class="link" href="./privacy.html">{t('privacyMore')}</a></p>
         {ask ? <div class="danger"><p>{t('eraseQ')}</p><div class="two"><button class="line" onClick={() => setAsk(false)}>{t('cancel')}</button><button class="line red" onClick={eraseAll}>{t('eraseYes')}</button></div></div> : <button class="line red" onClick={() => setAsk(true)}>{t('erase')}</button>}</section>
       <Draft />

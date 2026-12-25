@@ -56,7 +56,16 @@ export async function loadPage(n: number): Promise<EnginePage> {
   return page
 }
 
-/** A meaning from the book: the first and last word it explains, those words as the book writes them, and what they mean. */
-export type Gloss = [from: number, to: number, text: string, meaning: string]
-let glosses: Promise<Record<string, Gloss[]>> | undefined
-export const loadGlosses = () => (glosses ??= import('../content/meanings.json').then((m) => m.default.ayat as unknown as Record<string, Gloss[]>).catch((e) => { glosses = undefined; throw e }))
+/** A meaning in the ayah: the first and last word it explains, those words as the book writes them, what they mean, and which book (0 Ibn al-Haim, 1 Ibn al-Jawzi). */
+export type Gloss = [from: number, to: number, text: string, meaning: string, book: number]
+export interface Meanings { ayat: Record<string, Gloss[]>; roots: string[]; words: Record<string, number[]> }
+let meanings: Promise<Meanings> | undefined
+export const loadMeanings = () => (meanings ??= import('../content/meanings.json').then((m) => m.default as unknown as Meanings).catch((e) => { meanings = undefined; throw e }))
+/** What the old books say about one word: its meaning here, and al-Raghib's opening definition of the word itself. Empty when no book explains it, or when it speaks of Allah. */
+export function meaningOf(m: Meanings, at: At, word?: number): { here: Gloss[]; root?: string } {
+  if (!word) return { here: [] }
+  const k = at.join(':'), w = m.words[k] ?? []
+  let root: string | undefined
+  for (let i = 0; i < w.length; i += 2) if (w[i] === word) root = m.roots[w[i + 1]!]
+  return { here: (m.ayat[k] ?? []).filter((g) => word >= g[0] && word <= g[1]), root }
+}

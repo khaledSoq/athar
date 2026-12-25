@@ -61,7 +61,7 @@ The *Android test build* workflow builds the test APK on GitHub, installs it on 
 | Quran text | King Fahd Glorious Quran Printing Complex, through QuranEnc.com |
 | Mushaf pages | King Fahd Glorious Quran Printing Complex, Madinah mushaf, Hafs, 1441 print, as vector pages with letter layers by [quran.ws](https://quran.ws) v0.8.0, drawn by its open-source engine. All 6,236 ayat were compared with the app's own text: the letters are the same. 56 ayat stand one page away from where Quran.com, which follows an older print, puts them |
 | Tajweed colours | The letters and their rules: Quran.com's 17 classes, from `@quran.ws/tajweed-schemes` 0.3.0, not edited. Compared with the Quran.com API here: 5,960 ayat have exactly the same set of rules, and the publisher lists the reasons for the rest. The colours themselves and the grouping under eight names are ours |
-| Word meanings | *Al-Siraj fi Bayan Gharib al-Quran*, Muhammad al-Khudayri, 1st ed. 1429, through quranpedia.net (dump of 2026-12-22): 6,107 meanings, each linked to its word by `scripts/link-meanings.py`. It explains difficult words only, about 8,460 of 77,432 |
+| Word meanings | Three old books in the public domain. In the ayah: Ibn al-Haim (d. 815), *al-Tibyan fi Tafsir Gharib al-Quran*, 2,091 meanings, and Ibn al-Jawzi (d. 597), *Tadhkirat al-Arib*, 184 more. The word itself: al-Raghib (d. 502), *al-Mufradat*, 728 short definitions. Together they explain 16,229 of 77,429 words. The rest show the tafsir alone. Texts from quranpedia.net (2026-12-22) and the arabic-roots data; roots from corpus.quran.com; built by `scripts/meanings/build.py`. The words are the books' own, cut short. Where a book's meaning is long, unclear, a report without a grade, or a misprint, it is left out |
 | Arabic meaning | Al-Tafsir al-Muyassar, through QuranEnc.com |
 | English meaning | Saheeh International, Noor International Center, v1.1.2, through QuranEnc.com |
 | Reasons for revelation | Al-Wadi'i, *Al-Sahih al-Musnad min Asbab al-Nuzul*, pp. 233 and 238 |
@@ -140,5 +140,6 @@ See [NOTICE.md](NOTICE.md) for licences.
 2. A licence for the recitation if the app ever charges money.
 3. The edition number for al-Tafsir al-Muyassar, which QuranEnc's list leaves blank.
 4. Reminders at prayer time. These need the store version of the app.
-5. Written permission from the author or publisher of *al-Siraj fi Bayan Gharib al-Quran* for the word meanings.
+5. Review of the word meanings by a scholar. Al-Raghib and Ibn al-Jawzi sometimes explain Allah's attributes by interpretation (ta'wil), so the app leaves the old books out wherever a word speaks of Allah, His names or His attributes: 4,594 words in 2,206 ayat, listed in `docs/hidden-meanings.json`. Only al-Tafsir al-Muyassar shows there. A rule by roots made that list, so a scholar should check it.
+   Before any paid version: the root data is under the GPL, and its publisher bars commercial use on its site. Get permission, or link the words another way.
 6. A check of the tajweed colours and their key by a qualified Quran teacher.
